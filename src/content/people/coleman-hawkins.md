@@ -8,13 +8,15 @@ born: { date: "1904-11-21", place: "St. Joseph, Missouri", check: hawkins-birth 
 died: { date: "1969-05-19", place: New York }
 active: [1921, 1969]
 ties:
-  - { to: fletcher-henderson, year: 1923, how: "A decade in Henderson's orchestra.", source: wp-hawkins }
-  - { to: mamie-smith, year: 1922, how: "His first full-time job, in her Jazz Hounds.", source: wp-hawkins }
+  - { to: fletcher-henderson, year: 1924, how: "A decade in Henderson's orchestra.", source: shsmo-hawkins }
+  - { to: mamie-smith, year: 1922, how: "His first full-time job, in her Jazz Hounds.", source: shsmo-hawkins }
 checks: [hawkins-birth]
-sources: [wp-hawkins, wp-henderson]
+sources: [shsmo-hawkins, st-hawkins, wp-hawkins]
 ---
-Hawkins started on piano at four. He was working with [[people/mamie-smith|Mamie Smith]]'s Jazz Hounds in 1921 and full-time from April 1922. In 1923 he settled in New York and joined [[people/fletcher-henderson|Fletcher Henderson]]. [@wp-hawkins]
+Hawkins started on piano at four. [@wp-hawkins] [[people/mamie-smith|Mamie Smith]] heard him when she played Kansas City in 1921, and in 1922 he toured the country with her Jazz Hounds. [@shsmo-hawkins]
 
-When [[people/louis-armstrong|Louis Armstrong]] sat in the same band from 1924 to 1925, Hawkins changed the way he played. [@wp-hawkins] Before that the saxophone in jazz was mostly a novelty. What he did next set the terms for everyone who picked up a tenor.
+He left her in 1923 and made his first recordings with [[people/fletcher-henderson|Fletcher Henderson]]. In 1924 he joined the band for good, and he stayed ten years. [@st-hawkins, shsmo-hawkins]
 
-He left Henderson in 1934 to play with Jack Hylton in London, and stayed in Europe until 1939. [@wp-hawkins] He is one of the first people in the story of American musicians abroad that Storyville will tell later.
+[[people/louis-armstrong|Louis Armstrong]] sat in the same band for a year from the fall of 1924. Hawkins's playing changed within months: his phrasing loosened, and his ideas grew longer. [@st-hawkins, shsmo-hawkins] Before that the saxophone in jazz was mostly a novelty. What he did next set the terms for everyone who picked up a tenor.
+
+He left Henderson in 1934 and spent five years touring and recording in western Europe, with Jack Hylton and Django Reinhardt among others. He returned to New York in 1939, as war came. [@shsmo-hawkins] He is one of the first people in the story of American musicians abroad that Storyville will tell later.

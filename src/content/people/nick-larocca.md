@@ -13,13 +13,13 @@ ties:
 listen:
   - { to: livery-stable-blues, why: "The first issued jazz record, barnyard noises included." }
 checks: [first-jazz-record]
-sources: [wp-larocca, wp-odjb, st-odjb, dahr-livery-stable]
+sources: [ah-odjb, wp-larocca, wp-odjb, st-odjb, dahr-livery-stable]
 ---
 ## From electrician to bandleader
 
 LaRocca worked as an electrician and played music on the side. From about 1910 to 1916 he was a regular in Papa Jack Laine's bands, where he was known for a strong lip and a solid lead. [@wp-larocca]
 
-In 1916 he went to Chicago with the group that became the [[bands/odjb|Original Dixieland Jazz Band]]. [@wp-odjb] By January 1917 they were at Reisenweber's in New York. [@st-odjb] [[recordings/livery-stable-blues|"Livery Stable Blues"]], recorded that February, sold more than a million copies within six months by one account. [@nps-history]
+On 1 March 1916 he opened at Schiller's Cafe in Chicago with "Stein's Band from Dixie", the group that became the [[bands/odjb|Original Dixieland Jazz Band]]. [@ah-odjb] By January 1917 they were at Reisenweber's in New York. [@st-odjb] [[recordings/livery-stable-blues|"Livery Stable Blues"]], recorded that February, sold more than a million copies within six months by one account. [@nps-history]
 
 ## The claim
 

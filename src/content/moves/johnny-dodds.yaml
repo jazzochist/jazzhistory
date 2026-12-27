@@ -1,17 +1,23 @@
 person: johnny-dodds
 moves:
+  - from: new-orleans
+    to: chicago
+    left: "1921-01"
+    kind: home
+    what: Walks into the Dreamland on 10 January and takes his place in King Oliver's band.
+    why: Oliver sent for him.
+    sources: [anderson-genesis]
   - from: chicago
     to: san-francisco
-    left: "1921"
-    until: "1922"
-    certainty: about
+    left: "1921-05-21"
+    until: "1922-04"
     kind: long stay
-    what: Goes to California in King Oliver's band.
-    sources: [wp-baby-dodds]
+    what: Goes to California with Oliver.
+    with: [King Oliver, Lil Hardin]
+    sources: [anderson-genesis]
   - from: san-francisco
     to: chicago
     left: "1922"
-    certainty: about
     kind: home
-    what: Follows Oliver back, and stays for the rest of his life.
-    sources: [wp-baby-dodds, wp-johnny-dodds]
+    what: Returns with Oliver, and stays for the rest of his life.
+    sources: [anderson-genesis, wp-johnny-dodds]

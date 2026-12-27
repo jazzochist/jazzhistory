@@ -2,42 +2,39 @@ person: sidney-bechet
 moves:
   - from: new-orleans
     to: chicago
-    left: "1914"
-    until: "1917"
-    certainty: about
-    kind: tour
-    what: On the road for three years, going as far north as Chicago.
-    with: [Freddie Keppard]
-    sources: [wp-bechet]
+    left: "1918-02"
+    kind: long stay
+    what: Leaves a touring stock company as it passes through, and joins Lawrence Duhé's band.
+    sources: [anderson-genesis]
   - from: chicago
     to: new-york
-    left: "1919"
-    certainty: about
+    left: "1919-05"
     kind: long stay
-    what: Joins Will Marion Cook's orchestra in the spring.
-    sources: [wp-bechet]
+    what: Leaves the Royal Gardens to join Will Marion Cook's orchestra.
+    with: [Will Marion Cook]
+    sources: [anderson-genesis, wp-bechet]
   - from: new-york
     to: london
-    left: "1919"
+    left: "1919-06"
+    until: "1922-11"
     kind: long stay
-    what: Sails with the Southern Syncopated Orchestra.
+    what: Crosses with the Southern Syncopated Orchestra, then stays on with the Jazz Kings.
     with: [Will Marion Cook]
-    sources: [wp-bechet, wp-sso]
+    sources: [green-bechet, rye-sso]
   - from: london
     to: new-york
-    left: "1923"
-    certainty: about
+    left: "1922-11-03"
     kind: home
-    what: Back by the time he records with Clarence Williams this year. The date of his return is still to be found.
-    sources: [64p-bechet]
+    what: Sent home from Southampton after fourteen days in Brixton prison.
+    sources: [green-bechet]
   - from: new-york
     to: paris
     left: "1925-09-15"
     until: "1929"
     kind: long stay
-    what: Sails with the Revue Nègre, and later tours as far as Russia.
+    what: Sails on the Berengaria with the Revue Nègre, and later tours as far as Russia.
     with: [Josephine Baker]
-    sources: [wp-bechet]
+    sources: [cite-mer-baker, wp-bechet]
   - from: paris
     to: new-york
     left: "1929"

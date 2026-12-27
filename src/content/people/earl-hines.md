@@ -14,10 +14,11 @@ ties:
 listen:
   - { to: west-end-blues, why: "His solo answers Armstrong's opening." }
   - { to: weather-bird, why: "A duet, with no rhythm section to hide behind." }
-sources: [wp-hines, dahr-west-end, dahr-weather-bird]
+checks: [hines-chicago]
+sources: [psu-hines, ebsco-hines, wp-hines, dahr-west-end, dahr-weather-bird]
 ---
-Hines grew up near Pittsburgh, the son of a cornetist who led a brass band. He tried the cornet, disliked it and took up piano. In 1921 he and the singer Lois Deppe became the first Black Americans to perform on radio, by some accounts. [@wp-hines]
+Hines grew up near Pittsburgh, the son of a cornetist who led a brass band. He tried the cornet, disliked it and took up piano. [@wp-hines] As a teenager he moved in with an aunt in the city to go to high school, and by 1918 he was accompanying the singer Lois Deppe. [@ebsco-hines, psu-hines] In 1921 he and Deppe became the first Black Americans to perform on radio, by some accounts. [@wp-hines]
 
-In 1925 he moved to Chicago. He joined Carroll Dickerson's band, and [[people/louis-armstrong|Louis Armstrong]] soon joined it too, at the Sunset Cafe. In 1927 it became Armstrong's band with Hines as musical director. [@wp-hines]
+He moved to Chicago [[checks/hines-chicago|between 1923 and 1925]]. Eubie Blake had told him to leave Pittsburgh. [@psu-hines] By 1925 he was in Carroll Dickerson's band, and [[people/louis-armstrong|Louis Armstrong]] soon joined it too, at the Sunset Cafe. In 1927 Hines became its musical director, with Armstrong out in front. [@ebsco-hines, wp-hines]
 
 In 1928 he took over the piano in the [[bands/hot-five|Hot Five]]. On [[recordings/west-end-blues|"West End Blues"]] in June and [[recordings/weather-bird|"Weather Bird"]] in December his right hand plays lines a trumpet might, often in octaves, while the left breaks away from the steady bass that pianists were expected to keep. [@dahr-west-end, dahr-weather-bird]

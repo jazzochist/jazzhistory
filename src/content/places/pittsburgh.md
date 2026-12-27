@@ -5,6 +5,6 @@ country: United States
 continent: North America
 line: Where Earl Hines got started.
 column: 9
-sources: [wp-hines]
+sources: [psu-hines, ebsco-hines]
 ---
-[[people/earl-hines|Earl Hines]] was born nearby in Duquesne in 1903 and played here with the singer Lois Deppe before moving to Chicago in 1925. [@wp-hines]
+[[people/earl-hines|Earl Hines]] was born nearby in Duquesne in 1903 and played here with the singer Lois Deppe before [[checks/hines-chicago|moving to Chicago]]. [@psu-hines, ebsco-hines]

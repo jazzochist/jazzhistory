@@ -46,7 +46,7 @@ const rings = Array.from({ length: 12 }, (_, i) => 350 - i * 16);
   <section class="band ink follow">
     <h2>Follow the musicians</h2>
     <div>
-      <p>{people.length} players, {moves.length} journeys. Each one is dated and sourced, and you can filter them by year and by city.</p>
+      <p>{moves.length} journeys by {new Set(moves.map((m) => m.person.id)).size} musicians. Each one is dated and sourced, and you can filter them by year and by city.</p>
       <p><a class="button" href="/places/">See who went where</a> <a class="button" href="/time/">See who knew whom</a></p>
     </div>
   </section>
@@ -55,8 +55,8 @@ const rings = Array.from({ length: 12 }, (_, i) => 350 - i * 16);
     <h2>Checked facts</h2>
     <p class="ask">When did Louis Armstrong join King Oliver in Chicago?</p>
     <div class="answers">
-      <div class="white"><b>8 July 1922</b>The answer. His last New Orleans job was a funeral parade, and the dead man’s death certificate is dated 3 July 1922.</div>
-      <div class="ink"><b>Not 1921</b>Some reference pages still say so. His own later book says August 1922, which the certificate also rules out.</div>
+      <div class="white"><b>8 July 1922</b>The best answer. He remembered leaving a few days after playing a funeral, and the dead man’s death certificate is from the first days of July 1922.</div>
+      <div class="ink"><b>Not 1921</b>Some reference pages still say so, but Oliver was in California that year. Some accounts prefer August 1922, and we explain why we don’t.</div>
     </div>
     <p class="more"><a href="/checks/">All {checks.length} questions we have checked</a>, from {sources.length} sources</p>
   </section>

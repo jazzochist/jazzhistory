@@ -14,7 +14,7 @@ ties:
 listen:
   - { to: black-bottom-stomp, why: "Three minutes in which almost nothing happens the same way twice." }
 checks: [morton-birth, morton-invented-jazz, first-integrated-session]
-sources: [wp-morton, porter-morton, schott-morton, wp-nork, dahr-black-bottom, 64p-storyville]
+sources: [vancouver-origins, wp-morton, porter-morton, schott-morton, wp-nork, dahr-black-bottom, 64p-storyville]
 ---
 ## The piano player
 
@@ -24,7 +24,7 @@ From about 1904 he traveled the South and then the country as a pianist, minstre
 
 ## California
 
-After about three years in Chicago he went west in 1917. [@wp-morton] He worked at the Cadillac Café on Central Avenue in Los Angeles, and in 1918 opened a club in San Francisco with Anita Gonzales. [@schott-morton] He also played in Vancouver. [@wp-morton] His five years there are a reminder that the road out of New Orleans went west as well as north.
+He was working at the Elite No. 1 in Chicago by 1914, and went west in 1917. [@schott-morton] He worked at the Cadillac Café on Central Avenue in Los Angeles, and in 1918 opened a club in San Francisco with Anita Gonzales. [@schott-morton] He also played in Vancouver, for a couple of months at the Patricia in 1919 and again in the spring of 1921. [@vancouver-origins] His five years there are a reminder that the road out of New Orleans went west as well as north.
 
 ## The Red Hot Peppers
 

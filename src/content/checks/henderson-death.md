@@ -5,9 +5,9 @@ answer: 29 December, on current evidence
 status: likely
 claims:
   - { says: "28 December", who: "Some reference lists" }
-  - { says: "29 December", source: wp-henderson }
+  - { says: "29 December", source: nge-henderson }
 about: [fletcher-henderson]
 checked: "2026-12-27"
-sources: [wp-henderson]
+sources: [nge-henderson, wp-henderson]
 ---
-The sources we have read give 29 December. [@wp-henderson] We would like to confirm it with a newspaper obituary.
+The *New Georgia Encyclopedia* says he died in New York on 29 December, two years after a stroke. [@nge-henderson] Wikipedia agrees. [@wp-henderson] We have found no good source for the 28th.

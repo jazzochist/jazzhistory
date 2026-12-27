@@ -8,11 +8,18 @@ moves:
     sources: [wp-hardin, ebsco-hardin]
   - from: chicago
     to: san-francisco
-    left: "1921"
-    certainty: about
+    left: "1921-05-21"
+    until: "1921-10"
     kind: long stay
-    what: Plays with King Oliver, and returns before the end of the year.
-    sources: [ebsco-hardin]
+    what: Plays the Pergola with King Oliver.
+    with: [King Oliver, Johnny Dodds]
+    sources: [anderson-genesis]
+  - from: san-francisco
+    to: chicago
+    left: "1921-10"
+    kind: home
+    what: Goes home when the Pergola closes, and plays at the Dreamland.
+    sources: [anderson-genesis]
   - from: chicago
     to: new-york
     left: "1929"

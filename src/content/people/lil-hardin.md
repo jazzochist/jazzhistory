@@ -15,13 +15,13 @@ listen:
   - { to: dippermouth-blues, why: "Steady four-beat piano holding seven players together." }
   - { to: heebie-jeebies, why: "She opens the record." }
 checks: [hardin-wedding]
-sources: [ebsco-hardin, wp-hardin, dahr-dippermouth, dahr-heebie]
+sources: [anderson-genesis, lahm-1924, ebsco-hardin, wp-hardin, dahr-dippermouth, dahr-heebie]
 ---
 ## Memphis to Chicago
 
 Hardin studied piano from childhood and went to Fisk University. She returned to Memphis in 1917. [@wp-hardin] In August 1918 she moved to Chicago with her mother and stepfather, and got a job playing sheet music for customers at Jones's Music Store. [@wp-hardin, ebsco-hardin]
 
-From there she joined Lawrence Duhé's New Orleans band, which [[people/king-oliver|King Oliver]] took over. [@ebsco-hardin] She was one of very few women working as an instrumentalist in a leading band.
+From there she joined Lawrence Duhé's New Orleans band, which [[people/king-oliver|King Oliver]] took over. [@ebsco-hardin] In May 1921 she went with him to San Francisco. She came home that October, worked at the Dreamland, and rejoined him in 1922. [@anderson-genesis] She was one of very few women working as an instrumentalist in a leading band.
 
 ## Pushing Louis
 

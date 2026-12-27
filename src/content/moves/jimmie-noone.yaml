@@ -2,7 +2,9 @@ person: jimmie-noone
 moves:
   - from: new-orleans
     to: chicago
-    left: "1918"
+    left: "1919"
+    certainty: about
     kind: home
-    what: Settles after a last tour with the Creole Band.
-    sources: [wp-noone, st-creole]
+    what: Arrives in the spring, within weeks of King Oliver. Older accounts say 1918.
+    why: The drummer Paul Barbarin, already at the Royal Gardens, got in touch with both of them.
+    sources: [anderson-genesis]

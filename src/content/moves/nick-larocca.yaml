@@ -4,14 +4,14 @@ moves:
     to: chicago
     left: "1916-03"
     kind: long stay
-    what: Opens at Schiller's Cafe with the future Original Dixieland Jazz Band.
-    sources: [wp-odjb]
+    what: Opens at Schiller's Cafe on 1 March with the future Original Dixieland Jazz Band.
+    sources: [ah-odjb, wp-odjb]
   - from: chicago
     to: new-york
     left: "1917-01"
     kind: long stay
     what: Takes the job at Reisenweber's. The first jazz record follows within weeks.
-    sources: [st-odjb, wp-odjb]
+    sources: [ah-odjb, st-odjb]
   - from: new-york
     to: london
     left: "1919-04"

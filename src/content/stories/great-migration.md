@@ -30,6 +30,6 @@ Storyville was one employer among many. Musicians left for the same reasons as e
 
 ## One arrival
 
-Armstrong's last job at home was playing in a funeral parade. The next stage is the best documented arrival in jazz. He got down from an Illinois Central train at about eleven at night on 8 July 1922, to take a seat beside [[people/king-oliver|King Oliver]]. [@lahm-arrival] [[checks/armstrong-chicago|How we know the date]].
+Armstrong's last job at home was playing in a funeral parade. The next stage is the best documented arrival in jazz. He got down from an Illinois Central train at about eleven at night on 8 July 1922, to take a seat beside [[people/king-oliver|King Oliver]]. [@lahm-arrival] That is his own account, and it fits the records better than the others. [[checks/armstrong-chicago|How we know the date]].
 
 You can follow him and the others, move by move, in [Places](/places/).

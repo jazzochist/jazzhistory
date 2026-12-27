@@ -5,6 +5,8 @@ country: United States
 continent: North America
 line: King Oliver's band spent most of a year here before Lincoln Gardens.
 column: 1
-sources: [ebsco-hardin, wp-baby-dodds]
+sources: [anderson-genesis]
 ---
-[[people/king-oliver|King Oliver]] brought his Chicago band here in 1921, with [[people/lil-hardin|Lil Hardin]] at the piano, and sent to New Orleans for [[people/baby-dodds|Baby Dodds]]. [@wp-baby-dodds, ebsco-hardin] The sources disagree about how long they stayed. One says almost a year. [@ebsco-hardin] Another says about fifteen months. [@wp-baby-dodds]
+[[people/king-oliver|King Oliver]]'s band opened the Pergola, a dance pavilion on Market Street, on 12 June 1921. Kid Ory had recommended them. [[people/johnny-dodds|Johnny Dodds]] and [[people/lil-hardin|Lil Hardin]] came with Oliver from Chicago, and [[people/baby-dodds|Baby Dodds]] joined from New Orleans in September. [@anderson-genesis]
+
+The Pergola closed that fall. Hardin went home. The others stayed and played dances around the Bay, including an Oakland Mardi Gras ball with [[people/kid-ory|Kid Ory]], until April 1922. [@anderson-genesis]

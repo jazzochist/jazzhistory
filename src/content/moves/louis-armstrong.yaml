@@ -24,7 +24,7 @@ moves:
     kind: long stay
     what: Joins Fletcher Henderson for a year.
     why: Lil Hardin pressed him to stop playing second to Oliver.
-    sources: [wp-hardin, wp-henderson]
+    sources: [lahm-1924, wp-hardin]
   - from: new-york
     to: chicago
     left: "1925"

@@ -69,6 +69,8 @@ h3 { font-size: 26px; line-height: 1.05; font-weight: 900; font-stretch: 75%; }
 
 .prose { font-size: 19px; line-height: 1.6; }
 .prose p { margin-bottom: 18px; }
+.prose ul { margin-bottom: 18px; padding-left: 22px; list-style: disc; }
+.prose li + li { margin-top: 6px; }
 .prose h2 { font-size: 36px; line-height: 1.02; margin: 38px 0 12px; text-wrap: balance; }
 .prose > :first-child { margin-top: 0; }
 .prose blockquote { margin: 0 0 18px; padding-left: 24px; }
