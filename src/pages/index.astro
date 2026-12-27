@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import EraSleeves from '../components/EraSleeves.astro';
 import { knowledge } from '../lib/content';
-const { stories, checks, people, moves, sources } = await knowledge();
+const { stories, checks, moves, sources } = await knowledge();
 const rings = Array.from({ length: 12 }, (_, i) => 350 - i * 16);
 ---
 <Base title="Storyville, a jazz history" description="Who played jazz, where they went and how we know. New Orleans to Chicago, 1897 to 1928." bar="red">
