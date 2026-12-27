@@ -10,6 +10,7 @@ npm run dev        # http://localhost:4321, updates as you edit (search needs a 
 npm run build      # checks everything and writes the site to dist/
 npm run preview    # serves dist/, with search
 npm test           # tests for citations, links and dates
+npm run fold       # after a build: folds the site into preview/, one page that can be shared without a server
 ```
 
 `npm run build` stops if an entry points at something that does not exist, if dates are out of order, or if a link in the finished site leads nowhere.
