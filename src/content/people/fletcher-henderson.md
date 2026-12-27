@@ -8,11 +8,11 @@ born: { date: "1897-12-18", place: "Cuthbert, Georgia" }
 died: { date: "1952-12-29", place: New York, check: henderson-death }
 active: [1920, 1950]
 ties:
-  - { to: louis-armstrong, year: 1924, how: "He hired Armstrong from Chicago for the Roseland Ballroom.", source: wp-henderson }
+  - { to: louis-armstrong, year: 1924, how: "He hired Armstrong from Chicago for the Roseland Ballroom.", source: lahm-1924 }
 checks: [henderson-death]
-sources: [wp-henderson, loc-singin]
+sources: [nge-henderson, wp-henderson, loc-singin]
 ---
-Henderson graduated in chemistry and mathematics from Atlanta University in 1920 and moved to New York, meaning to study further. He filled in for a sick roommate in a riverboat orchestra, and by the end of the year he was working for a music publisher. [@wp-henderson]
+Henderson took a degree in chemistry and mathematics at Atlanta University. In 1920 he set off for New York to find work as a chemist. [@nge-henderson] He filled in for a sick roommate in a riverboat orchestra, and by the end of the year he was working for a music publisher. [@wp-henderson]
 
 From 1921 to 1923 he was musical director of Black Swan Records. His own band had its first steady job at the Club Alabam in January 1924, and moved to the Roseland Ballroom that July. [@wp-henderson]
 

@@ -7,25 +7,25 @@ moves:
     kind: long stay
     what: Boarding school at Lake Forest, and nights at Friars Inn.
     why: His parents hoped to get him away from jazz.
-    sources: [wp-beiderbecke, wp-nork]
+    sources: [iowa-bix, wp-beiderbecke, wp-nork]
   - from: davenport
     to: st-louis
-    left: "1925"
-    certainty: about
+    left: "1925-08"
+    until: "1926-05"
     kind: long stay
     what: Works with Frankie Trumbauer at the Arcadia Ballroom.
-    sources: [wp-beiderbecke]
+    sources: [bixography, wp-beiderbecke]
   - from: st-louis
     to: detroit
     left: "1926"
     kind: long stay
-    what: Joins Jean Goldkette's main band.
+    what: Rejoins Jean Goldkette's band, which he had been in briefly in 1924.
     with: [Frankie Trumbauer]
-    sources: [wp-beiderbecke]
+    sources: [st-trumbauer, bixography]
   - from: detroit
     to: new-york
     left: "1927"
     kind: home
     what: Goes east when the Goldkette band ends, then joins Paul Whiteman.
     with: [Frankie Trumbauer]
-    sources: [wp-beiderbecke, wp-trumbauer]
+    sources: [st-trumbauer, wp-beiderbecke]

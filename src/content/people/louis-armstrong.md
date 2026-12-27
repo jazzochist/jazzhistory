@@ -22,7 +22,7 @@ listen:
   - { to: west-end-blues, why: "The unaccompanied opening." }
   - { to: weather-bird, why: "Two equals, and no rhythm section at all." }
 checks: [armstrong-birthday, armstrong-chicago, heebie-jeebies-scat]
-sources: [lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth]
+sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth]
 ---
 ## A New Orleans childhood
 

@@ -6,8 +6,8 @@ to: "1921-11"
 members:
   - { name: Will Marion Cook, plays: founder and director }
   - { name: Sidney Bechet, plays: clarinet, person: sidney-bechet }
-sources: [wp-sso, wp-bechet]
+sources: [rye-sso, wp-sso, green-bechet]
 ---
-Will Marion Cook founded it as the New York Syncopated Orchestra. It toured Britain and Ireland between 1919 and 1921, and sold 328,000 tickets for its run at the Kelvin Hall in Glasgow in 1920. [@wp-sso]
+Will Marion Cook founded it as the New York Syncopated Orchestra. It reached Liverpool in three groups in June 1919 and opened at the Philharmonic Hall in London on 4 July. [@rye-sso] It toured Britain and Ireland until 1921, and sold 328,000 tickets for its run at the Kelvin Hall in Glasgow in 1920. [@wp-sso]
 
-In October 1921 the SS Rowan, carrying the orchestra to Dublin, was struck in fog and sank. Thirty-six people died, nine of them its musicians. The survivors played the Dublin engagement, and the orchestra disbanded that November. [@wp-sso]
+On 9 October 1921 the SS Rowan, carrying the orchestra to Dublin, was struck by two ships off the Scottish coast. [@rye-sso] Thirty-six people died, nine of them its musicians. The survivors played the Dublin engagement. [@wp-sso] The last known appearance was in Belfast on 19 November. [@rye-sso]

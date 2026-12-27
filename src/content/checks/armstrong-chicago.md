@@ -2,17 +2,24 @@
 question: When did Louis Armstrong arrive in Chicago to join King Oliver?
 order: 1
 answer: 8 July 1922
-status: settled
+status: likely
 claims:
   - { says: "1921", source: nps-oliver }
   - { says: "8 July 1922", source: lahm-arrival }
   - { says: "August 1922", source: ebsco-hardin }
+  - { says: "9 August 1922", source: anderson-genesis }
 about: [louis-armstrong, king-oliver]
 checked: "2026-12-27"
-sources: [lahm-arrival, nps-oliver, nps-armstrong, wp-lincoln-gardens]
+sources: [lahm-arrival, anderson-genesis, nps-oliver, nps-armstrong, ebsco-hardin]
 ---
-Armstrong gave two dates himself. In 1947 he wrote that he arrived at about eleven at night on 8 July 1922. In his 1954 book he said 8 August. [@lahm-arrival]
+It was the summer of 1922. 1921 cannot be right, because Oliver was in California from May 1921 and was not at Lincoln Gardens until June 1922. [@anderson-genesis] The National Park Service gives 1921 on its page about Oliver and 1922 on its page about Armstrong. [@nps-oliver, nps-armstrong]
 
-A document decides it. Both times he said his last job in New Orleans was a funeral parade for the father of the trombonist Eddie Vincent. The researcher James Karst found the father's death certificate, dated 3 July 1922. The funeral must have been within days, so July fits and August does not. [@lahm-arrival]
+The month is harder. Armstrong told it three ways:
 
-1921 cannot be right for another reason: Oliver did not open at Lincoln Gardens until 17 June 1922. [@wp-lincoln-gardens] The National Park Service gives 1921 on its page about Oliver and 1922 on its page about Armstrong. [@nps-oliver, nps-armstrong]
+- **In 1936** he said the telegram came in July, on the day of a funeral, and that he left a few days later. [@anderson-genesis]
+- **In 1947** he wrote that he arrived at about eleven at night on 8 July. [@lahm-arrival]
+- **In 1954** he said 8 August, the day of the funeral. [@lahm-arrival, anderson-genesis]
+
+The funeral can be dated. It was for Henry Vincent, father of the trombonist Eddie Vincent, and his death certificate says he died at the start of July. One historian reads it as 2 July, another as 3 July. [@anderson-genesis, lahm-arrival] So the 1954 story cannot be right as told, and the two earlier ones fit together.
+
+The scholars still differ. Ricky Riccardi of the Armstrong House Museum settles on 8 July. [@lahm-arrival] Gene Anderson knew the certificate in 1994 and kept August for the journey, about a month after the funeral. [@anderson-genesis] We follow Riccardi, because "a few days later" and "8 July" agree. The exact day still rests on Armstrong's memory.

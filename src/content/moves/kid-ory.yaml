@@ -6,7 +6,13 @@ moves:
     kind: home
     what: Leaves in the fall and starts a new band.
     why: His health, by his own account.
-    sources: [64p-ory]
+    sources: [64p-ory, anderson-genesis]
+  - from: los-angeles
+    to: san-francisco
+    left: "1920"
+    kind: long stay
+    what: Moves the band to Oakland, across the bay, to play at the Creole Cafe.
+    sources: [anderson-genesis]
   - from: los-angeles
     to: chicago
     left: "1925"

@@ -16,7 +16,7 @@ listen:
   - { to: heebie-jeebies, why: "The trombone slides under everything else." }
   - { to: black-bottom-stomp, why: "The same style inside a written arrangement." }
 checks: [orys-creole-trombone, ory-new-orleans]
-sources: [64p-ory, nps-history, dahr-ory, wp-ory]
+sources: [64p-ory, anderson-genesis, nps-history, dahr-ory, wp-ory]
 ---
 ## The plantation band
 
@@ -26,7 +26,7 @@ Through the 1910s his band was where the best young players worked. [[people/kin
 
 ## West before north
 
-In the fall of 1919 he left for California, reportedly for his health. [@64p-ory] In 1922 his band recorded for Nordskog in Santa Monica. Those were [[recordings/orys-creole-trombone|the first issued records by a Black jazz band from New Orleans]]. [@dahr-ory, wp-ory-trombone] He bought the pressings, put his own label on them and sold them through a music store in Los Angeles. [@wp-ory]
+In the fall of 1919 he left for California, reportedly for his health. [@64p-ory] In 1920 he moved his band up to Oakland to play at the Creole Cafe, and he worked there with Oliver the next winter. [@anderson-genesis] In 1922 his band recorded for Nordskog in Santa Monica. Those were [[recordings/orys-creole-trombone|the first issued records by a Black jazz band from New Orleans]]. [@dahr-ory, wp-ory-trombone] He bought the pressings, put his own label on them and sold them through a music store in Los Angeles. [@wp-ory]
 
 ## Chicago
 

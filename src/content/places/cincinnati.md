@@ -5,6 +5,6 @@ country: United States
 continent: North America
 line: Mamie Smith's birthplace.
 column: 8
-sources: [wp-mamie-smith]
+sources: [st-mamie, rhja-mamie]
 ---
-[[people/mamie-smith|Mamie Smith]] was born here in 1891 and was touring with a dance act by the age of about ten. [@wp-mamie-smith]
+[[people/mamie-smith|Mamie Smith]] was born on Perry Street in 1891. [@st-mamie] At ten she was dancing in a touring act. [@rhja-mamie]

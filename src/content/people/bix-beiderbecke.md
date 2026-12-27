@@ -5,7 +5,7 @@ line: He learned jazz from records in Iowa and found a quieter way to play it.
 does: Cornet and piano
 group: Brass
 born: { date: "1903-03-10", place: "Davenport, Iowa" }
-died: { date: "1931-08-06", place: New York }
+died: { date: "1931-08-06", place: New York, check: bix-death }
 active: [1922, 1931]
 ties:
   - { to: frankie-trumbauer, year: 1927, how: "They made their best known records together in one year.", source: dahr-singin }
@@ -13,8 +13,8 @@ ties:
   - { to: jimmy-mcpartland, year: 1924, how: "McPartland replaced him in the Wolverines, and they shared a room.", source: wp-mcpartland }
 listen:
   - { to: singin-the-blues, why: "A thirty-two bar solo that musicians memorized." }
-checks: [bix-armstrong]
-sources: [wp-beiderbecke, loc-singin, dahr-singin]
+checks: [bix-armstrong, bix-death]
+sources: [iowa-bix, bixography, st-trumbauer, wp-beiderbecke, loc-singin, dahr-singin]
 ---
 ## Learning by ear
 
@@ -30,7 +30,7 @@ He joined the Wolverines in late 1923. They recorded for the first time at the [
 
 ## With Trumbauer
 
-He met [[people/frankie-trumbauer|Frankie Trumbauer]] around 1925. They worked together in St. Louis, then joined Jean Goldkette's orchestra in Detroit in 1926. [@wp-beiderbecke] [[recordings/singin-the-blues|"Singin' the Blues"]], from February 1927, is the record both are remembered for. His solo is built from phrases that answer one another and uses notes high in the chord, elevenths and thirteenths. [@loc-singin]
+He met [[people/frankie-trumbauer|Frankie Trumbauer]] around 1925. He joined Trumbauer's band in St. Louis in August 1925 and stayed until May 1926. [@bixography] Then both went to Jean Goldkette's orchestra in Detroit. [@st-trumbauer] [[recordings/singin-the-blues|"Singin' the Blues"]], from February 1927, is the record both are remembered for. His solo is built from phrases that answer one another and uses notes high in the chord, elevenths and thirteenths. [@loc-singin]
 
 That September he recorded "In a Mist", his only solo piano record. In October he joined Paul Whiteman, whose orchestra was the most popular in America. He read music poorly, and the big arrangements were hard for him. [@wp-beiderbecke]
 

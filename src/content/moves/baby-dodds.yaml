@@ -7,19 +7,17 @@ moves:
     kind: tour
     what: Drums on the excursion boats.
     with: [Fate Marable]
-    sources: [wp-baby-dodds]
+    sources: [st-dodds, wp-baby-dodds]
   - from: new-orleans
     to: san-francisco
-    left: "1921"
-    until: "1922"
-    certainty: about
+    left: "1921-09"
+    until: "1922-04"
     kind: long stay
-    what: Joins King Oliver in California.
-    sources: [wp-baby-dodds]
+    what: Joins King Oliver in California, in place of Minor Hall.
+    sources: [anderson-genesis]
   - from: san-francisco
     to: chicago
     left: "1922"
-    certainty: about
     kind: home
     what: Comes to Chicago with Oliver.
-    sources: [wp-baby-dodds]
+    sources: [anderson-genesis]

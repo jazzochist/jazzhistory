@@ -7,7 +7,7 @@ moves:
     certainty: about
     kind: long stay
     what: Lives in Chicago for about three years, after ten years on the road.
-    sources: [wp-morton]
+    sources: [schott-morton, wp-morton]
   - from: chicago
     to: los-angeles
     left: "1917"
@@ -21,9 +21,16 @@ moves:
     kind: long stay
     what: Opens the Jupiter club with Anita Gonzales.
     sources: [schott-morton]
+  - from: san-francisco
+    to: vancouver
+    left: "1919"
+    certainty: about
+    kind: tour
+    what: Plays the Patricia for a couple of months. He is back in Vancouver in the spring of 1921.
+    sources: [vancouver-origins]
   - from: los-angeles
     to: chicago
-    left: "1923"
+    left: "1923-04"
     kind: home
     what: Comes back to claim "Wolverine Blues".
-    sources: [wp-morton]
+    sources: [schott-morton, wp-morton]

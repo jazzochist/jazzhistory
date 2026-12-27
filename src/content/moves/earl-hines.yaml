@@ -2,7 +2,10 @@ person: earl-hines
 moves:
   - from: pittsburgh
     to: chicago
-    left: "1925"
+    left: "1924"
+    certainty: disputed
     kind: home
-    what: Leaves after much family debate.
-    sources: [wp-hines]
+    what: Leaves Pittsburgh for good. Sources give 1923, 1924 and 1925.
+    why: Eubie Blake told him he would get nowhere if he stayed.
+    check: hines-chicago
+    sources: [psu-hines, ebsco-hines, wp-hines]

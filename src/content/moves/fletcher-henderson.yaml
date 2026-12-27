@@ -4,5 +4,5 @@ moves:
     to: new-york
     left: "1920"
     kind: home
-    what: Arrives planning to study chemistry.
-    sources: [wp-henderson]
+    what: Arrives looking for work as a chemist.
+    sources: [nge-henderson]

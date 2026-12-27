@@ -8,12 +8,14 @@ born: { date: "1886-04-26", certainty: disputed, place: "Columbus, Georgia", che
 died: { date: "1939-12-22", place: "Columbus, Georgia" }
 active: [1899, 1935]
 ties:
-  - { to: bessie-smith, year: 1912, how: "In the same touring show.", source: wp-bessie-smith }
+  - { to: bessie-smith, year: 1912, how: "Smith joined her touring show in Chattanooga.", source: nge-rainey }
 checks: [rainey-birth]
-sources: [wp-ma-rainey, wp-bessie-smith]
+sources: [nge-rainey, obrecht-rainey, tn-bessie, wp-ma-rainey]
 ---
-Gertrude Pridgett was performing as a teenager in Columbus, Georgia. She became Ma Rainey when she married the singer Will Rainey in 1904. They toured with the Rabbit's Foot Company and then with a show of their own. [@wp-ma-rainey]
+Gertrude Pridgett grew up poor in Columbus, Georgia, a river port on the minstrel circuit, and first performed in a local talent show at fourteen. In 1904 she married the performer William "Pa" Rainey, and they toured with the Rabbit Foot Minstrels. [@nge-rainey] [[checks/rainey-birth|When she was born]] is not settled.
 
-She said she first heard the blues around 1902. [@wp-ma-rainey] Her work links the tent shows of the rural South to the record industry.
+She said she first heard the blues around 1902 in a small Missouri town, from a local girl singing about a man who had left her. She learned the song and used it as an encore. [@obrecht-rainey] It is one of the earliest accounts of anyone hearing the blues, and it comes from a professional who knew every other kind of song.
 
-Paramount signed her in 1923. She recorded her first eight sides that December in Chicago, and more than a hundred over the next five years. [@wp-ma-rainey]
+In 1912 the young [[people/bessie-smith|Bessie Smith]] joined her troupe in Chattanooga. [@nge-rainey, tn-bessie]
+
+Paramount signed her in December 1923. Over the next five years she made more than a hundred recordings, many of them her own songs. [@nge-rainey] When she was arrested in Chicago in 1925, it was Bessie Smith who posted the bail. She retired in 1933 and went home to Georgia. [@nge-rainey]

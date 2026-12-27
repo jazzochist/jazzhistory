@@ -5,9 +5,11 @@ answer: 21 November 1904
 status: settled
 claims:
   - { says: "1901", who: "Some older lists" }
-  - { says: "1904", source: wp-hawkins }
+  - { says: "1904", source: shsmo-hawkins }
 about: [coleman-hawkins]
 checked: "2026-12-27"
-sources: [wp-hawkins]
+sources: [shsmo-hawkins, st-hawkins, wp-hawkins]
 ---
-The confusion has a sad explanation. His parents' first child, a girl, was born in 1901 and died at two. Coleman was born in 1904. [@wp-hawkins] We would like to add a birth or census record as a second source.
+The State Historical Society of Missouri gives 21 November 1904, in St. Joseph. [@shsmo-hawkins] So do other recent accounts. [@st-hawkins]
+
+The confusion has a sad explanation. His parents' first child, a girl, was born in 1901 and died at two. [@wp-hawkins] We have not seen the birth record itself.

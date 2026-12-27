@@ -6,11 +6,11 @@ moves:
     kind: long stay
     what: Becomes Jean Goldkette's music director.
     with: [Bix Beiderbecke]
-    sources: [wp-beiderbecke, wp-trumbauer]
+    sources: [st-trumbauer, wp-trumbauer]
   - from: detroit
     to: new-york
     left: "1927"
     kind: home
     what: Leaves Goldkette for Adrian Rollini's band, then Paul Whiteman.
     with: [Bix Beiderbecke]
-    sources: [wp-trumbauer]
+    sources: [st-trumbauer, wp-trumbauer]

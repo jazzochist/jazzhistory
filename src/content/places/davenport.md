@@ -5,6 +5,6 @@ country: United States
 continent: North America
 line: A Mississippi river town, and Bix Beiderbecke's home.
 column: 3
-sources: [wp-beiderbecke]
+sources: [iowa-bix, wp-beiderbecke]
 ---
-[[people/bix-beiderbecke|Bix Beiderbecke]] grew up here. He learned from records his brother brought home and from the bands on the boats that docked downtown. [@wp-beiderbecke]
+[[people/bix-beiderbecke|Bix Beiderbecke]] was born here in 1903, the youngest of three children. [@iowa-bix] He learned from records his brother brought home and from the bands on the boats that docked downtown. [@wp-beiderbecke]
