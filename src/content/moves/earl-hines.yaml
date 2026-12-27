@@ -1,0 +1,8 @@
+person: earl-hines
+moves:
+  - from: pittsburgh
+    to: chicago
+    left: "1925"
+    kind: home
+    what: Leaves after much family debate.
+    sources: [wp-hines]

@@ -1,0 +1,29 @@
+person: jelly-roll-morton
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1914"
+    until: "1917"
+    certainty: about
+    kind: long stay
+    what: Lives in Chicago for about three years, after ten years on the road.
+    sources: [wp-morton]
+  - from: chicago
+    to: los-angeles
+    left: "1917"
+    kind: home
+    what: Works on Central Avenue.
+    with: [Bill Johnson, Anita Gonzales]
+    sources: [wp-morton, schott-morton]
+  - from: los-angeles
+    to: san-francisco
+    left: "1918"
+    kind: long stay
+    what: Opens the Jupiter club with Anita Gonzales.
+    sources: [schott-morton]
+  - from: los-angeles
+    to: chicago
+    left: "1923"
+    kind: home
+    what: Comes back to claim "Wolverine Blues".
+    sources: [wp-morton]

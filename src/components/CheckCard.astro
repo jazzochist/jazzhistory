@@ -1,0 +1,19 @@
+---
+import type { Check } from '../lib/content';
+interface Props { checks: Check[] }
+const { checks } = Astro.props;
+---
+<div class="card ink">
+  <h2>{checks.length > 1 ? 'Checked facts' : 'Checked fact'}</h2>
+  <ul>
+    {checks.map(({ id, data }) => (
+      <li><a href={`/checks/${id}/`}>{data.question}</a><b>{data.answer}</b></li>
+    ))}
+  </ul>
+</div>
+<style>
+  li { padding: 12px 0; border-top: 1px solid #6e6e6e; line-height: 1.35; }
+  li:last-child { padding-bottom: 0; }
+  a { display: block; }
+  b { display: block; font-size: 21px; line-height: 1.2; font-weight: 800; margin-top: 4px; }
+</style>

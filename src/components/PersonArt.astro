@@ -1,0 +1,42 @@
+---
+/**
+ * Stands where a portrait would. The shapes come from the person's instrument,
+ * and the colors and positions from their name, so few are alike.
+ */
+import type { Person } from '../lib/content';
+interface Props { person: Person }
+const { id, data } = Astro.props.person;
+const seed = [...id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
+const pick = (n: number, of: number) => Math.floor(seed / 7 ** n) % of;
+const accent = ['#a9cbe0', '#fff', '#141414'][pick(1, 3)];
+const other = accent === '#141414' ? '#fff' : '#141414';
+const cx = 120 + pick(2, 160);
+const keys = Array.from({ length: 10 }, (_, i) => i);
+---
+<div class="art" aria-hidden="true">
+  <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+    <rect width="400" height="400" fill="#d8341a"></rect>
+    {data.group === 'Brass' && (
+      <>{[190, 150, 110, 70].map((r, i) => <circle cx={cx} cy="180" r={r} fill={[other, '#d8341a', accent, '#d8341a'][i]} />)}<circle cx={cx} cy="180" r="26" fill={other} /><rect x={cx - 13} y="180" width="26" height="240" fill={other} /></>
+    )}
+    {data.group === 'Reeds' && (
+      <g transform={`rotate(${18 + pick(2, 24)} 200 200)`}><rect x="165" y="-80" width="70" height="560" fill={other} />{keys.map((i) => <circle cx="200" cy={-30 + i * 54} r={i % 3 === pick(3, 3) ? 23 : 14} fill={i % 3 === pick(3, 3) ? accent : '#d8341a'} />)}</g>
+    )}
+    {data.group === 'Piano' && (
+      <g>{keys.slice(0, 7).map((i) => <rect x={i * 58} y={i === pick(2, 7) ? 70 : 0} width="52" height="400" fill={i === pick(2, 7) ? accent === '#fff' ? '#a9cbe0' : accent : '#fff'} />)}{[0, 1, 3, 4, 5].map((i) => <rect x={i * 58 + 38} y="0" width="34" height="235" fill={i === pick(4, 4) ? '#d8341a' : '#141414'} />)}</g>
+    )}
+    {data.group === 'Rhythm' && (
+      <>{[0, 1, 2, 3].map((r) => [0, 1, 2, 3].map((c) => <circle cx={50 + c * 100} cy={50 + r * 100} r={(r * 4 + c + pick(2, 3)) % 3 === 0 ? 44 : 18} fill={(r + c) % 2 ? other : accent} />))}</>
+    )}
+    {data.group === 'Voice' && (
+      <g fill="none" stroke-width="30">{[0, 1, 2, 3].map((i) => <path d={`M-20 ${70 + i * 90}q70 ${-60 - pick(i, 40)} 140 0t140 0 140 0 140 0`} stroke={[other, accent, other, accent][i]} />)}</g>
+    )}
+    {data.group === 'Leaders' && (
+      <>{[0, 1, 2].map((r) => Array.from({ length: 5 - r }, (_, c) => <circle cx={56 + c * 72 + r * 36} cy={320 - r * 88} r="33" fill={[other, accent, '#fff'][r]} />))}</>
+    )}
+  </svg>
+</div>
+<style>
+  .art { position: relative; overflow: hidden; background: var(--red); }
+  svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+</style>

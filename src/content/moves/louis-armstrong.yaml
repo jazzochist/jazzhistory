@@ -1,0 +1,39 @@
+person: louis-armstrong
+moves:
+  - from: new-orleans
+    to: st-louis
+    left: "1919"
+    until: "1921"
+    kind: tour
+    what: Three seasons on the Streckfus excursion boats.
+    why: Twice what Kid Ory could pay, and lessons in reading music.
+    with: [Fate Marable, Baby Dodds]
+    sources: [lahm-river, kenney-river]
+  - from: new-orleans
+    to: chicago
+    left: "1922-07-08"
+    kind: home
+    what: Arrives at the Illinois Central station at about eleven at night.
+    why: King Oliver sent for a second cornet.
+    check: armstrong-chicago
+    sources: [lahm-arrival]
+  - from: chicago
+    to: new-york
+    left: "1924-09"
+    until: "1925"
+    kind: long stay
+    what: Joins Fletcher Henderson for a year.
+    why: Lil Hardin pressed him to stop playing second to Oliver.
+    sources: [wp-hardin, wp-henderson]
+  - from: new-york
+    to: chicago
+    left: "1925"
+    kind: home
+    what: Comes back to a job in Lil Hardin's band, and the Hot Five.
+    sources: [ebsco-hardin, wp-hot-five]
+  - from: chicago
+    to: new-york
+    left: "1929"
+    kind: home
+    what: Goes back, hoping for Broadway work.
+    sources: [nps-armstrong]

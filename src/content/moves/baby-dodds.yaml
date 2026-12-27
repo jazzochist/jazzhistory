@@ -1,0 +1,25 @@
+person: baby-dodds
+moves:
+  - from: new-orleans
+    to: st-louis
+    left: "1918"
+    until: "1921"
+    kind: tour
+    what: Drums on the excursion boats.
+    with: [Fate Marable]
+    sources: [wp-baby-dodds]
+  - from: new-orleans
+    to: san-francisco
+    left: "1921"
+    until: "1922"
+    certainty: about
+    kind: long stay
+    what: Joins King Oliver in California.
+    sources: [wp-baby-dodds]
+  - from: san-francisco
+    to: chicago
+    left: "1922"
+    certainty: about
+    kind: home
+    what: Comes to Chicago with Oliver.
+    sources: [wp-baby-dodds]

@@ -1,0 +1,55 @@
+---
+import Base from '../../layouts/Base.astro';
+import { href, knowledge } from '../../lib/content';
+import { citedIn } from '../../lib/markup';
+import { readable } from '../../lib/dates';
+const k = await knowledge();
+
+const kinds = [
+  ['discography', 'Discographies', 'Compiled from record company files. The best evidence for who recorded what, and when.'],
+  ['museum or archive', 'Museums and archives', 'Written by the people who look after the documents.'],
+  ['scholarship', 'Scholarship', 'Researchers who show their evidence.'],
+  ['reference work', 'Reference works', 'Edited encyclopedias and public histories.'],
+  ['journalism', 'Journalism', 'Useful for events and interviews. Checked against something stronger where we can.'],
+  ['open encyclopedia', 'Open encyclopedias', 'A starting point. Where one of these is all we have, the entry still needs a better source.'],
+] as const;
+
+const used = new Map<string, { to: string; name: string }[]>();
+const note = (id: string, to: string, name: string) => {
+  const list = used.get(id) ?? [];
+  if (!list.some((u) => u.to === to)) list.push({ to, name });
+  used.set(id, list);
+};
+for (const collection of ['people', 'recordings', 'bands', 'places', 'stories', 'eras', 'ideas', 'checks'] as const) {
+  for (const entry of k[collection]) {
+    const { data } = entry;
+    const name = 'title' in data ? data.title : 'question' in data ? data.question : data.name;
+    for (const id of [...data.sources.map((s) => s.id), ...citedIn(entry.body ?? '')]) note(id, href(collection, entry.id), name);
+  }
+}
+for (const m of k.moves) for (const s of m.sources) note(s.id, href('people', m.person.id), m.person.data.name);
+for (const p of k.people) for (const t of p.data.ties) note(t.source.id, href('people', p.id), p.data.name);
+---
+<Base title="Every source" description="Everything Storyville cites, grouped by how much weight it carries.">
+  <div class="hero ink"><h1>Every source</h1><p>{k.sources.length} sources, grouped by how much weight they carry, strongest first.</p></div>
+  {kinds.map(([kind, name, what], i) => {
+    const list = k.sources.filter((s) => s.data.kind === kind);
+    return list.length > 0 && (
+      <section class:list={['band', i % 2 === 0 && 'white']}>
+        <h2>{name}</h2>
+        <p class="what">{what}</p>
+        <ul class="sources">
+          {list.map(({ id, data }) => (
+            <li id={id}>
+              <b>{data.publisher}</b>
+              <a href={data.url}>{data.title}</a>{data.by && `, by ${data.by}`}{data.year && `, ${data.year}`}. Read {readable(data.read)}.
+              {data.note && <small>{data.note}</small>}
+              <small>Used in: {(used.get(id) ?? []).map((u, n) => <>{n > 0 && ', '}<a href={u.to}>{u.name}</a></>)}</small>
+            </li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
+</Base>
+<style>.what { margin: -10px 0 22px; font-size: 19px; max-width: 40em; }</style>

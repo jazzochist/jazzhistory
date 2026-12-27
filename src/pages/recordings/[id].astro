@@ -1,0 +1,67 @@
+---
+import Base from '../../layouts/Base.astro';
+import Players from '../../components/Players.astro';
+import Sources from '../../components/Sources.astro';
+import { knowledge } from '../../lib/content';
+import { readable } from '../../lib/dates';
+import { References, renderBody } from '../../lib/markup';
+
+export async function getStaticPaths() {
+  return (await knowledge()).recordings.map((recording, i, all) => ({
+    params: { id: recording.id },
+    props: { recording, before: all[i - 1], after: all[i + 1] },
+  }));
+}
+const { recording, before, after } = Astro.props;
+const { get } = await knowledge();
+const { data } = recording;
+const place = get(data.place);
+const references = new References();
+const html = renderBody(recording.body ?? '', references);
+data.sources.forEach((s) => references.number(s.id));
+---
+<Base title={data.title} description={`${data.credit}, ${readable(data.date)}. ${data.line}`} bar="red" kind="Recording">
+  <div class="split red">
+    <div class="hero">
+      <h1>{data.title}</h1>
+      <p>{data.line}</p>
+      <p class="facts">{data.credit}<br />{readable(data.date)}, <a href={`/places/${place.id}/`}>{place.data.name}</a></p>
+    </div>
+    <div class="art disc" aria-hidden="true">
+      <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="198" fill="#141414"></circle><g fill="none" stroke="#333" stroke-width="2">{[184, 170, 156, 142, 128, 114, 100].map((r) => <circle cx="200" cy="200" r={r} />)}</g><circle cx="200" cy="200" r="80" fill="#a9cbe0"></circle><circle cx="200" cy="200" r="6" fill="#d8341a"></circle></svg>
+    </div>
+  </div>
+  <div class="two">
+    <article class="prose">
+      <Fragment set:html={html} />
+      {data.hear.length > 0 && <><h2>What to listen for</h2><ol class="hear">{data.hear.map((h) => <li>{h}</li>)}</ol></>}
+    </article>
+    <aside>
+      <div><h2>Players</h2><Players players={data.players} /></div>
+      <div>
+        <h2>The record</h2>
+        <ul class="rows">
+          <li><b>Made</b><span>{readable(data.date)}, {place.data.name}</span></li>
+          <li><b>Label</b><span>{data.label}</span></li>
+          <li><b>Written by</b><span>{data.composer}</span></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+  <nav class="band sky near" aria-label="Other recordings">
+    {before && <a href={`/recordings/${before.id}/`}><span>Before it, {before.data.date.slice(0, 4)}</span><b>{before.data.title}</b></a>}
+    {after && <a href={`/recordings/${after.id}/`}><span>After it, {after.data.date.slice(0, 4)}</span><b>{after.data.title}</b></a>}
+  </nav>
+  <Sources references={references} />
+</Base>
+<style>
+  .disc { position: relative; overflow: hidden; background: var(--deep-red); }
+  .disc svg { position: absolute; width: max(118%, 440px); left: 14%; top: 50%; translate: 0 -50%; }
+  .hear { counter-reset: n; }
+  .hear li { counter-increment: n; border-top: 1px solid; padding: 12px 0 12px 46px; position: relative; }
+  .hear li::before { content: counter(n); position: absolute; left: 0; top: 12px; font-weight: 900; font-size: 30px; line-height: 1; font-stretch: 75%; }
+  .near { display: flex; flex-wrap: wrap; gap: 24px 60px; }
+  .near a { flex: 1 1 280px; text-decoration: none; }
+  .near b { display: block; font-size: 34px; line-height: 1; font-weight: 900; font-stretch: 70%; margin-top: 4px; }
+  .near a:hover b { text-decoration: underline; }
+</style>

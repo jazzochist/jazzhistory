@@ -1,0 +1,9 @@
+person: coleman-hawkins
+moves:
+  - from: new-york
+    to: london
+    left: "1934"
+    until: "1939"
+    kind: long stay
+    what: Joins Jack Hylton, then works across Europe as a soloist for five years.
+    sources: [wp-hawkins]

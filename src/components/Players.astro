@@ -1,0 +1,8 @@
+---
+interface Props { players: { name: string; plays: string; person?: { id: string } }[] }
+---
+<ul class="rows wide">
+  {Astro.props.players.map((p) => (
+    <li><b>{p.person ? <a href={`/people/${p.person.id}/`}>{p.name}</a> : p.name}</b><span>{p.plays.charAt(0).toUpperCase() + p.plays.slice(1)}</span></li>
+  ))}
+</ul>

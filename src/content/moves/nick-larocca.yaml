@@ -1,0 +1,27 @@
+person: nick-larocca
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1916-03"
+    kind: long stay
+    what: Opens at Schiller's Cafe with the future Original Dixieland Jazz Band.
+    sources: [wp-odjb]
+  - from: chicago
+    to: new-york
+    left: "1917-01"
+    kind: long stay
+    what: Takes the job at Reisenweber's. The first jazz record follows within weeks.
+    sources: [st-odjb, wp-odjb]
+  - from: new-york
+    to: london
+    left: "1919-04"
+    until: "1920-07"
+    kind: long stay
+    what: Opens at the Hippodrome on 7 April.
+    sources: [wp-odjb, st-odjb]
+  - from: london
+    to: new-york
+    left: "1920-07"
+    kind: home
+    what: The band sails home.
+    sources: [st-odjb]

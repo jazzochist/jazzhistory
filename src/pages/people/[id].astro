@@ -1,0 +1,83 @@
+---
+import Base from '../../layouts/Base.astro';
+import CheckCard from '../../components/CheckCard.astro';
+import Moves from '../../components/Moves.astro';
+import PersonArt from '../../components/PersonArt.astro';
+import Sources from '../../components/Sources.astro';
+import { knowledge } from '../../lib/content';
+import { withDoubt, year } from '../../lib/dates';
+import { References, renderBody } from '../../lib/markup';
+
+export async function getStaticPaths() {
+  return (await knowledge()).people.map((person) => ({ params: { id: person.id }, props: { person } }));
+}
+const { person } = Astro.props;
+const { get, movesOf, checksAbout, tiesOf, recordings } = await knowledge();
+const { data } = person;
+
+const references = new References();
+const html = renderBody(person.body ?? '', references);
+const moves = movesOf(person.id);
+const ties = tiesOf(person.id);
+const checks = checksAbout(person.id);
+const listen = data.listen.map((l) => ({ ...l, recording: get(l.to) }));
+const others = recordings.filter((r) => r.data.players.some((p) => p.person?.id === person.id) && !listen.some((l) => l.to.id === r.id));
+const life = (l: typeof data.born) => `${withDoubt(l.date, l.certainty)}${l.place ? `, ${l.place}` : ''}`;
+---
+<Base title={data.name} description={data.line} kind="Person">
+  <div class="split sky">
+    <div class="hero">
+      <h1 data-pagefind-weight="10">{data.name}</h1>
+      <p>{data.line}</p>
+      <p class="facts">{data.does}.<br />Born {life(data.born)}.<br />Died {life(data.died)}.</p>
+    </div>
+    <PersonArt person={person} />
+  </div>
+  <div class:list={['two', ties.length > 0 && 'white']}>
+    <article class="prose" set:html={html} />
+    <aside>
+      {moves.length > 0 && (
+        <div>
+          <h2>Moves</h2>
+          <Moves moves={moves} references={references} />
+          <p class="all"><a href={`/places/?who=${person.id}`}>See these on the chart</a></p>
+        </div>
+      )}
+      {checks.length > 0 && <CheckCard checks={checks} />}
+      {data.bands.length > 0 && (
+        <div>
+          <h2>Bands</h2>
+          <ul class="rows">{data.bands.map((b) => get(b)).map((b) => <li><b>{year(b.data.from)}</b><a href={`/bands/${b.id}/`}>{b.data.name}</a></li>)}</ul>
+        </div>
+      )}
+    </aside>
+  </div>
+  {ties.length > 0 && (
+    <section class="band">
+      <h2>Who they knew</h2>
+      <ul class="ties">
+        {ties.map((t) => (
+          <li><b>{t.year}</b><span><a href={`/people/${t.other.id}/`}>{t.other.data.name}</a>. {t.how}<Fragment set:html={references.marks([t.source.id])} /></span></li>
+        ))}
+      </ul>
+      <p class="all"><a href={`/time/?who=${person.id}`}>See these lives side by side</a></p>
+    </section>
+  )}
+  {listen.length + others.length > 0 && (
+    <section class="band red">
+      <h2>{listen.length > 1 ? 'Listen in this order' : 'Listen'}</h2>
+      <ul class="tiles">
+        {listen.map(({ recording: r, why }) => <li><b><a href={`/recordings/${r.id}/`}>{r.data.title}</a></b>{r.data.credit}, {year(r.data.date)}. {why}</li>)}
+        {others.map((r) => <li><b><a href={`/recordings/${r.id}/`}>{r.data.title}</a></b>{r.data.credit}, {year(r.data.date)}. {r.data.line}</li>)}
+      </ul>
+    </section>
+  )}
+  {(data.sources.forEach((s) => references.number(s.id)), null)}
+  <Sources references={references} />
+</Base>
+<style>
+  .all { margin-top: 14px; font-weight: 600; }
+  .ties { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr)); gap: 0 56px; }
+  .ties li { display: grid; grid-template-columns: 78px minmax(0, 1fr); border-top: 1px solid; padding: 12px 0; line-height: 1.42; }
+  .ties b { font-size: 26px; line-height: 1; font-weight: 900; font-stretch: 75%; }
+</style>

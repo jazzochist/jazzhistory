@@ -1,0 +1,8 @@
+person: jimmie-noone
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1918"
+    kind: home
+    what: Settles after a last tour with the Creole Band.
+    sources: [wp-noone, st-creole]

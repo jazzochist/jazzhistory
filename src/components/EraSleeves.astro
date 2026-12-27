@@ -1,0 +1,25 @@
+---
+import { knowledge } from '../lib/content';
+import Motif from './Motif.astro';
+interface Props { /** The era whose page this is on. */ without?: string }
+const { without } = Astro.props;
+const eras = (await knowledge()).eras.filter((e) => e.id !== without);
+const colors = { roots: 'ink', early: 'white', blues: 'red', chicago: 'sky' } as const;
+---
+<ul class="sleeves">
+  {eras.map((era) => (
+    <li>
+      <a href={`/eras/${era.id}/`} class={colors[era.data.motif]}>
+        <Motif name={era.data.motif} />
+        <span><b>{era.data.name}</b>{era.data.line}</span>
+      </a>
+    </li>
+  ))}
+</ul>
+<style>
+  .sleeves { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px; }
+  a { aspect-ratio: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 18px; text-decoration: none; font-size: 16px; line-height: 1.35; }
+  a:hover { outline: 5px solid var(--ink); outline-offset: 4px; }
+  b { display: block; font-size: 34px; line-height: 1; font-weight: 900; font-stretch: 75%; margin-bottom: 5px; }
+  @media (max-width: 560px) { a { aspect-ratio: 3 / 2; } a :global(svg) { width: 62%; } }
+</style>

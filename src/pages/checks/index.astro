@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { knowledge } from '../../lib/content';
+const { checks } = await knowledge();
+const groups = [
+  ['settled', 'Settled', 'The evidence decides it.'],
+  ['likely', 'Likely', 'One answer fits best, but we would like better proof.'],
+  ['open', 'Still open', 'Good sources disagree, and we have not found the document that would decide.'],
+] as const;
+---
+<Base title="Checked facts" description="Where sources on early jazz disagree, and what the evidence says.">
+  <div class="hero sky"><h1>Checked facts</h1><p>Reference books disagree, and so did the musicians. These are the questions where we found more than one answer.</p></div>
+  {groups.map(([status, name, what], i) => (
+    <section class:list={['band', i % 2 === 0 && 'white']}>
+      <h2>{name}</h2>
+      <p class="what">{what}</p>
+      <ul class="lines">
+        {checks.filter((c) => c.data.status === status).map(({ id, data }) => <li><a class="line" href={`/checks/${id}/`}><b>{data.question}</b><span>{data.answer}</span></a></li>)}
+      </ul>
+    </section>
+  ))}
+</Base>
+<style>.what { margin: -10px 0 22px; font-size: 19px; }</style>

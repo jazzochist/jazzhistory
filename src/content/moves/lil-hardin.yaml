@@ -1,0 +1,21 @@
+person: lil-hardin
+moves:
+  - from: memphis
+    to: chicago
+    left: "1918-08"
+    kind: home
+    what: Moves north with her mother and stepfather.
+    sources: [wp-hardin, ebsco-hardin]
+  - from: chicago
+    to: san-francisco
+    left: "1921"
+    certainty: about
+    kind: long stay
+    what: Plays with King Oliver, and returns before the end of the year.
+    sources: [ebsco-hardin]
+  - from: chicago
+    to: new-york
+    left: "1929"
+    kind: long stay
+    what: Studies classical piano.
+    sources: [ebsco-hardin]

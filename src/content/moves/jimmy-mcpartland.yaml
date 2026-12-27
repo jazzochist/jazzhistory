@@ -1,0 +1,8 @@
+person: jimmy-mcpartland
+moves:
+  - from: chicago
+    to: new-york
+    left: "1924"
+    kind: long stay
+    what: Replaces Bix Beiderbecke in the Wolverines at seventeen.
+    sources: [wp-mcpartland]

@@ -1,0 +1,24 @@
+---
+import { knowledge } from '../lib/content';
+import type { References } from '../lib/markup';
+import { readable } from '../lib/dates';
+
+/** Render this last: it lists whatever the page has cited so far. */
+interface Props { references: References }
+const { references } = Astro.props;
+const { get } = await knowledge();
+const list = references.ids.map((id) => get({ collection: 'sources', id }));
+---
+<section class="band white" data-pagefind-ignore>
+  <h2>Where this came from</h2>
+  <ol class="sources">
+    {list.map(({ id, data }, i) => (
+      <li id={`source-${i + 1}`}>
+        <b>{i + 1}. {data.publisher}</b>
+        <a href={data.url}>{data.title}</a>{data.by && `, by ${data.by}`}{data.year && `, ${data.year}`}
+        <small>{data.kind.charAt(0).toUpperCase() + data.kind.slice(1)}, read {readable(data.read)}. <a href={`/sources/#${id}`}>Where else we use it</a></small>
+      </li>
+    ))}
+  </ol>
+  <p class="aside-note">A sentence with no number is Storyville’s own summary, or a description of what you can hear on the record.</p>
+</section>

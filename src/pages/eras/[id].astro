@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import Motif from '../../components/Motif.astro';
+import Sources from '../../components/Sources.astro';
+import EraSleeves from '../../components/EraSleeves.astro';
+import { knowledge } from '../../lib/content';
+import { year } from '../../lib/dates';
+import { References, renderBody } from '../../lib/markup';
+
+export async function getStaticPaths() {
+  return (await knowledge()).eras.map((era) => ({ params: { id: era.id }, props: { era } }));
+}
+const { era } = Astro.props;
+const { get } = await knowledge();
+const { data } = era;
+const color = { roots: 'ink', early: 'white', blues: 'red', chicago: 'sky' }[data.motif];
+const references = new References();
+const html = renderBody(era.body ?? '', references);
+data.sources.forEach((s) => references.number(s.id));
+---
+<Base title={data.name} description={data.line} bar={data.motif === 'blues' ? 'red' : 'ink'} kind="Era">
+  <div class:list={['split', color]}>
+    <div class="hero"><h1>{data.name}</h1><p>{data.line}</p><p class="facts">{data.years}</p></div>
+    <div class="art motif"><Motif name={data.motif} /></div>
+  </div>
+  <div class="two">
+    <article class="prose" set:html={html} />
+    <aside>
+      {data.recordings.length > 0 && (
+        <div>
+          <h2>Recordings</h2>
+          <ul class="rows">{data.recordings.map((r) => get(r)).map((r) => <li><b>{year(r.data.date)}</b><span><a href={`/recordings/${r.id}/`}>{r.data.title}</a>, {r.data.credit}</span></li>)}</ul>
+        </div>
+      )}
+    </aside>
+  </div>
+  {data.people.length > 0 && (
+    <section class="band sky">
+      <h2>People</h2>
+      <ul class="tiles">{data.people.map((p) => get(p)).map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b>{p.data.does}</li>)}</ul>
+    </section>
+  )}
+  <section class="band"><h2>Pull another sleeve</h2><EraSleeves without={era.id} /></section>
+  <Sources references={references} />
+</Base>
+<style>.motif { display: flex; align-items: center; padding: 32px var(--gutter) 32px 16px; } @media (max-width: 900px) { .motif { min-height: 0; padding: 0 var(--gutter) 40px; } }</style>

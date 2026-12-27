@@ -1,0 +1,14 @@
+person: george-brunies
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1919"
+    kind: long stay
+    what: Comes with Ragbaby Stevens's band, then goes back to the river.
+    sources: [wp-brunies]
+  - from: new-orleans
+    to: chicago
+    left: "1921"
+    kind: home
+    what: Joins his friends at Friars Inn.
+    sources: [wp-brunies]

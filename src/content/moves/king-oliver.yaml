@@ -1,0 +1,34 @@
+person: king-oliver
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1918"
+    certainty: disputed
+    kind: home
+    what: Leaves New Orleans to join a band on the South Side.
+    why: Bill Johnson needed a cornetist for the Royal Gardens, and police raids had been hurting work at home.
+    with: [Jimmie Noone]
+    check: oliver-chicago
+    sources: [nps-oliver, st-creole, nps-history]
+  - from: chicago
+    to: san-francisco
+    left: "1921"
+    until: "1922"
+    certainty: about
+    kind: long stay
+    what: Takes his Chicago band to California.
+    with: [Lil Hardin, Johnny Dodds, Baby Dodds]
+    sources: [wp-baby-dodds, ebsco-hardin]
+  - from: san-francisco
+    to: chicago
+    left: "1922"
+    certainty: about
+    kind: home
+    what: Comes back and opens at Lincoln Gardens on 17 June.
+    sources: [wp-lincoln-gardens, wp-baby-dodds]
+  - from: chicago
+    to: new-york
+    left: "1927"
+    kind: home
+    what: Brings the Dixie Syncopators east, then lets the band go.
+    sources: [wp-oliver]

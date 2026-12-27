@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { knowledge } from '../../lib/content';
+import { readable, year } from '../../lib/dates';
+const { recordings, bands, get } = await knowledge();
+---
+<Base title="Recordings" description="Key early jazz and blues records, with dates, players and what to listen for.">
+  <div class="hero red"><h1>Recordings</h1><p>{recordings.length} records in the order they were made, with who played and what to listen for.</p></div>
+  <section class="band white">
+    <ul class="lines">
+      {recordings.map(({ id, data }) => (
+        <li><a class="line" href={`/recordings/${id}/`}><b>{data.title}</b><span>{data.credit}<br />{readable(data.date)}, {get(data.place).data.name}</span><span>{data.line}</span></a></li>
+      ))}
+    </ul>
+  </section>
+  <section class="band">
+    <h2>The bands</h2>
+    <ul class="tiles">{bands.map(({ id, data }) => <li><b><a href={`/bands/${id}/`}>{data.name}</a></b>{year(data.from)}{data.to && data.to.slice(0, 4) !== data.from.slice(0, 4) && ` to ${year(data.to)}`}. {data.line}</li>)}</ul>
+  </section>
+</Base>

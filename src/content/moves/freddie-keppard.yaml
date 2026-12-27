@@ -1,0 +1,33 @@
+person: freddie-keppard
+moves:
+  - from: new-orleans
+    to: los-angeles
+    left: "1914"
+    certainty: about
+    kind: long stay
+    what: Helps form the Creole Band. One source has Johnson inviting him as early as 1911.
+    why: Bill Johnson promised work.
+    with: [Bill Johnson]
+    sources: [gushee-creole, st-creole]
+  - from: los-angeles
+    to: chicago
+    left: "1915-02"
+    kind: tour
+    what: Plays the Grand Theater on the South Side, after a vaudeville tour from Winnipeg to Salt Lake City.
+    with: [The Creole Band]
+    sources: [gushee-creole]
+  - from: chicago
+    to: new-york
+    left: "1915"
+    certainty: about
+    kind: tour
+    what: Vaudeville and a Shubert revue.
+    with: [The Creole Band]
+    sources: [gushee-creole, wp-keppard]
+  - from: new-york
+    to: chicago
+    left: "1918"
+    certainty: about
+    kind: home
+    what: Settles on the South Side with a band of his own when the Creole Band ends.
+    sources: [gushee-creole]

@@ -1,0 +1,9 @@
+person: johnny-st-cyr
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1923"
+    kind: home
+    what: Goes north in the summer with a return ticket in his pocket.
+    why: King Oliver wanted a banjo for his recordings.
+    sources: [wp-st-cyr]

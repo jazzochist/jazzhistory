@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import Sources from '../../components/Sources.astro';
+import { knowledge } from '../../lib/content';
+import { readable } from '../../lib/dates';
+import { References, renderBody } from '../../lib/markup';
+
+export async function getStaticPaths() {
+  return (await knowledge()).checks.map((check) => ({ params: { id: check.id }, props: { check } }));
+}
+const { check } = Astro.props;
+const { get } = await knowledge();
+const { data } = check;
+const references = new References();
+const claims = data.claims.map((c) => ({
+  ...c,
+  by: c.who ?? get(c.source!).data.publisher,
+  mark: c.source ? references.marks([c.source.id]) : '',
+}));
+const html = renderBody(check.body ?? '', references);
+data.sources.forEach((s) => references.number(s.id));
+const standing = { settled: 'Settled', likely: 'Likely, not proven', open: 'Still open' }[data.status];
+---
+<Base title={data.question} description={`${data.answer}. ${standing}.`} kind="Checked fact">
+  <div class="hero sky ask">
+    <h1>{data.question}</h1>
+    <p class="answer">{data.answer}</p>
+    <p class="facts">{standing}. Last checked {readable(data.checked)}.</p>
+  </div>
+  <div class="two">
+    <article class="prose"><h2>How we got there</h2><Fragment set:html={html} /></article>
+    <aside>
+      <div>
+        <h2>What the sources say</h2>
+        <ul class="rows wide">{claims.map((c) => <li><b>{c.by}</b><span>{c.says}<Fragment set:html={c.mark} /></span></li>)}</ul>
+      </div>
+      {data.about.length > 0 && (
+        <div>
+          <h2>About</h2>
+          <ul class="rows wide">{data.about.map((p) => get(p)).map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b><span>{p.data.does}</span></li>)}</ul>
+        </div>
+      )}
+    </aside>
+  </div>
+  <Sources references={references} />
+</Base>
+<style>
+  .ask h1 { font-size: clamp(44px, 6.4vw, 84px); line-height: .92; max-width: 15em; }
+  .hero .answer { font-size: clamp(26px, 3.2vw, 40px); font-weight: 800; line-height: 1.1; background: #fff; display: table; padding: 14px 18px; }
+</style>

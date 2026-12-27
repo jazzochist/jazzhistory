@@ -1,0 +1,161 @@
+---
+import Base from '../../layouts/Base.astro';
+import { knowledge } from '../../lib/content';
+import { year } from '../../lib/dates';
+const { people, tiesOf } = await knowledge();
+const START = 1865;
+const END = 1995;
+const x = (y: number) => `${(((y - START) / (END - START)) * 100).toFixed(2)}%`;
+const w = (n: number) => `${((n / (END - START)) * 100).toFixed(2)}%`;
+const ticks = [1880, 1900, 1920, 1940, 1960, 1980];
+const groups = ['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders']
+  .map((name) => ({ name, members: people.filter((p) => p.data.group === name).sort((a, b) => year(a.data.born.date) - year(b.data.born.date)) }))
+  .filter((g) => g.members.length);
+const details = Object.fromEntries(
+  people.map((p) => [p.id, {
+    name: p.data.name,
+    facts: `${p.data.does}. ${year(p.data.born.date)} to ${year(p.data.died.date)}`,
+    line: p.data.line,
+    ties: tiesOf(p.id).map((t) => ({ id: t.other.id, year: t.year, name: t.other.data.name, how: t.how })),
+  }]),
+);
+const data = JSON.stringify(details).replace(/</g, '\\u003c');
+---
+<Base title="Time" description="The working lives of early jazz musicians on one page, and who knew whom.">
+  <div class="hero ink"><h1>Every life is a line. Some lines meet.</h1><p>Each line runs from birth to death, and thickens while the musician was working. Choose a name to see who taught, hired or played with whom.</p></div>
+  <div class="board ink">
+    <div class="ticks" aria-hidden="true"><span></span><span>{ticks.map((t) => <i style={`left:${x(t)}`}>{t}</i>)}</span></div>
+    <div id="lives">
+      {groups.map((g) => (
+        <>
+          <h2>{g.name}</h2>
+          {g.members.map(({ id, data }) => (
+            <button type="button" data-id={id} aria-pressed="false">
+              <span class="name">{data.name}</span>
+              <span class="track">
+                <i class="life" style={`left:${x(year(data.born.date))};width:${w(year(data.died.date) - year(data.born.date))}`} />
+                <i class="work" style={`left:${x(data.active[0])};width:${w(Math.max(data.active[1] - data.active[0], 0.6))}`} />
+              </span>
+            </button>
+          ))}
+        </>
+      ))}
+      <div id="ties" aria-hidden="true"></div>
+    </div>
+    <a class="jump" href="#picked"></a>
+  </div>
+  <section class="picked red" id="picked" aria-live="polite">
+    <div><h2></h2><p class="facts"></p><p class="line"></p><a class="button" href="/people/">Read the entry</a></div>
+    <ul class="rows"></ul>
+  </section>
+  <script type="application/json" id="data" set:html={data} />
+</Base>
+
+<style>
+  .hero h1 { max-width: 9em; }
+  .board { padding: 0 var(--gutter) 48px; --name: 180px; }
+  .ticks, button { display: grid; grid-template-columns: var(--name) minmax(0, 1fr); }
+  .ticks { height: 30px; font-size: 14px; }
+  .ticks span { position: relative; }
+  .ticks i { position: absolute; font-style: normal; translate: -50% 0; }
+  #lives { position: relative; }
+  #lives h2 { font-size: 21px; border-top: 1px solid #6e6e6e; padding: 12px 0 4px; }
+  button { width: 100%; border: 0; background: none; color: #fff; padding: 0; height: 30px; align-items: center; text-align: left; cursor: pointer; font-size: 16px; }
+  .track { position: relative; height: 100%; }
+  .track i { position: absolute; top: 50%; translate: 0 -50%; background: #8c8c8c; }
+  .life { height: 2px; }
+  .work { height: 9px; }
+  .name { white-space: nowrap; }
+  button:hover .work { background: #fff; }
+  button.near .work, button.near .life { background: var(--sky); }
+  button.near .name { font-weight: 700; color: var(--sky); }
+  button[aria-pressed='true'] .work, button[aria-pressed='true'] .life { background: #ff5a3c; }
+  button[aria-pressed='true'] .name { font-weight: 800; }
+  #ties { position: absolute; inset: 0; pointer-events: none; }
+  #ties :global(i) { position: absolute; width: 2px; background: #fff; }
+  .picked { padding: 44px var(--gutter) 52px; display: flex; flex-wrap: wrap; gap: 28px 72px; }
+  .picked div { flex: 1 1 340px; }
+  .picked ul { flex: 1 1 420px; }
+  .picked h2 { font-size: clamp(52px, 7vw, 92px); line-height: .86; font-stretch: 62%; margin-bottom: 14px; }
+  .picked .facts { font-weight: 700; }
+  .picked .line { font-size: 20px; line-height: 1.4; margin: 10px 0 20px; max-width: 30em; }
+  .jump { display: none; }
+  @media (max-width: 700px) {
+    .jump { display: block; position: sticky; bottom: 12px; margin-top: 20px; padding: 13px 16px; background: var(--red); color: #fff; font-weight: 700; }
+    .board { --name: 0px; }
+    button { height: 46px; position: relative; align-items: end; grid-template-columns: 1fr; }
+    .ticks { grid-template-columns: 1fr; }
+    .ticks span:first-child { display: none; }
+    .name { position: absolute; top: 4px; left: 0; }
+    .track { height: 22px; }
+  }
+</style>
+
+<script>
+  type Tie = { id: string; year: number; name: string; how: string };
+  type Life = { name: string; facts: string; line: string; ties: Tie[] };
+  const lives: Record<string, Life> = JSON.parse(document.querySelector('#data')!.textContent!);
+  const board = document.querySelector<HTMLElement>('#lives')!;
+  const lines = document.querySelector<HTMLElement>('#ties')!;
+  const panel = document.querySelector<HTMLElement>('#picked')!;
+  const jump = document.querySelector<HTMLElement>('.jump')!;
+  const buttons = [...board.querySelectorAll<HTMLButtonElement>('button')];
+  const START = 1865;
+  const SPAN = 130;
+  let chosen = '';
+
+  function drawTies() {
+    const box = board.getBoundingClientRect();
+    const track = (id: string) => buttons.find((b) => b.dataset.id === id)!.querySelector('.track')!.getBoundingClientRect();
+    const a = track(chosen);
+    lines.replaceChildren(
+      ...lives[chosen].ties.map((t) => {
+        const b = track(t.id);
+        const y1 = a.top + a.height / 2 - box.top;
+        const y2 = b.top + b.height / 2 - box.top;
+        const line = document.createElement('i');
+        line.style.left = `${a.left - box.left + ((t.year - START) / SPAN) * a.width - 1}px`;
+        line.style.top = `${Math.min(y1, y2)}px`;
+        line.style.height = `${Math.abs(y1 - y2)}px`;
+        return line;
+      }),
+    );
+  }
+
+  function choose(id: string) {
+    chosen = id;
+    const life = lives[id];
+    const near = new Set(life.ties.map((t) => t.id));
+    for (const b of buttons) {
+      b.setAttribute('aria-pressed', String(b.dataset.id === id));
+      b.classList.toggle('near', near.has(b.dataset.id!));
+    }
+    jump.textContent = `${life.name}: ${life.ties.length} ${life.ties.length === 1 ? 'connection' : 'connections'}`;
+    panel.querySelector('h2')!.textContent = life.name;
+    panel.querySelector('.facts')!.textContent = life.facts;
+    panel.querySelector('.line')!.textContent = life.line;
+    panel.querySelector('a')!.href = `/people/${id}/`;
+    panel.querySelector('ul')!.replaceChildren(
+      ...life.ties.map((t) => {
+        const row = document.createElement('li');
+        const when = document.createElement('b');
+        when.textContent = String(t.year);
+        const text = document.createElement('span');
+        const link = document.createElement('a');
+        link.href = `/people/${t.id}/`;
+        link.textContent = t.name;
+        text.append(link, `. ${t.how}`);
+        row.append(when, text);
+        return row;
+      }),
+    );
+    drawTies();
+    history.replaceState(null, '', `?who=${id}`);
+  }
+
+  for (const b of buttons) b.addEventListener('click', () => choose(b.dataset.id!));
+  addEventListener('resize', drawTies);
+  document.fonts.ready.then(drawTies);
+  const asked = new URLSearchParams(location.search).get('who');
+  choose(asked && asked in lives ? asked : 'louis-armstrong');
+</script>

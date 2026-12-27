@@ -1,0 +1,16 @@
+person: kid-ory
+moves:
+  - from: new-orleans
+    to: los-angeles
+    left: "1919"
+    kind: home
+    what: Leaves in the fall and starts a new band.
+    why: His health, by his own account.
+    sources: [64p-ory]
+  - from: los-angeles
+    to: chicago
+    left: "1925"
+    kind: home
+    what: Joins the Hot Five.
+    why: Louis Armstrong sent for him.
+    sources: [64p-ory]

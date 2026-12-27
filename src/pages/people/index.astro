@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import { knowledge } from '../../lib/content';
+import { year } from '../../lib/dates';
+const { people } = await knowledge();
+const groups = ['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders'] as const;
+---
+<Base title="People" description="The musicians of early jazz, by instrument.">
+  <div class="hero sky"><h1>People</h1><p>{people.length} musicians so far, from the first New Orleans bands to Chicago in 1928.</p></div>
+  {groups.map((g, i) => {
+    const members = people.filter((p) => p.data.group === g);
+    return members.length > 0 && (
+      <section class:list={['band', i % 2 === 0 && 'white']}>
+        <h2>{g}</h2>
+        <ul class="names">
+          {members.map(({ id, data }) => (
+            <li><a href={`/people/${id}/`}><b>{data.name}</b><span>{year(data.born.date)} to {year(data.died.date)}. {data.does}.</span></a></li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
+</Base>
+<style>
+  .names { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 0 40px; }
+  li { border-top: 1px solid; }
+  a { display: block; padding: 14px 0 18px; text-decoration: none; }
+  b { display: block; font-size: 32px; line-height: 1; font-weight: 900; font-stretch: 70%; margin-bottom: 5px; }
+  a:hover b { color: var(--deep-red); text-decoration: underline; text-decoration-thickness: 3px; }
+  span { font-size: 16px; }
+</style>

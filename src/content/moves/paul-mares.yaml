@@ -1,0 +1,8 @@
+person: paul-mares
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1920"
+    kind: home
+    what: Moves north. Friars Inn follows a year later.
+    sources: [nps-history]

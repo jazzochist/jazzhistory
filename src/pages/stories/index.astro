@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import EraSleeves from '../../components/EraSleeves.astro';
+import { knowledge } from '../../lib/content';
+const { stories, ideas } = await knowledge();
+---
+<Base title="Stories" description="Longer pieces on early jazz, each with its sources.">
+  <div class="hero red"><h1>Stories</h1><p>Longer pieces that tie the people, the places and the records together.</p></div>
+  <section class="band white">
+    <ul class="lines">
+      {stories.map(({ id, data }) => <li><a class="line" href={`/stories/${id}/`}><b>{data.title}</b><span>{data.line} {data.years}.</span></a></li>)}
+    </ul>
+  </section>
+  <section class="band"><h2>The eras they belong to</h2><EraSleeves /></section>
+  <section class="band sky">
+    <h2>Ideas worth hearing</h2>
+    <ul class="tiles">{ideas.map(({ id, data }) => <li><b><a href={`/ideas/${id}/`}>{data.name}</a></b>{data.line}</li>)}</ul>
+  </section>
+</Base>

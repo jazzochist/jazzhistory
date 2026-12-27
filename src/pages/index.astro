@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import EraSleeves from '../components/EraSleeves.astro';
+import { knowledge } from '../lib/content';
+const { stories, checks, people, moves, sources } = await knowledge();
+const rings = Array.from({ length: 12 }, (_, i) => 350 - i * 16);
+---
+<Base title="Storyville, a jazz history" description="Who played jazz, where they went and how we know. New Orleans to Chicago, 1897 to 1928." bar="red">
+  <section class="hero-record red">
+    <svg role="img" aria-label="A shellac record of West End Blues, cropped by the edge of the page" viewBox="0 0 760 760">
+      <circle cx="392" cy="392" r="366" fill="#a8240f"></circle>
+      <circle cx="380" cy="380" r="366" fill="#141414"></circle>
+      <g fill="none" stroke="#2e2e2e" stroke-width="2">{rings.map((r) => <circle cx="380" cy="380" r={r} />)}</g>
+      <path d="M380 380L120 124A366 366 0 0 1 206 58Z" fill="#fff" opacity=".13"></path>
+      <path d="M380 380L640 636A366 366 0 0 1 554 702Z" fill="#fff" opacity=".13"></path>
+      <circle cx="380" cy="380" r="140" fill="#a9cbe0"></circle>
+      <circle cx="380" cy="380" r="128" fill="none" stroke="#141414" stroke-width="1.5"></circle>
+      <g fill="#141414" text-anchor="middle">
+        <text x="380" y="314" font-size="24" font-weight="800">West End Blues</text>
+        <text x="380" y="338" font-size="14">Joe Oliver</text>
+        <text x="380" y="432" font-size="15" font-weight="700">Louis Armstrong</text>
+        <text x="380" y="451" font-size="14">and his Hot Five</text>
+        <text x="380" y="476" font-size="13">Chicago, 1928</text>
+      </g>
+      <circle cx="380" cy="380" r="9" fill="#d8341a"></circle>
+    </svg>
+    <div>
+      <h1>Fifteen seconds alone</h1>
+      <p>On 28 June 1928 Louis Armstrong opened “West End Blues” with no band behind him. Jazz had its soloist.</p>
+      <a class="button" href="/stories/fifteen-seconds-alone/">Read the story</a>
+    </div>
+  </section>
+
+  <section class="band">
+    <h2>Pull a sleeve</h2>
+    <EraSleeves />
+  </section>
+
+  <section class="band white start">
+    <h2>Stories to start with</h2>
+    <ul class="lines">
+      {stories.map(({ id, data }) => <li><a class="line" href={`/stories/${id}/`}><b>{data.title}</b><span>{data.line}</span></a></li>)}
+    </ul>
+  </section>
+
+  <section class="band ink follow">
+    <h2>Follow the musicians</h2>
+    <div>
+      <p>{people.length} players, {moves.length} journeys. Each one is dated and sourced, and you can filter them by year and by city.</p>
+      <p><a class="button" href="/places/">See who went where</a> <a class="button" href="/time/">See who knew whom</a></p>
+    </div>
+  </section>
+
+  <section class="band sky">
+    <h2>Checked facts</h2>
+    <p class="ask">When did Louis Armstrong join King Oliver in Chicago?</p>
+    <div class="answers">
+      <div class="white"><b>8 July 1922</b>The answer. His last New Orleans job was a funeral parade, and the dead man’s death certificate is dated 3 July 1922.</div>
+      <div class="ink"><b>Not 1921</b>Some reference pages still say so. His own later book says August 1922, which the certificate also rules out.</div>
+    </div>
+    <p class="more"><a href="/checks/">All {checks.length} questions we have checked</a>, from {sources.length} sources</p>
+  </section>
+</Base>
+<style>
+  .hero-record { position: relative; overflow: hidden; min-height: 600px; display: flex; align-items: flex-end; }
+  .hero-record svg { position: absolute; right: -150px; top: -70px; width: min(760px, 92vw); aspect-ratio: 1; }
+  .hero-record div { position: relative; padding: 300px var(--gutter) 48px; width: min(760px, 100%); }
+  .hero-record h1 { line-height: .82; margin-bottom: 20px; }
+  .hero-record p { margin-bottom: 24px; font-size: 20px; line-height: 1.4; max-width: 30em; font-weight: 500; }
+  .start { display: flex; flex-wrap: wrap; gap: 32px 72px; }
+  .start h2, .follow h2 { font-size: clamp(56px, 8vw, 104px); line-height: .86; font-stretch: 62%; flex: 1 1 300px; margin: 0; }
+  .start ul { flex: 2 1 560px; min-width: 0; }
+  .follow { display: flex; flex-wrap: wrap; gap: 28px 72px; align-items: end; }
+  .follow div { flex: 2 1 480px; font-size: 20px; line-height: 1.4; font-weight: 500; }
+  .follow p + p { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; font-size: 17px; }
+  .follow .button:hover { background: var(--red); }
+  .ask { font-size: 20px; margin-bottom: 26px; }
+  .answers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 20px; }
+  .answers div { padding: 22px 24px; font-size: 16px; line-height: 1.45; }
+  .answers b { display: block; font-size: clamp(60px, 7.4vw, 92px); line-height: 1.04; font-weight: 900; font-stretch: 62%; }
+  .more { margin-top: 24px; font-weight: 600; }
+  @media (max-width: 700px) {
+    .hero-record { min-height: 0; }
+    .hero-record svg { width: 118vw; right: -34vw; top: -16vw; }
+    .hero-record div { padding-top: 84vw; }
+  }
+</style>

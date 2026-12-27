@@ -1,0 +1,182 @@
+import { defineCollection, reference } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+// A date is written only as exactly as it is known: 1922, 1922-07 or 1922-07-08.
+const when = z.coerce
+  .string()
+  .regex(/^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/, 'Write dates as YYYY, YYYY-MM or YYYY-MM-DD, in quotes');
+
+const certainty = z.enum(['firm', 'about', 'disputed']).default('firm');
+const sources = z.array(reference('sources')).min(1, 'Every entry needs at least one source');
+
+const md = (name: string) => glob({ pattern: '**/*.md', base: `./src/content/${name}` });
+const yaml = (name: string) => glob({ pattern: '**/*.yaml', base: `./src/content/${name}` });
+
+const life = z.object({
+  date: when,
+  certainty,
+  place: z.string().optional(),
+  check: reference('checks').optional(),
+});
+
+const people = defineCollection({
+  loader: md('people'),
+  schema: z.object({
+    name: z.string(),
+    sort: z.string(),
+    line: z.string(),
+    does: z.string(),
+    group: z.enum(['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders']),
+    born: life,
+    died: life,
+    active: z.tuple([z.number().int(), z.number().int()]),
+    bands: z.array(reference('bands')).default([]),
+    ties: z
+      .array(z.object({ to: reference('people'), year: z.number().int(), how: z.string(), source: reference('sources') }))
+      .default([]),
+    listen: z.array(z.object({ to: reference('recordings'), why: z.string() })).default([]),
+    checks: z.array(reference('checks')).default([]),
+    sources,
+  }),
+});
+
+// One file per musician, holding their journeys in order.
+const moves = defineCollection({
+  loader: yaml('moves'),
+  schema: z.object({
+    person: reference('people'),
+    moves: z
+      .array(
+        z.object({
+          from: reference('places').optional(),
+          to: reference('places'),
+          left: when,
+          until: when.optional(),
+          certainty,
+          kind: z.enum(['home', 'long stay', 'tour', 'service']),
+          what: z.string(),
+          why: z.string().optional(),
+          with: z.array(z.string()).default([]),
+          check: reference('checks').optional(),
+          sources,
+        }),
+      )
+      .min(1),
+  }),
+});
+
+const places = defineCollection({
+  loader: md('places'),
+  schema: z.object({
+    name: z.string(),
+    kind: z.enum(['city', 'district', 'venue', 'studio']),
+    in: reference('places').optional(),
+    country: z.string(),
+    continent: z.enum(['Africa', 'Asia', 'Europe', 'North America', 'Oceania', 'South America']),
+    line: z.string(),
+    from: when.optional(),
+    to: when.optional(),
+    // Order in the Places view, west to east. Only cities that appear there need it.
+    column: z.number().int().optional(),
+    sources,
+  }),
+});
+
+const recordings = defineCollection({
+  loader: md('recordings'),
+  schema: z.object({
+    title: z.string(),
+    credit: z.string(),
+    date: when,
+    place: reference('places'),
+    label: z.string(),
+    composer: z.string(),
+    players: z.array(z.object({ name: z.string(), plays: z.string(), person: reference('people').optional() })).min(1),
+    line: z.string(),
+    hear: z.array(z.string()).default([]),
+    sources,
+  }),
+});
+
+const bands = defineCollection({
+  loader: md('bands'),
+  schema: z.object({
+    name: z.string(),
+    line: z.string(),
+    from: when,
+    to: when.optional(),
+    members: z.array(z.object({ name: z.string(), plays: z.string(), person: reference('people').optional() })),
+    sources,
+  }),
+});
+
+const eras = defineCollection({
+  loader: md('eras'),
+  schema: z.object({
+    name: z.string(),
+    order: z.number().int(),
+    line: z.string(),
+    years: z.string(),
+    motif: z.enum(['roots', 'early', 'blues', 'chicago']),
+    people: z.array(reference('people')).default([]),
+    recordings: z.array(reference('recordings')).default([]),
+    sources,
+  }),
+});
+
+const ideas = defineCollection({
+  loader: md('ideas'),
+  schema: z.object({
+    name: z.string(),
+    line: z.string(),
+    hear: z.array(reference('recordings')).default([]),
+    sources,
+  }),
+});
+
+const stories = defineCollection({
+  loader: md('stories'),
+  schema: z.object({
+    title: z.string(),
+    order: z.number().int(),
+    line: z.string(),
+    years: z.string(),
+    people: z.array(reference('people')).default([]),
+    sources,
+  }),
+});
+
+// A question that sources answered differently, and what the evidence says.
+const checks = defineCollection({
+  loader: md('checks'),
+  schema: z.object({
+    question: z.string(),
+    order: z.number().int(),
+    answer: z.string(),
+    status: z.enum(['settled', 'likely', 'open']),
+    claims: z.array(z.object({ says: z.string(), source: reference('sources').optional(), who: z.string().optional() })).min(2),
+    about: z.array(reference('people')).default([]),
+    checked: when,
+    sources,
+  }),
+});
+
+const sourcesCollection = defineCollection({
+  loader: yaml('sources'),
+  schema: z.object({
+    title: z.string(),
+    by: z.string().optional(),
+    publisher: z.string(),
+    year: z.coerce.string().optional(),
+    url: z.url(),
+    // How much weight it carries.
+    kind: z.enum(['discography', 'museum or archive', 'scholarship', 'reference work', 'journalism', 'open encyclopedia']),
+    read: when,
+    note: z.string().optional(),
+  }),
+});
+
+export const collections = {
+  people, moves, places, recordings, bands, eras, ideas, stories, checks, sources: sourcesCollection,
+};

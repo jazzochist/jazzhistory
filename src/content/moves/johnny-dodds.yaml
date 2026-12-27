@@ -1,0 +1,17 @@
+person: johnny-dodds
+moves:
+  - from: chicago
+    to: san-francisco
+    left: "1921"
+    until: "1922"
+    certainty: about
+    kind: long stay
+    what: Goes to California in King Oliver's band.
+    sources: [wp-baby-dodds]
+  - from: san-francisco
+    to: chicago
+    left: "1922"
+    certainty: about
+    kind: home
+    what: Follows Oliver back, and stays for the rest of his life.
+    sources: [wp-baby-dodds, wp-johnny-dodds]

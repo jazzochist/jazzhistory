@@ -1,0 +1,64 @@
+# Storyville
+
+A jazz history knowledgebase. The first part covers New Orleans to Chicago, 1897 to 1928.
+
+## Run it
+
+```
+npm install
+npm run dev        # http://localhost:4321, updates as you edit (search needs a build)
+npm run build      # checks everything and writes the site to dist/
+npm run preview    # serves dist/, with search
+npm test           # tests for citations, links and dates
+```
+
+`npm run build` stops if an entry points at something that does not exist, if dates are out of order, or if a link in the finished site leads nowhere.
+
+## Add an entry
+
+Every entry is one text file in `src/content/`. The file name becomes the address: `people/king-oliver.md` is `/people/king-oliver/`. The easiest way to start is to copy a file of the same kind.
+
+| Folder | One file is |
+| --- | --- |
+| `people` | a musician: dates, instrument, bands, who they knew, what to hear |
+| `moves` | one musician's journeys, in order |
+| `places` | a city, district, venue or studio |
+| `recordings` | one record: date, place, label, players, what to listen for |
+| `bands` | a band and who was in it |
+| `stories` | a longer piece |
+| `eras`, `ideas` | a period, or something to listen for, such as stop-time |
+| `checks` | a question that sources answer differently, and what the evidence says |
+| `sources` | one source, with a link and the date it was read |
+
+The fields each kind needs are in `src/content.config.ts`.
+
+### Writing
+
+- `[@source-id]` after a sentence cites `sources/source-id.yaml`. Use `[@one, two]` for several. The page numbers them.
+- `[[people/king-oliver|King Oliver]]` links to another entry.
+- Dates go in quotes and only as exactly as they are known: `"1922"`, `"1922-07"` or `"1922-07-08"`.
+- `certainty` is `firm` (the default), `about` or `disputed`. A disputed date should have an entry in `checks`.
+
+### A journey
+
+```yaml
+person: louis-armstrong        # same as the file name
+moves:
+  - from: new-orleans          # both ends are entries in places/
+    to: chicago
+    left: "1922-07-08"
+    until: "1924"              # only if it was temporary
+    certainty: firm
+    kind: home                 # home, long stay, tour or service
+    what: Arrives at the Illinois Central station at about eleven at night.
+    why: King Oliver sent for a second cornet.
+    with: []
+    check: armstrong-chicago   # only if the date was in question
+    sources: [lahm-arrival]
+```
+
+A new city needs a file in `places/` with a `column` number, which sets its position from west to east on the Places chart. Filters for musician, city, country and year pick up new entries by themselves.
+
+### Sources
+
+Prefer, in this order: company files and discographies, archives and museums, scholarship, edited reference works, journalism, open encyclopedias. Course notes and private documents are for background only. They are not cited, quoted or stored here.

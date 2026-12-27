@@ -1,0 +1,31 @@
+person: bix-beiderbecke
+moves:
+  - from: davenport
+    to: chicago
+    left: "1921-09"
+    until: "1922-05"
+    kind: long stay
+    what: Boarding school at Lake Forest, and nights at Friars Inn.
+    why: His parents hoped to get him away from jazz.
+    sources: [wp-beiderbecke, wp-nork]
+  - from: davenport
+    to: st-louis
+    left: "1925"
+    certainty: about
+    kind: long stay
+    what: Works with Frankie Trumbauer at the Arcadia Ballroom.
+    sources: [wp-beiderbecke]
+  - from: st-louis
+    to: detroit
+    left: "1926"
+    kind: long stay
+    what: Joins Jean Goldkette's main band.
+    with: [Frankie Trumbauer]
+    sources: [wp-beiderbecke]
+  - from: detroit
+    to: new-york
+    left: "1927"
+    kind: home
+    what: Goes east when the Goldkette band ends, then joins Paul Whiteman.
+    with: [Frankie Trumbauer]
+    sources: [wp-beiderbecke, wp-trumbauer]

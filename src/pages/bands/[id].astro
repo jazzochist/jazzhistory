@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import Players from '../../components/Players.astro';
+import Sources from '../../components/Sources.astro';
+import { knowledge } from '../../lib/content';
+import { readable } from '../../lib/dates';
+import { References, renderBody } from '../../lib/markup';
+
+export async function getStaticPaths() {
+  return (await knowledge()).bands.map((band) => ({ params: { id: band.id }, props: { band } }));
+}
+const { band } = Astro.props;
+const { data } = band;
+const references = new References();
+const html = renderBody(band.body ?? '', references);
+data.sources.forEach((s) => references.number(s.id));
+---
+<Base title={data.name} description={data.line} kind="Band">
+  <div class="hero blue">
+    <h1>{data.name}</h1>
+    <p>{data.line}</p>
+    <p class="facts">{readable(data.from)}{data.to && data.to !== data.from && ` to ${readable(data.to)}`}</p>
+  </div>
+  <div class="two">
+    <article class="prose" set:html={html} />
+    <aside><div><h2>Who was in it</h2><Players players={data.members} /></div></aside>
+  </div>
+  <Sources references={references} />
+</Base>

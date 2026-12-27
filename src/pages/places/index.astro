@@ -1,0 +1,201 @@
+---
+import Base from '../../layouts/Base.astro';
+import { knowledge } from '../../lib/content';
+import { withDoubt, readable, year } from '../../lib/dates';
+const { moves, places, get } = await knowledge();
+
+const short = (id: string) => get({ collection: 'places', id }).data.name.split(',')[0];
+const used = new Set(moves.flatMap((m) => [m.to.id, ...(m.from ? [m.from.id] : [])]));
+// West to east, as on a map.
+const cities = places.filter((p) => used.has(p.id)).sort((a, b) => (a.data.column ?? 99) - (b.data.column ?? 99) || a.data.name.localeCompare(b.data.name));
+const column = new Map(cities.map((c, i) => [c.id, i]));
+const at = (id: string) => ((column.get(id)! + 0.5) / cities.length) * 100;
+
+const years = moves.map((m) => year(m.left));
+const first = Math.min(...years);
+const last = Math.max(...years);
+const everyYear = Array.from({ length: last - first + 1 }, (_, i) => first + i);
+const who = [...new Map(moves.map((m) => [m.person.id, m.person])).values()].sort((a, b) => a.data.sort.localeCompare(b.data.sort));
+const countries = [...new Set(cities.map((c) => c.data.country))].sort();
+const countryOf = (id: string) => get({ collection: 'places', id }).data.country;
+
+const stations = cities.map((c) => ({
+  city: c,
+  came: moves.filter((m) => m.to.id === c.id).length,
+  left: moves.filter((m) => m.from?.id === c.id).length,
+  inside: places.filter((p) => p.data.in?.id === c.id),
+}));
+const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
+---
+<Base title="Places" description="Follow early jazz musicians from city to city, by year, person and place.">
+  <div class="hero sky">
+    <h1>Follow them out of New Orleans</h1>
+    <p>{moves.length} journeys by {who.length} musicians. Cities run from west to east. An open ring is where someone left, and a full one is where they arrived.</p>
+  </div>
+
+  <section class="band white" aria-label="Journeys">
+    <form class="filters" id="filters">
+      <label>Musician<select name="who"><option value="">Everyone</option>{who.map((p) => <option value={p.id}>{p.data.name}</option>)}</select></label>
+      <label>City<select name="place"><option value="">Every city</option>{cities.map((c) => <option value={c.id}>{c.data.name.split(',')[0]}</option>)}</select></label>
+      <label>Country<select name="country"><option value="">Every country</option>{countries.map((c) => <option>{c}</option>)}</select></label>
+      <label>From<select name="from">{everyYear.map((y) => <option selected={y === first}>{y}</option>)}</select></label>
+      <label>To<select name="to">{everyYear.map((y) => <option selected={y === last}>{y}</option>)}</select></label>
+      <button class="clear" type="reset">Show all</button>
+    </form>
+    <p id="count" class="count" aria-live="polite">{moves.length} journeys, {first} to {last}</p>
+
+    <div class="chart" style={`--n:${cities.length}`}>
+      <div class="cities" aria-hidden="true">
+        <span></span><span></span>
+        <span class="track">{cities.map((c) => <span>{c.data.name.split(',')[0]}</span>)}</span>
+      </div>
+      <ol>
+        {moves.map((m) => {
+          const a = m.from ? at(m.from.id) : undefined;
+          const b = at(m.to.id);
+          return (
+            <li
+              data-who={m.person.id}
+              data-year={year(m.left)}
+              data-places={[m.from?.id, m.to.id].filter(Boolean).join(' ')}
+              data-countries={[m.from && countryOf(m.from.id), countryOf(m.to.id)].filter(Boolean).join('|')}
+            >
+              <b class="year">{m.certainty === 'about' && <small>about</small>}{year(m.left)}{m.certainty === 'disputed' && <small>disputed</small>}</b>
+              <div class="who">
+                <a href={`/people/${m.person.id}/`}>{m.person.data.name}</a>
+                <span class="route">{m.from && `${short(m.from.id)} to `}{short(m.to.id)}</span>
+                <span class="what">{m.what}</span>
+                <details>
+                  <summary>Dates and sources<span class="hidden"> for {m.person.data.name}, {year(m.left)}</span></summary>
+                  <p>Left {withDoubt(m.left, m.certainty)}{m.until && `, until ${readable(m.until)}`}.{m.why && ` ${m.why}`}{m.with.length > 0 && ` With ${m.with.join(', ')}.`}</p>
+                  {m.check && <p><a href={`/checks/${m.check.id}/`}>How we chose the date</a></p>}
+                  <p>From {m.sources.map((s, i) => <>{i > 0 && '; '}<a href={`/sources/#${s.id}`}>{get(s).data.publisher}</a></>)}</p>
+                </details>
+              </div>
+              <div class="track" aria-hidden="true">
+                {a !== undefined && <i class="line" style={`left:${Math.min(a, b)}%;width:${Math.abs(b - a)}%`} />}
+                {a !== undefined && <i class="left" style={`left:${a}%`} />}
+                <i class="came" style={`left:${b}%`} />
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+      <p id="none" hidden>No journeys match. Widen the years or choose another city.</p>
+    </div>
+  </section>
+
+  <section class="band sky">
+    <h2>Get off at a city</h2>
+    <ul class="tiles">
+      {stations.map(({ city, came, left, inside }) => (
+        <li>
+          <b><a href={`/places/${city.id}/`}>{city.data.name}</a></b>
+          <p>{city.data.line}</p>
+          <p class="n">{came} arrived, {left} left</p>
+          {inside.length > 0 && <p>See also {inside.map((p, i) => <>{i > 0 && ', '}<a href={`/places/${p.id}/`}>{p.data.name}</a></>)}</p>}
+        </li>
+      ))}
+    </ul>
+    {elsewhere.length > 0 && <p class="also">Also in Storyville: {elsewhere.map((p, i) => <>{i > 0 && ', '}<a href={`/places/${p.id}/`}>{p.data.name}</a></>)}</p>}
+  </section>
+</Base>
+
+<style>
+  .hero h1 { max-width: 8em; }
+  .filters { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: end; }
+  .filters label { font-size: 15px; font-weight: 700; display: grid; gap: 4px; }
+  select, .clear { height: 44px; border: 2px solid var(--ink); background: #fff; padding: 0 10px; font-size: 16px; font-weight: 500; max-width: 100%; }
+  .clear { font-weight: 700; padding: 0 16px; cursor: pointer; }
+  .clear:hover { background: var(--ink); color: #fff; }
+  .count { font-size: 20px; font-weight: 700; margin: 22px 0 14px; }
+
+  .cities, .chart li { display: grid; grid-template-columns: 78px minmax(210px, 300px) minmax(0, 1fr); gap: 0 16px; }
+  .cities { position: sticky; top: 0; z-index: 2; background: #fff; border-bottom: 3px solid; }
+  .cities .track { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); align-items: end; min-height: 48px; padding-bottom: 7px; }
+  .cities .track span { text-align: center; font-size: 13px; line-height: 1.05; font-weight: 700; font-stretch: 68%; padding: 0 1px; }
+  .chart li { border-bottom: 1px solid; padding: 0; }
+  .chart li[hidden] { display: none; }
+  .year { font-size: 26px; line-height: 1; font-weight: 900; font-stretch: 75%; padding: 14px 0; }
+  .year small { display: block; font-size: 13px; font-weight: 600; font-stretch: 100%; line-height: 1.2; }
+  .who { padding: 12px 0; font-size: 15px; line-height: 1.35; }
+  .who > a { font-size: 18px; font-weight: 800; text-decoration: none; }
+  .who > a:hover { text-decoration: underline; }
+  .who span { display: block; }
+  .route { font-weight: 600; }
+  details { margin-top: 4px; }
+  summary { cursor: pointer; font-weight: 600; width: max-content; max-width: 100%; }
+  details p { margin-top: 6px; }
+  .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .chart li .track { position: relative; background: repeating-linear-gradient(to right, transparent 0 calc(50% / var(--n) - .5px), #bdbdb8 calc(50% / var(--n) - .5px) calc(50% / var(--n) + .5px), transparent calc(50% / var(--n) + .5px) calc(100% / var(--n))); }
+  .track i { position: absolute; top: 34px; }
+  .line { height: 8px; margin-top: -4px; background: var(--red); }
+  .left, .came { width: 18px; height: 18px; border-radius: 50%; translate: -50% -50%; }
+  .left { border: 5px solid var(--red); background: #fff; }
+  .came { width: 24px; height: 24px; background: var(--red); }
+  #none { font-size: 20px; padding: 24px 0; }
+  .n { font-weight: 700; margin: 6px 0; }
+  .also { margin-top: 32px; }
+
+  @media (max-width: 860px) {
+    .cities, .chart li .track { display: none; }
+    .chart ol { border-top: 3px solid; }
+    .cities, .chart li { grid-template-columns: 74px minmax(0, 1fr); }
+    .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .filters label:first-child, .clear { grid-column: 1 / -1; }
+    select { width: 100%; }
+    .who { font-size: 16px; }
+    summary { padding: 6px 0; }
+  }
+  @media (min-width: 861px) { .route { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .chart li { position: relative; } }
+</style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#filters')!;
+  const count = document.querySelector<HTMLElement>('#count')!;
+  const none = document.querySelector<HTMLElement>('#none')!;
+  const rows = [...document.querySelectorAll<HTMLElement>('.chart li')];
+  const field = (name: string) => form.elements.namedItem(name) as HTMLSelectElement;
+  const first = field('from').value;
+  const last = field('to').value;
+
+  function apply() {
+    if (Number(field('from').value) > Number(field('to').value)) field('to').value = field('from').value;
+    const [who, place, country, from, to] = ['who', 'place', 'country', 'from', 'to'].map((n) => field(n).value);
+    let shown = 0;
+    for (const row of rows) {
+      const d = row.dataset;
+      const y = Number(d.year);
+      const match =
+        (!who || d.who === who) &&
+        (!place || d.places!.split(' ').includes(place)) &&
+        (!country || d.countries!.split('|').includes(country)) &&
+        y >= Number(from) && y <= Number(to);
+      row.hidden = !match;
+      if (match) shown++;
+    }
+    const label = (n: string) => field(n).selectedOptions[0].text;
+    count.textContent =
+      `${shown} ${shown === 1 ? 'journey' : 'journeys'}, ${from === to ? from : `${from} to ${to}`}` +
+      (who ? `, ${label('who')}` : '') + (place ? `, to or from ${label('place')}` : '') + (country ? `, to, from or within ${label('country')}` : '');
+    none.hidden = shown > 0;
+
+    // Kept in the address so that a view can be bookmarked or sent.
+    const query = new URLSearchParams();
+    if (who) query.set('who', who);
+    if (place) query.set('place', place);
+    if (country) query.set('country', country);
+    if (from !== first) query.set('from', from);
+    if (to !== last) query.set('to', to);
+    history.replaceState(null, '', query.size ? `?${query}` : location.pathname);
+  }
+
+  for (const [name, value] of new URLSearchParams(location.search)) {
+    const select = form.elements.namedItem(name);
+    if (select instanceof HTMLSelectElement && [...select.options].some((o) => o.value === value)) select.value = value;
+  }
+  form.addEventListener('change', apply);
+  form.addEventListener('reset', () => setTimeout(apply));
+  form.addEventListener('submit', (e) => e.preventDefault());
+  apply();
+</script>

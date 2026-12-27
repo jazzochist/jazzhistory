@@ -1,0 +1,99 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="Search" description="Search every entry in Storyville.">
+  <div class="hero sky">
+    <h1>Search</h1>
+    <form id="search" action="/search/">
+      <label for="q">A name, a tune, a street or a year</label>
+      <div><input id="q" name="q" type="search" autocomplete="off" /><button type="submit">Search</button></div>
+    </form>
+  </div>
+  <section class="band white">
+    <p id="status" aria-live="polite">Type something to search every entry.</p>
+    <ol id="results" class="lines"></ol>
+    <button id="more" class="more" type="button" hidden>Show more</button>
+  </section>
+</Base>
+<style>
+  form { margin-top: 28px; max-width: 760px; }
+  label { font-weight: 700; display: block; margin-bottom: 6px; }
+  form div { display: flex; }
+  input { flex: 1; min-width: 0; height: 56px; font-size: 21px; border: 3px solid var(--ink); background: #fff; padding: 0 16px; }
+  form button, .more { height: 56px; border: 0; background: var(--ink); color: #fff; font-weight: 800; padding: 0 24px; cursor: pointer; }
+  .more { margin-top: 24px; }
+  #status { font-size: 20px; font-weight: 700; margin-bottom: 20px; }
+  #results :global(mark) { background: var(--sky); color: inherit; }
+  #results:empty { display: none; }
+</style>
+<script>
+  type Page = { url: string; excerpt: string; meta: { title: string; kind?: string } };
+  type Index = { search(q: string): Promise<{ results: { data(): Promise<Page> }[] }> };
+  const input = document.querySelector<HTMLInputElement>('#q')!;
+  const status = document.querySelector<HTMLElement>('#status')!;
+  const list = document.querySelector<HTMLElement>('#results')!;
+  const more = document.querySelector<HTMLButtonElement>('#more')!;
+  const STEP = 12;
+  let index: Index | undefined;
+  let results: { data(): Promise<Page> }[] = [];
+  let latest = 0;
+
+  /** A search for "oliver" should open with King Oliver, ahead of the questions about him. */
+  const isAbout = (page: Page) => page.meta.kind !== 'Checked fact' && page.meta.kind !== 'Band' && page.meta.title.toLowerCase().includes(input.value.trim().toLowerCase());
+
+  async function show(turn: number) {
+    const from = list.childElementCount;
+    const pages = await Promise.all(results.slice(from, from + STEP).map((r) => r.data()));
+    if (turn !== latest) return;
+    if (!from) pages.sort((a, b) => Number(isAbout(b)) - Number(isAbout(a)));
+    for (const page of pages) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      link.className = 'line';
+      link.href = page.url;
+      const title = document.createElement('b');
+      title.textContent = page.meta.title;
+      const text = document.createElement('span');
+      // The excerpt is our own page text, already escaped by the indexer, with <mark> around the match.
+      text.innerHTML = page.excerpt;
+      if (page.meta.kind) text.prepend(`${page.meta.kind}. `);
+      link.append(title, text);
+      item.append(link);
+      list.append(item);
+    }
+    more.hidden = list.childElementCount >= results.length;
+  }
+
+  async function search() {
+    const turn = ++latest;
+    const q = input.value.trim();
+    history.replaceState(null, '', q ? `?q=${encodeURIComponent(q)}` : location.pathname);
+    if (!q) {
+      results = [];
+      list.replaceChildren();
+      more.hidden = true;
+      status.textContent = 'Type something to search every entry.';
+      return;
+    }
+    try {
+      const address = '/pagefind/pagefind.js';
+      index ??= (await import(/* @vite-ignore */ address)) as Index;
+      const found = (await index.search(q)).results;
+      if (turn !== latest) return;
+      results = found;
+      list.replaceChildren();
+      status.textContent = found.length ? `${found.length} ${found.length === 1 ? 'entry' : 'entries'} for “${q}”` : `Nothing found for “${q}”. Try a last name, or part of a title.`;
+      await show(turn);
+    } catch {
+      status.textContent = 'Search is not available. It works once the site has been built.';
+    }
+  }
+
+  let wait: ReturnType<typeof setTimeout>;
+  input.addEventListener('input', () => { clearTimeout(wait); wait = setTimeout(search, 200); });
+  document.querySelector('#search')!.addEventListener('submit', (e) => { e.preventDefault(); search(); });
+  more.addEventListener('click', () => show(latest));
+  input.value = new URLSearchParams(location.search).get('q') ?? '';
+  if (input.value) search();
+  input.focus();
+</script>

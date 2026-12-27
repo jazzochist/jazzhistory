@@ -1,0 +1,48 @@
+person: sidney-bechet
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1914"
+    until: "1917"
+    certainty: about
+    kind: tour
+    what: On the road for three years, going as far north as Chicago.
+    with: [Freddie Keppard]
+    sources: [wp-bechet]
+  - from: chicago
+    to: new-york
+    left: "1919"
+    certainty: about
+    kind: long stay
+    what: Joins Will Marion Cook's orchestra in the spring.
+    sources: [wp-bechet]
+  - from: new-york
+    to: london
+    left: "1919"
+    kind: long stay
+    what: Sails with the Southern Syncopated Orchestra.
+    with: [Will Marion Cook]
+    sources: [wp-bechet, wp-sso]
+  - from: london
+    to: new-york
+    left: "1923"
+    certainty: about
+    kind: home
+    what: Back by the time he records with Clarence Williams this year. The date of his return is still to be found.
+    sources: [64p-bechet]
+  - from: new-york
+    to: paris
+    left: "1925-09-15"
+    until: "1929"
+    kind: long stay
+    what: Sails with the Revue Nègre, and later tours as far as Russia.
+    with: [Josephine Baker]
+    sources: [wp-bechet]
+  - from: paris
+    to: new-york
+    left: "1929"
+    certainty: about
+    kind: home
+    what: Deported after serving a prison sentence.
+    check: bechet-deported
+    sources: [64p-bechet, wp-bechet]
