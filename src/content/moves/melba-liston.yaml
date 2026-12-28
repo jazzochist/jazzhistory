@@ -1,0 +1,44 @@
+person: melba-liston
+moves:
+  - from: kansas-city
+    to: los-angeles
+    left: "1937"
+    certainty: about
+    kind: home
+    what: "Comes west as a girl of ten or eleven."
+    sources: [wp-melba-liston, wwh-liston, amnews-liston]
+  - from: los-angeles
+    to: new-york
+    left: "1948"
+    until: "1949"
+    kind: long stay
+    what: "Joins Dizzy Gillespie's big band."
+    sources: [wp-melba-liston, wwh-liston]
+  - from: los-angeles
+    to: new-york
+    left: "1956"
+    certainty: about
+    kind: home
+    what: "Rejoins Gillespie for his State Department tours."
+    sources: [wp-melba-liston, st-melba-liston]
+  - from: new-york
+    to: paris
+    left: "1959"
+    until: "1959"
+    kind: tour
+    what: "Goes to Europe with the show Free and Easy."
+    sources: [wp-melba-liston, st-melba-liston]
+  - from: los-angeles
+    to: jamaica
+    left: "1973"
+    until: "1979"
+    certainty: disputed
+    kind: long stay
+    what: "Runs the jazz and pop department at the national music school."
+    sources: [wp-melba-liston, wwh-liston]
+  - from: jamaica
+    to: new-york
+    left: "1979"
+    kind: home
+    what: "Comes home and forms a band."
+    sources: [wp-melba-liston, wwh-liston]

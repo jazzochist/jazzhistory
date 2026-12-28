@@ -1,6 +1,6 @@
 # Storyville
 
-A jazz history knowledgebase. It runs from ragtime and New Orleans through swing and bebop to cool jazz and bossa nova, and is still growing.
+A jazz history knowledgebase. It runs from ragtime and New Orleans through swing and bebop to cool jazz, bossa nova and hard bop, and is still growing.
 
 ## Run it
 
@@ -38,6 +38,7 @@ The fields each kind needs are in `src/content.config.ts`.
 - `[@source-id]` after a sentence cites `sources/source-id.yaml`. Use `[@one, two]` for several. The page numbers them.
 - `[[people/king-oliver|King Oliver]]` links to another entry.
 - Dates go in quotes and only as exactly as they are known: `"1922"`, `"1922-07"` or `"1922-07-08"`.
+- Leave out `died` for a living musician, and let `active` end with the last year they are known to have worked.
 - `certainty` is `firm` (the default), `about` or `disputed`. A disputed date should have an entry in `checks`.
 
 ### A journey

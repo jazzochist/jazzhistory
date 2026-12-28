@@ -1,0 +1,26 @@
+person: sonny-clark
+moves:
+  - from: pittsburgh
+    to: los-angeles
+    left: "1951"
+    kind: home
+    what: "Comes on a visit to an aunt, and stays."
+    sources: [wp-sonny-clark]
+  - from: los-angeles
+    to: san-francisco
+    left: "1953"
+    kind: long stay
+    what: "Goes with Oscar Pettiford, and joins Buddy DeFranco."
+    sources: [wp-sonny-clark]
+  - from: san-francisco
+    to: los-angeles
+    left: "1956-01"
+    kind: home
+    what: "Joins the Lighthouse All-Stars."
+    sources: [wp-sonny-clark]
+  - from: los-angeles
+    to: new-york
+    left: "1957-04"
+    kind: home
+    what: "Arrives at the end of a tour as Dinah Washington's pianist."
+    sources: [wp-sonny-clark]

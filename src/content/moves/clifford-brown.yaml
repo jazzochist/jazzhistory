@@ -1,0 +1,17 @@
+person: clifford-brown
+moves:
+  - from: wilmington
+    to: new-york
+    left: "1953"
+    certainty: about
+    kind: home
+    what: "Works for Tadd Dameron and records for Blue Note."
+    sources: [st-clifford-brown]
+  - from: new-york
+    to: los-angeles
+    left: "1954-03"
+    until: "1954-08"
+    kind: long stay
+    what: "Max Roach asks him to come out and share a band."
+    with: ["Max Roach"]
+    sources: [wp-clifford-brown]

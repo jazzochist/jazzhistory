@@ -1,0 +1,15 @@
+person: freddie-hubbard
+moves:
+  - from: indianapolis
+    to: new-york
+    left: "1958"
+    kind: home
+    what: "Moves at twenty to work with the best players he can find."
+    sources: [wp-freddie-hubbard, st-freddie-hubbard]
+  - from: new-york
+    to: japan
+    left: "1990"
+    until: "1990"
+    kind: tour
+    what: "Heads a concert package of American and Japanese players."
+    sources: [wp-freddie-hubbard]

@@ -1,0 +1,8 @@
+person: elvin-jones
+moves:
+  - from: detroit
+    to: new-york
+    left: "1955"
+    kind: home
+    what: "Fails an audition for Benny Goodman, and stays."
+    sources: [wp-elvin-jones, cbb-elvin]

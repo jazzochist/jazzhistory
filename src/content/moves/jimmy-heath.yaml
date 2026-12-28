@@ -1,0 +1,27 @@
+person: jimmy-heath
+moves:
+  - to: omaha
+    left: "1945"
+    until: "1946"
+    kind: long stay
+    what: "Tours with the Nat Towles band."
+    sources: [st-jimmy-heath, wp-jimmy-heath]
+  - from: philadelphia
+    to: paris
+    left: "1948"
+    until: "1948"
+    kind: tour
+    what: "Plays at the jazz festival with Howard McGhee."
+    sources: [st-jimmy-heath]
+  - from: philadelphia
+    to: new-york
+    left: "1949"
+    certainty: about
+    kind: home
+    what: "Joins Dizzy Gillespie's big band."
+    sources: [st-jimmy-heath, wp-jimmy-heath]
+  - to: philadelphia
+    left: "1959-05"
+    kind: home
+    what: "Comes home from the prison at Lewisburg, and starts again."
+    sources: [wp-jimmy-heath]

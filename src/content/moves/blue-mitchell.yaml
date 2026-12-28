@@ -1,0 +1,27 @@
+person: blue-mitchell
+moves:
+  - from: miami
+    to: new-york
+    left: "1952"
+    kind: long stay
+    what: "Stays on here after a tour, and joins Earl Bostic."
+    sources: [wp-blue-mitchell]
+  - from: new-york
+    to: miami
+    left: "1955"
+    kind: home
+    what: "Goes home after three years on the road."
+    sources: [wp-blue-mitchell]
+  - from: miami
+    to: new-york
+    left: "1958"
+    certainty: about
+    kind: home
+    what: "Cannonball Adderley brings him to record. He joins Horace Silver."
+    sources: [st-blue-mitchell, wp-blue-mitchell]
+  - from: new-york
+    to: los-angeles
+    left: "1974"
+    kind: home
+    what: "Works in the studios and with big bands."
+    sources: [wp-blue-mitchell, st-blue-mitchell]

@@ -1,0 +1,8 @@
+person: louis-hayes
+moves:
+  - from: detroit
+    to: new-york
+    left: "1956-08"
+    kind: home
+    what: "Horace Silver sends for him."
+    sources: [wp-louis-hayes, st-louis-hayes]

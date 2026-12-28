@@ -1,0 +1,15 @@
+person: stanley-turrentine
+moves:
+  - from: pittsburgh
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Joins Max Roach as soon as he is out of the Army."
+    sources: [wp-stanley-turrentine, st-stanley-turrentine]
+  - from: new-york
+    to: washington
+    left: "1991"
+    certainty: about
+    kind: home
+    what: "Lives at Fort Washington, Maryland, until he dies."
+    sources: [wp-stanley-turrentine]

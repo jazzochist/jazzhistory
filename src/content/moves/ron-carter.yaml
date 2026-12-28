@@ -1,0 +1,16 @@
+person: ron-carter
+moves:
+  - from: detroit
+    to: rochester
+    left: "1955"
+    until: "1959"
+    certainty: about
+    kind: long stay
+    what: "Studies at the Eastman School, and plays in the house band at the Pythodd Room."
+    sources: [wp-ron-carter, st-ron-carter]
+  - from: rochester
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Plays with Chico Hamilton, and studies at the Manhattan School of Music."
+    sources: [wp-ron-carter, st-ron-carter]

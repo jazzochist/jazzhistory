@@ -1,0 +1,35 @@
+person: art-farmer
+moves:
+  - from: phoenix
+    to: los-angeles
+    left: "1945"
+    kind: home
+    what: "Finishes school here with his twin brother."
+    with: ["Addison Farmer"]
+    sources: [wp-art-farmer]
+  - from: los-angeles
+    to: new-york
+    left: "1947"
+    until: "1948"
+    kind: long stay
+    what: "Takes lessons to mend his lip, and works as a janitor."
+    sources: [wp-art-farmer, st-art-farmer]
+  - from: new-york
+    to: los-angeles
+    left: "1948"
+    kind: home
+    what: "Comes back in Jay McShann's band."
+    sources: [wp-art-farmer, st-art-farmer]
+  - from: los-angeles
+    to: new-york
+    left: "1953"
+    kind: home
+    what: "Settles here after leaving Lionel Hampton."
+    sources: [wp-art-farmer, st-art-farmer]
+  - from: new-york
+    to: vienna
+    left: "1968"
+    kind: home
+    what: "Joins the Austrian Radio Orchestra, and stays."
+    why: "There was little work at home, and he found none of its racism in Europe."
+    sources: [wp-art-farmer, st-art-farmer]

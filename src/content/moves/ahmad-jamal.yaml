@@ -1,0 +1,23 @@
+person: ahmad-jamal
+moves:
+  - from: pittsburgh
+    to: chicago
+    left: "1950"
+    certainty: about
+    kind: home
+    what: "Settles after two years on the road."
+    sources: [wp-ahmad-jamal, st-ahmad-jamal]
+  - from: chicago
+    to: north-africa
+    left: "1959"
+    until: "1959"
+    kind: tour
+    what: "Goes to see the lands of his new religion, and to look for investments."
+    sources: [wp-ahmad-jamal]
+  - from: chicago
+    to: new-york
+    left: "1962"
+    certainty: about
+    kind: home
+    what: "Closes his club, and starts again two years later at the Village Gate."
+    sources: [st-ahmad-jamal, wp-ahmad-jamal]

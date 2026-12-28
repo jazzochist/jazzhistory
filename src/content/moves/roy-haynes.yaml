@@ -1,0 +1,8 @@
+person: roy-haynes
+moves:
+  - from: boston
+    to: new-york
+    left: "1945"
+    kind: home
+    what: "Joins Luis Russell's big band."
+    sources: [st-roy-haynes]

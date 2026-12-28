@@ -1,0 +1,7 @@
+person: sam-jones
+moves:
+  - to: new-york
+    left: "1955"
+    kind: home
+    what: "Settles, and begins to record with everyone."
+    sources: [wp-sam-jones, st-sam-jones]

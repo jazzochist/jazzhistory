@@ -1,0 +1,22 @@
+person: horace-silver
+moves:
+  - to: hartford
+    left: "1946"
+    certainty: about
+    kind: long stay
+    what: "Moves from Norwalk for a steady job in a nightclub."
+    sources: [wp-horace-silver]
+  - from: hartford
+    to: new-york
+    left: "1951"
+    certainty: about
+    kind: home
+    what: "Settles here after about a year on the road with Stan Getz."
+    sources: [wp-horace-silver]
+  - from: new-york
+    to: japan
+    left: "1962"
+    until: "1962"
+    kind: tour
+    what: "The tour leads to the album The Tokyo Blues."
+    sources: [wp-horace-silver]

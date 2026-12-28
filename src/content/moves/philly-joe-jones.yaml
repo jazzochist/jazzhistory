@@ -1,0 +1,29 @@
+person: philly-joe-jones
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1947"
+    kind: home
+    what: "Becomes house drummer at Café Society."
+    sources: [wp-philly-joe-jones]
+  - from: new-york
+    to: london
+    left: "1967"
+    until: "1969"
+    kind: long stay
+    what: "Teaches drums, because the union will not let him play."
+    sources: [wp-philly-joe-jones, st-philly-joe-jones]
+  - from: london
+    to: paris
+    left: "1969"
+    until: "1972"
+    certainty: about
+    kind: long stay
+    what: "Works and records with Archie Shepp and others."
+    sources: [wp-philly-joe-jones, st-philly-joe-jones]
+  - from: paris
+    to: philadelphia
+    left: "1972"
+    kind: home
+    what: "Comes home."
+    sources: [wp-philly-joe-jones, st-philly-joe-jones]

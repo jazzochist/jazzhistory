@@ -1,0 +1,24 @@
+person: wynton-kelly
+moves:
+  - from: new-york
+    to: paris
+    left: "1960"
+    until: "1960"
+    kind: tour
+    what: "Plays twenty-two European cities with Miles Davis."
+    sources: [wp-wynton-kelly]
+  - from: new-york
+    to: japan
+    left: "1964"
+    until: "1964"
+    kind: tour
+    what: "Tours with his own trio."
+    with: ["Paul Chambers", "Jimmy Cobb"]
+    sources: [wp-wynton-kelly]
+  - from: new-york
+    to: toronto
+    left: "1971-04"
+    until: "1971-04"
+    kind: tour
+    what: "Comes to play at a club, and dies in his hotel."
+    sources: [wp-wynton-kelly]

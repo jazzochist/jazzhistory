@@ -1,0 +1,17 @@
+person: grant-green
+moves:
+  - from: st-louis
+    to: new-york
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Lou Donaldson has told him to come."
+    sources: [st-grant-green, wp-grant-green]
+  - from: new-york
+    to: detroit
+    left: "1970"
+    until: "1976"
+    certainty: about
+    kind: home
+    what: "Is based here for more than five years."
+    sources: [st-grant-green]

@@ -1,0 +1,17 @@
+person: lou-donaldson
+moves:
+  - from: greensboro
+    to: chicago
+    left: "1945"
+    until: "1945"
+    certainty: about
+    kind: service
+    what: "Plays in the Navy band at Great Lakes, and hears bebop in the clubs."
+    sources: [st-lou-donaldson, wp-lou-donaldson]
+  - from: greensboro
+    to: new-york
+    left: "1950"
+    certainty: about
+    kind: home
+    what: "Takes the advice of Illinois Jacquet."
+    sources: [st-lou-donaldson]

@@ -1,0 +1,15 @@
+person: gene-ammons
+moves:
+  - from: chicago
+    to: washington
+    left: "1954"
+    kind: long stay
+    what: "Lives here for a time."
+    sources: [st-gene-ammons]
+  - from: chicago
+    to: sweden
+    left: "1974"
+    until: "1974"
+    kind: tour
+    what: "Plays at the festival at Åhus, in the last months of his life."
+    sources: [st-gene-ammons]

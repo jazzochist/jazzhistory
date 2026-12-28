@@ -1,0 +1,24 @@
+person: nat-adderley
+moves:
+  - from: tallahassee
+    to: korea
+    left: "1951"
+    until: "1953"
+    certainty: about
+    kind: service
+    what: "Plays in the Army band his brother leads."
+    sources: [wp-nat-adderley, st-cannonball-adderley]
+  - from: tallahassee
+    to: new-york
+    left: "1955"
+    kind: home
+    what: "Comes to the city with his brother, and makes his first record."
+    with: ["Cannonball Adderley"]
+    sources: [wp-nat-adderley, st-nat-adderley]
+  - from: new-york
+    to: tampa
+    left: "1997"
+    certainty: about
+    kind: home
+    what: "By now settled at Lakeland, near Tampa, he joins the staff of Florida Southern College."
+    sources: [wp-nat-adderley]
