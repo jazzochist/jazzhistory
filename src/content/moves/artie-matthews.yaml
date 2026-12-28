@@ -1,0 +1,13 @@
+person: artie-matthews
+moves:
+  - to: st-louis
+    left: "1908"
+    kind: long stay
+    what: "Moves to the center of ragtime from Springfield, Illinois."
+    sources: [grainger-matthews, wp-artie-matthews]
+  - from: st-louis
+    to: cincinnati
+    left: "1916"
+    kind: long stay
+    what: "Works as a church organist, then founds a music school."
+    sources: [grainger-matthews, wp-artie-matthews]

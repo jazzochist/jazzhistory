@@ -1,0 +1,9 @@
+person: irving-aaronson
+moves:
+  - from: new-york
+    to: paris
+    left: "1926"
+    until: "1927"
+    kind: tour
+    what: "Plays the Café des Ambassadeurs with his Commanders."
+    sources: [wp-irving-aaronson]

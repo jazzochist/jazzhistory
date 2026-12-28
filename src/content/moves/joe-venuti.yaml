@@ -1,0 +1,14 @@
+person: joe-venuti
+moves:
+  - from: philadelphia
+    to: detroit
+    left: "1924"
+    kind: long stay
+    what: "Joins one of Jean Goldkette's bands."
+    sources: [wp-joe-venuti]
+  - from: detroit
+    to: new-york
+    left: "1925"
+    kind: long stay
+    what: "Settles in New York, where he finds Eddie Lang again."
+    sources: [wp-joe-venuti]

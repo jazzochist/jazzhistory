@@ -1,0 +1,9 @@
+person: mildred-bailey
+moves:
+  - from: spokane
+    to: los-angeles
+    left: "1925"
+    certainty: about
+    kind: long stay
+    what: "Is singing in Los Angeles speakeasies when Crosby and her brother arrive."
+    sources: [historylink-bailey, wp-mildred-bailey]

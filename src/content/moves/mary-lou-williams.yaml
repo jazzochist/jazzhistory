@@ -1,0 +1,22 @@
+person: mary-lou-williams
+moves:
+  - from: atlanta
+    to: pittsburgh
+    left: "1916"
+    certainty: about
+    kind: home
+    what: "Moves north as a small child."
+    sources: [wwh-williams, wp-mary-lou-williams]
+  - to: kansas-city
+    left: "1929"
+    certainty: about
+    kind: long stay
+    what: "Follows her husband, who plays in Andy Kirk's band."
+    sources: [wwh-williams, wp-mary-lou-williams]
+  - from: new-york
+    to: london
+    left: "1952"
+    until: "1954"
+    kind: long stay
+    what: "Works in England and France."
+    sources: [wwh-williams]

@@ -1,0 +1,8 @@
+person: eddie-condon
+moves:
+  - from: chicago
+    to: new-york
+    left: "1928"
+    kind: long stay
+    what: "Goes east to find work for the Chicago players."
+    sources: [bakers-eddie-condon, wp-eddie-condon]

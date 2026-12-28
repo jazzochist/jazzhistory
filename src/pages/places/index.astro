@@ -29,7 +29,7 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
 ---
 <Base title="Places" description="Follow early jazz musicians from city to city, by year, person and place.">
   <div class="hero sky">
-    <h1>Follow them out of New Orleans</h1>
+    <h1>Follow them from town to town</h1>
     <p>{moves.length} journeys by {who.length} musicians. Cities run from west to east. An open ring is where someone left, and a full one is where they arrived.</p>
   </div>
 
@@ -112,8 +112,8 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
 
   .cities, .chart li { display: grid; grid-template-columns: 78px minmax(210px, 300px) minmax(0, 1fr); gap: 0 16px; }
   .cities { position: sticky; top: 0; z-index: 2; background: #fff; border-bottom: 3px solid; }
-  .cities .track { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); align-items: end; min-height: 48px; padding-bottom: 7px; }
-  .cities .track span { text-align: center; font-size: 13px; line-height: 1.05; font-weight: 700; font-stretch: 68%; padding: 0 1px; }
+  .cities .track { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); align-items: end; padding: 8px 0 7px; }
+  .cities .track span { justify-self: center; writing-mode: vertical-rl; rotate: 180deg; white-space: nowrap; font-size: 14px; line-height: 1; font-weight: 700; font-stretch: 80%; }
   .chart li { border-bottom: 1px solid; padding: 0; }
   .chart li[hidden] { display: none; }
   .year { font-size: 26px; line-height: 1; font-weight: 900; font-stretch: 75%; padding: 14px 0; }

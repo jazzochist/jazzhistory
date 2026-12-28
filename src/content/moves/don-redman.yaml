@@ -1,0 +1,14 @@
+person: don-redman
+moves:
+  - from: new-york
+    to: detroit
+    left: "1927"
+    kind: long stay
+    what: "Leaves Fletcher Henderson to direct McKinney's Cotton Pickers."
+    sources: [st-don-redman, wp-don-redman]
+  - from: detroit
+    to: new-york
+    left: "1931"
+    kind: long stay
+    what: "Forms his own band, which plays at Connie's Inn."
+    sources: [st-don-redman, wp-don-redman]

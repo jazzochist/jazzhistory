@@ -1,0 +1,13 @@
+person: jean-goldkette
+moves:
+  - to: chicago
+    left: "1911"
+    kind: home
+    what: "Emigrates with his family, who have relatives in Chicago."
+    sources: [st-jean-goldkette, wp-jean-goldkette]
+  - from: chicago
+    to: detroit
+    left: "1916"
+    kind: long stay
+    what: "Goes to run dance orchestras."
+    sources: [dhs-goldkette, wp-jean-goldkette]

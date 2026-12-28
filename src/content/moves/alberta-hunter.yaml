@@ -1,0 +1,29 @@
+person: alberta-hunter
+moves:
+  - from: memphis
+    to: chicago
+    left: "1907"
+    certainty: disputed
+    kind: home
+    what: "Leaves home alone to become a singer."
+    why: "She had heard that singers were paid ten dollars a week."
+    sources: [st-alberta-hunter, wp-alberta-hunter, ebsco-hunter]
+  - from: chicago
+    to: new-york
+    left: "1921"
+    kind: long stay
+    what: "Records for Black Swan."
+    sources: [st-alberta-hunter, wp-alberta-hunter]
+  - from: new-york
+    to: london
+    left: "1927"
+    kind: long stay
+    what: "Works in London and Paris, and in Show Boat the next year."
+    sources: [st-alberta-hunter, wp-alberta-hunter, ebsco-hunter]
+  - from: london
+    to: new-york
+    left: "1940"
+    certainty: about
+    kind: home
+    what: "Returns to the United States because of the war."
+    sources: [ebsco-hunter]

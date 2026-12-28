@@ -1,0 +1,8 @@
+person: tom-turpin
+moves:
+  - to: st-louis
+    left: "1882"
+    certainty: about
+    kind: home
+    what: "Arrives as a boy with his family, from Savannah, Georgia."
+    sources: [shsmo-turpin]

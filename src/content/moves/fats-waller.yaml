@@ -1,0 +1,23 @@
+person: fats-waller
+moves:
+  - from: new-york
+    to: paris
+    left: "1932"
+    until: "1932"
+    kind: tour
+    what: "First trip to Europe, to France and England."
+    sources: [st-fats-waller]
+  - from: new-york
+    to: london
+    left: "1938"
+    until: "1938"
+    kind: tour
+    what: "A British tour as an established star."
+    sources: [st-fats-waller]
+  - from: new-york
+    to: london
+    left: "1939"
+    until: "1939"
+    kind: tour
+    what: "Returns to England in the last months before the war."
+    sources: [st-fats-waller]

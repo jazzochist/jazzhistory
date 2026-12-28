@@ -1,0 +1,21 @@
+person: omer-simeon
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1914"
+    kind: home
+    what: "Moves north with his family."
+    sources: [st-omer-simeon]
+  - from: chicago
+    to: new-york
+    left: "1927"
+    kind: tour
+    what: "Goes east with King Oliver's band, and returns to Chicago."
+    sources: [wp-omer-simeon]
+  - from: chicago
+    to: new-york
+    left: "1942"
+    certainty: about
+    kind: long stay
+    what: "Joins Jimmie Lunceford's band."
+    sources: [st-omer-simeon]

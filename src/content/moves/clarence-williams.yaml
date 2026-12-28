@@ -1,0 +1,14 @@
+person: clarence-williams
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1920"
+    kind: long stay
+    what: "Opens music stores and a publishing office."
+    sources: [st-clarence-williams, wp-clarence-williams]
+  - from: chicago
+    to: new-york
+    left: "1923"
+    kind: long stay
+    what: "Sells the Chicago stores and moves his business east."
+    sources: [st-clarence-williams]

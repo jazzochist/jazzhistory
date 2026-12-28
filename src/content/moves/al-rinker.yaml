@@ -1,0 +1,8 @@
+person: al-rinker
+moves:
+  - from: spokane
+    to: los-angeles
+    left: "1925-10-15"
+    kind: long stay
+    what: "Drives south with Bing Crosby."
+    sources: [historylink-bailey]

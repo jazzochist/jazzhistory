@@ -1,0 +1,8 @@
+person: fred-guy
+moves:
+  - from: new-york
+    to: chicago
+    left: "1949"
+    kind: home
+    what: "Leaves Ellington and goes into the ballroom business."
+    sources: [bakers-fred-guy, wp-fred-guy]

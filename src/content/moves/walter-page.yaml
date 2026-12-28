@@ -1,0 +1,19 @@
+person: walter-page
+moves:
+  - to: kansas-city
+    left: "1910"
+    kind: home
+    what: "Moves from Gallatin, Missouri, with his mother."
+    sources: [wp-walter-page]
+  - from: kansas-city
+    to: oklahoma-city
+    left: "1925"
+    kind: long stay
+    what: "Forms the Blue Devils."
+    sources: [bakers-walter-page, wp-walter-page, ohs-blue-devils]
+  - from: kansas-city
+    to: st-louis
+    left: "1934"
+    kind: long stay
+    what: "Works in St. Louis before joining Count Basie."
+    sources: [bakers-walter-page]

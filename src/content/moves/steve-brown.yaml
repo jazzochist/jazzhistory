@@ -1,0 +1,21 @@
+person: steve-brown
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1915-05"
+    kind: long stay
+    what: "Goes north with his brother Tom Brown's band."
+    sources: [bakers-steve-brown, wp-steve-brown]
+  - from: chicago
+    to: detroit
+    left: "1924"
+    kind: long stay
+    what: "Joins Jean Goldkette's orchestra."
+    sources: [bakers-steve-brown, wp-steve-brown]
+  - from: new-york
+    to: detroit
+    left: "1929"
+    certainty: about
+    kind: home
+    what: "Settles in Detroit after a spell with Paul Whiteman."
+    sources: [bakers-steve-brown]

@@ -1,0 +1,15 @@
+person: jimmy-rushing
+moves:
+  - from: los-angeles
+    to: oklahoma-city
+    left: "1926"
+    certainty: about
+    kind: home
+    what: "Goes home to work in his father's restaurant."
+    sources: [ency-rushing]
+  - from: oklahoma-city
+    to: kansas-city
+    left: "1929"
+    kind: long stay
+    what: "Leaves the Blue Devils for Bennie Moten's band."
+    sources: [ency-rushing, wp-jimmy-rushing]

@@ -2,12 +2,14 @@
 import Base from '../../layouts/Base.astro';
 import { knowledge } from '../../lib/content';
 import { year } from '../../lib/dates';
-const { people, tiesOf } = await knowledge();
+const { people, eras, tiesOf } = await knowledge();
 const START = 1865;
-const END = 1995;
+const END = 2005;
+const DEFAULT_ERA = 'chicago-twenties';
+const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id === id)).map((e) => e.id).join(' ');
 const x = (y: number) => `${(((y - START) / (END - START)) * 100).toFixed(2)}%`;
 const w = (n: number) => `${((n / (END - START)) * 100).toFixed(2)}%`;
-const ticks = [1880, 1900, 1920, 1940, 1960, 1980];
+const ticks = [1880, 1900, 1920, 1940, 1960, 1980, 2000];
 const groups = ['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders']
   .map((name) => ({ name, members: people.filter((p) => p.data.group === name).sort((a, b) => year(a.data.born.date) - year(b.data.born.date)) }))
   .filter((g) => g.members.length);
@@ -23,14 +25,15 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
 ---
 <Base title="Time" description="The working lives of early jazz musicians on one page, and who knew whom.">
   <div class="hero ink"><h1>Every life is a line. Some lines meet.</h1><p>Each line runs from birth to death, and thickens while the musician was working. Choose a name to see who taught, hired or played with whom.</p></div>
-  <div class="board ink">
+  <div class="board ink" data-start={START} data-span={END - START}>
+    <label class="era">Show<select id="era"><option value="">Everyone, all {people.length}</option>{eras.map((e) => <option value={e.id} selected={e.id === DEFAULT_ERA}>{e.data.name}</option>)}</select></label>
     <div class="ticks" aria-hidden="true"><span></span><span>{ticks.map((t) => <i style={`left:${x(t)}`}>{t}</i>)}</span></div>
     <div id="lives">
       {groups.map((g) => (
-        <>
-          <h2>{g.name}</h2>
+        <section>
+          <h2>{g.name === 'Rhythm' ? 'Rhythm and strings' : g.name}</h2>
           {g.members.map(({ id, data }) => (
-            <button type="button" data-id={id} aria-pressed="false">
+            <button type="button" data-id={id} data-eras={erasOf(id)} aria-pressed="false">
               <span class="name">{data.name}</span>
               <span class="track">
                 <i class="life" style={`left:${x(year(data.born.date))};width:${w(year(data.died.date) - year(data.born.date))}`} />
@@ -38,7 +41,7 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
               </span>
             </button>
           ))}
-        </>
+        </section>
       ))}
       <div id="ties" aria-hidden="true"></div>
     </div>
@@ -55,6 +58,8 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
   .hero h1 { max-width: 9em; }
   .board { padding: 0 var(--gutter) 48px; --name: 180px; }
   .ticks, button { display: grid; grid-template-columns: var(--name) minmax(0, 1fr); }
+  .era { display: inline-flex; align-items: center; gap: 12px; font-weight: 700; padding: 8px 0 20px; max-width: 100%; }
+  .era select { height: 44px; min-width: 0; border: 2px solid #fff; background: var(--ink); color: #fff; padding: 0 10px; font-size: 16px; }
   .ticks { height: 30px; font-size: 14px; }
   .ticks span { position: relative; }
   .ticks i { position: absolute; font-style: normal; translate: -50% 0; }
@@ -79,9 +84,10 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
   .picked h2 { font-size: clamp(52px, 7vw, 92px); line-height: .86; font-stretch: 62%; margin-bottom: 14px; }
   .picked .facts { font-weight: 700; }
   .picked .line { font-size: 20px; line-height: 1.4; margin: 10px 0 20px; max-width: 30em; }
-  .jump { display: none; }
+  .jump { display: block; width: max-content; max-width: 100%; position: sticky; bottom: 12px; margin: 20px 0 0 auto; padding: 13px 16px; background: var(--red); color: #fff; font-weight: 700; }
+  [hidden] { display: none; }
   @media (max-width: 700px) {
-    .jump { display: block; position: sticky; bottom: 12px; margin-top: 20px; padding: 13px 16px; background: var(--red); color: #fff; font-weight: 700; }
+    .jump { width: auto; }
     .board { --name: 0px; }
     button { height: 46px; position: relative; align-items: end; grid-template-columns: 1fr; }
     .ticks { grid-template-columns: 1fr; }
@@ -100,16 +106,20 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
   const panel = document.querySelector<HTMLElement>('#picked')!;
   const jump = document.querySelector<HTMLElement>('.jump')!;
   const buttons = [...board.querySelectorAll<HTMLButtonElement>('button')];
-  const START = 1865;
-  const SPAN = 130;
+  const frame = document.querySelector<HTMLElement>('.board')!;
+  const era = document.querySelector<HTMLSelectElement>('#era')!;
+  const START = Number(frame.dataset.start);
+  const SPAN = Number(frame.dataset.span);
   let chosen = '';
 
   function drawTies() {
     const box = board.getBoundingClientRect();
-    const track = (id: string) => buttons.find((b) => b.dataset.id === id)!.querySelector('.track')!.getBoundingClientRect();
+    const row = (id: string) => buttons.find((b) => b.dataset.id === id)!;
+    const track = (id: string) => row(id).querySelector('.track')!.getBoundingClientRect();
+    if (row(chosen).hidden) return lines.replaceChildren();
     const a = track(chosen);
     lines.replaceChildren(
-      ...lives[chosen].ties.map((t) => {
+      ...lives[chosen].ties.filter((t) => !row(t.id).hidden).map((t) => {
         const b = track(t.id);
         const y1 = a.top + a.height / 2 - box.top;
         const y2 = b.top + b.height / 2 - box.top;
@@ -153,9 +163,24 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
     history.replaceState(null, '', `?who=${id}`);
   }
 
+  function show() {
+    for (const b of buttons) b.hidden = era.value !== '' && !b.dataset.eras!.split(' ').includes(era.value);
+    for (const s of board.querySelectorAll('section')) s.hidden = !s.querySelector('button:not([hidden])');
+  }
+  era.addEventListener('change', () => {
+    show();
+    const first = buttons.find((b) => !b.hidden)!;
+    if (buttons.find((b) => b.dataset.id === chosen)!.hidden) choose(first.dataset.id!);
+    else drawTies();
+  });
+
   for (const b of buttons) b.addEventListener('click', () => choose(b.dataset.id!));
   addEventListener('resize', drawTies);
   document.fonts.ready.then(drawTies);
   const asked = new URLSearchParams(location.search).get('who');
-  choose(asked && asked in lives ? asked : 'louis-armstrong');
+  const start = asked && asked in lives ? asked : 'louis-armstrong';
+  const theirs = buttons.find((b) => b.dataset.id === start)!.dataset.eras!.split(' ');
+  if (!theirs.includes(era.value)) era.value = theirs[0];
+  show();
+  choose(start);
 </script>

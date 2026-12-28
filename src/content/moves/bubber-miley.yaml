@@ -1,0 +1,13 @@
+person: bubber-miley
+moves:
+  - to: new-york
+    left: "1909"
+    kind: home
+    what: "Arrives at six with his family, from Aiken, South Carolina."
+    sources: [bakers-bubber-miley]
+  - from: new-york
+    to: paris
+    left: "1929-05"
+    kind: tour
+    what: "Goes to France with Noble Sissle's band."
+    sources: [bakers-bubber-miley]

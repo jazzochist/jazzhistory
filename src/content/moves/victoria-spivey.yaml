@@ -1,0 +1,7 @@
+person: victoria-spivey
+moves:
+  - to: st-louis
+    left: "1926"
+    kind: long stay
+    what: "Leaves Texas to find a record company."
+    sources: [tsha-spivey, wp-victoria-spivey]

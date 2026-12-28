@@ -1,0 +1,29 @@
+person: lonnie-johnson
+moves:
+  - from: new-orleans
+    to: london
+    left: "1917"
+    until: "1919"
+    kind: tour
+    what: "Tours England with a revue."
+    sources: [wp-lonnie-johnson]
+  - from: new-orleans
+    to: st-louis
+    left: "1921"
+    kind: long stay
+    what: "Leaves New Orleans for good with his brother."
+    why: "Almost all of their family had died in the influenza epidemic."
+    sources: [64p-lonnie-johnson, wp-lonnie-johnson]
+  - from: st-louis
+    to: chicago
+    left: "1937"
+    certainty: about
+    kind: long stay
+    what: "Settles in Chicago after some years on the road."
+    sources: [64p-lonnie-johnson]
+  - to: toronto
+    left: "1965"
+    kind: home
+    what: "Moves to Canada, where he spends the rest of his life."
+    why: "He found the city racially easier to live in."
+    sources: [64p-lonnie-johnson, wp-lonnie-johnson]

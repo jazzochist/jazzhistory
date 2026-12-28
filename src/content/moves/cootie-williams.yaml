@@ -1,0 +1,7 @@
+person: cootie-williams
+moves:
+  - to: new-york
+    left: "1928"
+    kind: long stay
+    what: "Comes north from Alabama and starts recording at once."
+    sources: [bakers-cootie-williams, wp-cootie-williams]

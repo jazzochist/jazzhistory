@@ -1,0 +1,13 @@
+person: art-tatum
+moves:
+  - to: new-york
+    left: "1932"
+    kind: long stay
+    what: "Leaves Toledo as accompanist to Adelaide Hall."
+    sources: [bakers-art-tatum, wp-art-tatum]
+  - from: new-york
+    to: los-angeles
+    left: "1936"
+    kind: long stay
+    what: "Works in Hollywood late in the year."
+    sources: [bakers-art-tatum]

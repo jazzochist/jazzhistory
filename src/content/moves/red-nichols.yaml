@@ -1,0 +1,13 @@
+person: red-nichols
+moves:
+  - to: new-york
+    left: "1923"
+    kind: long stay
+    what: "Arrives with a dance band and stays for the studios."
+    sources: [st-red-nichols, wp-red-nichols]
+  - from: new-york
+    to: los-angeles
+    left: "1944"
+    kind: home
+    what: "Settles in California."
+    sources: [st-red-nichols]

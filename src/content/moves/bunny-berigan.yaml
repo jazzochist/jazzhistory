@@ -1,0 +1,9 @@
+person: bunny-berigan
+moves:
+  - from: new-york
+    to: london
+    left: "1930"
+    until: "1930"
+    kind: tour
+    what: "Tours England and Europe with Hal Kemp's orchestra."
+    sources: [st-bunny-berigan, wp-bunny-berigan]

@@ -10,7 +10,7 @@ players:
   - { name: Larry Shields, plays: clarinet }
   - { name: Eddie Edwards, plays: trombone }
   - { name: Henry Ragas, plays: piano }
-  - { name: Tony Sbarbaro, plays: drums }
+  - { name: Tony Sbarbaro, plays: drums, person: tony-sbarbaro }
 line: The first jazz record issued. The horns imitate a rooster, a horse and a cow.
 hear:
   - "Listen for the breaks where the band stops and one horn makes an animal noise."

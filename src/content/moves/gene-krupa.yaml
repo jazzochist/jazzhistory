@@ -1,0 +1,8 @@
+person: gene-krupa
+moves:
+  - from: chicago
+    to: new-york
+    left: "1928"
+    kind: long stay
+    what: "Goes east with the young Chicago players."
+    sources: [st-gene-krupa]

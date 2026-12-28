@@ -1,0 +1,27 @@
+person: tony-sbarbaro
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1916-06"
+    kind: long stay
+    what: "Joins the future Original Dixieland Jazz Band."
+    sources: [bakers-tony-sbarbaro]
+  - from: chicago
+    to: new-york
+    left: "1917-01"
+    kind: long stay
+    what: "Opens at Reisenweber's with the band."
+    sources: [st-odjb]
+  - from: new-york
+    to: london
+    left: "1919-04"
+    until: "1920-07"
+    kind: long stay
+    what: "Plays the Hippodrome and other London halls with the band."
+    sources: [wp-odjb, st-odjb]
+  - from: london
+    to: new-york
+    left: "1920-07"
+    kind: home
+    what: "The band sails home."
+    sources: [st-odjb]

@@ -4,7 +4,7 @@ kind: city
 country: United States
 continent: North America
 line: The first stop for New Orleans jazz outside the South, years before Chicago.
-column: 2
+column: 20
 sources: [gushee-creole, 64p-ory, dahr-ory]
 ---
 The westward route came first. [[people/bill-johnson|Bill Johnson]] was living here before 1912, and it was here in the spring of 1914 that the [[bands/creole-band|Creole Band]] came together. [@gushee-creole]

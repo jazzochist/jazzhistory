@@ -1,0 +1,15 @@
+person: wellman-braud
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1917"
+    kind: long stay
+    what: "Goes north the year Storyville closed."
+    sources: [bakers-wellman-braud, wp-wellman-braud]
+  - from: chicago
+    to: london
+    left: "1923"
+    until: "1923"
+    kind: tour
+    what: "Plays with the Plantation Orchestra, on bass and trombone."
+    sources: [bakers-wellman-braud, wp-wellman-braud]

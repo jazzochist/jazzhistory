@@ -1,0 +1,22 @@
+person: pops-foster
+moves:
+  - from: new-orleans
+    to: st-louis
+    left: "1921"
+    kind: long stay
+    what: "Leaves the riverboats for the bands of Charlie Creath and Dewey Jackson."
+    sources: [wp-pops-foster]
+  - from: st-louis
+    to: new-york
+    left: "1929"
+    certainty: about
+    kind: long stay
+    what: "Joins Luis Russell's band."
+    sources: [st-pops-foster, wp-pops-foster]
+  - from: new-york
+    to: san-francisco
+    left: "1956"
+    certainty: about
+    kind: home
+    what: "Settles in San Francisco."
+    sources: [st-pops-foster]

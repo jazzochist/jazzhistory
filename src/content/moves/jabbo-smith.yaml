@@ -1,0 +1,14 @@
+person: jabbo-smith
+moves:
+  - to: new-york
+    left: "1925"
+    certainty: about
+    kind: long stay
+    what: "Goes north at sixteen from the Jenkins Orphanage in Charleston."
+    sources: [st-jabbo-smith, wp-jabbo-smith]
+  - from: new-york
+    to: chicago
+    left: "1928"
+    kind: long stay
+    what: "Stays when his show breaks up there."
+    sources: [st-jabbo-smith, wp-jabbo-smith]
