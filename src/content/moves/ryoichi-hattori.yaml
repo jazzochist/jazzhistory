@@ -1,0 +1,8 @@
+person: ryoichi-hattori
+moves:
+  - from: osaka
+    to: tokyo
+    left: "1933"
+    kind: home
+    what: "Moves to the capital, where the record companies are."
+    sources: [st-ryoichi-hattori]

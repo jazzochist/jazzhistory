@@ -1,0 +1,9 @@
+person: masahiko-togashi
+moves:
+  - from: tokyo
+    to: paris
+    left: "1979-07"
+    until: "1979-07"
+    kind: tour
+    what: "Records Song of Soil with Don Cherry and Charlie Haden."
+    sources: [jj-togashi]

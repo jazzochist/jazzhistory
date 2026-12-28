@@ -1,0 +1,9 @@
+person: nobuo-hara
+moves:
+  - from: tokyo
+    to: new-york
+    left: "1967"
+    until: "1967"
+    kind: tour
+    what: "Takes the Sharps and Flats to the Newport festival with a program of Japanese folk music."
+    sources: [bakers-nobuo-hara, jt-hara]

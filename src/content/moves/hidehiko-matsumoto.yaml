@@ -1,0 +1,9 @@
+person: hidehiko-matsumoto
+moves:
+  - from: tokyo
+    to: san-francisco
+    left: "1963"
+    until: "1963"
+    kind: tour
+    what: "Plays at the Monterey Jazz Festival with Gerald Wilson’s band."
+    sources: [wp-hidehiko-matsumoto]

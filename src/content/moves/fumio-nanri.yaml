@@ -1,0 +1,35 @@
+person: fumio-nanri
+moves:
+  - from: kobe
+    to: tokyo
+    left: "1928"
+    kind: home
+    what: "Joins a leading dance band and leaves it after two months."
+    sources: [wp-fumio-nanri, tp-nanri]
+  - from: tokyo
+    to: shanghai
+    left: "1929"
+    kind: long stay
+    what: "Studies with Teddy Weatherford."
+    sources: [wp-fumio-nanri, worldofjazz-nanri]
+  - from: tokyo
+    to: san-francisco
+    left: "1932"
+    until: "1932"
+    certainty: disputed
+    kind: tour
+    what: "Crosses the Pacific, and is back in a Tokyo dance hall the same year."
+    sources: [wp-fumio-nanri, tp-nanri]
+  - from: tokyo
+    to: dalian
+    left: "1937"
+    until: "1940"
+    kind: long stay
+    what: "Plays in dance halls, and goes back to Japan to record."
+    sources: [wp-fumio-nanri, tp-nanri]
+  - from: dalian
+    to: tokyo
+    left: "1940"
+    kind: home
+    what: "Comes home. The Army calls him up in 1944."
+    sources: [wp-fumio-nanri]

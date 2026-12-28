@@ -1,0 +1,27 @@
+person: sadao-watanabe
+moves:
+  - to: tokyo
+    left: "1951"
+    kind: home
+    what: "Turns professional on the alto saxophone."
+    sources: [wp-sadao-watanabe, sadao-official]
+  - from: tokyo
+    to: boston
+    left: "1962"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-sadao-watanabe, sadao-official]
+  - from: boston
+    to: new-york
+    left: "1964"
+    until: "1965"
+    certainty: about
+    kind: long stay
+    what: "Works with Chico Hamilton and Gary McFarland."
+    sources: [st-sadao-watanabe]
+  - from: new-york
+    to: tokyo
+    left: "1965"
+    kind: home
+    what: "Comes home to run a music school for Yamaha."
+    sources: [wp-sadao-watanabe]

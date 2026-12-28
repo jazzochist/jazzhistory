@@ -1,0 +1,8 @@
+person: hiromi-uehara
+moves:
+  - from: tokyo
+    to: boston
+    left: "1999"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [st-hiromi-uehara, wp-hiromi-uehara]

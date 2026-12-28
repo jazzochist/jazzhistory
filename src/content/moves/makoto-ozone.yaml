@@ -1,0 +1,8 @@
+person: makoto-ozone
+moves:
+  - from: kobe
+    to: boston
+    left: "1980"
+    kind: long stay
+    what: "Studies jazz composition at Berklee, and finishes in 1983."
+    sources: [wp-makoto-ozone, st-makoto-ozone]

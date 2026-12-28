@@ -1,0 +1,15 @@
+person: terumasa-hino
+moves:
+  - from: tokyo
+    to: berlin
+    left: "1965-11"
+    until: "1965-11"
+    kind: tour
+    what: "Plays the Berlin Jazz Festival with Hideo Shiraki and a group of koto players."
+    sources: [wp-shiraki]
+  - from: tokyo
+    to: new-york
+    left: "1975"
+    kind: long stay
+    what: "Moves to New York, and plays with Gil Evans and Jackie McLean."
+    sources: [st-terumasa-hino]

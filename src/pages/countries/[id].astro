@@ -68,7 +68,7 @@ const box = (await countryRecords()).filter((c) => c.continent === country.conti
     {picture ? <div class="art"><Picture src={picture} sizes="(max-width: 900px) 100vw, 40vw" first label /></div> : country.dots.length > 0 && (
       <div class="art dots">
         <Arrivals dots={country.dots} on={country.color} labels />
-        <p>Each dot is one arrival. The {country.color === 'sky' || country.color === 'white' ? 'red' : 'gold'} ones came to stay.</p>
+        <p>Each dot is one arrival.{country.dots.some((d) => d.stayed) && ` The ${country.color === 'sky' || country.color === 'white' ? 'red' : 'gold'} ones came to stay.`}</p>
       </div>
     )}
   </div>

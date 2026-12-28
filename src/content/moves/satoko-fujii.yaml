@@ -1,0 +1,31 @@
+person: satoko-fujii
+moves:
+  - from: tokyo
+    to: boston
+    left: "1984"
+    until: "1987"
+    certainty: disputed
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [st-satoko-fujii, wp-satoko-fujii]
+  - from: tokyo
+    to: boston
+    left: "1993"
+    until: "1996"
+    kind: long stay
+    what: "Studies at the New England Conservatory with Paul Bley."
+    sources: [st-satoko-fujii, wp-satoko-fujii]
+  - from: boston
+    to: new-york
+    left: "1996"
+    until: "1997"
+    certainty: about
+    kind: long stay
+    what: "Starts the first of her big bands."
+    sources: [st-satoko-fujii, fujii-official]
+  - from: new-york
+    to: tokyo
+    left: "1997"
+    kind: home
+    what: "Goes home, and starts a big band there too."
+    sources: [st-satoko-fujii, fujii-official]
