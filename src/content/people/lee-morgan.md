@@ -15,7 +15,7 @@ ties:
   - { to: jimmy-heath, year: 1962, how: "They played together at Birdland.", source: st-lee-morgan }
 sources: [wp-lee-morgan, st-lee-morgan, wp-bobby-timmons]
 ---
-Morgan's sister gave him his first trumpet when he turned thirteen. [@wp-lee-morgan] In the summer of 1956 he played for two weeks with [[people/art-blakey|Art Blakey]], and that October he joined [[people/dizzy-gillespie|Dizzy Gillespie]]'s big band. [@st-lee-morgan] He was eighteen. [@wp-lee-morgan] Within a month he had made a record of his own for Blue Note. [@st-lee-morgan] He is the trumpeter on John Coltrane's *Blue Train*. [@wp-lee-morgan]
+Morgan's sister gave him his first trumpet when he turned thirteen. [@wp-lee-morgan] In the summer of 1956 he played for two weeks with [[people/art-blakey|Art Blakey]], and that October he joined [[people/dizzy-gillespie|Dizzy Gillespie]]'s big band. [@st-lee-morgan] He was eighteen. [@wp-lee-morgan] Within a month he had made a record of his own for Blue Note. [@st-lee-morgan] He is the trumpeter on [[people/john-coltrane|John Coltrane]]'s *Blue Train*. [@wp-lee-morgan]
 
 He joined Blakey in 1958 and played on *Moanin'*. [@wp-lee-morgan] It was Morgan who talked Blakey into hiring [[people/wayne-shorter|Wayne Shorter]]. [@wp-lee-morgan] But he had become addicted to heroin, and in 1961 he and the pianist [[people/bobby-timmons|Bobby Timmons]] had to leave. [@wp-lee-morgan] He went home to Philadelphia. [@wp-lee-morgan, st-lee-morgan]
 

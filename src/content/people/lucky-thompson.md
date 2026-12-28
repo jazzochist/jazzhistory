@@ -22,6 +22,6 @@ He was on Miles Davis's "Walkin'" in 1954 and on [[people/stan-kenton|Stan Kento
 
 ## Paris, Lausanne, and silence
 
-He called the men who ran the business "parasites" and "vultures". [@wp-lucky-thompson] He lived in Paris from 1957 to 1962, and there he took up the soprano saxophone, before John Coltrane made it popular. [@wp-lucky-thompson] He tried New York again, and then lived in Lausanne, Switzerland, from 1968 to 1970. [@wp-lucky-thompson, aaj-thompson]
+He called the men who ran the business "parasites" and "vultures". [@wp-lucky-thompson] He lived in Paris from 1957 to 1962, and there he took up the soprano saxophone, before [[people/john-coltrane|John Coltrane]] made it popular. [@wp-lucky-thompson] He tried New York again, and then lived in Lausanne, Switzerland, from 1968 to 1970. [@wp-lucky-thompson, aaj-thompson]
 
 He taught at Dartmouth College in 1973 and 1974 and then gave up music. [@wp-lucky-thompson, playbill-thompson] Nobody is sure where he lived for the next years. By the early 1990s he was in Seattle, and homeless. [@wp-lucky-thompson] He died there in a home for people with Alzheimer's disease. [@wp-lucky-thompson]

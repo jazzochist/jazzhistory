@@ -1,0 +1,22 @@
+person: rahsaan-roland-kirk
+moves:
+  - from: columbus
+    to: chicago
+    left: "1960"
+    kind: home
+    what: "Moves to Chicago and begins to record."
+    sources: [st-rahsaan-roland-kirk]
+  - from: chicago
+    to: new-york
+    left: "1962"
+    certainty: about
+    kind: home
+    what: "Joins Charles Mingus for a time, then leads his own bands."
+    sources: [st-rahsaan-roland-kirk]
+  - from: new-york
+    to: bloomington-indiana
+    left: "1977"
+    until: "1977"
+    kind: tour
+    what: "Plays at Indiana University, and dies the next morning."
+    sources: [wp-rahsaan-roland-kirk]

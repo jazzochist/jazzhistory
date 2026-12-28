@@ -17,7 +17,7 @@ sources: [wp-donald-byrd, st-donald-byrd, blackpast-byrd, wp-sonny-rollins]
 ---
 Byrd's father was a Methodist minister who believed in schooling. [@wp-donald-byrd] He went to Cass Tech in Detroit, played in an Air Force band, took a degree at Wayne State and another at the Manhattan School of Music. [@wp-donald-byrd, st-donald-byrd] He was still a student there when he joined [[people/art-blakey|Art Blakey]] at the end of 1955. [@wp-donald-byrd, st-donald-byrd]
 
-From 1958 to 1961 he led a quintet with the baritone saxophonist Pepper Adams. [@wp-donald-byrd, st-donald-byrd] They gave a young pianist named Herbie Hancock his start. [@wp-donald-byrd] Byrd told Hancock to hold on to the rights in his own tunes, and Hancock earned a great deal from "Watermelon Man". [@wp-donald-byrd]
+From 1958 to 1961 he led a quintet with the baritone saxophonist Pepper Adams. [@wp-donald-byrd, st-donald-byrd] They gave a young pianist named [[people/herbie-hancock|Herbie Hancock]] his start. [@wp-donald-byrd] Byrd told Hancock to hold on to the rights in his own tunes, and Hancock earned a great deal from "Watermelon Man". [@wp-donald-byrd]
 
 Byrd went to Paris to study with the teacher Nadia Boulanger. [[checks/byrd-paris|The sources differ about when.]] [@st-donald-byrd, blackpast-byrd] In 1965 and 1966 he wrote arrangements for Norwegian Radio. [@st-donald-byrd]
 

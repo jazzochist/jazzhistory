@@ -4,7 +4,7 @@ kind: city
 country: United States
 continent: North America
 line: King Oliver's band spent most of a year here before Lincoln Gardens.
-column: 8
+column: 10
 sources: [anderson-genesis, wp-dave-brubeck, wp-cal-tjader, st-cal-tjader, wp-vince-guaraldi, st-vince-guaraldi, wp-joe-henderson, st-joe-henderson, wp-bobby-timmons]
 ---
 [[people/king-oliver|King Oliver]]'s band opened the Pergola, a dance pavilion on Market Street, on 12 June 1921. Kid Ory had recommended them. [[people/johnny-dodds|Johnny Dodds]] and [[people/lil-hardin|Lil Hardin]] came with Oliver from Chicago, and [[people/baby-dodds|Baby Dodds]] joined from New Orleans in September. [@anderson-genesis]

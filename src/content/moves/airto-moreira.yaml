@@ -1,0 +1,29 @@
+person: airto-moreira
+moves:
+  - to: sao-paulo
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Leaves Curitiba at sixteen to work as a musician."
+    sources: [st-airto-moreira, wp-airto-moreira]
+  - from: sao-paulo
+    to: rio-de-janeiro
+    left: "1965"
+    kind: home
+    what: "Moves to Rio and meets Flora Purim."
+    sources: [st-airto-moreira]
+  - from: rio-de-janeiro
+    to: los-angeles
+    left: "1967"
+    until: "1968"
+    certainty: about
+    kind: long stay
+    what: "Follows Purim, and studies with Moacir Santos."
+    sources: [st-airto-moreira, wp-airto-moreira]
+  - from: los-angeles
+    to: new-york
+    left: "1968"
+    certainty: about
+    kind: home
+    what: "Moves to New York with Purim."
+    sources: [st-airto-moreira, wp-airto-moreira]

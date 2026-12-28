@@ -18,4 +18,4 @@ Little was a Pullman porter's son and grew up in Memphis with [[people/george-co
 
 He joined Roach's band in 1958 when he had finished his studies. [@st-booker-little, wp-booker-little] It had no piano, and for a time it had a tuba. [@wp-booker-little] He worked for others in New York for a while, and came back to Roach in 1960 for the *Freedom Now Suite*. [@wp-booker-little, st-booker-little] He was now writing much of the music. [@wp-booker-little]
 
-In the summer of 1961 he and Eric Dolphy led a band at the Five Spot, and three albums came from it. [@wp-booker-little] He had been in pain for years. [@wp-booker-little] On 5 October he died in New York of uremia, a failure of the kidneys. He was twenty-three. [@wp-booker-little, st-booker-little]
+In the summer of 1961 he and [[people/eric-dolphy|Eric Dolphy]] led a band at the Five Spot, and three albums came from it. [@wp-booker-little] He had been in pain for years. [@wp-booker-little] On 5 October he died in New York of uremia, a failure of the kidneys. He was twenty-three. [@wp-booker-little, st-booker-little]

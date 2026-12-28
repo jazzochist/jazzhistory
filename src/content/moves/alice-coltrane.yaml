@@ -1,0 +1,37 @@
+person: alice-coltrane
+moves:
+  - from: detroit
+    to: paris
+    left: "1959"
+    until: "1960"
+    certainty: about
+    kind: long stay
+    what: "Studies with Bud Powell and plays at the Blue Note."
+    sources: [st-alice-coltrane, wp-alice-coltrane]
+  - from: paris
+    to: detroit
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Goes home with her daughter when her marriage ends."
+    sources: [wp-alice-coltrane, st-alice-coltrane]
+  - from: detroit
+    to: new-york
+    left: "1962"
+    kind: home
+    what: "Moves to New York and joins Terry Gibbs."
+    sources: [st-alice-coltrane, wp-alice-coltrane]
+  - from: new-york
+    to: long-island
+    left: "1964"
+    certainty: about
+    kind: home
+    what: "Lives with John Coltrane at Dix Hills."
+    sources: [wp-john-coltrane]
+  - from: long-island
+    to: los-angeles
+    left: "1972"
+    certainty: about
+    kind: home
+    what: "Gives up ordinary life and settles in California, first in the north and then near Los Angeles."
+    sources: [wp-alice-coltrane, st-alice-coltrane]

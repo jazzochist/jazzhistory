@@ -1,0 +1,40 @@
+person: yusef-lateef
+moves:
+  - to: detroit
+    left: "1925"
+    kind: home
+    what: "Comes from Tennessee with his family, by way of Lorain, Ohio."
+    sources: [wp-yusef-lateef, st-yusef-lateef]
+  - from: detroit
+    to: chicago
+    left: "1946"
+    until: "1949"
+    certainty: about
+    kind: long stay
+    what: "Works out of Chicago with several bands, and joins Dizzy Gillespie there."
+    sources: [st-yusef-lateef]
+  - from: chicago
+    to: detroit
+    left: "1950"
+    kind: home
+    what: "Goes home to study music."
+    sources: [st-yusef-lateef]
+  - from: detroit
+    to: new-york
+    left: "1960"
+    kind: home
+    what: "Moves to New York and joins Charles Mingus."
+    sources: [st-yusef-lateef, wp-yusef-lateef]
+  - from: new-york
+    to: west-africa
+    left: "1980"
+    until: "1984"
+    kind: long stay
+    what: "Is a research fellow at Ahmadu Bello University in Zaria, Nigeria."
+    sources: [st-yusef-lateef]
+  - from: west-africa
+    to: amherst
+    left: "1986"
+    kind: home
+    what: "Teaches at the colleges around Amherst."
+    sources: [st-yusef-lateef, wp-yusef-lateef]

@@ -1,0 +1,15 @@
+person: jack-dejohnette
+moves:
+  - from: chicago
+    to: new-york
+    left: "1966"
+    kind: home
+    what: "Moves to New York and joins Charles Lloyd."
+    sources: [wp-jack-dejohnette, st-jack-dejohnette]
+  - from: new-york
+    to: london
+    left: "1968"
+    until: "1968"
+    kind: tour
+    what: "Plays at Ronnie Scott's with Bill Evans, and is heard by Miles Davis."
+    sources: [wp-jack-dejohnette]

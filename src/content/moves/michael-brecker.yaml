@@ -1,0 +1,16 @@
+person: michael-brecker
+moves:
+  - from: philadelphia
+    to: bloomington-indiana
+    left: "1967"
+    until: "1969"
+    certainty: about
+    kind: long stay
+    what: "Follows his brother to Indiana University."
+    sources: [wp-michael-brecker, st-michael-brecker]
+  - from: bloomington-indiana
+    to: new-york
+    left: "1969"
+    kind: home
+    what: "Moves to New York and makes his first record."
+    sources: [wp-michael-brecker, st-michael-brecker]

@@ -1,0 +1,21 @@
+person: john-patitucci
+moves:
+  - to: san-francisco
+    left: "1977"
+    until: "1978"
+    certainty: about
+    kind: long stay
+    what: "Studies at San Francisco State."
+    sources: [st-john-patitucci, wp-john-patitucci]
+  - from: san-francisco
+    to: los-angeles
+    left: "1980"
+    kind: home
+    what: "Goes to work in the studios after studying at Long Beach."
+    sources: [st-john-patitucci, wp-john-patitucci]
+  - from: los-angeles
+    to: new-york
+    left: "1996"
+    kind: home
+    what: "Moves back to the New York area."
+    sources: [st-john-patitucci]

@@ -1,0 +1,13 @@
+person: dave-holland
+moves:
+  - to: london
+    left: "1964"
+    kind: home
+    what: "Comes from Wolverhampton to study and work."
+    sources: [wp-dave-holland, st-dave-holland]
+  - from: london
+    to: new-york
+    left: "1968"
+    kind: home
+    what: "Joins Miles Davis at three days' notice."
+    sources: [wp-dave-holland, st-dave-holland]

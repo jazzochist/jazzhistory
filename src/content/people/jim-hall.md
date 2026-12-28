@@ -26,4 +26,4 @@ In Los Angeles he was in [[people/chico-hamilton|Chico Hamilton]]'s first quinte
 
 [[people/john-lewis|John Lewis]] brought him to New York, where he settled around 1960. [@st-jim-hall, wp-jim-hall] In 1961 and 1962 he played with Sonny Rollins, and is heard on *The Bridge*. [@st-jim-hall] He made albums with [[people/paul-desmond|Paul Desmond]], and in duet with [[people/bill-evans|Bill Evans]]. [@wp-jim-hall] He was co-leader of a quartet with Art Farmer. [@st-jim-hall]
 
-*Concierto*, in 1975, with Desmond and [[people/chet-baker|Chet Baker]], sold well. [@wp-jim-hall] Later he played with younger guitarists, among them Pat Metheny and Bill Frisell, who had been his student. [@wp-jim-hall] He was still working at eighty-one. [@wp-jim-hall]
+*Concierto*, in 1975, with Desmond and [[people/chet-baker|Chet Baker]], sold well. [@wp-jim-hall] Later he played with younger guitarists, among them [[people/pat-metheny|Pat Metheny]] and [[people/bill-frisell|Bill Frisell]], who had been his student. [@wp-jim-hall] He was still working at eighty-one. [@wp-jim-hall]

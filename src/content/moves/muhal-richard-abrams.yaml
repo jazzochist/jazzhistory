@@ -1,0 +1,16 @@
+person: muhal-richard-abrams
+moves:
+  - from: chicago
+    to: berlin
+    left: "1973"
+    until: "1973"
+    kind: tour
+    what: "Plays in Europe for the first time, with a sextet."
+    sources: [wp-muhal-richard-abrams, st-muhal-richard-abrams]
+  - from: chicago
+    to: new-york
+    left: "1977"
+    certainty: disputed
+    kind: home
+    what: "Moves with his family, looking for a wider musical life."
+    sources: [st-muhal-richard-abrams, wp-muhal-richard-abrams]

@@ -1,0 +1,37 @@
+person: charles-mingus
+moves:
+  - from: los-angeles
+    to: new-york
+    left: "1951"
+    kind: home
+    what: "Settles in New York after the Red Norvo Trio."
+    sources: [st-charles-mingus, wp-charles-mingus]
+  - from: new-york
+    to: toronto
+    left: "1953"
+    until: "1953"
+    kind: tour
+    what: "Plays at Massey Hall with Parker, Gillespie, Powell and Roach."
+    sources: [wp-charles-mingus, st-charles-mingus]
+  - from: new-york
+    to: paris
+    left: "1964"
+    until: "1964"
+    kind: tour
+    what: "Tours Europe with a sextet that has Eric Dolphy in it."
+    sources: [st-charles-mingus, wp-charles-mingus]
+  - from: new-york
+    to: buffalo
+    left: "1971"
+    certainty: about
+    kind: long stay
+    what: "Teaches part time at the state university."
+    sources: [st-charles-mingus, wp-charles-mingus]
+  - from: new-york
+    to: mexico
+    left: "1978"
+    until: "1979"
+    certainty: about
+    kind: long stay
+    what: "Goes to Cuernavaca for treatment, and dies there."
+    sources: [st-charles-mingus, wp-charles-mingus]

@@ -1,0 +1,43 @@
+person: eric-dolphy
+moves:
+  - from: los-angeles
+    to: washington
+    left: "1952"
+    until: "1953"
+    certainty: about
+    kind: service
+    what: "Studies at the Navy's school of music while he is in the Army."
+    sources: [st-eric-dolphy, wp-eric-dolphy]
+  - from: washington
+    to: los-angeles
+    left: "1953"
+    kind: home
+    what: "Comes home from the Army."
+    sources: [wp-eric-dolphy, st-eric-dolphy]
+  - from: los-angeles
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Stays in New York when Chico Hamilton's quintet breaks up."
+    sources: [st-eric-dolphy, wp-eric-dolphy]
+  - from: new-york
+    to: berlin
+    left: "1961"
+    until: "1961"
+    kind: tour
+    what: "Tours Europe with local rhythm sections, and later in the year with John Coltrane."
+    sources: [wp-eric-dolphy, st-eric-dolphy]
+  - from: new-york
+    to: paris
+    left: "1964"
+    kind: home
+    what: "Leaves Mingus at the end of a tour, meaning to live in Europe."
+    why: "He hoped to get more work there playing his own music."
+    sources: [wp-eric-dolphy, st-eric-dolphy]
+  - from: paris
+    to: berlin
+    left: "1964"
+    until: "1964"
+    kind: tour
+    what: "Goes to open a club, and dies two days later."
+    sources: [st-eric-dolphy, wp-eric-dolphy]

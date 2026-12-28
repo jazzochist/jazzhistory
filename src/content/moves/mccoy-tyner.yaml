@@ -1,0 +1,16 @@
+person: mccoy-tyner
+moves:
+  - from: philadelphia
+    to: san-francisco
+    left: "1959"
+    until: "1959"
+    kind: tour
+    what: "Plays with Benny Golson."
+    sources: [st-mccoy-tyner]
+  - from: philadelphia
+    to: new-york
+    left: "1959"
+    certainty: about
+    kind: home
+    what: "Moves to join the Jazztet."
+    sources: [st-mccoy-tyner]

@@ -4,7 +4,7 @@ kind: city
 country: United States
 continent: North America
 line: Lil Hardin's home before Chicago.
-column: 31
+column: 36
 sources: [ebsco-hardin, wp-hardin, wp-george-coleman, wp-harold-mabern, wp-booker-little, st-booker-little, st-george-coleman]
 ---
 [[people/lil-hardin|Lil Hardin]] was born here in 1898 and came back from Fisk University in 1917, the year before she went north. [@wp-hardin, ebsco-hardin]

@@ -21,6 +21,6 @@ Clark was born in a coal village east of Pittsburgh. His father, a miner, died t
 
 In 1951 he went to California and stayed. [@wp-sonny-clark] He was with the clarinetist Buddy DeFranco until January 1956, and then at [[places/lighthouse-cafe|the Lighthouse]] with [[people/howard-rumsey|Howard Rumsey]]. [@wp-sonny-clark] He crossed the country as Dinah Washington's pianist to get to New York, in April 1957. [@wp-sonny-clark]
 
-There he became the pianist Blue Note called first. [@wp-sonny-clark] He made *Sonny's Crib* with John Coltrane that September. [@wp-sonny-clark] *Cool Struttin'*, with [[people/art-farmer|Art Farmer]] and [[people/jackie-mclean|Jackie McLean]], is from 1958. [@wp-sonny-clark] It has sold far better in Japan than in his own country. [@paris-clark-2]
+There he became the pianist Blue Note called first. [@wp-sonny-clark] He made *Sonny's Crib* with [[people/john-coltrane|John Coltrane]] that September. [@wp-sonny-clark] *Cool Struttin'*, with [[people/art-farmer|Art Farmer]] and [[people/jackie-mclean|Jackie McLean]], is from 1958. [@wp-sonny-clark] It has sold far better in Japan than in his own country. [@paris-clark-2]
 
 He was addicted to heroin. [@st-sonny-clark, paris-clark-2] He died on 13 January 1963, at thirty-one. [[checks/clark-death|How he died, and even who is in his grave, has been questioned.]] [@wp-sonny-clark, paris-clark-2] [[people/bill-evans|Bill Evans]] wrote "N.Y.C.'s No Lark" for him. It is his name with the letters moved around. [@wp-sonny-clark]

@@ -1,0 +1,17 @@
+person: pat-metheny
+moves:
+  - from: kansas-city
+    to: miami
+    left: "1972"
+    certainty: about
+    kind: long stay
+    what: "Goes to the University of Miami to study, and ends up teaching."
+    sources: [st-pat-metheny, wp-pat-metheny]
+  - from: miami
+    to: boston
+    left: "1973"
+    until: "1977"
+    certainty: about
+    kind: home
+    what: "Teaches at Berklee and joins Gary Burton."
+    sources: [st-pat-metheny, wp-pat-metheny]

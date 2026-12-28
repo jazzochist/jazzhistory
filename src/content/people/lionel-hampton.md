@@ -20,4 +20,4 @@ Hampton grew up in Birmingham, Alabama, and from 1916 in Chicago. [@wp-lionel-ha
 
 In 1936 [[people/benny-goodman|Benny Goodman]] came to hear him in Los Angeles and sat in. [@wp-lionel-hampton, ewb-hampton] The trio became a quartet. [@wp-lionel-hampton]
 
-He left Goodman in 1940 to lead his own big band. [@wp-lionel-hampton] "Flying Home", recorded in May 1942 with a solo by the nineteen-year-old [[people/illinois-jacquet|Illinois Jacquet]], pointed straight at rhythm and blues. [@tsha-jacquet, wp-illinois-jacquet] Dozens of young players passed through, among them Charles Mingus and Quincy Jones. [@wp-lionel-hampton] He went on leading bands into old age.
+He left Goodman in 1940 to lead his own big band. [@wp-lionel-hampton] "Flying Home", recorded in May 1942 with a solo by the nineteen-year-old [[people/illinois-jacquet|Illinois Jacquet]], pointed straight at rhythm and blues. [@tsha-jacquet, wp-illinois-jacquet] Dozens of young players passed through, among them [[people/charles-mingus|Charles Mingus]] and Quincy Jones. [@wp-lionel-hampton] He went on leading bands into old age.

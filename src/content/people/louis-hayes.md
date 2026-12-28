@@ -14,7 +14,7 @@ ties:
   - { to: freddie-hubbard, year: 1967, how: "Hubbard was in one of his groups.", source: wp-louis-hayes }
 sources: [wp-louis-hayes, st-louis-hayes]
 ---
-Hayes's father worked in a car factory and played the drums and the piano. The boy had a drum set at ten. [@wp-louis-hayes] Hayes was leading a band in Detroit clubs before he was sixteen. [@wp-louis-hayes] He worked with Yusef Lateef there, and with [[people/curtis-fuller|Curtis Fuller]]. [@wp-louis-hayes, st-louis-hayes]
+Hayes's father worked in a car factory and played the drums and the piano. The boy had a drum set at ten. [@wp-louis-hayes] Hayes was leading a band in Detroit clubs before he was sixteen. [@wp-louis-hayes] He worked with [[people/yusef-lateef|Yusef Lateef]] there, and with [[people/curtis-fuller|Curtis Fuller]]. [@wp-louis-hayes, st-louis-hayes]
 
 In August 1956 he went to New York to join [[people/horace-silver|Horace Silver]]'s quintet. [@wp-louis-hayes, st-louis-hayes] He was with [[people/cannonball-adderley|Cannonball Adderley]] from 1959 to 1965 and then with [[people/oscar-peterson|Oscar Peterson]] until 1967. [@wp-louis-hayes, st-louis-hayes] [[people/sam-jones|Sam Jones]] was the bassist beside him in both bands. [@wp-louis-hayes]
 

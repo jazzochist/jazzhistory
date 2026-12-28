@@ -1,0 +1,43 @@
+person: bill-frisell
+moves:
+  - from: baltimore
+    to: denver
+    left: "1955"
+    certainty: about
+    kind: home
+    what: "Grows up in Denver."
+    sources: [st-bill-frisell, wp-bill-frisell]
+  - from: denver
+    to: boston
+    left: "1975"
+    until: "1977"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-bill-frisell, st-bill-frisell]
+  - from: boston
+    to: belgium
+    left: "1978"
+    until: "1979"
+    kind: long stay
+    what: "Spends a year writing music."
+    sources: [wp-bill-frisell, st-bill-frisell]
+  - from: belgium
+    to: new-york
+    left: "1979"
+    kind: home
+    what: "Moves to New York."
+    sources: [st-bill-frisell]
+  - from: new-york
+    to: seattle
+    left: "1988"
+    certainty: about
+    kind: home
+    what: "Moves with his family."
+    sources: [wp-bill-frisell, st-bill-frisell]
+  - from: seattle
+    to: new-york
+    left: "2017"
+    kind: home
+    what: "Moves to Brooklyn."
+    sources: [wp-bill-frisell]

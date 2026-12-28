@@ -1,0 +1,42 @@
+person: sun-ra
+moves:
+  - from: birmingham-alabama
+    to: chicago
+    left: "1946"
+    certainty: about
+    kind: home
+    what: "Goes north after the war and finds work as a pianist and arranger."
+    sources: [wp-sun-ra, st-sun-ra]
+  - from: chicago
+    to: new-york
+    left: "1961"
+    kind: home
+    what: "Moves with a few of the Arkestra."
+    sources: [wp-sun-ra, st-sun-ra]
+  - from: new-york
+    to: philadelphia
+    left: "1968"
+    kind: home
+    what: "Moves the band to a house in Germantown."
+    why: "The building they rented in New York was put up for sale."
+    sources: [wp-sun-ra, st-sun-ra]
+  - from: philadelphia
+    to: paris
+    left: "1970"
+    until: "1970"
+    kind: tour
+    what: "Tours Europe with the Arkestra for the first time."
+    sources: [wp-sun-ra]
+  - from: philadelphia
+    to: north-africa
+    left: "1971"
+    until: "1971"
+    kind: tour
+    what: "Plays in Egypt."
+    sources: [wp-sun-ra]
+  - from: philadelphia
+    to: birmingham-alabama
+    left: "1993"
+    kind: home
+    what: "Goes home to his family when he is ill."
+    sources: [st-sun-ra]

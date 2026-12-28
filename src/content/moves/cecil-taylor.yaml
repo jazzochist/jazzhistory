@@ -1,0 +1,38 @@
+person: cecil-taylor
+moves:
+  - from: new-york
+    to: boston
+    left: "1951"
+    until: "1955"
+    certainty: disputed
+    kind: long stay
+    what: "Studies at the New England Conservatory."
+    sources: [st-cecil-taylor, wp-cecil-taylor]
+  - from: boston
+    to: new-york
+    left: "1955"
+    certainty: disputed
+    kind: home
+    what: "Comes back and forms a quartet."
+    sources: [wp-cecil-taylor, st-cecil-taylor]
+  - from: new-york
+    to: copenhagen
+    left: "1962"
+    until: "1963"
+    kind: tour
+    what: "Spends the winter playing in Denmark and Sweden."
+    sources: [wp-cecil-taylor, st-cecil-taylor]
+  - from: new-york
+    to: madison
+    left: "1970"
+    until: "1971"
+    kind: long stay
+    what: "Teaches at the University of Wisconsin."
+    sources: [st-cecil-taylor]
+  - from: new-york
+    to: berlin
+    left: "1988"
+    until: "1988"
+    kind: long stay
+    what: "Plays a long series of concerts with European improvisers."
+    sources: [wp-cecil-taylor]

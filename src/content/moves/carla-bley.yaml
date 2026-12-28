@@ -1,0 +1,9 @@
+person: carla-bley
+moves:
+  - from: san-francisco
+    to: new-york
+    left: "1953"
+    certainty: about
+    kind: home
+    what: "Leaves home at seventeen and works at Birdland."
+    sources: [wp-carla-bley, st-carla-bley]

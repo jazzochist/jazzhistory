@@ -1,0 +1,43 @@
+person: sam-rivers
+moves:
+  - from: chicago
+    to: little-rock
+    left: "1934"
+    certainty: about
+    kind: home
+    what: "Moves with his mother, who has a teaching job there."
+    sources: [st-sam-rivers]
+  - from: little-rock
+    to: los-angeles
+    left: "1943"
+    until: "1945"
+    certainty: about
+    kind: service
+    what: "Is in the Navy in California."
+    sources: [st-sam-rivers, wp-sam-rivers]
+  - to: boston
+    left: "1947"
+    kind: home
+    what: "Studies at the Boston Conservatory, and stays on to play."
+    sources: [wp-sam-rivers, st-sam-rivers]
+  - from: boston
+    to: japan
+    left: "1964"
+    until: "1964"
+    kind: tour
+    what: "Tours with Miles Davis."
+    sources: [wp-sam-rivers]
+  - from: boston
+    to: new-york
+    left: "1970"
+    certainty: about
+    kind: home
+    what: "Opens Studio Rivbea, in a loft on Bond Street, with his wife, Beatrice."
+    sources: [wp-sam-rivers, st-sam-rivers]
+  - from: new-york
+    to: orlando
+    left: "1991"
+    certainty: about
+    kind: home
+    what: "Goes to live in Florida for the climate."
+    sources: [st-sam-rivers, wp-sam-rivers]

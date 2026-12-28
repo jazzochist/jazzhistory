@@ -1,0 +1,15 @@
+person: jamaaladeen-tacuma
+moves:
+  - from: long-island
+    to: philadelphia
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Grows up in Philadelphia."
+    sources: [wp-jamaaladeen-tacuma, st-jamaaladeen-tacuma]
+  - from: philadelphia
+    to: new-york
+    left: "1975"
+    kind: long stay
+    what: "Joins Ornette Coleman's Prime Time."
+    sources: [wp-jamaaladeen-tacuma, st-jamaaladeen-tacuma]

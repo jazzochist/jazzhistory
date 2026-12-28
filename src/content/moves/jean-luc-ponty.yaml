@@ -1,0 +1,30 @@
+person: jean-luc-ponty
+moves:
+  - to: paris
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Goes to study at the Conservatoire."
+    sources: [st-jean-luc-ponty, wp-jean-luc-ponty]
+  - from: paris
+    to: san-francisco
+    left: "1967"
+    until: "1967"
+    kind: tour
+    what: "Plays at the Monterey Jazz Festival."
+    sources: [wp-jean-luc-ponty, st-jean-luc-ponty]
+  - from: paris
+    to: los-angeles
+    left: "1969"
+    until: "1969"
+    kind: tour
+    what: "Records, and tours the clubs with George Duke."
+    sources: [st-jean-luc-ponty, wp-jean-luc-ponty]
+  - from: paris
+    to: los-angeles
+    left: "1973"
+    certainty: disputed
+    kind: home
+    what: "Emigrates with his family."
+    why: "Frank Zappa wanted him in his band."
+    sources: [wp-jean-luc-ponty, st-jean-luc-ponty]

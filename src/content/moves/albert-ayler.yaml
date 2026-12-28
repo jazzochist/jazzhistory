@@ -1,0 +1,45 @@
+person: albert-ayler
+moves:
+  - from: cleveland
+    to: paris
+    left: "1959"
+    until: "1961"
+    certainty: about
+    kind: service
+    what: "Is stationed in France with an Army band."
+    sources: [wp-albert-ayler, st-albert-ayler]
+  - from: cleveland
+    to: sweden
+    left: "1962"
+    until: "1963"
+    kind: home
+    what: "Moves to Sweden and makes his first records."
+    why: "He thought people there were more open to his music."
+    sources: [wp-albert-ayler, st-albert-ayler]
+  - from: sweden
+    to: copenhagen
+    left: "1963"
+    until: "1963"
+    kind: long stay
+    what: "Records My Name Is Albert Ayler."
+    sources: [st-albert-ayler, wp-albert-ayler]
+  - from: copenhagen
+    to: new-york
+    left: "1963"
+    kind: home
+    what: "Comes home and settles in New York."
+    sources: [st-albert-ayler, wp-albert-ayler]
+  - from: new-york
+    to: copenhagen
+    left: "1964"
+    until: "1964"
+    kind: tour
+    what: "Tours with Don Cherry, Gary Peacock and Sunny Murray."
+    sources: [wp-albert-ayler]
+  - from: new-york
+    to: paris
+    left: "1970"
+    until: "1970"
+    kind: tour
+    what: "Plays his last concerts in the south of France."
+    sources: [wp-albert-ayler, st-albert-ayler]
