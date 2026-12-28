@@ -1,0 +1,9 @@
+person: leslie-thompson
+moves:
+  - from: jamaica
+    to: london
+    left: "1929"
+    kind: home
+    what: "Settles in London and joins the dance bands."
+    why: "The Army would not make a Black man a bandmaster."
+    sources: [wp-leslie-thompson, green-thompson]

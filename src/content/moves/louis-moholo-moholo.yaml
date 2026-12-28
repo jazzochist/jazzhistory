@@ -1,0 +1,29 @@
+person: louis-moholo-moholo
+moves:
+  - from: south-africa
+    to: switzerland
+    left: "1964-07"
+    until: "1965"
+    kind: home
+    what: "Leaves with the Blue Notes."
+    why: "A mixed band could not play freely at home."
+    sources: [wp-blue-notes, guardian-moholo]
+  - from: switzerland
+    to: london
+    left: "1965-04"
+    until: "2005"
+    kind: home
+    what: "Settles in London."
+    sources: [wp-blue-notes, wp-louis-moholo-moholo]
+  - from: london
+    to: buenos-aires
+    left: "1966"
+    kind: tour
+    what: "Tours with Steve Lacy, and the quartet records an album."
+    sources: [wp-louis-moholo-moholo, guardian-moholo]
+  - from: london
+    to: cape-town
+    left: "2005-09"
+    kind: home
+    what: "Goes home to live, after forty-one years."
+    sources: [wp-louis-moholo-moholo, guardian-moholo]

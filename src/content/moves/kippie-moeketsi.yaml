@@ -1,0 +1,8 @@
+person: kippie-moeketsi
+moves:
+  - from: johannesburg
+    to: london
+    left: "1961"
+    kind: tour
+    what: "Comes with the musical King Kong, falls ill, and goes home."
+    sources: [wp-kippie-moeketsi, ansell-moeketsi]

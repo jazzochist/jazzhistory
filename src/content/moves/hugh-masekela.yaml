@@ -1,0 +1,27 @@
+person: hugh-masekela
+moves:
+  - from: johannesburg
+    to: london
+    left: "1960"
+    kind: long stay
+    what: "Studies at the Guildhall School of Music for a short time."
+    why: "The Sharpeville massacre in March."
+    sources: [wp-hugh-masekela, nyt-masekela]
+  - from: london
+    to: new-york
+    left: "1960"
+    kind: home
+    what: "Studies at the Manhattan School of Music, and stays."
+    sources: [nyt-masekela, wp-hugh-masekela]
+  - to: gaborone
+    left: "1980"
+    kind: home
+    what: "Settles in Botswana, as near to home as he can get."
+    sources: [nyt-masekela, wp-hugh-masekela]
+  - from: gaborone
+    to: johannesburg
+    left: "1990"
+    certainty: about
+    kind: home
+    what: "Goes home in the year that Mandela is freed."
+    sources: [nyt-masekela]

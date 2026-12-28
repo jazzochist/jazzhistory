@@ -16,7 +16,7 @@ ties:
   - { to: herbie-hancock, year: 1992, how: "He toured with Hancock.", source: wp-dave-holland }
 sources: [st-dave-holland, wp-dave-holland, st-john-mclaughlin]
 ---
-Holland began on the ukulele, and by thirteen was playing the bass guitar. [@st-dave-holland] At fifteen he left school to work as a musician. [@st-dave-holland] He heard Ray Brown and Leroy Vinnegar on records and bought a double bass about two weeks later. [@st-dave-holland] He moved to London, studied with an orchestral bassist and then at the Guildhall School of Music, and by 1966 was working at Ronnie Scott's. [@st-dave-holland, wp-dave-holland]
+Holland began on the ukulele, and by thirteen was playing the bass guitar. [@st-dave-holland] At fifteen he left school to work as a musician. [@st-dave-holland] He heard Ray Brown and Leroy Vinnegar on records and bought a double bass about two weeks later. [@st-dave-holland] He moved to London, studied with an orchestral bassist and then at the Guildhall School of Music, and by 1966 was working at [[places/ronnie-scotts|Ronnie Scott's]]. [@st-dave-holland, wp-dave-holland]
 
 [[people/miles-davis|Miles Davis]] heard him there in the summer of 1968. [@wp-dave-holland, st-dave-holland] Davis was gone before they could talk. Two weeks later Holland was told that he had three days to get to New York. [@wp-dave-holland] He was in the band for two years, and is on *In a Silent Way* and *Bitches Brew*. [@st-dave-holland, wp-dave-holland] By the end he was playing the electric bass almost all the time, and he missed the other one. [@wp-dave-holland, st-dave-holland]
 

@@ -31,7 +31,7 @@ The 1950s were mostly lost to heroin and prison. [@wp-dexter-gordon, larb-gordon
 
 Blue Note signed him in 1961, and he moved to New York. [@wp-dexter-gordon] He made *Go!* there in August 1962. [@wp-dexter-gordon] Accounts differ on whether the police let him have the card he needed to work in the city's clubs. [@wp-dexter-gordon, cm-gordon, larb-gordon]
 
-Ronnie Scott had asked him to play at his club in London, and he went that September. [@jazzwax-gordon] While he was there, one of the owners of the Jazzhus Montmartre in Copenhagen telephoned with an offer. [@jazzwax-gordon] He arrived in October, several days late. [@jazzwax-gordon] He stayed in Europe until 1976, mostly in Copenhagen, with a couple of years in Paris. [@wp-dexter-gordon, cm-gordon, downbeat-1977] [Those years have a story of their own](/stories/fourteen-years/).
+[[people/ronnie-scott|Ronnie Scott]] had asked him to play at his club in London, and he went that September. [@jazzwax-gordon] While he was there, one of the owners of the Jazzhus Montmartre in Copenhagen telephoned with an offer. [@jazzwax-gordon] He arrived in October, several days late. [@jazzwax-gordon] He stayed in Europe until 1976, mostly in Copenhagen, with a couple of years in Paris. [@wp-dexter-gordon, cm-gordon, downbeat-1977] [Those years have a story of their own](/stories/fourteen-years/).
 
 He said that there he found less racism, and that artists were treated with respect. [@wp-dexter-gordon, cm-gordon] He could also play in one place for months at a time. [@larb-gordon] In Paris in 1963 he recorded *Our Man in Paris* with two other Americans who had settled there, [[people/bud-powell|Bud Powell]] and [[people/kenny-clarke|Kenny Clarke]]. [@wp-dexter-gordon]
 

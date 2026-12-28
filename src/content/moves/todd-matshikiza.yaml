@@ -1,0 +1,22 @@
+person: todd-matshikiza
+moves:
+  - from: south-africa
+    to: johannesburg
+    left: "1947"
+    kind: home
+    what: "Comes to teach, and stays to play and write."
+    sources: [wp-todd-matshikiza, saho-matshikiza]
+  - from: johannesburg
+    to: london
+    left: "1960-08"
+    kind: home
+    what: "Brings his family to London ahead of King Kong."
+    why: "He was worn down by apartheid."
+    sources: [wp-todd-matshikiza, dm-matshikiza]
+  - from: london
+    to: lusaka
+    left: "1964"
+    kind: home
+    what: "Becomes a broadcaster, and later a music archivist, in the new Zambia."
+    why: "He missed Africa."
+    sources: [wp-todd-matshikiza, saho-matshikiza]

@@ -1,0 +1,8 @@
+person: joe-harriott
+moves:
+  - from: jamaica
+    to: london
+    left: "1951"
+    kind: home
+    what: "Comes with Ossie Da Costa’s band, and stays when it moves on."
+    sources: [wp-joe-harriott, heining-harriott]

@@ -1,0 +1,28 @@
+person: sathima-bea-benjamin
+moves:
+  - from: cape-town
+    to: switzerland
+    left: "1962-01"
+    until: "1965"
+    kind: home
+    what: "Settles in Zurich with Abdullah Ibrahim and his trio."
+    sources: [kelley-benjamin, wp-sathima-bea-benjamin]
+  - from: switzerland
+    to: new-york
+    left: "1965"
+    kind: home
+    what: "Sings with Duke Ellington at Newport, and settles in New York."
+    sources: [wp-sathima-bea-benjamin, saho-benjamin]
+  - from: new-york
+    to: south-africa
+    left: "1976"
+    until: "1977"
+    kind: long stay
+    what: "Goes home for a time, and records African Songbird in Johannesburg."
+    sources: [wp-sathima-bea-benjamin, kelley-benjamin]
+  - from: south-africa
+    to: new-york
+    left: "1977"
+    kind: home
+    what: "Settles in New York again."
+    sources: [wp-sathima-bea-benjamin]

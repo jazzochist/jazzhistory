@@ -1,0 +1,16 @@
+person: dudu-pukwana
+moves:
+  - from: south-africa
+    to: switzerland
+    left: "1964-07"
+    until: "1965"
+    kind: home
+    what: "Leaves with the Blue Notes."
+    why: "A mixed band could not play freely at home."
+    sources: [wp-blue-notes, saho-mcgregor]
+  - from: switzerland
+    to: london
+    left: "1965-04"
+    kind: home
+    what: "Settles in London for good."
+    sources: [wp-blue-notes, wp-dudu-pukwana]

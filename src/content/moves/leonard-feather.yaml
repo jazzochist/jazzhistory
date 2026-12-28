@@ -1,0 +1,21 @@
+person: leonard-feather
+moves:
+  - from: london
+    to: new-york
+    left: "1935"
+    kind: tour
+    what: "Sees America for the first time."
+    sources: [scribner-feather, wp-leonard-feather]
+  - from: london
+    to: new-york
+    left: "1939"
+    kind: home
+    what: "Settles in New York."
+    sources: [wp-leonard-feather, scribner-feather]
+  - from: new-york
+    to: los-angeles
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Moves west, and becomes the critic of the Los Angeles Times."
+    sources: [wp-leonard-feather, scribner-feather]

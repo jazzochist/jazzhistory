@@ -1,0 +1,22 @@
+person: ken-snakehips-johnson
+moves:
+  - to: london
+    left: "1929-08-31"
+    until: "1934"
+    kind: home
+    what: "Is sent to school in England, and turns to dancing."
+    why: "His father wanted him to be a doctor."
+    sources: [wp-ken-snakehips-johnson, tna-cafe]
+  - from: london
+    to: new-york
+    left: "1935"
+    certainty: about
+    kind: tour
+    what: "Learns from the dancers of Harlem, by way of the Caribbean."
+    sources: [wp-ken-snakehips-johnson]
+  - from: new-york
+    to: london
+    left: "1936"
+    kind: home
+    what: "Comes back to lead a band."
+    sources: [wp-ken-snakehips-johnson]

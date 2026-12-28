@@ -59,6 +59,7 @@ async function build() {
       arrived: count(arrivals),
       stayed: count(stays),
       left: count(leftAgain),
+      wentAbroad: count(out.filter((m) => own(m.person) && isStay(m))),
     };
   });
 }

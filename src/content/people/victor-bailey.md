@@ -16,7 +16,7 @@ ties:
 checks: [bailey-death]
 sources: [wp-victor-bailey, st-victor-bailey]
 ---
-Bailey came from a musical family in Philadelphia. [@wp-victor-bailey] He began on the drums and changed to the bass as a boy. [@st-victor-bailey] He wanted to join the Navy, but he had asthma. [@wp-victor-bailey] In 1978 he went to Berklee in Boston on a scholarship, and in his second year the South African trumpeter Hugh Masekela took him on the road. [@wp-victor-bailey, st-victor-bailey] Then he moved to New York and took a room at the YMCA. [@st-victor-bailey]
+Bailey came from a musical family in Philadelphia. [@wp-victor-bailey] He began on the drums and changed to the bass as a boy. [@st-victor-bailey] He wanted to join the Navy, but he had asthma. [@wp-victor-bailey] In 1978 he went to Berklee in Boston on a scholarship, and in his second year the South African trumpeter [[people/hugh-masekela|Hugh Masekela]] took him on the road. [@wp-victor-bailey, st-victor-bailey] Then he moved to New York and took a room at the YMCA. [@st-victor-bailey]
 
 In 1982 [[people/joe-zawinul|Joe Zawinul]] and [[people/wayne-shorter|Wayne Shorter]] chose him for Weather Report, in [[people/jaco-pastorius|Jaco Pastorius]]'s place. [@st-victor-bailey, wp-victor-bailey] He was with them until the band ended in 1986, and made four albums. [@wp-victor-bailey, st-victor-bailey] His own first record was *Bottom's Up*, in 1989. [@st-victor-bailey] He played with [[people/sonny-rollins|Sonny Rollins]], Sting, Madonna and Lady Gaga, and had a trio with [[people/larry-coryell|Larry Coryell]] and the drummer Lenny White. [@st-victor-bailey]
 

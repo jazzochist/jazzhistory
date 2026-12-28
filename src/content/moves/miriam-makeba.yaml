@@ -1,0 +1,31 @@
+person: miriam-makeba
+moves:
+  - from: johannesburg
+    to: london
+    left: "1959"
+    kind: tour
+    what: "Goes to Venice for a film, then to London, and does not go back."
+    why: "She was a guest of the Venice film festival."
+    sources: [saho-makeba, wp-miriam-makeba]
+  - from: london
+    to: new-york
+    left: "1959-11"
+    kind: home
+    what: "Sings at the Village Vanguard, and stays."
+    why: "Harry Belafonte helped her."
+    sources: [wp-miriam-makeba, saho-makeba]
+  - from: new-york
+    to: conakry
+    left: "1968"
+    until: "1985"
+    certainty: about
+    kind: home
+    what: "Settles in Guinea."
+    why: "She had married Stokely Carmichael, and was refused a visa for the United States."
+    sources: [wp-miriam-makeba, saho-makeba]
+  - to: johannesburg
+    left: "1990-06-10"
+    kind: home
+    what: "Goes home after thirty-one years."
+    why: "Mandela was free, and persuaded her."
+    sources: [wp-miriam-makeba, saho-makeba]

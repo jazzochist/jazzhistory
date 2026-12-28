@@ -1,0 +1,10 @@
+person: ronnie-scott
+moves:
+  - from: london
+    to: new-york
+    left: "1947"
+    certainty: about
+    kind: tour
+    what: "Sails as a ship’s musician, and hears bebop on 52nd Street."
+    why: "He wanted to hear Charlie Parker."
+    sources: [wp-ronnie-scott, eh-scott]
