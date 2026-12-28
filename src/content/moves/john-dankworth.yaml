@@ -1,0 +1,14 @@
+person: john-dankworth
+moves:
+  - from: london
+    to: paris
+    left: "1949"
+    kind: tour
+    what: "Plays at the festival, and lends Charlie Parker his saxophone."
+    sources: [irishtimes-dankworth, wp-john-dankworth]
+  - from: london
+    to: new-york
+    left: "1959"
+    kind: tour
+    what: "Takes his big band to the Newport festival and to Birdland."
+    sources: [wp-john-dankworth]

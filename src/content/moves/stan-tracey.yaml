@@ -1,0 +1,8 @@
+person: stan-tracey
+moves:
+  - from: london
+    to: new-york
+    left: "1957-02"
+    kind: tour
+    what: "Tours the United States with Ronnie Scott’s group."
+    sources: [wp-stan-tracey, bbcmm-tracey]

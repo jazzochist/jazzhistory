@@ -1,0 +1,15 @@
+person: chris-barber
+moves:
+  - from: london
+    to: copenhagen
+    left: "1953-04"
+    kind: tour
+    what: "The band makes its debut in Denmark."
+    sources: [wp-chris-barber]
+  - from: london
+    to: new-york
+    left: "1959"
+    certainty: about
+    kind: tour
+    what: "Begins to tour the United States."
+    sources: [jj-barber, wp-chris-barber]

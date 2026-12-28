@@ -1,0 +1,31 @@
+person: mongezi-feza
+moves:
+  - from: south-africa
+    to: switzerland
+    left: "1964-07"
+    until: "1965"
+    kind: home
+    what: "Leaves with the Blue Notes, at nineteen."
+    why: "A mixed band could not play freely at home."
+    sources: [wp-blue-notes, dalamba-bluenotes]
+  - from: switzerland
+    to: london
+    left: "1965-04"
+    kind: home
+    what: "Comes to London with the Blue Notes."
+    sources: [wp-blue-notes, woj-feza]
+  - from: london
+    to: copenhagen
+    left: "1965"
+    until: "1967"
+    certainty: about
+    kind: long stay
+    what: "Lives in Copenhagen as the band begins to break up."
+    sources: [wp-blue-notes, wp-mongezi-feza]
+  - from: copenhagen
+    to: london
+    left: "1967"
+    certainty: about
+    kind: home
+    what: "Comes back, and joins the Brotherhood of Breath."
+    sources: [wp-mongezi-feza, wp-blue-notes]

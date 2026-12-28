@@ -1,0 +1,37 @@
+person: abdullah-ibrahim
+moves:
+  - from: cape-town
+    to: switzerland
+    left: "1962-01"
+    until: "1965"
+    kind: home
+    what: "Leaves with Sathima Bea Benjamin and plays at the Africana club in Zurich."
+    why: "The state had turned on jazz groups after Sharpeville."
+    sources: [kelley-benjamin, wp-abdullah-ibrahim]
+  - from: switzerland
+    to: new-york
+    left: "1965"
+    kind: home
+    what: "Moves to the United States and plays the Newport festival."
+    sources: [wp-abdullah-ibrahim, npr-ibrahim]
+  - from: new-york
+    to: cape-town
+    left: "1974-06"
+    kind: tour
+    what: "Records \"Mannenberg\" on a visit home."
+    sources: [wp-mannenberg]
+  - from: cape-town
+    to: new-york
+    left: "1977"
+    kind: home
+    what: "Goes back into exile, with his family."
+    why: "They had spoken up for the African National Congress after the Soweto uprising."
+    sources: [wp-abdullah-ibrahim, wp-sathima-bea-benjamin]
+  - from: new-york
+    to: south-africa
+    left: "1990"
+    certainty: about
+    kind: home
+    what: "Goes home at the end of apartheid."
+    why: "Nelson Mandela asked him to."
+    sources: [wp-abdullah-ibrahim]

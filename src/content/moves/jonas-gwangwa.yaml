@@ -1,0 +1,27 @@
+person: jonas-gwangwa
+moves:
+  - from: johannesburg
+    to: london
+    left: "1961"
+    kind: tour
+    what: "Leaves with the musical King Kong."
+    sources: [ansell-gwangwa]
+  - from: london
+    to: new-york
+    left: "1961"
+    certainty: about
+    kind: home
+    what: "Studies at the Manhattan School of Music."
+    sources: [ansell-gwangwa]
+  - to: gaborone
+    left: "1977"
+    until: "1985"
+    certainty: about
+    kind: home
+    what: "Lives in Botswana with other exiles, and leaves after the raid."
+    sources: [wp-jonas-gwangwa, ansell-gwangwa]
+  - to: south-africa
+    left: "1991"
+    kind: home
+    what: "Goes home."
+    sources: [wp-jonas-gwangwa, ansell-gwangwa]

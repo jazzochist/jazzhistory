@@ -63,7 +63,7 @@ const box = (await countryRecords()).filter((c) => c.continent === country.conti
     <div class="hero">
       <h1>{name}</h1>
       {country.line && <p>{country.line}</p>}
-      <p class="facts">{country.years}<br />{tally(country)}.</p>
+      <p class="facts">{country.years}<br />{tally(country)}.{country.wentAbroad > 0 && ` ${country.wentAbroad} of its own went abroad to live.`}</p>
     </div>
     {picture ? <div class="art"><Picture src={picture} sizes="(max-width: 900px) 100vw, 40vw" first label /></div> : country.dots.length > 0 && (
       <div class="art dots">

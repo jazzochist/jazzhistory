@@ -1,0 +1,37 @@
+person: chris-mcgregor
+moves:
+  - from: cape-town
+    to: johannesburg
+    left: "1962"
+    until: "1964"
+    certainty: about
+    kind: home
+    what: "Forms the Blue Notes."
+    sources: [wp-chris-mcgregor, wp-blue-notes]
+  - from: johannesburg
+    to: switzerland
+    left: "1964-07"
+    until: "1965"
+    kind: home
+    what: "Leaves with the Blue Notes for the Antibes festival, and finds work in Zurich and Geneva."
+    why: "A mixed band could not play freely at home."
+    sources: [saho-mcgregor, wp-blue-notes]
+  - from: switzerland
+    to: london
+    left: "1965-04"
+    until: "1974"
+    kind: home
+    what: "Plays at Ronnie Scott’s, and stays."
+    sources: [wp-blue-notes, saho-dyani]
+  - from: london
+    to: copenhagen
+    left: "1965-07"
+    kind: tour
+    what: "The Blue Notes play at the Montmartre, and are asked back in October."
+    sources: [heining-bluenotes]
+  - from: london
+    to: lot-et-garonne
+    left: "1974"
+    kind: home
+    what: "Moves to an old mill in the French countryside."
+    sources: [heining-bluenotes]

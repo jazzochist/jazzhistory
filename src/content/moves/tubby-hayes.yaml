@@ -1,0 +1,8 @@
+person: tubby-hayes
+moves:
+  - from: london
+    to: new-york
+    left: "1961-09"
+    kind: tour
+    what: "Plays for two weeks at the Half Note, in exchange for Zoot Sims."
+    sources: [spillett-hayes]

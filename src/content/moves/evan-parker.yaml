@@ -1,0 +1,14 @@
+person: evan-parker
+moves:
+  - from: london
+    to: new-york
+    left: "1962"
+    certainty: about
+    kind: tour
+    what: "Hears Eric Dolphy at Birdland, on a trip of two weeks."
+    sources: [cm-parker]
+  - to: london
+    left: "1966"
+    kind: home
+    what: "Moves to London, and joins the Spontaneous Music Ensemble."
+    sources: [wp-evan-parker, cm-parker]

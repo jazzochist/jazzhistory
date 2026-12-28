@@ -12,4 +12,4 @@ Khan grew up in North London and had classical piano lessons from the age of fou
 
 Then he went to Cuba, in his early twenties, and stayed on and off. [@wp-kishon-khan, star-khan] There he learned about Afro-Cuban music and timba, and he gave up economics for good. [@star-khan, wp-kishon-khan] In 1999 he started the band Motimba in London. [@wp-kishon-khan, star-khan]
 
-In 2006 he formed Lokkhi Terra, which puts Bengali songs together with Cuban and West African rhythms. [@wp-kishon-khan] *Songlines* magazine called it the best Afrobeat-Cuban-Bangladeshi group in the world. [@wp-kishon-khan, st-kishon-khan] He has worked with Hugh Masekela and Tony Allen, and teaches at SOAS, in the University of London. [@st-kishon-khan, wp-kishon-khan]
+In 2006 he formed Lokkhi Terra, which puts Bengali songs together with Cuban and West African rhythms. [@wp-kishon-khan] *Songlines* magazine called it the best Afrobeat-Cuban-Bangladeshi group in the world. [@wp-kishon-khan, st-kishon-khan] He has worked with [[people/hugh-masekela|Hugh Masekela]] and Tony Allen, and teaches at SOAS, in the University of London. [@st-kishon-khan, wp-kishon-khan]

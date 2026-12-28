@@ -1,0 +1,43 @@
+person: bheki-mseleku
+moves:
+  - from: durban
+    to: johannesburg
+    left: "1975"
+    certainty: about
+    kind: home
+    what: "Joins the band Spirits Rejoice as organist."
+    sources: [wp-bheki-mseleku, saho-mseleku]
+  - from: johannesburg
+    to: gaborone
+    left: "1977"
+    certainty: about
+    kind: long stay
+    what: "Leaves the country after a festival in America."
+    why: "Apartheid held him back."
+    sources: [wp-bheki-mseleku, saho-mseleku]
+  - from: gaborone
+    to: london
+    left: "1979"
+    certainty: about
+    kind: home
+    what: "Moves on to London."
+    sources: [wp-bheki-mseleku, saho-mseleku]
+  - from: london
+    to: stockholm
+    left: "1980"
+    until: "1983"
+    kind: long stay
+    what: "Tries to find his way into Swedish jazz."
+    sources: [wp-bheki-mseleku]
+  - from: stockholm
+    to: london
+    left: "1983"
+    kind: home
+    what: "Comes back, and in 1987 plays alone at Ronnie Scott’s."
+    sources: [wp-bheki-mseleku]
+  - to: london
+    left: "2006"
+    kind: home
+    what: "Leaves South Africa again, for his last two years."
+    why: "He hoped to start again."
+    sources: [saho-mseleku]
