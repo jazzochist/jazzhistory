@@ -1,0 +1,42 @@
+person: john-coltrane
+moves:
+  - from: high-point
+    to: philadelphia
+    left: "1943"
+    kind: home
+    what: "Goes north after high school to join his mother."
+    sources: [st-john-coltrane, wp-john-coltrane]
+  - from: philadelphia
+    to: hawaii
+    left: "1945"
+    until: "1946"
+    kind: service
+    what: "Serves in the Navy and plays in a dance band, the Melody Masters."
+    sources: [wp-john-coltrane, st-john-coltrane]
+  - from: hawaii
+    to: philadelphia
+    left: "1946"
+    kind: home
+    what: "Is discharged, and goes back to study and freelance."
+    sources: [wp-john-coltrane, st-john-coltrane]
+  - from: philadelphia
+    to: new-york
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Plays with Thelonious Monk at the Five Spot, and then again with Miles Davis."
+    sources: [wp-john-coltrane, st-john-coltrane]
+  - from: new-york
+    to: long-island
+    left: "1964"
+    certainty: about
+    kind: home
+    what: "Is living at Dix Hills when he writes A Love Supreme."
+    sources: [wp-john-coltrane]
+  - from: long-island
+    to: japan
+    left: "1966"
+    until: "1966"
+    kind: tour
+    what: "Tours with the last of his bands."
+    sources: [wp-john-coltrane]

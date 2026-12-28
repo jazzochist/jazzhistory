@@ -1,0 +1,15 @@
+person: al-di-meola
+moves:
+  - to: boston
+    left: "1971"
+    until: "1974"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee, with a year out to play."
+    sources: [st-al-di-meola, wp-al-di-meola]
+  - from: boston
+    to: new-york
+    left: "1974"
+    kind: home
+    what: "Leaves Berklee for Return to Forever."
+    sources: [st-al-di-meola, wp-al-di-meola]

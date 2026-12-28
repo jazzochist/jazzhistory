@@ -1,0 +1,16 @@
+person: george-duke
+moves:
+  - from: san-francisco
+    to: los-angeles
+    left: "1970"
+    certainty: about
+    kind: home
+    what: "Leaves the Bay Area to work with Frank Zappa and Cannonball Adderley."
+    sources: [wp-george-duke, st-george-duke]
+  - from: los-angeles
+    to: rio-de-janeiro
+    left: "1979"
+    until: "1979"
+    kind: tour
+    what: "Records A Brazilian Love Affair."
+    sources: [st-george-duke]

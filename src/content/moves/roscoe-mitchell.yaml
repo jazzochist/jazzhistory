@@ -1,0 +1,44 @@
+person: roscoe-mitchell
+moves:
+  - from: chicago
+    to: germany
+    left: "1958"
+    until: "1961"
+    certainty: about
+    kind: service
+    what: "Plays in an Army band in Heidelberg."
+    sources: [st-roscoe-mitchell, wp-roscoe-mitchell]
+  - from: germany
+    to: chicago
+    left: "1961"
+    certainty: about
+    kind: home
+    what: "Comes home and joins the Experimental Band."
+    sources: [wp-roscoe-mitchell, st-roscoe-mitchell]
+  - from: chicago
+    to: paris
+    left: "1969"
+    until: "1971"
+    kind: long stay
+    what: "Works in Europe with the group that becomes the Art Ensemble of Chicago."
+    sources: [wp-roscoe-mitchell, st-roscoe-mitchell]
+  - from: paris
+    to: chicago
+    left: "1971"
+    kind: home
+    what: "Comes home with the Art Ensemble."
+    sources: [wp-roscoe-mitchell]
+  - from: chicago
+    to: san-francisco
+    left: "2007"
+    until: "2019"
+    kind: long stay
+    what: "Teaches at Mills College in Oakland."
+    sources: [wp-roscoe-mitchell, st-roscoe-mitchell]
+  - from: san-francisco
+    to: madison
+    left: "2019"
+    certainty: about
+    kind: home
+    what: "Retires from teaching, and is at home in Madison."
+    sources: [st-roscoe-mitchell]

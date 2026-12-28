@@ -1,0 +1,21 @@
+person: victor-bailey
+moves:
+  - from: philadelphia
+    to: boston
+    left: "1978"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-victor-bailey, st-victor-bailey]
+  - from: boston
+    to: new-york
+    left: "1980"
+    certainty: about
+    kind: home
+    what: "Moves to New York and takes a room at the YMCA."
+    sources: [st-victor-bailey]
+  - from: boston
+    to: fredericksburg
+    left: "2015"
+    kind: home
+    what: "Goes to live with his sister in Virginia when he can no longer play."
+    sources: [st-victor-bailey, wp-victor-bailey]

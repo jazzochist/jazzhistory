@@ -118,7 +118,7 @@ const eras = defineCollection({
     order: z.number().int(),
     line: z.string(),
     years: z.string(),
-    motif: z.enum(['roots', 'ragtime', 'early', 'blues', 'chicago', 'newyork', 'kansas', 'swing', 'western', 'bebop', 'cool', 'hardbop']),
+    motif: z.enum(['roots', 'ragtime', 'early', 'blues', 'chicago', 'newyork', 'kansas', 'swing', 'western', 'bebop', 'cool', 'hardbop', 'free', 'fusion']),
     people: z.array(reference('people')).default([]),
     recordings: z.array(reference('recordings')).default([]),
     sources,

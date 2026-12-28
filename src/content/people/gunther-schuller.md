@@ -20,4 +20,4 @@ In 1949 and 1950 he recorded on the French horn with [[people/miles-davis|Miles 
 
 From 1967 to 1977 he was president of the New England Conservatory in Boston, [@st-gunther-schuller] where he gave [[people/george-russell|George Russell]] a post. [@st-george-russell] In 1972 he formed a ragtime band of students there, which helped to bring [[people/scott-joplin|Scott Joplin]]'s music back. [@st-gunther-schuller] He made the orchestra score for Joplin's opera *Treemonisha* in 1975. [@wp-gunther-schuller]
 
-His book *Early Jazz*, of 1968, is a history of the first decades of the music. [@st-gunther-schuller, wp-gunther-schuller] *The Swing Era* followed. [@wp-gunther-schuller] In 1989 he put together and conducted *Epitaph*, the huge work Charles Mingus had left in pieces. [@wp-gunther-schuller]
+His book *Early Jazz*, of 1968, is a history of the first decades of the music. [@st-gunther-schuller, wp-gunther-schuller] *The Swing Era* followed. [@wp-gunther-schuller] In 1989 he put together and conducted *Epitaph*, the huge work [[people/charles-mingus|Charles Mingus]] had left in pieces. [@wp-gunther-schuller]

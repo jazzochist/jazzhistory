@@ -1,0 +1,28 @@
+person: steve-swallow
+moves:
+  - to: new-york
+    left: "1960"
+    kind: home
+    what: "Leaves Yale to play with Paul Bley and Jimmy Giuffre."
+    sources: [st-steve-swallow, wp-steve-swallow]
+  - from: new-york
+    to: san-francisco
+    left: "1970"
+    until: "1974"
+    kind: home
+    what: "Lives at Bolinas, on the coast, and writes."
+    sources: [st-steve-swallow]
+  - from: san-francisco
+    to: boston
+    left: "1974"
+    until: "1976"
+    kind: long stay
+    what: "Teaches at Berklee."
+    sources: [wp-steve-swallow, st-steve-swallow]
+  - from: boston
+    to: hudson-valley
+    left: "1985"
+    certainty: about
+    kind: home
+    what: "Lives with Carla Bley at Willow, near Woodstock."
+    sources: [st-steve-swallow, wp-steve-swallow]

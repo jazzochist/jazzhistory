@@ -1,0 +1,29 @@
+person: pharoah-sanders
+moves:
+  - from: little-rock
+    to: san-francisco
+    left: "1959"
+    kind: home
+    what: "Goes to live with relatives in Oakland and study art."
+    sources: [st-pharoah-sanders, wp-pharoah-sanders]
+  - from: san-francisco
+    to: new-york
+    left: "1962"
+    certainty: about
+    kind: home
+    what: "Follows the new music to New York."
+    sources: [st-pharoah-sanders, wp-pharoah-sanders]
+  - from: new-york
+    to: san-francisco
+    left: "1992"
+    certainty: about
+    kind: home
+    what: "Moves back to California, and lives between the Bay Area and Los Angeles."
+    sources: [st-pharoah-sanders]
+  - from: san-francisco
+    to: north-africa
+    left: "1994"
+    until: "1994"
+    kind: tour
+    what: "Records with Gnawa musicians in Morocco."
+    sources: [st-pharoah-sanders, wp-pharoah-sanders]

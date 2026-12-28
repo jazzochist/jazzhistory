@@ -1,0 +1,51 @@
+person: don-cherry
+moves:
+  - from: oklahoma-city
+    to: los-angeles
+    left: "1940"
+    kind: home
+    what: "Moves to Watts with his parents."
+    sources: [wp-don-cherry, st-don-cherry]
+  - from: los-angeles
+    to: lenox
+    left: "1959"
+    until: "1959"
+    kind: long stay
+    what: "Spends the summer at the School of Jazz with Ornette Coleman."
+    sources: [st-don-cherry]
+  - from: lenox
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Plays at the Five Spot with Coleman."
+    sources: [st-don-cherry, wp-don-cherry]
+  - from: new-york
+    to: paris
+    left: "1964"
+    until: "1966"
+    certainty: about
+    kind: long stay
+    what: "Tours Europe, and leads a band there with Gato Barbieri."
+    sources: [st-don-cherry, wp-don-cherry]
+  - from: new-york
+    to: sweden
+    left: "1970"
+    until: "1975"
+    certainty: disputed
+    kind: home
+    what: "Lives with his family in a schoolhouse at Tågarp."
+    sources: [wp-don-cherry, st-don-cherry]
+  - from: sweden
+    to: san-francisco
+    left: "1991"
+    certainty: about
+    kind: home
+    what: "Is living in the Bay Area."
+    sources: [st-don-cherry]
+  - from: san-francisco
+    to: spain
+    left: "1995"
+    certainty: about
+    kind: home
+    what: "Is in Málaga when he dies."
+    sources: [wp-don-cherry]

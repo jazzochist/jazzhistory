@@ -1,0 +1,22 @@
+person: joe-zawinul
+moves:
+  - from: vienna
+    to: boston
+    left: "1959"
+    until: "1959"
+    kind: long stay
+    what: "Comes on a scholarship to Berklee."
+    sources: [st-joe-zawinul, wp-joe-zawinul]
+  - from: boston
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Leaves school for Maynard Ferguson's band."
+    sources: [st-joe-zawinul, wp-joe-zawinul]
+  - from: new-york
+    to: vienna
+    left: "2007"
+    certainty: about
+    kind: home
+    what: "Dies in his home city, where he had opened a club called Birdland."
+    sources: [st-joe-zawinul, wp-joe-zawinul]

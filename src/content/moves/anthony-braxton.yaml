@@ -1,0 +1,42 @@
+person: anthony-braxton
+moves:
+  - from: chicago
+    to: korea
+    left: "1964"
+    until: "1966"
+    certainty: about
+    kind: service
+    what: "Plays in the Eighth Army Band."
+    sources: [wp-anthony-braxton]
+  - from: korea
+    to: chicago
+    left: "1966"
+    kind: home
+    what: "Leaves the Army and joins the AACM."
+    sources: [st-anthony-braxton, wp-anthony-braxton]
+  - from: chicago
+    to: paris
+    left: "1969"
+    until: "1969"
+    kind: long stay
+    what: "Goes with fifty dollars to try his luck."
+    sources: [st-anthony-braxton]
+  - from: paris
+    to: new-york
+    left: "1970"
+    kind: home
+    what: "Comes to New York and joins Circle."
+    sources: [st-anthony-braxton, wp-anthony-braxton]
+  - from: new-york
+    to: san-francisco
+    left: "1985"
+    until: "1990"
+    kind: home
+    what: "Teaches at Mills College in Oakland."
+    sources: [wp-anthony-braxton, st-anthony-braxton]
+  - from: san-francisco
+    to: middletown
+    left: "1990"
+    kind: home
+    what: "Becomes a professor at Wesleyan University."
+    sources: [wp-anthony-braxton, st-anthony-braxton]

@@ -4,7 +4,7 @@ kind: city
 country: United States
 continent: North America
 line: "Earl Hines, Roy Eldridge, Kenny Clarke and Billy Strayhorn all started here."
-column: 45
+column: 55
 sources: [psu-hines, ebsco-hines, wp-roy-eldridge, wp-kenny-clarke, wp-billy-eckstine, wp-billy-strayhorn, wp-maxine-sullivan, wp-art-blakey, wp-ahmad-jamal, wp-stanley-turrentine, wp-paul-chambers, wp-sonny-clark]
 ---
 [[people/earl-hines|Earl Hines]] was born nearby in Duquesne in 1903 and played here with the singer Lois Deppe before [[checks/hines-chicago|moving to Chicago]]. [@psu-hines, ebsco-hines]

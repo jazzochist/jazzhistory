@@ -21,7 +21,7 @@ He learned from [[people/kenny-clarke|Kenny Clarke]]'s way of keeping time on th
 
 ## His own label, his own band
 
-In 1952 he and the bassist Charles Mingus started Debut Records, one of the first labels owned by musicians. [@wp-max-roach, ncpedia-roach] It put out the concert that Parker, Gillespie, [[people/bud-powell|Bud Powell]], Mingus and Roach gave at Massey Hall in Toronto on 15 May 1953. [@wp-max-roach]
+In 1952 he and the bassist [[people/charles-mingus|Charles Mingus]] started Debut Records, one of the first labels owned by musicians. [@wp-max-roach, ncpedia-roach] It put out the concert that Parker, Gillespie, [[people/bud-powell|Bud Powell]], Mingus and Roach gave at Massey Hall in Toronto on 15 May 1953. [@wp-max-roach]
 
 In 1954 he and the trumpeter Clifford Brown formed a quintet that set the pattern for hard bop. Brown and the band's pianist, Richie Powell, were killed in a car accident in June 1956. [@wp-max-roach] [[people/kenny-dorham|Kenny Dorham]] took the trumpet chair. [@wp-max-roach]
 

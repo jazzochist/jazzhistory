@@ -1,0 +1,52 @@
+person: archie-shepp
+moves:
+  - from: fort-lauderdale
+    to: philadelphia
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Grows up in Philadelphia."
+    sources: [st-archie-shepp, wp-archie-shepp]
+  - from: philadelphia
+    to: vermont
+    left: "1955"
+    until: "1959"
+    certainty: about
+    kind: long stay
+    what: "Studies drama at Goddard College."
+    sources: [st-archie-shepp, wp-archie-shepp]
+  - from: vermont
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Goes to write plays, and ends up playing."
+    sources: [st-archie-shepp]
+  - from: new-york
+    to: north-africa
+    left: "1969"
+    until: "1969"
+    kind: tour
+    what: "Plays at the Pan-African Cultural Festival in Algiers."
+    sources: [wp-archie-shepp]
+  - from: north-africa
+    to: paris
+    left: "1969"
+    until: "1969"
+    kind: long stay
+    what: "Records a run of albums in Paris."
+    sources: [wp-archie-shepp]
+  - from: new-york
+    to: buffalo
+    left: "1969"
+    until: "1974"
+    certainty: about
+    kind: long stay
+    what: "Teaches at the state university."
+    sources: [st-archie-shepp, wp-archie-shepp]
+  - from: buffalo
+    to: amherst
+    left: "1974"
+    certainty: disputed
+    kind: home
+    what: "Becomes a professor at the University of Massachusetts."
+    sources: [st-archie-shepp, wp-archie-shepp]

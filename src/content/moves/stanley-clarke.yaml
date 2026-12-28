@@ -1,0 +1,15 @@
+person: stanley-clarke
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1971"
+    kind: home
+    what: "Goes to work as a jazz bassist."
+    sources: [wp-stanley-clarke, st-stanley-clarke]
+  - from: new-york
+    to: los-angeles
+    left: "1981"
+    certainty: about
+    kind: home
+    what: "Moves west, and begins to record with George Duke."
+    sources: [st-stanley-clarke]

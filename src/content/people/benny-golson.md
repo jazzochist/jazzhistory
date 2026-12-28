@@ -18,7 +18,7 @@ ties:
   - { to: jimmy-heath, year: 1945, how: "They played together as schoolboys in Philadelphia.", source: wp-benny-golson }
 sources: [wp-benny-golson, st-benny-golson, wp-art-blakey, wp-bobby-timmons, wp-lee-morgan]
 ---
-Golson went to school in Philadelphia with John Coltrane, [[people/jimmy-heath|Jimmy Heath]] and other boys who became well known. [@wp-benny-golson] After Howard University he played in Bull Moose Jackson's rhythm-and-blues band. The pianist was [[people/tadd-dameron|Tadd Dameron]], who taught him more about writing than anyone. [@st-benny-golson, wp-benny-golson]
+Golson went to school in Philadelphia with [[people/john-coltrane|John Coltrane]], [[people/jimmy-heath|Jimmy Heath]] and other boys who became well known. [@wp-benny-golson] After Howard University he played in Bull Moose Jackson's rhythm-and-blues band. The pianist was [[people/tadd-dameron|Tadd Dameron]], who taught him more about writing than anyone. [@st-benny-golson, wp-benny-golson]
 
 He was at the Apollo in Harlem with [[people/lionel-hampton|Lionel Hampton]] in 1956 when he heard that [[people/clifford-brown|Clifford Brown]] had been killed. He wrote "I Remember Clifford" for him. [@wp-benny-golson] He was with [[people/dizzy-gillespie|Dizzy Gillespie]]'s big band until 1958, and then with [[people/art-blakey|Art Blakey]]. [@st-benny-golson, wp-benny-golson] He was the Jazz Messengers' musical director and gave them "Blues March" and "Along Came Betty". [@wp-art-blakey, st-benny-golson] He also brought in [[people/bobby-timmons|Bobby Timmons]], who wrote "Moanin'". [@wp-bobby-timmons]
 

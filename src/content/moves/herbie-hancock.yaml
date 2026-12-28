@@ -1,0 +1,29 @@
+person: herbie-hancock
+moves:
+  - from: chicago
+    to: grinnell
+    left: "1956"
+    until: "1960"
+    kind: long stay
+    what: "Studies engineering, then music, at Grinnell College."
+    sources: [st-herbie-hancock, wp-herbie-hancock]
+  - from: grinnell
+    to: chicago
+    left: "1960"
+    kind: home
+    what: "Comes home and plays with visiting musicians."
+    sources: [st-herbie-hancock, wp-herbie-hancock]
+  - from: chicago
+    to: new-york
+    left: "1961"
+    certainty: about
+    kind: home
+    what: "Is brought by Donald Byrd."
+    sources: [st-herbie-hancock, wp-herbie-hancock]
+  - from: new-york
+    to: los-angeles
+    left: "2013"
+    certainty: about
+    kind: home
+    what: "Becomes a professor at the University of California."
+    sources: [wp-herbie-hancock]

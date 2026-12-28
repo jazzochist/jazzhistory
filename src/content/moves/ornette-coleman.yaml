@@ -1,0 +1,36 @@
+person: ornette-coleman
+moves:
+  - from: fort-worth
+    to: los-angeles
+    left: "1952"
+    certainty: about
+    kind: home
+    what: "Settles in Los Angeles to find a different sound, and works as an elevator operator."
+    sources: [st-ornette-coleman, wp-ornette-coleman]
+  - from: los-angeles
+    to: lenox
+    left: "1959"
+    until: "1959"
+    kind: long stay
+    what: "Spends part of the summer at the School of Jazz."
+    sources: [st-ornette-coleman, st-don-cherry]
+  - from: lenox
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Opens at the Five Spot in November."
+    sources: [wp-ornette-coleman, st-ornette-coleman]
+  - from: new-york
+    to: sweden
+    left: "1965"
+    until: "1965"
+    kind: tour
+    what: "Records with his trio at the Golden Circle in Stockholm."
+    sources: [wp-ornette-coleman, st-ornette-coleman]
+  - from: new-york
+    to: london
+    left: "1972"
+    until: "1972"
+    kind: tour
+    what: "Records Skies of America with a London orchestra."
+    sources: [wp-ornette-coleman]

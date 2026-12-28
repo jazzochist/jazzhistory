@@ -1,0 +1,15 @@
+person: john-scofield
+moves:
+  - to: boston
+    left: "1970"
+    until: "1974"
+    kind: long stay
+    what: "Comes from Connecticut to study at Berklee."
+    sources: [st-john-scofield, wp-john-scofield]
+  - from: boston
+    to: new-york
+    left: "1974"
+    certainty: about
+    kind: home
+    what: "Leaves school to play with Mulligan and Baker, and then with Billy Cobham."
+    sources: [wp-john-scofield, st-john-scofield]

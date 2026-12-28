@@ -12,6 +12,8 @@ export const ERA_COLORS = {
   bebop: 'ink',
   cool: 'sky',
   hardbop: 'red',
+  free: 'white',
+  fusion: 'ink',
 } as const;
 
 export type EraMotif = keyof typeof ERA_COLORS;

@@ -1,0 +1,14 @@
+person: john-mclaughlin
+moves:
+  - to: london
+    left: "1961"
+    certainty: about
+    kind: home
+    what: "Leaves Yorkshire to play in London."
+    sources: [wp-john-mclaughlin, st-john-mclaughlin]
+  - from: london
+    to: new-york
+    left: "1969"
+    kind: home
+    what: "Joins Tony Williams's Lifetime."
+    sources: [st-john-mclaughlin, wp-john-mclaughlin]

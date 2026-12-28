@@ -1,0 +1,21 @@
+person: tony-williams
+moves:
+  - from: chicago
+    to: boston
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Moves with his parents when he is two."
+    sources: [st-tony-williams, wp-tony-williams]
+  - from: boston
+    to: new-york
+    left: "1962"
+    kind: home
+    what: "Goes to work for Jackie McLean at sixteen."
+    sources: [st-tony-williams, wp-tony-williams]
+  - from: new-york
+    to: san-francisco
+    left: "1977"
+    kind: home
+    what: "Moves to Marin County."
+    sources: [st-tony-williams, wp-tony-williams]

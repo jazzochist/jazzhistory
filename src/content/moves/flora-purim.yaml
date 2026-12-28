@@ -1,0 +1,23 @@
+person: flora-purim
+moves:
+  - from: rio-de-janeiro
+    to: los-angeles
+    left: "1966"
+    certainty: disputed
+    kind: long stay
+    what: "Leaves Brazil, and studies drama for a short time."
+    why: "She wanted to get away from the military government."
+    sources: [st-flora-purim]
+  - from: los-angeles
+    to: new-york
+    left: "1967"
+    kind: home
+    what: "Moves to New York and goes to every jam session."
+    sources: [st-flora-purim, wp-flora-purim]
+  - from: new-york
+    to: los-angeles
+    left: "1974"
+    until: "1976"
+    kind: long stay
+    what: "Is held in the federal prison at Terminal Island."
+    sources: [wp-flora-purim, st-flora-purim]

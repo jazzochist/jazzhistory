@@ -1,0 +1,9 @@
+person: alphonso-johnson
+moves:
+  - from: philadelphia
+    to: los-angeles
+    left: "2004"
+    certainty: about
+    kind: home
+    what: "Teaches at CalArts and at the University of Southern California."
+    sources: [st-alphonso-johnson]

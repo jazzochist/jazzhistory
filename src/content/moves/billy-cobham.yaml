@@ -1,0 +1,14 @@
+person: billy-cobham
+moves:
+  - from: colon
+    to: new-york
+    left: "1947"
+    kind: home
+    what: "Comes with his family when he is three."
+    sources: [hra-cobham, wp-billy-cobham]
+  - from: new-york
+    to: switzerland
+    left: "1985"
+    kind: home
+    what: "Moves to Switzerland."
+    sources: [wp-billy-cobham, hra-cobham]

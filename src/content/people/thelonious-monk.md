@@ -18,6 +18,6 @@ Monk's family moved to New York when he was four, to West 63rd Street. [@wp-thel
 
 He recorded for Blue Note from 1947 to 1952. [@wp-thelonious-monk, ency-monk] "'Round Midnight", "Ruby, My Dear" and "Straight, No Chaser" are from those years. The records did not sell. His playing seemed all wrong, with gaps, clashing notes and stiff fingers. It was exactly what he meant.
 
-In 1951 police found drugs in a car where he sat with his friend [[people/bud-powell|Bud Powell]]. They were probably Powell's. [@wp-thelonious-monk] For six years Monk could not work in New York clubs. [@wp-thelonious-monk, ency-monk] The ban ended in 1957, and a long run at the Five Spot that year, with John Coltrane, made his name. [@wp-thelonious-monk, ency-monk] In 1964 he was on the cover of *Time*. [@ency-monk, wp-thelonious-monk]
+In 1951 police found drugs in a car where he sat with his friend [[people/bud-powell|Bud Powell]]. They were probably Powell's. [@wp-thelonious-monk] For six years Monk could not work in New York clubs. [@wp-thelonious-monk, ency-monk] The ban ended in 1957, and a long run at the Five Spot that year, with [[people/john-coltrane|John Coltrane]], made his name. [@wp-thelonious-monk, ency-monk] In 1964 he was on the cover of *Time*. [@ency-monk, wp-thelonious-monk]
 
 He would stop and dance while his band played on. [@wp-thelonious-monk] He gave up concerts in the 1970s, and spent his last years in Weehawken, New Jersey, for the most part in the home of his patron, Pannonica de Koenigswarter. [@ency-monk]

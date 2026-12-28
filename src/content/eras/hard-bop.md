@@ -13,7 +13,7 @@ The name is from the middle of the 1950s. Nat Hentoff said it was the pianist an
 
 ## Two more bands
 
-[[people/max-roach|Max Roach]] and Clifford Brown began their quintet in Los Angeles in 1954, and [[people/sonny-rollins|Sonny Rollins]] joined the next year. It ended with a car crash in June 1956, when Brown and the pianist, Richie Powell, were killed. [@wp-clifford-brown, st-clifford-brown] [[people/miles-davis|Miles Davis]] formed his own quintet in 1955, with John Coltrane, [[people/red-garland|Red Garland]], [[people/paul-chambers|Paul Chambers]] and [[people/philly-joe-jones|Philly Joe Jones]]. [@wp-red-garland, wp-hard-bop]
+[[people/max-roach|Max Roach]] and Clifford Brown began their quintet in Los Angeles in 1954, and [[people/sonny-rollins|Sonny Rollins]] joined the next year. It ended with a car crash in June 1956, when Brown and the pianist, Richie Powell, were killed. [@wp-clifford-brown, st-clifford-brown] [[people/miles-davis|Miles Davis]] formed his own quintet in 1955, with [[people/john-coltrane|John Coltrane]], [[people/red-garland|Red Garland]], [[people/paul-chambers|Paul Chambers]] and [[people/philly-joe-jones|Philly Joe Jones]]. [@wp-red-garland, wp-hard-bop]
 
 ## Where they came from
 

@@ -1,0 +1,14 @@
+person: chick-corea
+moves:
+  - from: boston
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Goes to study at Columbia, and stays to play."
+    sources: [st-chick-corea, wp-chick-corea]
+  - to: tampa
+    left: "2021"
+    certainty: about
+    kind: home
+    what: "Is living in Tampa when he dies."
+    sources: [wp-chick-corea]

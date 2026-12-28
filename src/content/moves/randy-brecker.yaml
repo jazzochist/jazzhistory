@@ -1,0 +1,16 @@
+person: randy-brecker
+moves:
+  - from: philadelphia
+    to: bloomington-indiana
+    left: "1963"
+    until: "1966"
+    kind: long stay
+    what: "Studies at Indiana University."
+    sources: [wp-randy-brecker, st-randy-brecker]
+  - from: bloomington-indiana
+    to: new-york
+    left: "1966"
+    certainty: about
+    kind: home
+    what: "Moves to New York."
+    sources: [wp-randy-brecker, st-randy-brecker]

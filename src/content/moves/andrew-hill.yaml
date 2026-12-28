@@ -1,0 +1,42 @@
+person: andrew-hill
+moves:
+  - from: chicago
+    to: new-york
+    left: "1961"
+    kind: home
+    what: "Comes with Dinah Washington."
+    sources: [wp-andrew-hill, st-andrew-hill]
+  - from: new-york
+    to: los-angeles
+    left: "1962"
+    until: "1963"
+    certainty: about
+    kind: long stay
+    what: "Plays with Rahsaan Roland Kirk's quartet and at the Lighthouse."
+    sources: [wp-andrew-hill, st-andrew-hill]
+  - from: los-angeles
+    to: new-york
+    left: "1963"
+    kind: home
+    what: "Comes back and signs with Blue Note."
+    sources: [wp-andrew-hill, st-andrew-hill]
+  - from: new-york
+    to: san-francisco
+    left: "1973"
+    certainty: about
+    kind: home
+    what: "Settles in California with his wife."
+    sources: [st-andrew-hill, wp-andrew-hill]
+  - from: san-francisco
+    to: portland-oregon
+    left: "1989"
+    until: "1995"
+    kind: home
+    what: "Teaches at Portland State University."
+    sources: [wp-andrew-hill, st-andrew-hill]
+  - from: portland-oregon
+    to: new-york
+    left: "1995"
+    kind: home
+    what: "Moves back east, and from 2000 lives across the river in Jersey City."
+    sources: [wp-andrew-hill, st-andrew-hill]

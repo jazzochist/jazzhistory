@@ -1,0 +1,45 @@
+person: charlie-haden
+moves:
+  - from: springfield-missouri
+    to: los-angeles
+    left: "1957"
+    kind: home
+    what: "Saves the money from a job in television, and goes west to play jazz."
+    sources: [wp-charlie-haden, st-charlie-haden]
+  - from: los-angeles
+    to: new-york
+    left: "1959"
+    until: "1960"
+    kind: home
+    what: "Plays at the Five Spot with Ornette Coleman."
+    sources: [wp-charlie-haden, st-charlie-haden]
+  - from: new-york
+    to: los-angeles
+    left: "1960"
+    until: "1966"
+    certainty: about
+    kind: home
+    what: "Leaves Coleman, and is treated for heroin addiction at Synanon."
+    sources: [wp-charlie-haden, st-charlie-haden]
+  - from: los-angeles
+    to: new-york
+    left: "1966"
+    certainty: about
+    kind: home
+    what: "Returns to New York."
+    sources: [st-charlie-haden, wp-charlie-haden]
+  - from: new-york
+    to: lisbon
+    left: "1971"
+    until: "1971"
+    kind: tour
+    what: "Is arrested by the secret police after a concert with Coleman."
+    why: "He had dedicated a song to the independence movements in Portugal's African colonies."
+    sources: [wp-charlie-haden, st-charlie-haden]
+  - from: new-york
+    to: los-angeles
+    left: "1982"
+    certainty: about
+    kind: home
+    what: "Founds the jazz program at the California Institute of the Arts."
+    sources: [wp-charlie-haden, st-charlie-haden]

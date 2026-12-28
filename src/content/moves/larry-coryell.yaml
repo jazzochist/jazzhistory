@@ -1,0 +1,21 @@
+person: larry-coryell
+moves:
+  - to: seattle
+    left: "1961"
+    certainty: about
+    kind: long stay
+    what: "Studies at the University of Washington."
+    sources: [wp-larry-coryell]
+  - from: seattle
+    to: new-york
+    left: "1965"
+    kind: home
+    what: "Moves to New York in September."
+    sources: [wp-larry-coryell]
+  - from: new-york
+    to: orlando
+    left: "2007"
+    certainty: about
+    kind: home
+    what: "Marries for the last time, and lives in Orlando."
+    sources: [wp-larry-coryell]
