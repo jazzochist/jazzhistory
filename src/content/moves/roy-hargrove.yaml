@@ -1,0 +1,32 @@
+person: roy-hargrove
+moves:
+  - from: waco
+    to: dallas
+    left: "1979"
+    certainty: about
+    kind: home
+    what: "Moves with his family when he is nine."
+    sources: [wp-roy-hargrove]
+  - from: dallas
+    to: boston
+    left: "1988"
+    until: "1990"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee for eighteen months."
+    sources: [st-roy-hargrove, wp-roy-hargrove]
+  - from: boston
+    to: new-york
+    left: "1990"
+    certainty: about
+    kind: home
+    what: "Transfers to the New School, and lives near the clubs."
+    sources: [st-roy-hargrove, wp-roy-hargrove]
+  - from: new-york
+    to: cuba
+    left: "1996"
+    until: "1997"
+    certainty: about
+    kind: tour
+    what: "Records Habana with Cuban musicians."
+    sources: [st-roy-hargrove, wp-roy-hargrove]

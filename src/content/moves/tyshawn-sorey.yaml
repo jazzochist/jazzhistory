@@ -1,0 +1,29 @@
+person: tyshawn-sorey
+moves:
+  - from: newark
+    to: middletown
+    left: "2009"
+    until: "2011"
+    kind: long stay
+    what: "Studies composition with Anthony Braxton at Wesleyan."
+    sources: [wp-tyshawn-sorey]
+  - from: middletown
+    to: new-york
+    left: "2011"
+    until: "2017"
+    kind: long stay
+    what: "Works for his doctorate at Columbia."
+    sources: [wp-tyshawn-sorey, st-tyshawn-sorey]
+  - from: new-york
+    to: middletown
+    left: "2017"
+    until: "2020"
+    kind: long stay
+    what: "Goes back to Wesleyan to teach."
+    sources: [wp-tyshawn-sorey, st-tyshawn-sorey]
+  - from: middletown
+    to: philadelphia
+    left: "2020"
+    kind: home
+    what: "Joins the University of Pennsylvania."
+    sources: [wp-tyshawn-sorey]

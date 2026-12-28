@@ -1,0 +1,9 @@
+person: chris-potter
+moves:
+  - from: columbia-south-carolina
+    to: new-york
+    left: "1989"
+    certainty: about
+    kind: home
+    what: "Leaves for college, first at the New School."
+    sources: [wp-chris-potter, st-chris-potter]

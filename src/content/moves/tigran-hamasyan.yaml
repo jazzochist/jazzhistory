@@ -1,0 +1,25 @@
+person: tigran-hamasyan
+moves:
+  - from: gyumri
+    to: yerevan
+    left: "1997"
+    certainty: about
+    kind: home
+    what: "Moves to the capital with his family."
+    sources: [wp-tigran-hamasyan]
+  - from: yerevan
+    to: los-angeles
+    left: "2003"
+    certainty: about
+    kind: home
+    what: "Moves to California with his family at sixteen."
+    why: "His parents thought there would be better chances there for a musician and a painter."
+    sources: [wp-tigran-hamasyan, st-tigran-hamasyan]
+  - from: los-angeles
+    to: yerevan
+    left: "2013"
+    certainty: about
+    kind: home
+    what: "Spends more and more time in Armenia, and settles there."
+    why: "Family, and the pull of the country's culture."
+    sources: [wp-tigran-hamasyan, straight-tigran]

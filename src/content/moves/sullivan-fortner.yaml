@@ -1,0 +1,17 @@
+person: sullivan-fortner
+moves:
+  - from: new-orleans
+    to: oberlin
+    left: "2004"
+    until: "2008"
+    certainty: about
+    kind: long stay
+    what: "Studies at the Oberlin Conservatory."
+    sources: [wp-sullivan-fortner, st-sullivan-fortner]
+  - from: oberlin
+    to: new-york
+    left: "2008"
+    certainty: about
+    kind: home
+    what: "Goes on to the Manhattan School of Music."
+    sources: [wp-sullivan-fortner, st-sullivan-fortner]

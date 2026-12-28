@@ -1,0 +1,9 @@
+person: kenny-garrett
+moves:
+  - from: detroit
+    to: new-york
+    left: "1980"
+    certainty: about
+    kind: home
+    what: "Settles in the city after three and a half years with the Duke Ellington Orchestra."
+    sources: [st-kenny-garrett]

@@ -1,0 +1,21 @@
+person: terri-lyne-carrington
+moves:
+  - from: boston
+    to: new-york
+    left: "1983"
+    kind: home
+    what: "Moves at eighteen, on Jack DeJohnette's advice."
+    sources: [wp-terri-lyne-carrington, st-terri-lyne-carrington]
+  - from: new-york
+    to: los-angeles
+    left: "1989"
+    kind: home
+    what: "Plays in the band of The Arsenio Hall Show."
+    sources: [st-terri-lyne-carrington, wp-terri-lyne-carrington]
+  - from: los-angeles
+    to: boston
+    left: "2005"
+    certainty: about
+    kind: home
+    what: "Goes back to Berklee to teach."
+    sources: [st-terri-lyne-carrington, wp-terri-lyne-carrington]

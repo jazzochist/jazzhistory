@@ -1,0 +1,24 @@
+person: branford-marsalis
+moves:
+  - from: new-orleans
+    to: baton-rouge
+    left: "1978"
+    until: "1979"
+    certainty: about
+    kind: long stay
+    what: "Studies with Alvin Batiste at Southern University."
+    sources: [wp-branford-marsalis]
+  - from: baton-rouge
+    to: boston
+    left: "1979"
+    until: "1980"
+    certainty: about
+    kind: long stay
+    what: "Goes on to Berklee, on Batiste's advice, and leaves it to tour."
+    sources: [wp-branford-marsalis, st-branford-marsalis]
+  - from: durham
+    to: new-orleans
+    left: "2024"
+    kind: home
+    what: "Moves home to run the Ellis Marsalis Center for Music."
+    sources: [wp-branford-marsalis]

@@ -4,7 +4,7 @@ kind: city
 country: United States
 continent: North America
 line: "Bennie Moten hired the best players in the territory and laid the ground for Count Basie."
-column: 27
+column: 30
 sources: [eaach-scott, wp-james-scott, wp-bennie-moten, wp-mary-lou-williams, bakers-count-basie, wp-count-basie, pendergast-mcshann, ohs-mcshann]
 ---
 Two Kansas Cities face each other across the state line, and musicians worked in both. [[people/james-scott|James Scott]] came in 1914 to teach and to play for silent films. [@eaach-scott, wp-james-scott]

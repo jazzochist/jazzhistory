@@ -1,0 +1,8 @@
+person: marquis-hill
+moves:
+  - from: chicago
+    to: new-york
+    left: "2014"
+    kind: home
+    what: "Moves in the year he wins the Monk competition, and goes home often."
+    sources: [wp-marquis-hill, st-marquis-hill]

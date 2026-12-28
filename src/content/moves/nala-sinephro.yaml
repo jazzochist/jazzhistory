@@ -1,0 +1,17 @@
+person: nala-sinephro
+moves:
+  - from: belgium
+    to: boston
+    left: "2016"
+    until: "2017"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee for one year."
+    sources: [wp-nala-sinephro]
+  - from: boston
+    to: london
+    left: "2018"
+    certainty: about
+    kind: home
+    what: "Moves to London and finds her band."
+    sources: [wp-nala-sinephro, st-nala-sinephro]

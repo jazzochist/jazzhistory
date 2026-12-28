@@ -1,0 +1,16 @@
+person: ari-hoenig
+moves:
+  - from: philadelphia
+    to: denton
+    left: "1992"
+    until: "1995"
+    certainty: about
+    kind: long stay
+    what: "Studies at the University of North Texas."
+    sources: [st-ari-hoenig]
+  - from: denton
+    to: new-york
+    left: "1995"
+    kind: home
+    what: "Transfers to a college in New Jersey to be near the city, and later settles in Brooklyn."
+    sources: [st-ari-hoenig]

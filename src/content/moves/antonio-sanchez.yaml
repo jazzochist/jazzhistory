@@ -1,0 +1,15 @@
+person: antonio-sanchez
+moves:
+  - from: mexico
+    to: boston
+    left: "1993"
+    kind: home
+    what: "Leaves the conservatory in Mexico City for Berklee."
+    sources: [wp-antonio-sanchez, st-antonio-sanchez]
+  - from: boston
+    to: new-york
+    left: "2006"
+    certainty: about
+    kind: home
+    what: "Joins the teachers at New York University."
+    sources: [wp-antonio-sanchez]

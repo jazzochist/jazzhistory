@@ -1,0 +1,31 @@
+person: shabaka-hutchings
+moves:
+  - from: birmingham-england
+    to: barbados
+    left: "1990"
+    certainty: about
+    kind: home
+    what: "Is taken to Barbados, where his parents come from."
+    sources: [wp-shabaka-hutchings, rs-british-jazz]
+  - from: barbados
+    to: birmingham-england
+    left: "2000"
+    certainty: about
+    kind: home
+    what: "Comes back to England at sixteen, and studies with Courtney Pine."
+    sources: [st-shabaka-hutchings]
+  - from: birmingham-england
+    to: london
+    left: "2003"
+    certainty: about
+    kind: home
+    what: "Goes to the Guildhall School at nineteen."
+    sources: [st-shabaka-hutchings, wp-shabaka-hutchings]
+  - from: london
+    to: south-africa
+    left: "2012"
+    until: "2016"
+    certainty: about
+    kind: long stay
+    what: "Goes back and forth for about four years, and records with the Ancestors."
+    sources: [st-shabaka-hutchings, wp-shabaka-hutchings]

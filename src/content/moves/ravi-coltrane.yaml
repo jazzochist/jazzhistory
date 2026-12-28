@@ -1,0 +1,22 @@
+person: ravi-coltrane
+moves:
+  - from: long-island
+    to: los-angeles
+    left: "1967"
+    certainty: about
+    kind: home
+    what: "Is taken west by his mother after his father dies."
+    sources: [st-ravi-coltrane, wp-ravi-coltrane]
+  - from: los-angeles
+    to: new-york
+    left: "1991"
+    kind: home
+    what: "Moves east after his studies, and joins Elvin Jones."
+    sources: [wp-ravi-coltrane, st-ravi-coltrane]
+  - from: new-york
+    to: india
+    left: "2005"
+    until: "2005"
+    kind: tour
+    what: "Tours for the State Department, and meets Ravi Shankar."
+    sources: [wp-ravi-coltrane]

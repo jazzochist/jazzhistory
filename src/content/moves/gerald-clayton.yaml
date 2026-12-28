@@ -1,0 +1,20 @@
+person: gerald-clayton
+moves:
+  - from: utrecht
+    to: los-angeles
+    left: "1985"
+    kind: home
+    what: "Is taken to California by his family when he is one."
+    sources: [st-gerald-clayton]
+  - from: los-angeles
+    to: new-york
+    left: "2007"
+    kind: home
+    what: "Moves for the music."
+    sources: [st-gerald-clayton]
+  - from: new-york
+    to: los-angeles
+    left: "2017"
+    kind: home
+    what: "Goes back, to El Segundo, on the beach."
+    sources: [st-gerald-clayton]
