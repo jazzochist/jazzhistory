@@ -14,10 +14,18 @@ const sheets = new Set();
 const views = [];
 const scripts = [];
 const index = [];
+const pictures = new Set();
 let frame;
 
+// Pictures are copied beside the page as they are met.
+const withPictures = (html) =>
+  html.replace(/\/_astro\/([\w.-]+\.(?:webp|jpe?g|png|avif))/g, (_, f) => {
+    pictures.add(f);
+    return `art/${f}`;
+  });
+
 const relink = (html) =>
-  html.replace(/href="([/#][^"]*)"/g, (_, link) => {
+  withPictures(html).replace(/href="([/#][^"]*)"/g, (_, link) => {
     const [, path, query = '', anchor = ''] = link.match(/^([^?#]*)(\?[^#]*)?(?:#(.*))?$/);
     const view = path ? `href="#${viewOf(path)}"` : 'href="#"';
     return view + (path ? '' : ' data-here') + (query && ` data-query="${query}"`) + (anchor && ` data-anchor="${anchor}"`);
@@ -46,6 +54,8 @@ for (const file of files) {
 
 rmSync(out, { recursive: true, force: true });
 mkdirSync(join(out, 'fonts'), { recursive: true });
+mkdirSync(join(out, 'art'), { recursive: true });
+for (const f of pictures) copyFileSync(join('dist/_astro', f), join(out, 'art', f));
 const css = [...sheets].map(read).join('\n').replace(/url\(\/_astro\/([^)]+)\)/g, (_, f) => {
   copyFileSync(join('dist/_astro', f), join(out, 'fonts', f));
   return `url(fonts/${f})`;
@@ -60,7 +70,7 @@ writeFileSync(join(out, 'index.html'), `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Storyville</title>
-<meta name="claude:search" content="Storyville, a jazz history knowledgebase covering New Orleans to Chicago, 1897 to 1928. Browse musicians, recordings, places, stories and checked facts, follow musicians from city to city on a chart, and search every entry. Bold record-sleeve design in red, sky blue and black.">
+<meta name="claude:search" content="Storyville, a jazz history knowledgebase covering New Orleans to Chicago, 1897 to 1928. Browse musicians, recordings, places, stories and checked facts, follow musicians from city to city on a chart, and search every entry. Record-sleeve design in oxblood, kraft paper, shellac black and gold, with worn paper and period type.">
 <style>${css}\n${[...styles].join('\n')}</style>
 </head>
 <body>

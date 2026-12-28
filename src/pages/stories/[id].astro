@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Sources from '../../components/Sources.astro';
+import Picture from '../../components/Picture.astro';
+import { pictureFor } from '../../lib/art';
 import { knowledge } from '../../lib/content';
 import { References, renderBody } from '../../lib/markup';
 
@@ -10,15 +12,19 @@ export async function getStaticPaths() {
 const { story } = Astro.props;
 const { get } = await knowledge();
 const { data } = story;
+const picture = pictureFor(`stories/${story.id}`);
 const references = new References();
 const html = renderBody(story.body ?? '', references);
 data.sources.forEach((s) => references.number(s.id));
 ---
 <Base title={data.title} description={data.line} bar="red" kind="Story">
-  <div class="hero red">
-    <h1>{data.title}</h1>
-    <p>{data.line}</p>
-    <p class="facts">{data.years}</p>
+  <div class="split red">
+    <div class="hero">
+      <h1>{data.title}</h1>
+      <p>{data.line}</p>
+      <p class="facts">{data.years}</p>
+    </div>
+    {picture && <div class="art"><Picture src={picture} sizes="(max-width: 900px) 100vw, 40vw" first label /></div>}
   </div>
   <div class="two">
     <article class="prose" set:html={html} />

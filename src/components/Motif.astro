@@ -5,45 +5,45 @@ const { name } = Astro.props;
 ---
 <svg aria-hidden="true" viewBox="0 0 240 120" width="100%">
   {name === 'roots' && (
-    <><g fill="#d8341a">{[15, 105, 195].map((x) => <circle cx={x} cy="60" r="15" />)}</g><g fill="#7a7a7a">{[45, 75, 135, 165, 225].map((x) => <circle cx={x} cy="60" r="5" />)}</g></>
+    <><g fill="#b8371f">{[15, 105, 195].map((x) => <circle cx={x} cy="60" r="15" />)}</g><g fill="#8a7558">{[45, 75, 135, 165, 225].map((x) => <circle cx={x} cy="60" r="5" />)}</g></>
   )}
   {name === 'ragtime' && (
-    <><g fill="#141414">{[0, 60, 120, 180].map((x) => <rect x={x} y="78" width="30" height="42" />)}</g><g fill="#d8341a">{[15, 60, 90, 135, 180, 210].map((x) => <rect x={x} y="14" width="22" height="42" />)}</g></>
+    <><g fill="#171210">{[0, 60, 120, 180].map((x) => <rect x={x} y="78" width="30" height="42" />)}</g><g fill="#b8371f">{[15, 60, 90, 135, 180, 210].map((x) => <rect x={x} y="14" width="22" height="42" />)}</g></>
   )}
   {name === 'early' && (
-    <g fill="none" stroke-width="13"><path d="M0 26q30-26 60 0t60 0 60 0 60 0" stroke="#141414" /><path d="M0 62h44l22-20 34 36 30-30 26 14h84" stroke="#d8341a" /><path d="M0 104C70 104 80 78 130 92s60 18 110 4" stroke="#1d3f72" /></g>
+    <g fill="none" stroke-width="13"><path d="M0 26q30-26 60 0t60 0 60 0 60 0" stroke="#171210" /><path d="M0 62h44l22-20 34 36 30-30 26 14h84" stroke="#b8371f" /><path d="M0 104C70 104 80 78 130 92s60 18 110 4" stroke="#1f4257" /></g>
   )}
   {name === 'blues' && (
-    <><g fill="#fff">{[0, 60, 120, 180].map((x) => <rect x={x} y="0" width="50" height="30" />)}</g><g fill="#141414">{[0, 60].map((x) => <rect x={x} y="44" width="50" height="30" />)}</g><g fill="#fff">{[120, 180].map((x) => <rect x={x} y="44" width="50" height="30" />)}</g><rect y="88" width="50" height="30" fill="#a9cbe0" /><rect x="60" y="88" width="50" height="30" fill="#141414" /><g fill="#fff">{[120, 180].map((x) => <rect x={x} y="88" width="50" height="30" />)}</g></>
+    <><g fill="#f8f0de">{[0, 60, 120, 180].map((x) => <rect x={x} y="0" width="50" height="30" />)}</g><g fill="#171210">{[0, 60].map((x) => <rect x={x} y="44" width="50" height="30" />)}</g><g fill="#f8f0de">{[120, 180].map((x) => <rect x={x} y="44" width="50" height="30" />)}</g><rect y="88" width="50" height="30" fill="#d3a651" /><rect x="60" y="88" width="50" height="30" fill="#171210" /><g fill="#f8f0de">{[120, 180].map((x) => <rect x={x} y="88" width="50" height="30" />)}</g></>
   )}
   {name === 'chicago' && (
-    <><g fill="#141414"><rect x="0" y="50" width="38" height="70" /><rect x="100" y="64" width="38" height="56" /><rect x="150" y="40" width="38" height="80" /><rect x="200" y="74" width="38" height="46" /></g><rect x="50" width="38" height="120" fill="#d8341a" /></>
+    <><g fill="#171210"><rect x="0" y="50" width="38" height="70" /><rect x="100" y="64" width="38" height="56" /><rect x="150" y="40" width="38" height="80" /><rect x="200" y="74" width="38" height="46" /></g><rect x="50" width="38" height="120" fill="#b8371f" /></>
   )}
   {name === 'newyork' && (
-    <>{[0, 1, 2, 3, 4, 5].map((c) => [0, 1, 2].map((r) => <rect x={c * 41} y={r * 42} width="28" height="30" fill={(c * 2 + r * 3) % 5 === 0 ? '#d8341a' : (c + r) % 3 === 0 ? '#a9cbe0' : '#fff'} />))}</>
+    <>{[0, 1, 2, 3, 4, 5].map((c) => [0, 1, 2].map((r) => <rect x={c * 41} y={r * 42} width="28" height="30" fill={(c * 2 + r * 3) % 5 === 0 ? '#b8371f' : (c + r) % 3 === 0 ? '#d3a651' : '#f8f0de'} />))}</>
   )}
   {name === 'kansas' && (
-    <>{[0, 1, 2, 3].map((i) => <rect x={i * 62} y="0" width="40" height="120" fill={i === 3 ? '#d8341a' : '#141414'} />)}<rect y="50" width="240" height="14" fill="#a9cbe0" /></>
+    <>{[0, 1, 2, 3].map((i) => <rect x={i * 62} y="0" width="40" height="120" fill={i === 3 ? '#b8371f' : '#171210'} />)}<rect y="50" width="240" height="14" fill="#d3a651" /></>
   )}
   {name === 'swing' && (
-    <>{[0, 1, 2].map((r) => [0, 1, 2, 3, 4, 5, 6].map((c) => <circle cx={18 + c * 34} cy={20 + r * 40} r="14" fill={r === 0 ? '#fff' : r === 1 ? '#141414' : '#a9cbe0'} />))}</>
+    <>{[0, 1, 2].map((r) => [0, 1, 2, 3, 4, 5, 6].map((c) => <circle cx={18 + c * 34} cy={20 + r * 40} r="14" fill={r === 0 ? '#f8f0de' : r === 1 ? '#171210' : '#d3a651'} />))}</>
   )}
   {name === 'western' && (
-    <><g stroke="#141414" stroke-width="6">{[18, 46, 74, 102].map((y) => <path d={`M0 ${y}H240`} />)}</g><rect x="150" width="26" height="120" fill="#d8341a" /><g fill="#fff">{[40, 100, 210].map((x, i) => <circle cx={x} cy={[32, 88, 60][i]} r="11" />)}</g></>
+    <><g stroke="#171210" stroke-width="6">{[18, 46, 74, 102].map((y) => <path d={`M0 ${y}H240`} />)}</g><rect x="150" width="26" height="120" fill="#b8371f" /><g fill="#f8f0de">{[40, 100, 210].map((x, i) => <circle cx={x} cy={[32, 88, 60][i]} r="11" />)}</g></>
   )}
   {name === 'bebop' && (
-    <><path d="M0 100L30 40 52 84 80 10 104 70 122 34 150 108 176 22 200 90 240 14" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="bevel" /><g fill="#d8341a"><circle cx="80" cy="14" r="13" /><circle cx="176" cy="24" r="13" /></g></>
+    <><path d="M0 100L30 40 52 84 80 10 104 70 122 34 150 108 176 22 200 90 240 14" fill="none" stroke="#f8f0de" stroke-width="13" stroke-linejoin="bevel" /><g fill="#b8371f"><circle cx="80" cy="14" r="13" /><circle cx="176" cy="24" r="13" /></g></>
   )}
   {name === 'cool' && (
-    <><g fill="none" stroke="#1d3f72" stroke-width="7">{[30, 52, 74, 96].map((y) => <path d={`M0 ${y}q30 -18 60 0t60 0 60 0 60 0`} />)}</g><circle cx="182" cy="42" r="30" fill="#fff" /><rect x="34" width="10" height="120" fill="#d8341a" /></>
+    <><g fill="none" stroke="#1f4257" stroke-width="7">{[30, 52, 74, 96].map((y) => <path d={`M0 ${y}q30 -18 60 0t60 0 60 0 60 0`} />)}</g><circle cx="182" cy="42" r="30" fill="#f8f0de" /><rect x="34" width="10" height="120" fill="#b8371f" /></>
   )}
   {name === 'hardbop' && (
-    <><g fill="#141414">{[0, 48, 96, 144, 192].map((x, i) => <path d={`M${x} ${[70, 46, 58, 30, 50][i]}h38V120h-38z`} />)}</g><g fill="#fff">{[0, 48, 96, 144, 192].map((x, i) => <rect x={x} y={[52, 28, 40, 12, 32][i]} width="38" height="10" />)}</g><circle cx="211" cy="14" r="12" fill="#a9cbe0" /></>
+    <><g fill="#171210">{[0, 48, 96, 144, 192].map((x, i) => <path d={`M${x} ${[70, 46, 58, 30, 50][i]}h38V120h-38z`} />)}</g><g fill="#f8f0de">{[0, 48, 96, 144, 192].map((x, i) => <rect x={x} y={[52, 28, 40, 12, 32][i]} width="38" height="10" />)}</g><circle cx="211" cy="14" r="12" fill="#d3a651" /></>
   )}
   {name === 'free' && (
-    <><path d="M-6 88C40 8 66 128 104 54S150 6 168 66 214 118 248 20" fill="none" stroke="#141414" stroke-width="12" /><path d="M12 22L64 44 30 72z" fill="#d8341a" /><path d="M126 86l44 8-30 24z" fill="#a9cbe0" /><circle cx="204" cy="34" r="15" fill="#d8341a" /><rect x="86" y="8" width="26" height="12" fill="#1d3f72" transform="rotate(24 99 14)" /></>
+    <><path d="M-6 88C40 8 66 128 104 54S150 6 168 66 214 118 248 20" fill="none" stroke="#171210" stroke-width="12" /><path d="M12 22L64 44 30 72z" fill="#b8371f" /><path d="M126 86l44 8-30 24z" fill="#d3a651" /><circle cx="204" cy="34" r="15" fill="#b8371f" /><rect x="86" y="8" width="26" height="12" fill="#1f4257" transform="rotate(24 99 14)" /></>
   )}
   {name === 'fusion' && (
-    <><g fill="#d8341a">{[14, 30, 54, 84, 110, 76, 48, 66, 96, 58, 26, 12].map((h, i) => <rect x={2 + i * 20} y={60 - h / 2} width="12" height={h} />)}</g><path d="M0 60H240" stroke="#fff" stroke-width="6" /><g fill="#a9cbe0"><circle cx="30" cy="16" r="9" /><circle cx="212" cy="104" r="9" /></g></>
+    <><g fill="#b8371f">{[14, 30, 54, 84, 110, 76, 48, 66, 96, 58, 26, 12].map((h, i) => <rect x={2 + i * 20} y={60 - h / 2} width="12" height={h} />)}</g><path d="M0 60H240" stroke="#f8f0de" stroke-width="6" /><g fill="#d3a651"><circle cx="30" cy="16" r="9" /><circle cx="212" cy="104" r="9" /></g></>
   )}
 </svg>

@@ -1,6 +1,10 @@
 ---
 import '@fontsource-variable/archivo/wdth.css';
+import '@fontsource-variable/league-gothic';
+import '@fontsource/sorts-mill-goudy/400.css';
+import '@fontsource/sorts-mill-goudy/400-italic.css';
 import '../styles/global.css';
+import { hasPictures } from '../lib/art';
 
 interface Props {
   title: string;
@@ -59,6 +63,7 @@ const full = here === '/' ? title : `${title} | Storyville`;
       <a href="/about-the-name/">About the name</a>
       <a href="/sources/">Every source</a>
       <a href="/add/">Add to the record</a>
+      {hasPictures && <p>The pictures on this site are illustrations made with Midjourney. They are not photographs of the people or places described.</p>}
     </footer>
   </body>
 </html>

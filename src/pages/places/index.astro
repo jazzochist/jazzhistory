@@ -106,25 +106,25 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
   .hero h1 { max-width: 8em; }
   .filters { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: end; }
   .filters label { font-size: 15px; font-weight: 700; display: grid; gap: 4px; }
-  select, .clear { height: 44px; border: 2px solid var(--ink); background: #fff; padding: 0 10px; font-size: 16px; font-weight: 500; max-width: 100%; }
+  select, .clear { height: 44px; border: 2px solid var(--ink); background: #f8f0de; padding: 0 10px; font-size: 16px; font-weight: 500; max-width: 100%; }
   .clear { font-weight: 700; padding: 0 16px; cursor: pointer; }
-  .clear:hover { background: var(--ink); color: #fff; }
+  .clear:hover { background: var(--ink); color: #f8f0de; }
   .count { font-size: 20px; font-weight: 700; margin: 22px 0 14px; }
 
   .chart { position: relative; }
   .cities, .lines, .chart li { display: grid; grid-template-columns: 78px minmax(210px, 300px) minmax(0, 1fr); gap: 0 16px; }
-  .cities { position: sticky; top: 0; z-index: 2; background: #fff; border-bottom: 3px solid; }
+  .cities { position: sticky; top: 0; z-index: 2; background: #f8f0de; border-bottom: 3px solid; }
   .cities .track { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); align-items: end; padding: 8px 0 7px; }
   .cities .track span { justify-self: center; writing-mode: vertical-rl; rotate: 180deg; white-space: nowrap; font-size: 14px; line-height: 1; font-weight: 700; font-stretch: 80%; }
   .cities .off { visibility: hidden; }
   .lines { position: absolute; inset: 0; }
   .lines .track { grid-column: 3; position: relative; }
-  .lines .track i { top: 0; bottom: 0; width: 1px; background: #bdbdb8; }
+  .lines .track i { top: 0; bottom: 0; width: 1px; background: #cdbb99; }
   .lines .off { display: none; }
   .chart li { border-bottom: 1px solid; padding: 0; position: relative; }
   .chart li[hidden] { display: none; }
-  .year { font-size: 26px; line-height: 1; font-weight: 900; font-stretch: 75%; padding: 14px 0; }
-  .year small { display: block; font-size: 13px; font-weight: 600; font-stretch: 100%; line-height: 1.2; }
+  .year { font-size: 31px; line-height: 1; font-family: var(--display); font-weight: 400; padding: 14px 0; }
+  .year small { display: block; font-family: 'Archivo Variable', Arial, sans-serif; font-size: 13px; font-weight: 600; font-stretch: 100%; line-height: 1.2; }
   .who { padding: 12px 0; font-size: 15px; line-height: 1.35; }
   .who > a { font-size: 18px; font-weight: 800; text-decoration: none; }
   .who > a:hover { text-decoration: underline; }
@@ -138,7 +138,7 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
   .track i { position: absolute; top: 34px; }
   .line { height: 8px; margin-top: -4px; background: var(--red); }
   .left, .came { width: 18px; height: 18px; border-radius: 50%; translate: -50% -50%; }
-  .left { border: 5px solid var(--red); background: #fff; }
+  .left { border: 5px solid var(--red); background: #f8f0de; }
   .came { width: 24px; height: 24px; background: var(--red); }
   #none { font-size: 20px; padding: 24px 0; }
   .n { font-weight: 700; margin: 6px 0; }

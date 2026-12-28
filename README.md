@@ -41,6 +41,21 @@ The fields each kind needs are in `src/content.config.ts`.
 - Leave out `died` for a living musician, and let `active` end with the last year they are known to have worked.
 - `certainty` is `firm` (the default), `about` or `disputed`. A disputed date should have an entry in `checks`.
 
+### Pictures
+
+A page shows its picture as soon as a file with the right name is in `src/assets/art/`. Without one it shows its drawn shapes.
+
+| File | Where it shows |
+| --- | --- |
+| `home.jpg` | the sleeve on the front page, square |
+| `eras/bebop.jpg` | that era's sleeve and page, square |
+| `people/trumpet.jpg` | everyone whose first instrument is the trumpet or cornet, 5:4. The other names are in `src/lib/art.ts` |
+| `places/chicago.jpg`, `stories/congo-square.jpg` | the top of that page, 5:4 |
+
+Add `-2`, `-3` and so on for more than one, such as `people/trumpet-2.jpg`. They are shared out among the people who play it. Save files at about 2000 pixels wide.
+
+These are illustrations and are labelled that way. Do not add an invented picture of a real person, or one that could be taken for a historical photograph.
+
 ### A journey
 
 ```yaml

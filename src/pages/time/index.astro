@@ -59,32 +59,32 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
   .board { padding: 0 var(--gutter) 48px; --name: 180px; }
   .ticks, button { display: grid; grid-template-columns: var(--name) minmax(0, 1fr); }
   .era { display: inline-flex; align-items: center; gap: 12px; font-weight: 700; padding: 8px 0 20px; max-width: 100%; }
-  .era select { height: 44px; min-width: 0; border: 2px solid #fff; background: var(--ink); color: #fff; padding: 0 10px; font-size: 16px; }
+  .era select { height: 44px; min-width: 0; border: 2px solid #f8f0de; background: var(--ink); color: #f8f0de; padding: 0 10px; font-size: 16px; }
   .ticks { height: 30px; font-size: 14px; }
   .ticks span { position: relative; }
   .ticks i { position: absolute; font-style: normal; translate: -50% 0; }
   #lives { position: relative; }
-  #lives h2 { font-size: 21px; border-top: 1px solid #6e6e6e; padding: 12px 0 4px; }
-  button { width: 100%; border: 0; background: none; color: #fff; padding: 0; height: 30px; align-items: center; text-align: left; cursor: pointer; font-size: 16px; }
+  #lives h2 { font-size: 21px; border-top: 1px solid #6b5a47; padding: 12px 0 4px; }
+  button { width: 100%; border: 0; background: none; color: #f8f0de; padding: 0; height: 30px; align-items: center; text-align: left; cursor: pointer; font-size: 16px; }
   .track { position: relative; height: 100%; }
-  .track i { position: absolute; top: 50%; translate: 0 -50%; background: #8c8c8c; }
+  .track i { position: absolute; top: 50%; translate: 0 -50%; background: #94836b; }
   .life { height: 2px; }
   .work { height: 9px; }
   .name { white-space: nowrap; }
-  button:hover .work { background: #fff; }
-  button.near .work, button.near .life { background: var(--sky); }
-  button.near .name { font-weight: 700; color: var(--sky); }
-  button[aria-pressed='true'] .work, button[aria-pressed='true'] .life { background: #ff5a3c; }
+  button:hover .work { background: #f8f0de; }
+  button.near .work, button.near .life { background: var(--gold); }
+  button.near .name { font-weight: 700; color: var(--gold); }
+  button[aria-pressed='true'] .work, button[aria-pressed='true'] .life { background: #dc5f40; }
   button[aria-pressed='true'] .name { font-weight: 800; }
   #ties { position: absolute; inset: 0; pointer-events: none; }
-  #ties :global(i) { position: absolute; width: 2px; background: #fff; }
+  #ties :global(i) { position: absolute; width: 2px; background: #f8f0de; }
   .picked { padding: 44px var(--gutter) 52px; display: flex; flex-wrap: wrap; gap: 28px 72px; }
   .picked div { flex: 1 1 340px; }
   .picked ul { flex: 1 1 420px; }
-  .picked h2 { font-size: clamp(52px, 7vw, 92px); line-height: .86; font-stretch: 62%; margin-bottom: 14px; }
+  .picked h2 { font-size: clamp(52px, 7vw, 92px); line-height: .86; margin-bottom: 14px; }
   .picked .facts { font-weight: 700; }
   .picked .line { font-size: 20px; line-height: 1.4; margin: 10px 0 20px; max-width: 30em; }
-  .jump { display: block; width: max-content; max-width: 100%; position: sticky; bottom: 12px; margin: 20px 0 0 auto; padding: 13px 16px; background: var(--red); color: #fff; font-weight: 700; }
+  .jump { display: block; width: max-content; max-width: 100%; position: sticky; bottom: 12px; margin: 20px 0 0 auto; padding: 13px 16px; background: var(--red); color: #f8f0de; font-weight: 700; }
   [hidden] { display: none; }
   @media (max-width: 700px) {
     .jump { width: auto; }
