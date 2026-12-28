@@ -1,0 +1,20 @@
+person: vido-musso
+moves:
+  - to: detroit
+    left: "1920-07"
+    kind: home
+    what: "His family emigrates from Sicily."
+    sources: [wp-vido-musso]
+  - from: detroit
+    to: los-angeles
+    left: "1930"
+    certainty: about
+    kind: home
+    what: "Goes to California."
+    sources: [wp-vido-musso]
+  - from: los-angeles
+    to: new-york
+    left: "1936"
+    kind: long stay
+    what: "Joins Benny Goodman."
+    sources: [wp-vido-musso, dahr-musso]

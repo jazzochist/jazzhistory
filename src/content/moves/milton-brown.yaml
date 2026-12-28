@@ -1,0 +1,7 @@
+person: milton-brown
+moves:
+  - to: fort-worth
+    left: "1918"
+    kind: home
+    what: "His family moves to the city."
+    sources: [wp-milton-brown, tsha-brown]

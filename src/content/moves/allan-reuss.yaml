@@ -1,0 +1,8 @@
+person: allan-reuss
+moves:
+  - from: new-york
+    to: los-angeles
+    left: "1945"
+    kind: home
+    what: "Moves west for studio work."
+    sources: [wp-allan-reuss, bakers-allan-reuss]

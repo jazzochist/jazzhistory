@@ -1,0 +1,7 @@
+person: chu-berry
+moves:
+  - to: new-york
+    left: "1930-02"
+    kind: home
+    what: "Arrives with the Sammy Stewart band from Ohio."
+    sources: [bakers-chu-berry]

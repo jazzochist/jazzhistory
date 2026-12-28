@@ -1,0 +1,15 @@
+person: django-reinhardt
+moves:
+  - from: paris
+    to: new-york
+    left: "1946"
+    until: "1947-02"
+    kind: tour
+    what: "Tours the United States with Duke Ellington."
+    sources: [wp-django-reinhardt, pj-django-reinhardt]
+  - from: new-york
+    to: paris
+    left: "1947-02"
+    kind: home
+    what: "Goes home to France."
+    sources: [wp-django-reinhardt, pj-django-reinhardt]

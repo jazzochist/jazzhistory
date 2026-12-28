@@ -1,6 +1,6 @@
 # Storyville
 
-A jazz history knowledgebase. It starts with ragtime, New Orleans, Chicago, New York and Kansas City, up to about 1930, and is still growing.
+A jazz history knowledgebase. It runs from ragtime and New Orleans to the swing era and the first years of bebop, and is still growing.
 
 ## Run it
 

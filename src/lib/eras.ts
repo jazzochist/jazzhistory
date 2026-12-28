@@ -7,6 +7,9 @@ export const ERA_COLORS = {
   chicago: 'sky',
   newyork: 'ink',
   kansas: 'white',
+  swing: 'red',
+  western: 'sky',
+  bebop: 'ink',
 } as const;
 
 export type EraMotif = keyof typeof ERA_COLORS;

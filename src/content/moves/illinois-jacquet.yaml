@@ -1,0 +1,21 @@
+person: illinois-jacquet
+moves:
+  - to: houston
+    left: "1923"
+    certainty: about
+    kind: home
+    what: "His family leaves Louisiana when he is an infant."
+    sources: [wp-illinois-jacquet, tsha-jacquet]
+  - from: houston
+    to: los-angeles
+    left: "1939"
+    certainty: about
+    kind: home
+    what: "Goes west to play."
+    sources: [wp-illinois-jacquet]
+  - from: los-angeles
+    to: new-york
+    left: "1946"
+    kind: home
+    what: "Joins Count Basie."
+    sources: [wp-illinois-jacquet]

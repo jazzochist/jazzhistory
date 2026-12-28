@@ -1,0 +1,14 @@
+person: slam-stewart
+moves:
+  - to: boston
+    left: "1935"
+    certainty: about
+    kind: long stay
+    what: "Studies at the Boston Conservatory."
+    sources: [wp-slam-stewart, bakers-slam-stewart]
+  - from: boston
+    to: new-york
+    left: "1937"
+    kind: home
+    what: "Meets Slim Gaillard."
+    sources: [wp-slam-stewart, bakers-slam-stewart]

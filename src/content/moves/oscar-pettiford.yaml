@@ -1,0 +1,14 @@
+person: oscar-pettiford
+moves:
+  - from: minneapolis
+    to: new-york
+    left: "1943"
+    kind: home
+    what: "Arrives with the Charlie Barnet band."
+    sources: [ohs-pettiford, wp-oscar-pettiford]
+  - from: new-york
+    to: copenhagen
+    left: "1958"
+    kind: home
+    what: "Settles in Denmark."
+    sources: [wp-oscar-pettiford, ohs-pettiford]

@@ -1,0 +1,7 @@
+person: thelonious-monk
+moves:
+  - to: new-york
+    left: "1922"
+    kind: home
+    what: "His family leaves North Carolina for Manhattan."
+    sources: [wp-thelonious-monk, ency-monk]

@@ -1,0 +1,17 @@
+person: stephane-grappelli
+moves:
+  - from: paris
+    to: london
+    left: "1939"
+    until: "1946"
+    certainty: about
+    kind: long stay
+    what: "Is in London when war breaks out, and stays."
+    sources: [wp-stephane-grappelli, bakers-stephane-grappelli]
+  - from: london
+    to: paris
+    left: "1946"
+    certainty: about
+    kind: home
+    what: "Goes home after the war."
+    sources: [bakers-stephane-grappelli]

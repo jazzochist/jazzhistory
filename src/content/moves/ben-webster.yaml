@@ -1,0 +1,40 @@
+person: ben-webster
+moves:
+  - from: kansas-city
+    to: new-york
+    left: "1934-07"
+    kind: home
+    what: "Joins Fletcher Henderson."
+    sources: [bakers-ben-webster]
+  - from: new-york
+    to: kansas-city
+    left: "1950"
+    certainty: about
+    kind: long stay
+    what: "Goes back to his home town for a while."
+    sources: [bakers-ben-webster]
+  - from: kansas-city
+    to: new-york
+    left: "1952"
+    kind: home
+    what: "Returns to New York."
+    sources: [bakers-ben-webster]
+  - from: new-york
+    to: london
+    left: "1964-12"
+    kind: long stay
+    what: "Moves to Europe for good, first to London and Scandinavia."
+    sources: [bakers-ben-webster, wp-ben-webster]
+  - from: london
+    to: amsterdam
+    left: "1965"
+    certainty: about
+    kind: home
+    what: "Settles in the Netherlands for about three years."
+    sources: [wp-ben-webster]
+  - from: amsterdam
+    to: copenhagen
+    left: "1969"
+    kind: home
+    what: "Makes his last home in Denmark."
+    sources: [wp-ben-webster]

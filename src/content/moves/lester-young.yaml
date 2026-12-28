@@ -1,0 +1,28 @@
+person: lester-young
+moves:
+  - from: new-orleans
+    to: minneapolis
+    left: "1919"
+    certainty: about
+    kind: home
+    what: "His father moves the family band north."
+    sources: [wp-lester-young, bakers-lester-young]
+  - from: minneapolis
+    to: kansas-city
+    left: "1933"
+    kind: home
+    what: "Settles in Kansas City and meets Basie."
+    sources: [wp-lester-young, bakers-lester-young]
+  - from: kansas-city
+    to: new-york
+    left: "1936-12"
+    kind: home
+    what: "Arrives with the Count Basie band."
+    sources: [bakers-lester-young]
+  - from: new-york
+    to: los-angeles
+    left: "1941"
+    until: "1942"
+    kind: long stay
+    what: "Leads a small band with his brother Lee."
+    sources: [bakers-lester-young]

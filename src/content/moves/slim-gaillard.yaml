@@ -1,0 +1,24 @@
+person: slim-gaillard
+moves:
+  - from: detroit
+    to: new-york
+    left: "1937"
+    certainty: about
+    kind: home
+    what: "Looks for work as a musician."
+    sources: [cm-gaillard, st-gaillard]
+  - from: new-york
+    to: los-angeles
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Works in the clubs of Hollywood."
+    sources: [cm-gaillard]
+  - from: los-angeles
+    to: london
+    left: "1983"
+    certainty: about
+    kind: home
+    what: "Moves to Britain at about seventy."
+    why: "Dizzy Gillespie told him he would find work in Europe."
+    sources: [cm-gaillard, wp-slim-gaillard]

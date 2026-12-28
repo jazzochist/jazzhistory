@@ -25,4 +25,13 @@ const { name } = Astro.props;
   {name === 'kansas' && (
     <>{[0, 1, 2, 3].map((i) => <rect x={i * 62} y="0" width="40" height="120" fill={i === 3 ? '#d8341a' : '#141414'} />)}<rect y="50" width="240" height="14" fill="#a9cbe0" /></>
   )}
+  {name === 'swing' && (
+    <>{[0, 1, 2].map((r) => [0, 1, 2, 3, 4, 5, 6].map((c) => <circle cx={18 + c * 34} cy={20 + r * 40} r="14" fill={r === 0 ? '#fff' : r === 1 ? '#141414' : '#a9cbe0'} />))}</>
+  )}
+  {name === 'western' && (
+    <><g stroke="#141414" stroke-width="6">{[18, 46, 74, 102].map((y) => <path d={`M0 ${y}H240`} />)}</g><rect x="150" width="26" height="120" fill="#d8341a" /><g fill="#fff">{[40, 100, 210].map((x, i) => <circle cx={x} cy={[32, 88, 60][i]} r="11" />)}</g></>
+  )}
+  {name === 'bebop' && (
+    <><path d="M0 100L30 40 52 84 80 10 104 70 122 34 150 108 176 22 200 90 240 14" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="bevel" /><g fill="#d8341a"><circle cx="80" cy="14" r="13" /><circle cx="176" cy="24" r="13" /></g></>
+  )}
 </svg>

@@ -1,0 +1,9 @@
+person: mel-torme
+moves:
+  - from: chicago
+    to: los-angeles
+    left: "1943"
+    certainty: about
+    kind: home
+    what: "Goes to Hollywood for his first film."
+    sources: [wp-mel-torme]

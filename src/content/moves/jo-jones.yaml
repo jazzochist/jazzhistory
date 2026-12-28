@@ -1,0 +1,14 @@
+person: jo-jones
+moves:
+  - to: kansas-city
+    left: "1934"
+    certainty: about
+    kind: home
+    what: "Settles in Kansas City and plays for Basie."
+    sources: [bakers-jo-jones]
+  - from: kansas-city
+    to: new-york
+    left: "1936-12"
+    kind: home
+    what: "Arrives with the Count Basie band."
+    sources: [bakers-count-basie]

@@ -1,0 +1,25 @@
+person: bob-wills
+moves:
+  - to: fort-worth
+    left: "1929"
+    kind: long stay
+    what: "Leaves the Panhandle to play music for a living."
+    sources: [wp-bob-wills, tsha-wills]
+  - from: fort-worth
+    to: tulsa
+    left: "1934"
+    kind: home
+    what: "Finds a home for his band on station KVOO."
+    sources: [wp-bob-wills, tsha-wills]
+  - from: tulsa
+    to: los-angeles
+    left: "1943"
+    kind: long stay
+    what: "Moves to Hollywood after a short time in the Army and rebuilds the band."
+    sources: [wp-bob-wills]
+  - from: los-angeles
+    to: oklahoma-city
+    left: "1949"
+    kind: long stay
+    what: "Goes back to Oklahoma."
+    sources: [wp-bob-wills]

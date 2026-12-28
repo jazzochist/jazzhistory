@@ -1,0 +1,15 @@
+person: anita-oday
+moves:
+  - from: kansas-city
+    to: chicago
+    left: "1919"
+    certainty: about
+    kind: home
+    what: "Her family moves when she is a baby."
+    sources: [wp-anita-oday]
+  - from: chicago
+    to: new-york
+    left: "1941"
+    kind: long stay
+    what: "Joins Gene Krupa."
+    sources: [wp-anita-oday]

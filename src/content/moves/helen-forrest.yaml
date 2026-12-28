@@ -1,0 +1,10 @@
+person: helen-forrest
+moves:
+  - from: new-york
+    to: washington
+    left: "1937"
+    until: "1938"
+    certainty: about
+    kind: long stay
+    what: "Sings at the Madrillon club."
+    sources: [wp-helen-forrest, bandchirps-forrest]

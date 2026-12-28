@@ -1,0 +1,25 @@
+person: peggy-lee
+moves:
+  - to: los-angeles
+    left: "1938-03"
+    kind: long stay
+    what: "Tries Hollywood at seventeen."
+    sources: [wp-peggy-lee]
+  - to: chicago
+    left: "1941"
+    kind: long stay
+    what: "Sings at a hotel, where Benny Goodman hears her."
+    sources: [bakers-peggy-lee, wp-peggy-lee]
+  - from: chicago
+    to: new-york
+    left: "1941-08"
+    kind: long stay
+    what: "Joins the Goodman band."
+    sources: [wp-peggy-lee, bakers-peggy-lee]
+  - from: new-york
+    to: los-angeles
+    left: "1943-03"
+    certainty: about
+    kind: home
+    what: "Leaves the band and settles in California."
+    sources: [wp-peggy-lee, bakers-peggy-lee]

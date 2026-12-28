@@ -1,0 +1,15 @@
+person: tommy-dorsey
+moves:
+  - from: baltimore
+    to: detroit
+    left: "1923"
+    certainty: about
+    kind: long stay
+    what: "Follows his brother into the Goldkette band."
+    sources: [wp-tommy-dorsey]
+  - from: detroit
+    to: new-york
+    left: "1925"
+    kind: home
+    what: "Joins the California Ramblers."
+    sources: [wp-tommy-dorsey]

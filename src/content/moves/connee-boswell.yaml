@@ -1,0 +1,22 @@
+person: connee-boswell
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1928"
+    kind: long stay
+    what: "The sisters take their act north."
+    sources: [soren-boswell, st-boswell]
+  - from: chicago
+    to: los-angeles
+    left: "1929"
+    until: "1930"
+    certainty: about
+    kind: long stay
+    what: "Sing on the radio."
+    sources: [soren-boswell]
+  - from: los-angeles
+    to: new-york
+    left: "1930"
+    kind: home
+    what: "National radio makes them famous."
+    sources: [wp-connee-boswell, st-boswell]

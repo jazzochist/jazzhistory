@@ -1,0 +1,20 @@
+person: glenn-miller
+moves:
+  - to: los-angeles
+    left: "1926"
+    certainty: about
+    kind: long stay
+    what: "Leaves college for band work and joins Ben Pollack."
+    sources: [pj-glenn-miller]
+  - from: los-angeles
+    to: new-york
+    left: "1928"
+    kind: home
+    what: "Arrives with the Pollack band."
+    sources: [wp-glenn-miller, pj-glenn-miller]
+  - from: new-york
+    to: london
+    left: "1944-06"
+    kind: service
+    what: "Takes his Army Air Forces orchestra to England."
+    sources: [pj-glenn-miller]

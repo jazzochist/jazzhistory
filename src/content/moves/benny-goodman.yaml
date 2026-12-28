@@ -1,0 +1,23 @@
+person: benny-goodman
+moves:
+  - from: chicago
+    to: los-angeles
+    left: "1925"
+    certainty: about
+    kind: long stay
+    what: "Joins Ben Pollack at sixteen."
+    sources: [pj-benny-goodman]
+  - from: chicago
+    to: new-york
+    left: "1929"
+    certainty: about
+    kind: home
+    what: "Leaves Pollack and works as a studio player."
+    sources: [pj-benny-goodman, wp-benny-goodman]
+  - from: new-york
+    to: los-angeles
+    left: "1935"
+    until: "1935-09"
+    kind: tour
+    what: "A cross-country tour that ends in triumph at the Palomar on 21 August."
+    sources: [pj-benny-goodman, wp-benny-goodman]

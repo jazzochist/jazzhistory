@@ -1,0 +1,23 @@
+person: adolph-hofner
+moves:
+  - to: san-antonio
+    left: "1928"
+    certainty: about
+    kind: home
+    what: "His family moves to the city."
+    sources: [tsha-hofner, wp-adolph-hofner]
+  - from: san-antonio
+    to: los-angeles
+    left: "1945"
+    until: "1948"
+    certainty: about
+    kind: long stay
+    what: "Works in dance halls around the city."
+    sources: [tsha-hofner, wp-adolph-hofner]
+  - from: los-angeles
+    to: san-antonio
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Goes home."
+    sources: [tsha-hofner]

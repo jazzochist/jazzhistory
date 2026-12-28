@@ -1,0 +1,29 @@
+person: roy-eldridge
+moves:
+  - from: pittsburgh
+    to: new-york
+    left: "1930-11"
+    kind: home
+    what: "Plays in Harlem dance bands."
+    sources: [wp-roy-eldridge, bakers-roy-eldridge]
+  - from: new-york
+    to: chicago
+    left: "1936"
+    kind: long stay
+    what: "Leads a band at the Three Deuces."
+    sources: [wp-roy-eldridge, bakers-roy-eldridge]
+  - from: chicago
+    to: new-york
+    left: "1938"
+    certainty: about
+    kind: home
+    what: "Returns to New York."
+    sources: [bakers-roy-eldridge]
+  - from: new-york
+    to: paris
+    left: "1950"
+    until: "1951"
+    kind: long stay
+    what: "Stays on after a tour with Benny Goodman."
+    why: "He was tired of being turned away from hotels and restaurants at home."
+    sources: [wp-roy-eldridge, bakers-roy-eldridge]

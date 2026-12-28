@@ -1,0 +1,15 @@
+person: maxine-sullivan
+moves:
+  - from: pittsburgh
+    to: new-york
+    left: "1937"
+    kind: home
+    what: "Comes to look for work and is hired at the Onyx Club."
+    sources: [st-sullivan, wp-maxine-sullivan]
+  - from: new-york
+    to: london
+    left: "1948"
+    until: "1948"
+    kind: tour
+    what: "First of two working trips to Britain."
+    sources: [st-sullivan]

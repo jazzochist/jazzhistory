@@ -1,0 +1,14 @@
+person: sid-weiss
+moves:
+  - to: new-york
+    left: "1931"
+    certainty: about
+    kind: home
+    what: "Begins to play professionally."
+    sources: [wp-sid-weiss, bakers-sid-weiss]
+  - from: new-york
+    to: los-angeles
+    left: "1954-08"
+    kind: home
+    what: "Moves west and leaves full-time music."
+    sources: [bakers-sid-weiss, wp-sid-weiss]

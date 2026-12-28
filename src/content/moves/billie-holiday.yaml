@@ -1,0 +1,16 @@
+person: billie-holiday
+moves:
+  - from: baltimore
+    to: new-york
+    left: "1929"
+    certainty: about
+    kind: home
+    what: "Joins her mother in Harlem."
+    sources: [wp-billie-holiday, wwh-holiday]
+  - from: new-york
+    to: london
+    left: "1954"
+    until: "1954"
+    kind: tour
+    what: "First tour of Europe."
+    sources: [wp-billie-holiday]
