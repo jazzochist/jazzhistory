@@ -1,7 +1,7 @@
 ---
 name: Nubya Garcia
 sort: Garcia, Nubya
-line: "She went to the free music classes in Camden on Saturdays, and is now a patron of the Camden Music Trust."
+line: "She went to music classes in Camden on Saturdays, and is now a patron of the Camden Music Trust."
 does: "Saxophonist, composer and bandleader"
 group: Reeds
 born: { date: "1991", place: "London" }
