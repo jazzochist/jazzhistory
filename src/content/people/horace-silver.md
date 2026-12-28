@@ -19,7 +19,7 @@ sources: [wp-horace-silver, st-horace-silver, wp-blue-mitchell, wp-sonny-rollins
 ---
 Silver's father came from the island of Maio in Cape Verde, and taught him the folk songs of the islands. [@wp-horace-silver] He heard [[people/jimmie-lunceford|Jimmie Lunceford]]'s band when he was eleven and decided to be a musician. [@wp-horace-silver] He played tenor saxophone as well as piano, but he had a curved spine, which made the horn hard for him and kept him out of the Army. [@wp-horace-silver]
 
-He was working in a club in Hartford in 1950 when [[people/stan-getz|Stan Getz]] played there with his trio. Getz took the whole trio on the road. [@wp-horace-silver, st-horace-silver] Silver then moved to New York. In 1952 [[people/lou-donaldson|Lou Donaldson]] had to miss a session at Blue Note, and the producer, Alfred Lion, gave Silver the time. He stayed with the label for twenty-eight years. [@wp-horace-silver]
+He was working in a club in Hartford in 1950 when [[people/stan-getz|Stan Getz]] played there with his trio. Getz took the whole trio on the road. [@wp-horace-silver, st-horace-silver] Silver then moved to New York. In 1952 [[people/lou-donaldson|Lou Donaldson]] had to miss a session at Blue Note, and the producer, [[people/alfred-lion|Alfred Lion]], gave Silver the time. He stayed with the label for twenty-eight years. [@wp-horace-silver]
 
 ## The Preacher
 

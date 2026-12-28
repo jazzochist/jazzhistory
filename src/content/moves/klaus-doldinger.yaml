@@ -1,0 +1,9 @@
+person: klaus-doldinger
+moves:
+  - from: germany
+    to: new-orleans
+    left: "1960"
+    until: "1960"
+    kind: tour
+    what: "Tours the United States, and is made an honorary citizen."
+    sources: [wp-klaus-doldinger, zdf-doldinger]

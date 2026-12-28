@@ -1,0 +1,37 @@
+person: attila-zoller
+moves:
+  - to: vienna
+    left: "1948-10"
+    until: "1954"
+    certainty: about
+    kind: home
+    what: "Crosses the mountains from Hungary on foot, and starts a band."
+    why: "The Soviet Union was closing the border."
+    sources: [vjc-zoller, wp-attila-zoller]
+  - from: vienna
+    to: germany
+    left: "1954"
+    until: "1959"
+    certainty: about
+    kind: home
+    what: "Plays with Jutta Hipp and Hans Koller."
+    sources: [wp-attila-zoller, bmc-zoller]
+  - from: germany
+    to: lenox
+    left: "1959"
+    until: "1959"
+    kind: long stay
+    what: "Has a scholarship to the School of Jazz."
+    sources: [wp-attila-zoller, bmc-zoller]
+  - from: lenox
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Stays in the United States."
+    sources: [vjc-zoller]
+  - from: new-york
+    to: vermont
+    left: "1974"
+    kind: home
+    what: "Starts the classes that become the Vermont Jazz Center."
+    sources: [vjc-zoller, bmc-zoller]

@@ -1,0 +1,9 @@
+person: alexander-von-schlippenbach
+moves:
+  - from: germany
+    to: cologne
+    left: "1959"
+    until: "1964"
+    kind: long stay
+    what: "Studies composition with Bernd Alois Zimmermann."
+    sources: [sg-schlippenbach, wp-alexander-von-schlippenbach]

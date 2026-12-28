@@ -1,0 +1,9 @@
+person: gunter-sommer
+moves:
+  - from: dresden
+    to: germany
+    left: "1988"
+    until: "1988"
+    kind: tour
+    what: "Tours West Germany with Günter Grass, and has to fight for the right to do it again."
+    sources: [ency-sommer]

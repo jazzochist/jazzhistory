@@ -1,0 +1,16 @@
+person: emil-mangelsdorff
+moves:
+  - from: frankfurt
+    to: russia
+    left: "1943"
+    until: "1949"
+    kind: service
+    what: "Is sent to the Russian front after a prison term, and becomes a prisoner of war."
+    why: "The Gestapo had arrested him."
+    sources: [iwm-hotclub, wp-emil-mangelsdorff]
+  - from: russia
+    to: frankfurt
+    left: "1949"
+    kind: home
+    what: "Comes home, and decides to be a musician."
+    sources: [wp-emil-mangelsdorff]

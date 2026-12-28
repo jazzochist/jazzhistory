@@ -1,0 +1,31 @@
+person: benny-bailey
+moves:
+  - from: new-york
+    to: sweden
+    left: "1953"
+    until: "1959"
+    certainty: about
+    kind: home
+    what: "Leaves Lionel Hampton’s band on tour, and later joins Harry Arnold’s."
+    sources: [aaj-bailey, wp-benny-bailey]
+  - from: sweden
+    to: new-york
+    left: "1960"
+    until: "1960"
+    kind: long stay
+    what: "Goes home for a short time with Quincy Jones, and records Big Brass."
+    sources: [aaj-bailey, wp-benny-bailey]
+  - from: new-york
+    to: germany
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Settles in Germany."
+    sources: [aaj-bailey, wp-benny-bailey]
+  - from: germany
+    to: amsterdam
+    left: "1980"
+    certainty: about
+    kind: home
+    what: "Moves to the Netherlands for the rest of his life."
+    sources: [wp-benny-bailey]

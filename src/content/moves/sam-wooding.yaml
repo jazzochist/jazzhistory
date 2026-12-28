@@ -1,0 +1,39 @@
+person: sam-wooding
+moves:
+  - from: new-york
+    to: berlin
+    left: "1925-05-06"
+    until: "1925-07"
+    kind: tour
+    what: "Sails with the Chocolate Kiddies and opens at the Admiralspalast on 25 May."
+    sources: [wp-chocolate-kiddies]
+  - from: berlin
+    to: hamburg
+    left: "1925-07-28"
+    until: "1925-08-24"
+    kind: tour
+    what: "Plays thirty-two shows at the Thalia Theater."
+    sources: [wp-chocolate-kiddies]
+  - from: hamburg
+    to: stockholm
+    left: "1925-08-25"
+    until: "1925-09-14"
+    kind: tour
+    what: "Takes the show to Sweden."
+    sources: [wp-chocolate-kiddies]
+  - from: stockholm
+    to: copenhagen
+    left: "1925-09-15"
+    until: "1925-09-25"
+    kind: tour
+    what: "Plays in the Circus Building."
+    sources: [wp-chocolate-kiddies]
+  - from: new-york
+    to: berlin
+    left: "1928"
+    until: "1931"
+    certainty: about
+    kind: long stay
+    what: "Goes back to Europe, and plays all over the Continent."
+    why: "Europe had work for the band, and listened to it."
+    sources: [st-sam-wooding]

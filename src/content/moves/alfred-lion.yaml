@@ -1,0 +1,26 @@
+person: alfred-lion
+moves:
+  - from: berlin
+    to: new-york
+    left: "1926"
+    until: "1927"
+    certainty: about
+    kind: home
+    what: "Emigrates and works on the docks, until he is attacked and goes home."
+    sources: [wp-alfred-lion, forward-bluenote]
+  - from: berlin
+    to: santiago
+    left: "1933"
+    until: "1936"
+    certainty: about
+    kind: home
+    what: "Leaves for Chile when the Nazis come to power."
+    why: "He was Jewish."
+    sources: [forward-bluenote, jmb-bluenote, wp-alfred-lion]
+  - from: santiago
+    to: new-york
+    left: "1937"
+    certainty: about
+    kind: home
+    what: "Settles in New York, and starts Blue Note in 1939."
+    sources: [wp-alfred-lion, forward-bluenote]

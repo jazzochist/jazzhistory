@@ -1,0 +1,9 @@
+person: jeanne-lee
+moves:
+  - from: new-york
+    to: germany
+    left: "1967"
+    certainty: about
+    kind: long stay
+    what: "Begins to work with Gunter Hampel, and divides her time between two continents."
+    sources: [wp-jeanne-lee, sg-hampel]

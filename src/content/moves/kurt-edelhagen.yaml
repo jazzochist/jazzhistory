@@ -1,0 +1,15 @@
+person: kurt-edelhagen
+moves:
+  - from: frankfurt
+    to: baden-baden
+    left: "1949"
+    until: "1957"
+    kind: home
+    what: "Leads the radio band in Nuremberg, and from 1952 in Baden-Baden."
+    sources: [jl-edelhagen, wp-kurt-edelhagen]
+  - from: baden-baden
+    to: cologne
+    left: "1957-04"
+    kind: home
+    what: "Takes over the big band of the West German Radio."
+    sources: [jl-edelhagen, rjr-berendt]

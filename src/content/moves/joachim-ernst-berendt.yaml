@@ -1,0 +1,9 @@
+person: joachim-ernst-berendt
+moves:
+  - from: berlin
+    to: baden-baden
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Helps to set up the new radio station in the French zone."
+    sources: [wp-joachim-ernst-berendt]

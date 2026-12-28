@@ -1,0 +1,9 @@
+person: manfred-eicher
+moves:
+  - from: berlin
+    to: munich
+    left: "1969"
+    certainty: about
+    kind: home
+    what: "Starts ECM."
+    sources: [wp-manfred-eicher, wp-ecm]

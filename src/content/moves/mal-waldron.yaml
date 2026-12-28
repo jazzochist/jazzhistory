@@ -1,0 +1,34 @@
+person: mal-waldron
+moves:
+  - from: new-york
+    to: paris
+    left: "1965"
+    until: "1966"
+    certainty: about
+    kind: home
+    what: "Goes to write the music for a film, and stays in Europe."
+    why: "He wanted to leave the jazz life and its drugs."
+    sources: [nicholson-waldron, wp-mal-waldron]
+  - from: paris
+    to: italy
+    left: "1966"
+    until: "1967"
+    certainty: about
+    kind: long stay
+    what: "Moves on to Italy."
+    sources: [nicholson-waldron, wp-mal-waldron]
+  - from: italy
+    to: munich
+    left: "1967"
+    until: "1992"
+    certainty: about
+    kind: home
+    what: "Settles in Germany, and makes the first records for ECM and Enja."
+    sources: [wp-mal-waldron, nicholson-waldron]
+  - from: munich
+    to: belgium
+    left: "1992"
+    certainty: about
+    kind: home
+    what: "Moves to Brussels."
+    sources: [wp-mal-waldron]

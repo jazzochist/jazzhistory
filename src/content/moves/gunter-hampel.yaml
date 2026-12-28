@@ -1,0 +1,16 @@
+person: gunter-hampel
+moves:
+  - from: germany
+    to: paris
+    left: "1964"
+    until: "1964"
+    certainty: about
+    kind: long stay
+    what: "Meets Eric Dolphy, who shows him the bass clarinet."
+    sources: [wp-gunter-hampel]
+  - from: gottingen
+    to: new-york
+    left: "1972"
+    kind: home
+    what: "Lives by turns in New York and Göttingen."
+    sources: [wp-gunter-hampel, sg-hampel]
