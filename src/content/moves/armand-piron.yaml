@@ -1,0 +1,14 @@
+person: armand-piron
+moves:
+  - from: new-orleans
+    to: new-york
+    left: "1923"
+    kind: tour
+    what: "Takes his orchestra to New York to play and record."
+    sources: [st-armand-piron, wp-armand-piron]
+  - from: new-orleans
+    to: new-york
+    left: "1924"
+    kind: tour
+    what: "Returns for an engagement at the Roseland Ballroom."
+    sources: [st-armand-piron]

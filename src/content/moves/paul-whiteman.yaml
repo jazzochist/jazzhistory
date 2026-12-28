@@ -1,0 +1,26 @@
+person: paul-whiteman
+moves:
+  - to: san-francisco
+    left: "1914"
+    kind: long stay
+    what: "Leaves Denver to play viola in San Francisco."
+    sources: [bakers-paul-whiteman]
+  - from: san-francisco
+    to: los-angeles
+    left: "1919"
+    kind: long stay
+    what: "Opens with his dance band at the Hotel Alexandria in November."
+    sources: [bakers-paul-whiteman]
+  - from: los-angeles
+    to: new-york
+    left: "1920"
+    kind: long stay
+    what: "Goes east by way of Atlantic City to the Palais Royal."
+    sources: [bakers-paul-whiteman, st-paul-whiteman]
+  - from: new-york
+    to: london
+    left: "1923-03"
+    until: "1923-08"
+    kind: tour
+    what: "Tours Britain with the orchestra."
+    sources: [bakers-paul-whiteman]

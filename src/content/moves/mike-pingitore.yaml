@@ -1,0 +1,8 @@
+person: mike-pingitore
+moves:
+  - from: los-angeles
+    to: new-york
+    left: "1920"
+    kind: long stay
+    what: "Goes east with Paul Whiteman's band."
+    sources: [wp-mike-pingitore, bakers-paul-whiteman]

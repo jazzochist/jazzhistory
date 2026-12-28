@@ -1,15 +1,15 @@
 ---
 import { knowledge } from '../lib/content';
+import { ERA_COLORS } from '../lib/eras';
 import Motif from './Motif.astro';
 interface Props { /** The era whose page this is on. */ without?: string }
 const { without } = Astro.props;
 const eras = (await knowledge()).eras.filter((e) => e.id !== without);
-const colors = { roots: 'ink', early: 'white', blues: 'red', chicago: 'sky' } as const;
 ---
 <ul class="sleeves">
   {eras.map((era) => (
     <li>
-      <a href={`/eras/${era.id}/`} class={colors[era.data.motif]}>
+      <a href={`/eras/${era.id}/`} class={ERA_COLORS[era.data.motif]}>
         <Motif name={era.data.motif} />
         <span><b>{era.data.name}</b>{era.data.line}</span>
       </a>

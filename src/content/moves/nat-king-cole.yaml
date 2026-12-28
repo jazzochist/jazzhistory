@@ -1,0 +1,14 @@
+person: nat-king-cole
+moves:
+  - to: chicago
+    left: "1921"
+    kind: home
+    what: "Moves from Montgomery, Alabama, with his family."
+    sources: [uxl-cole]
+  - from: chicago
+    to: los-angeles
+    left: "1937"
+    certainty: about
+    kind: home
+    what: "Stays when the show he is touring with closes there."
+    sources: [wp-nat-king-cole, uxl-cole]

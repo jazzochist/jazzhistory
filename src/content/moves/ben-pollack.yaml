@@ -1,0 +1,8 @@
+person: ben-pollack
+moves:
+  - from: chicago
+    to: new-york
+    left: "1928"
+    kind: long stay
+    what: "Takes his band to the Park Central Hotel."
+    sources: [st-ben-pollack, wp-ben-pollack]

@@ -1,0 +1,10 @@
+person: adrian-rollini
+moves:
+  - from: new-york
+    to: london
+    left: "1927-12"
+    until: "1929-12"
+    certainty: about
+    kind: long stay
+    what: "Plays for Fred Elizalde at the Savoy Hotel."
+    sources: [bakers-adrian-rollini, wp-adrian-rollini]

@@ -1,0 +1,9 @@
+person: ethel-waters
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1919"
+    certainty: about
+    kind: long stay
+    what: "Moves to Harlem and sings at Edmond's Cellar."
+    sources: [st-ethel-waters, wp-ethel-waters]

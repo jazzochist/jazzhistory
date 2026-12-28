@@ -1,0 +1,26 @@
+person: bing-crosby
+moves:
+  - to: spokane
+    left: "1906"
+    kind: home
+    what: "Moves from Tacoma with his family."
+    sources: [historylink-bailey, wp-bing-crosby]
+  - from: spokane
+    to: los-angeles
+    left: "1925-10-15"
+    kind: long stay
+    what: "Drives south with Al Rinker to break into show business."
+    sources: [historylink-bailey]
+  - from: los-angeles
+    to: new-york
+    left: "1927"
+    certainty: about
+    kind: long stay
+    what: "Arrives with Paul Whiteman and forms the Rhythm Boys."
+    sources: [wp-bing-crosby, wp-harry-barris]
+  - from: new-york
+    to: los-angeles
+    left: "1930"
+    kind: home
+    what: "Stays in Hollywood when the Rhythm Boys leave Whiteman."
+    sources: [wp-bing-crosby]

@@ -1,0 +1,20 @@
+person: noble-sissle
+moves:
+  - to: new-york
+    left: "1916"
+    kind: long stay
+    what: "Joins one of James Reese Europe's orchestras."
+    sources: [ech-sissle, wp-noble-sissle]
+  - from: new-york
+    to: paris
+    left: "1917"
+    until: "1919"
+    kind: service
+    what: "Serves in France with the 369th Infantry, singing with its band."
+    sources: [ech-sissle, wp-noble-sissle]
+  - from: paris
+    to: new-york
+    left: "1931"
+    kind: home
+    what: "Returns to the United States after leading bands in Europe."
+    sources: [ech-sissle]

@@ -1,0 +1,8 @@
+person: erskine-tate
+moves:
+  - from: memphis
+    to: chicago
+    left: "1912"
+    kind: home
+    what: "Moves to Chicago as a teenager."
+    sources: [wp-erskine-tate]

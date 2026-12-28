@@ -8,7 +8,7 @@ members:
   - { name: Larry Shields, plays: clarinet }
   - { name: Eddie Edwards, plays: trombone }
   - { name: Henry Ragas, plays: piano }
-  - { name: Tony Sbarbaro, plays: drums }
+  - { name: Tony Sbarbaro, plays: drums, person: tony-sbarbaro }
 sources: [dahr-livery-stable, wp-odjb, st-odjb, nps-history]
 ---
 The band began at Schiller's Cafe in Chicago in March 1916 as Stein's Dixie Jass Band. [@wp-odjb] In January 1917 it took a job at Reisenweber's in New York. [@st-odjb] On 26 February it recorded [[recordings/livery-stable-blues|"Livery Stable Blues"]] for Victor. [@dahr-livery-stable]

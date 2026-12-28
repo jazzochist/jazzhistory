@@ -1,0 +1,7 @@
+person: james-scott
+moves:
+  - to: kansas-city
+    left: "1914"
+    kind: long stay
+    what: "Moves from Carthage, Missouri, to teach and play for silent films."
+    sources: [eaach-scott, wp-james-scott]

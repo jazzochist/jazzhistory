@@ -1,0 +1,14 @@
+person: frank-teschemacher
+moves:
+  - from: kansas-city
+    to: chicago
+    left: "1912"
+    kind: home
+    what: "Moves with his family as a child."
+    sources: [st-frank-teschemacher]
+  - from: chicago
+    to: new-york
+    left: "1928"
+    kind: long stay
+    what: "Tries New York for about five months, then goes home."
+    sources: [st-frank-teschemacher]

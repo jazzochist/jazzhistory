@@ -1,0 +1,13 @@
+person: james-p-johnson
+moves:
+  - to: new-york
+    left: "1908"
+    kind: home
+    what: "Moves to Manhattan with his family."
+    sources: [wp-james-p-johnson]
+  - from: new-york
+    to: london
+    left: "1923-03"
+    kind: tour
+    what: "Music director of the show Plantation Days in England."
+    sources: [bakers-james-p-johnson]

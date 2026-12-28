@@ -4,6 +4,7 @@ import Motif from '../../components/Motif.astro';
 import Sources from '../../components/Sources.astro';
 import EraSleeves from '../../components/EraSleeves.astro';
 import { knowledge } from '../../lib/content';
+import { ERA_COLORS } from '../../lib/eras';
 import { year } from '../../lib/dates';
 import { References, renderBody } from '../../lib/markup';
 
@@ -13,7 +14,7 @@ export async function getStaticPaths() {
 const { era } = Astro.props;
 const { get } = await knowledge();
 const { data } = era;
-const color = { roots: 'ink', early: 'white', blues: 'red', chicago: 'sky' }[data.motif];
+const color = ERA_COLORS[data.motif];
 const references = new References();
 const html = renderBody(era.body ?? '', references);
 data.sources.forEach((s) => references.number(s.id));

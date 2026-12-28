@@ -1,0 +1,21 @@
+person: bud-freeman
+moves:
+  - from: chicago
+    to: new-york
+    left: "1928-02"
+    kind: long stay
+    what: "Arrives in Ben Pollack's band."
+    sources: [bakers-bud-freeman]
+  - from: new-york
+    to: london
+    left: "1974"
+    kind: long stay
+    what: "Moves to England."
+    sources: [bakers-bud-freeman, wp-bud-freeman]
+  - from: london
+    to: chicago
+    left: "1978"
+    certainty: about
+    kind: home
+    what: "Goes home to Chicago."
+    sources: [bakers-bud-freeman]

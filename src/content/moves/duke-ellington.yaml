@@ -1,0 +1,14 @@
+person: duke-ellington
+moves:
+  - from: washington
+    to: new-york
+    left: "1923-02"
+    kind: tour
+    what: "Tries New York with Wilbur Sweatman's band, and goes home broke."
+    sources: [st-duke-ellington]
+  - from: washington
+    to: new-york
+    left: "1923"
+    kind: long stay
+    what: "Comes back to join the Washingtonians, and stays for good."
+    sources: [st-duke-ellington]

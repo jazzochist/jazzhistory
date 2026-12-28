@@ -9,7 +9,7 @@ players:
   - { name: Jelly Roll Morton, plays: piano, person: jelly-roll-morton }
   - { name: George Mitchell, plays: cornet }
   - { name: Kid Ory, plays: trombone, person: kid-ory }
-  - { name: Omer Simeon, plays: clarinet }
+  - { name: Omer Simeon, plays: clarinet, person: omer-simeon }
   - { name: Johnny St. Cyr, plays: banjo, person: johnny-st-cyr }
   - { name: John Lindsay, plays: string bass }
   - { name: Andrew Hilaire, plays: drums }

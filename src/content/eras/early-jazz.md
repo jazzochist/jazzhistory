@@ -1,10 +1,10 @@
 ---
 name: Early jazz
-order: 2
+order: 3
 line: Three horns talking at once
 years: 1900 to 1925
 motif: early
-people: [buddy-bolden, king-oliver, freddie-keppard, kid-ory, bill-johnson, jelly-roll-morton, sidney-bechet, johnny-dodds, baby-dodds, jimmie-noone, fate-marable, nick-larocca, lil-hardin, johnny-st-cyr]
+people: [buddy-bolden, king-oliver, freddie-keppard, kid-ory, bill-johnson, jelly-roll-morton, sidney-bechet, johnny-dodds, baby-dodds, jimmie-noone, fate-marable, nick-larocca, lil-hardin, johnny-st-cyr, clarence-williams, armand-piron, pops-foster, bunk-johnson, tony-sbarbaro]
 recordings: [livery-stable-blues, orys-creole-trombone, dippermouth-blues, black-bottom-stomp]
 sources: [nps-history, gushee-creole, dahr-livery-stable]
 ---

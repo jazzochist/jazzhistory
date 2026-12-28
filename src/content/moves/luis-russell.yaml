@@ -1,0 +1,21 @@
+person: luis-russell
+moves:
+  - from: bocas-del-toro
+    to: new-orleans
+    left: "1919"
+    kind: long stay
+    what: "Moves to New Orleans with his mother and sister."
+    why: "He had won $3,000 in a lottery."
+    sources: [st-luis-russell, wp-luis-russell]
+  - from: new-orleans
+    to: chicago
+    left: "1925"
+    kind: long stay
+    what: "Joins Doc Cook, then King Oliver."
+    sources: [st-luis-russell, wp-luis-russell]
+  - from: chicago
+    to: new-york
+    left: "1927"
+    kind: long stay
+    what: "Arrives with King Oliver's band and starts his own."
+    sources: [st-luis-russell, wp-luis-russell]

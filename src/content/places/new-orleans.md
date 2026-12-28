@@ -4,7 +4,7 @@ kind: city
 country: United States
 continent: North America
 line: A port city where brass bands, ragtime, blues and Caribbean rhythm shared the same streets.
-column: 5
+column: 42
 sources: [nps-history, 64p-congo-square, 64p-storyville]
 ---
 Jazz took shape here just after 1900, alongside ragtime, blues, spirituals, marches and popular song. Bands began to rely less on written parts and more on playing by ear and improvising together. [@nps-history]

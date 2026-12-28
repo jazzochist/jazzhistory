@@ -4,7 +4,7 @@ kind: city
 country: United States
 continent: North America
 line: The record companies were here, so this is where jazz was first put on disc.
-column: 10
+column: 74
 sources: [dahr-livery-stable, dahr-crazy-blues, wp-henderson]
 ---
 The first issued jazz record was made here on 26 February 1917. [@dahr-livery-stable] "Crazy Blues" followed on 10 August 1920. [@dahr-crazy-blues]

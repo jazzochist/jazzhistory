@@ -2,19 +2,32 @@
 import Base from '../../layouts/Base.astro';
 import { knowledge } from '../../lib/content';
 import { year } from '../../lib/dates';
-const { people } = await knowledge();
-const groups = ['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders'] as const;
+const { people, eras } = await knowledge();
+const groups = [
+  ['Brass', 'Brass'],
+  ['Reeds', 'Reeds'],
+  ['Piano', 'Piano'],
+  ['Rhythm', 'Rhythm and strings'],
+  ['Voice', 'Voice'],
+  ['Leaders', 'Leaders'],
+] as const;
+const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id === id)).map((e) => e.id).join(' ');
 ---
 <Base title="People" description="The musicians of early jazz, by instrument.">
-  <div class="hero sky"><h1>People</h1><p>{people.length} musicians so far, from the first New Orleans bands to Chicago in 1928.</p></div>
-  {groups.map((g, i) => {
-    const members = people.filter((p) => p.data.group === g);
+  <div class="hero sky"><h1>People</h1><p>{people.length} musicians so far, from the ragtime players of Missouri to the bands of New York and Kansas City around 1930.</p></div>
+  <form class="find" id="find">
+    <label>Name<input type="search" name="name" autocomplete="off" /></label>
+    <label>Era<select name="era"><option value="">Every era</option>{eras.map((e) => <option value={e.id}>{e.data.name}</option>)}</select></label>
+    <p id="count" aria-live="polite">{people.length} musicians</p>
+  </form>
+  {groups.map(([group, title], i) => {
+    const members = people.filter((p) => p.data.group === group);
     return members.length > 0 && (
-      <section class:list={['band', i % 2 === 0 && 'white']}>
-        <h2>{g}</h2>
+      <section class:list={['band', 'group', i % 2 === 0 && 'white']}>
+        <h2>{title}</h2>
         <ul class="names">
           {members.map(({ id, data }) => (
-            <li><a href={`/people/${id}/`}><b>{data.name}</b><span>{year(data.born.date)} to {year(data.died.date)}. {data.does}.</span></a></li>
+            <li data-name={data.name} data-eras={erasOf(id)}><a href={`/people/${id}/`}><b>{data.name}</b><span>{year(data.born.date)} to {year(data.died.date)}. {data.does}.</span></a></li>
           ))}
         </ul>
       </section>
@@ -22,10 +35,41 @@ const groups = ['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders'] as cons
   })}
 </Base>
 <style>
+  .find { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: end; padding: 28px var(--gutter); background: #fff; }
+  .find label { font-size: 15px; font-weight: 700; display: grid; gap: 4px; }
+  .find input, .find select { height: 44px; border: 2px solid var(--ink); background: #fff; padding: 0 10px; font-size: 16px; font-weight: 500; max-width: 100%; }
+  .find p { font-weight: 700; line-height: 44px; }
   .names { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 0 40px; }
   li { border-top: 1px solid; }
+  [hidden] { display: none; }
   a { display: block; padding: 14px 0 18px; text-decoration: none; }
   b { display: block; font-size: 32px; line-height: 1; font-weight: 900; font-stretch: 70%; margin-bottom: 5px; }
   a:hover b { color: var(--deep-red); text-decoration: underline; text-decoration-thickness: 3px; }
   span { font-size: 16px; }
 </style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#find')!;
+  const count = document.querySelector<HTMLElement>('#count')!;
+  const name = form.elements.namedItem('name') as HTMLInputElement;
+  const era = form.elements.namedItem('era') as HTMLSelectElement;
+  const plain = (s: string) => s.normalize('NFD').replace(/[^a-z ]/gi, '').toLowerCase();
+
+  function apply() {
+    let shown = 0;
+    for (const group of document.querySelectorAll<HTMLElement>('.group')) {
+      let here = 0;
+      for (const row of group.querySelectorAll<HTMLElement>('li')) {
+        const match = plain(row.dataset.name!).includes(plain(name.value).trim()) && (!era.value || row.dataset.eras!.split(' ').includes(era.value));
+        row.hidden = !match;
+        if (match) here++;
+      }
+      group.hidden = here === 0;
+      shown += here;
+    }
+    count.textContent = shown === 0 ? 'Nobody by that name yet' : `${shown} ${shown === 1 ? 'musician' : 'musicians'}`;
+  }
+  form.addEventListener('input', apply);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  apply();
+</script>

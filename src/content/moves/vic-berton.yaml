@@ -1,0 +1,16 @@
+person: vic-berton
+moves:
+  - from: chicago
+    to: new-york
+    left: "1924"
+    certainty: about
+    kind: long stay
+    what: "Follows the Wolverines east and joins the studio players."
+    sources: [st-vic-berton, wp-vic-berton]
+  - from: new-york
+    to: los-angeles
+    left: "1927"
+    certainty: about
+    kind: home
+    what: "Moves to California for film work."
+    sources: [st-vic-berton, wp-vic-berton]

@@ -1,0 +1,27 @@
+person: benny-carter
+moves:
+  - from: new-york
+    to: detroit
+    left: "1931"
+    kind: long stay
+    what: "Takes over McKinney's Cotton Pickers."
+    sources: [st-benny-carter, wp-benny-carter]
+  - from: new-york
+    to: london
+    left: "1935"
+    kind: long stay
+    what: "Spends two years arranging for the BBC, and works across Europe."
+    sources: [st-benny-carter, wp-benny-carter]
+  - from: paris
+    to: new-york
+    left: "1938"
+    kind: home
+    what: "Returns after three years abroad."
+    sources: [st-benny-carter]
+  - from: new-york
+    to: los-angeles
+    left: "1946"
+    certainty: about
+    kind: home
+    what: "Settles in California and writes for films."
+    sources: [st-benny-carter]

@@ -1,0 +1,16 @@
+person: eddie-lang
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1924"
+    certainty: about
+    kind: long stay
+    what: "Leaves for the Mound City Blue Blowers and then the New York studios."
+    sources: [ency-lang, wp-eddie-lang]
+  - from: new-york
+    to: los-angeles
+    left: "1931"
+    until: "1932"
+    kind: long stay
+    what: "Goes to Hollywood with Bing Crosby."
+    sources: [ency-lang]

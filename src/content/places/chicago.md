@@ -4,7 +4,7 @@ kind: city
 country: United States
 continent: North America
 line: Where New Orleans musicians found steady wages, recording studios and an audience that had moved north too.
-column: 7
+column: 50
 sources: [nps-history, wp-lincoln-gardens, chi-austin, pbs-defender]
 ---
 At least 110,000 Black southerners arrived in Chicago between 1916 and 1918. [@pbs-defender] The South Side clubs that served them wanted music from home, and New Orleans bands supplied it.

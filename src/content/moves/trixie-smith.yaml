@@ -1,0 +1,9 @@
+person: trixie-smith
+moves:
+  - from: atlanta
+    to: new-york
+    left: "1915"
+    certainty: about
+    kind: long stay
+    what: "Goes north to work in show business."
+    sources: [st-trixie-smith, wp-trixie-smith]

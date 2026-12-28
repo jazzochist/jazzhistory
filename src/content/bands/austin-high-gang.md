@@ -5,8 +5,8 @@ from: "1922"
 members:
   - { name: Jimmy McPartland, plays: cornet, person: jimmy-mcpartland }
   - { name: Dick McPartland, plays: banjo and guitar }
-  - { name: Frank Teschemacher, plays: clarinet }
-  - { name: Bud Freeman, plays: saxophone }
+  - { name: Frank Teschemacher, plays: clarinet, person: frank-teschemacher }
+  - { name: Bud Freeman, plays: saxophone, person: bud-freeman }
   - { name: Jim Lanigan, plays: bass and tuba }
   - { name: Dave North, plays: piano }
   - { name: Dave Tough, plays: drums }

@@ -1,6 +1,6 @@
 # Storyville
 
-A jazz history knowledgebase. The first part covers New Orleans to Chicago, 1897 to 1928.
+A jazz history knowledgebase. It starts with ragtime, New Orleans, Chicago, New York and Kansas City, up to about 1930, and is still growing.
 
 ## Run it
 

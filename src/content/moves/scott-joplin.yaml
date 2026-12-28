@@ -1,0 +1,15 @@
+person: scott-joplin
+moves:
+  - to: st-louis
+    left: "1901"
+    certainty: about
+    kind: long stay
+    what: "Settles in St. Louis after some years in Sedalia, Missouri."
+    sources: [shsmo-joplin]
+  - from: st-louis
+    to: new-york
+    left: "1907"
+    kind: long stay
+    what: "Goes east to find a producer for his opera Treemonisha."
+    why: "He wanted the opera staged."
+    sources: [shsmo-joplin, wp-scott-joplin]

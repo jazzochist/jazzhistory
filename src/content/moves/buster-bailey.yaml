@@ -1,0 +1,14 @@
+person: buster-bailey
+moves:
+  - from: memphis
+    to: chicago
+    left: "1919"
+    kind: long stay
+    what: "Leaves W. C. Handy's band for Erskine Tate's."
+    sources: [st-buster-bailey]
+  - from: chicago
+    to: new-york
+    left: "1924-10"
+    kind: long stay
+    what: "Joins Fletcher Henderson."
+    sources: [st-buster-bailey]

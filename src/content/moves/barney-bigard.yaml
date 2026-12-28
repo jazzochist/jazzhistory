@@ -1,0 +1,21 @@
+person: barney-bigard
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1925"
+    certainty: about
+    kind: long stay
+    what: "Joins King Oliver's band."
+    sources: [st-barney-bigard]
+  - from: chicago
+    to: new-york
+    left: "1927"
+    kind: long stay
+    what: "Joins Duke Ellington in December."
+    sources: [st-barney-bigard, wp-barney-bigard]
+  - from: new-york
+    to: los-angeles
+    left: "1942"
+    kind: home
+    what: "Leaves Ellington and settles in California."
+    sources: [st-barney-bigard, wp-barney-bigard]
