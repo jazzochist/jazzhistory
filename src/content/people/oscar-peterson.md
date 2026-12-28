@@ -15,7 +15,7 @@ sources: [wp-oscar-peterson, cen-peterson]
 ---
 Peterson's parents came from the Caribbean, and his father was a porter on the Canadian Pacific Railway. [@wp-oscar-peterson] He started on the trumpet, but tuberculosis at seven put an end to that. [@wp-oscar-peterson] His sister Daisy taught him the piano. [@wp-oscar-peterson, cen-peterson] At fourteen he won a big music contest. One account says that the CBC ran it, and another names a radio host, Ken Soble. [@wp-oscar-peterson, cen-peterson]
 
-He played in Johnny Holmes's dance band in Montreal through the war. [@cen-peterson, wp-oscar-peterson] In 1949 the promoter Norman Granz heard him on the radio in a taxi, on his way to the airport, and had the driver turn around. [@wp-oscar-peterson, cen-peterson] On 18 September that year Granz brought him up out of the audience at Carnegie Hall. [@cen-peterson]
+He played in Johnny Holmes's dance band in Montreal through the war. [@cen-peterson, wp-oscar-peterson] In 1949 the promoter [[people/norman-granz|Norman Granz]] heard him on the radio in a taxi, on his way to the airport, and had the driver turn around. [@wp-oscar-peterson, cen-peterson] On 18 September that year Granz brought him up out of the audience at Carnegie Hall. [@cen-peterson]
 
 ## The trio
 

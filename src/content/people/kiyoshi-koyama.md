@@ -21,6 +21,6 @@ He edited *Swing Journal* from 1969 to 1980, and again from 1990 to 1993. [@jja-
 
 ## The Boxman
 
-Then he made box sets. *The Complete Keynote Collection*, in 1986, brought together a small American label of the 1940s. *Brownie*, in 1989, did the same for [[people/clifford-brown|Clifford Brown]]'s years at EmArcy. [@schaap-koyama] The American critic Dan Morgenstern called the first of them "perhaps the crown jewel". [@jja-koyama] Americans had made that music. A man in Tokyo saw to it that all of it could be heard.
+Then he made box sets. *The Complete Keynote Collection*, in 1986, brought together a small American label of the 1940s. *Brownie*, in 1989, did the same for [[people/clifford-brown|Clifford Brown]]'s years at EmArcy. [@schaap-koyama] The American critic [[people/dan-morgenstern|Dan Morgenstern]] called the first of them "perhaps the crown jewel". [@jja-koyama] Americans had made that music. A man in Tokyo saw to it that all of it could be heard.
 
 He was on the radio for fifty years. [@jja-koyama] He gave New York University about 30,000 recordings, and the cassettes of his interviews. [@jja-koyama]

@@ -1,0 +1,28 @@
+person: claude-williams
+moves:
+  - to: kansas-city
+    left: "1927"
+    kind: home
+    what: "Comes from Muskogee, and joins the Clouds of Joy."
+    sources: [wp-claude-williams, ency-williams, okhs-williams]
+  - from: kansas-city
+    to: chicago
+    left: "1930"
+    until: "1936"
+    certainty: about
+    kind: long stay
+    what: "Plays with Nat King Cole and his brother Eddie."
+    sources: [wp-claude-williams, ency-williams]
+  - from: chicago
+    to: new-york
+    left: "1936"
+    until: "1937"
+    certainty: about
+    kind: long stay
+    what: "Is the guitarist in Basie’s band."
+    sources: [wp-claude-williams, ency-williams]
+  - to: kansas-city
+    left: "1953"
+    kind: home
+    what: "Comes back to live."
+    sources: [ency-williams]

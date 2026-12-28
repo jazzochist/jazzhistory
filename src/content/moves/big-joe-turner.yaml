@@ -1,0 +1,23 @@
+person: big-joe-turner
+moves:
+  - from: kansas-city
+    to: new-york
+    left: "1936"
+    until: "1936"
+    kind: tour
+    what: "Tries his luck with Pete Johnson, and goes home."
+    sources: [wp-big-joe-turner, ency-turner]
+  - from: kansas-city
+    to: new-york
+    left: "1938"
+    until: "1941"
+    kind: long stay
+    what: "Sings at Carnegie Hall and at Café Society."
+    why: "John Hammond invited him."
+    sources: [wp-big-joe-turner, ency-turner]
+  - from: new-york
+    to: los-angeles
+    left: "1941"
+    kind: home
+    what: "Appears in Ellington’s Jump for Joy."
+    sources: [wp-big-joe-turner]

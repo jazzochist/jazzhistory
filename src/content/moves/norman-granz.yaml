@@ -1,0 +1,8 @@
+person: norman-granz
+moves:
+  - from: los-angeles
+    to: switzerland
+    left: "1959"
+    kind: home
+    what: "Moves to Switzerland, and goes on putting out records."
+    sources: [ency-granz]

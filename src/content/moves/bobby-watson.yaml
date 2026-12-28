@@ -1,0 +1,15 @@
+person: bobby-watson
+moves:
+  - from: miami
+    to: new-york
+    left: "1975"
+    until: "2000"
+    kind: home
+    what: "Finishes college, and joins Art Blakey two years later."
+    sources: [wp-bobby-watson, npr-watson]
+  - from: new-york
+    to: kansas-city
+    left: "2000"
+    kind: home
+    what: "Comes home to lead the jazz program at the university."
+    sources: [wp-bobby-watson, npr-watson]

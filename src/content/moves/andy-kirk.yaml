@@ -1,0 +1,14 @@
+person: andy-kirk
+moves:
+  - from: denver
+    to: dallas
+    left: "1925"
+    kind: home
+    what: "Moves to Dallas, and joins the Dark Clouds of Joy."
+    sources: [wp-andy-kirk]
+  - from: dallas
+    to: kansas-city
+    left: "1929"
+    kind: home
+    what: "Is chosen as leader, and takes the band to the Pla-Mor Ballroom."
+    sources: [wp-andy-kirk, kcbh-kirk]

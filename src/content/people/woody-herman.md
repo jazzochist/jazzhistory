@@ -4,7 +4,7 @@ sort: Herman, Woody
 line: "He kept a big band on the road for fifty years by always hiring people half his age."
 does: "Clarinetist, saxophonist, singer and bandleader"
 group: Reeds
-born: { date: "1913-05-16", place: "Milwaukee" }
+born: { date: "1913-05-16", place: "Milwaukee, Wisconsin" }
 died: { date: "1987-10-29", place: "Los Angeles" }
 active: [1919, 1987]
 ties:

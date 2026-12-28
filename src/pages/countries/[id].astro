@@ -47,7 +47,7 @@ const box = (await countryRecords()).filter((c) => c.continent === country.conti
     {html ? <article class="prose" set:html={html} /> : (
       <article class="prose">
         <h2>Liner notes to come</h2>
-        <p>The history of jazz in {name} has not been written here yet. The tracks below are the journeys already on record.</p>
+        <p>The history of jazz in {/^(United|Netherlands|Soviet)/.test(name) ? `the ${name}` : name} has not been written here yet. The tracks below are the journeys already on record.</p>
       </article>
     )}
     <aside>

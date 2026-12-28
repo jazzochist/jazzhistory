@@ -18,6 +18,6 @@ Kühn was born in Cologne and grew up in [[places/leipzig|Leipzig]]. [@fjb-kuhn,
 
 In 1946 he joined the swing band of Kurt Henkels. [@ency-kuhn] [[people/jutta-hipp|Jutta Hipp]] introduced him to the music of [[people/benny-goodman|Benny Goodman]]. [@fjb-kuhn] He went to Berlin and was in the dance orchestra of the American radio station there. [@fjb-kuhn, ljn-kuhn]
 
-In 1956 he moved to New York. [@ency-kuhn, fjb-kuhn] The producer John Hammond got him record dates. [@ency-kuhn] In 1957 and 1958 he played in Goodman's band, and took Goodman's own part when Goodman was ill. [@ency-kuhn] He came back in 1962 to lead a television orchestra in [[places/hamburg|Hamburg]]. [@wp-rolf-kuhn, ency-kuhn]
+In 1956 he moved to New York. [@ency-kuhn, fjb-kuhn] The producer [[people/john-hammond|John Hammond]] got him record dates. [@ency-kuhn] In 1957 and 1958 he played in Goodman's band, and took Goodman's own part when Goodman was ill. [@ency-kuhn] He came back in 1962 to lead a television orchestra in [[places/hamburg|Hamburg]]. [@wp-rolf-kuhn, ency-kuhn]
 
 In 1966 he got his brother [[people/joachim-kuhn|Joachim]] out of East Germany. The pianist Friedrich Gulda sent an invitation to a competition in Vienna, and Joachim went and did not return. [@fjb-kuhn] A year later the two played at Newport. [@fjb-kuhn, schott-kuhn]

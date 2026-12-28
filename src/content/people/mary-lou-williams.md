@@ -17,7 +17,7 @@ Williams grew up in Pittsburgh and was playing at parties for money at six. [@ww
 
 ## Kansas City
 
-Her husband, the saxophonist John Williams, joined Andy Kirk's band. She followed him to Oklahoma and then to Kansas City, where the band had its long engagement. [@wp-mary-lou-williams] She wrote and arranged for it, and was hired as its regular pianist in 1931. [@wwh-williams]
+Her husband, the saxophonist John Williams, joined [[people/andy-kirk|Andy Kirk]]'s band. She followed him to Oklahoma and then to Kansas City, where the band had its long engagement. [@wp-mary-lou-williams] She wrote and arranged for it, and was hired as its regular pianist in 1931. [@wwh-williams]
 
 ## After
 

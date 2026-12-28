@@ -1,0 +1,14 @@
+person: pete-johnson
+moves:
+  - from: kansas-city
+    to: new-york
+    left: "1938"
+    kind: home
+    what: "Plays at Carnegie Hall and at Café Society."
+    sources: [wp-pete-johnson, bakers-pete-johnson]
+  - from: new-york
+    to: buffalo
+    left: "1950"
+    kind: home
+    what: "Moves to Buffalo, and has to take day jobs."
+    sources: [wp-pete-johnson, bakers-pete-johnson]

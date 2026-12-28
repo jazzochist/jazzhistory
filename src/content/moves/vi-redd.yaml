@@ -1,0 +1,9 @@
+person: vi-redd
+moves:
+  - from: los-angeles
+    to: london
+    left: "1967"
+    until: "1967"
+    kind: long stay
+    what: "Plays ten weeks at Ronnie Scott’s instead of two."
+    sources: [suzuki-redd, wp-vi-redd]

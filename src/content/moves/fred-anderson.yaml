@@ -1,0 +1,15 @@
+person: fred-anderson
+moves:
+  - to: chicago
+    left: "1939"
+    certainty: about
+    kind: home
+    what: "Comes north with his mother at ten, to Evanston."
+    sources: [wp-fred-anderson]
+  - from: chicago
+    to: germany
+    left: "1978"
+    until: "1978"
+    kind: tour
+    what: "Plays at the Moers festival with a quintet, and records his first album as a leader."
+    sources: [wp-fred-anderson]

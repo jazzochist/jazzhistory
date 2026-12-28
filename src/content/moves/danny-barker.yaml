@@ -1,0 +1,15 @@
+person: danny-barker
+moves:
+  - from: new-orleans
+    to: new-york
+    left: "1930"
+    until: "1965"
+    kind: home
+    what: "Goes north with his wife Blue Lu, and plays in the big bands."
+    sources: [wp-danny-barker, 64p-barker]
+  - from: new-york
+    to: new-orleans
+    left: "1965"
+    kind: home
+    what: "Comes home to work at the New Orleans Jazz Museum."
+    sources: [wp-danny-barker, 64p-barker]

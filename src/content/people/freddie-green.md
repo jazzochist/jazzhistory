@@ -14,7 +14,7 @@ ties:
   - { to: benny-goodman, year: 1938, how: "He sat in at the Carnegie Hall concert.", source: wp-freddie-green }
 sources: [wp-freddie-green, lat-green, wp-count-basie, wp-jo-jones]
 ---
-Green learned the banjo and then the guitar in Charleston. [@wp-freddie-green] After his parents died he went to live with an aunt in New York. [@wp-freddie-green] He played in the clubs of Harlem and Greenwich Village. [@lat-green] John Hammond heard him and told [[people/count-basie|Count Basie]]. [@wp-freddie-green]
+Green learned the banjo and then the guitar in Charleston. [@wp-freddie-green] After his parents died he went to live with an aunt in New York. [@wp-freddie-green] He played in the clubs of Harlem and Greenwich Village. [@lat-green] [[people/john-hammond|John Hammond]] heard him and told [[people/count-basie|Count Basie]]. [@wp-freddie-green]
 
 He joined in March 1937 and was there until he died. [@lat-green, wp-freddie-green] He played chords on every beat, and people in the hall felt the guitar more than they heard it. With [[people/walter-page|Walter Page]] on bass and [[people/jo-jones|Jo Jones]] on drums he made what many call the best rhythm section in jazz.
 

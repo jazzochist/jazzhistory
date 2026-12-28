@@ -1,0 +1,24 @@
+person: gerald-wilson
+moves:
+  - to: detroit
+    left: "1934"
+    until: "1939"
+    certainty: about
+    kind: home
+    what: "Leaves Mississippi at sixteen, and finishes school."
+    sources: [wp-gerald-wilson]
+  - from: detroit
+    to: new-york
+    left: "1939"
+    until: "1942"
+    certainty: about
+    kind: long stay
+    what: "Joins Jimmie Lunceford’s band. New York stands here for a life on the road."
+    sources: [wp-gerald-wilson]
+  - from: new-york
+    to: los-angeles
+    left: "1942"
+    certainty: about
+    kind: home
+    what: "Settles, and starts a band of his own."
+    sources: [wp-gerald-wilson]

@@ -4,7 +4,7 @@ order: 7
 line: "Four even beats and a riff"
 years: "1918 to 1942"
 motif: kansas
-people: [bennie-moten, walter-page, jimmy-rushing, mary-lou-williams, count-basie, lester-young, ben-webster, herschel-evans, jo-jones, jay-mcshann]
+people: [bennie-moten, walter-page, jimmy-rushing, mary-lou-williams, count-basie, lester-young, ben-webster, herschel-evans, jo-jones, jay-mcshann, julia-lee, andy-kirk]
 sources: [wp-bennie-moten, ohs-blue-devils, wp-walter-page, st-bennie-moten, pendergast-mcshann, ohs-mcshann]
 ---
 Bands from Kansas City and the towns to the south played for dancers, and built whole pieces from short repeated phrases called riffs. [[people/bennie-moten|Bennie Moten]] led the most important of them. [@wp-bennie-moten]

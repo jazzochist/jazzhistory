@@ -15,4 +15,4 @@ Tatum was blind in one eye and nearly blind in the other. [@wp-art-tatum] He had
 
 He worked mostly alone, in clubs in New York, Chicago and Los Angeles, and played his best after hours. [@wp-art-tatum] He took the stride piano of [[people/james-p-johnson|James P. Johnson]] and [[people/fats-waller|Fats Waller]] and took the harmony much further. [@wp-art-tatum] In 1943 he formed a trio with Tiny Grimes on guitar and Slam Stewart on bass. [@bakers-art-tatum]
 
-He made a long series of records for Norman Granz in the 1950s, the last one two months before he died. [@wp-art-tatum]
+He made a long series of records for [[people/norman-granz|Norman Granz]] in the 1950s, the last one two months before he died. [@wp-art-tatum]

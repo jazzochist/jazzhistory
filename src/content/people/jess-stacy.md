@@ -14,6 +14,6 @@ sources: [wp-jess-stacy, eah-stacy, bakers-jess-stacy]
 ---
 Stacy grew up beside the Mississippi and played on riverboats as a teenager. [@wp-jess-stacy, eah-stacy] He moved to Chicago in 1924 and spent about ten years there in clubs and dance halls. [@eah-stacy, wp-jess-stacy] [[people/earl-hines|Earl Hines]] was his great example. [@eah-stacy, wp-jess-stacy]
 
-[[people/benny-goodman|Benny Goodman]] hired him in July 1935, on John Hammond's word. [@eah-stacy] At the end of the Carnegie Hall concert, in the middle of "Sing, Sing, Sing", after all the drums and trumpets, he was given an unplanned solo. [@wp-jess-stacy] It is quiet, thoughtful, and nothing like the rest of the evening.
+[[people/benny-goodman|Benny Goodman]] hired him in July 1935, on [[people/john-hammond|John Hammond]]'s word. [@eah-stacy] At the end of the Carnegie Hall concert, in the middle of "Sing, Sing, Sing", after all the drums and trumpets, he was given an unplanned solo. [@wp-jess-stacy] It is quiet, thoughtful, and nothing like the rest of the evening.
 
 He was with Bob Crosby from 1939 to 1942. [@bakers-jess-stacy, eah-stacy] He settled in Los Angeles in 1948. [@eah-stacy] He gave up playing for a time and was a mail clerk for a cosmetics company, until concerts and records in the 1970s brought him back. [@eah-stacy, wp-jess-stacy]

@@ -1,0 +1,22 @@
+person: harold-land
+moves:
+  - to: los-angeles
+    left: "1954"
+    certainty: disputed
+    kind: home
+    what: "Moves up from San Diego."
+    sources: [univ-land]
+  - from: los-angeles
+    to: philadelphia
+    left: "1954"
+    until: "1956"
+    certainty: about
+    kind: long stay
+    what: "Goes on the road with Clifford Brown and Max Roach. Philadelphia, where Brown lived, stands for the road."
+    sources: [wp-harold-land, univ-land]
+  - from: philadelphia
+    to: los-angeles
+    left: "1956"
+    kind: home
+    what: "Leaves the band, and works at home from then on."
+    sources: [univ-land]

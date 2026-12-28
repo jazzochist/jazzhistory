@@ -1,0 +1,30 @@
+person: buster-smith
+moves:
+  - from: dallas
+    to: oklahoma-city
+    left: "1925"
+    kind: long stay
+    what: "Joins the Blue Devils."
+    sources: [wp-buster-smith, bakers-buster-smith]
+  - from: oklahoma-city
+    to: kansas-city
+    left: "1933"
+    until: "1938"
+    kind: home
+    what: "Arrives late in the year. Leads a band with Basie, and then his own."
+    sources: [bakers-buster-smith]
+  - from: kansas-city
+    to: new-york
+    left: "1938"
+    until: "1942"
+    certainty: about
+    kind: long stay
+    what: "Tries New York, and leads a band in Virginia."
+    sources: [bakers-buster-smith]
+  - from: new-york
+    to: dallas
+    left: "1942"
+    certainty: disputed
+    kind: home
+    what: "Goes home, and stays."
+    sources: [wp-buster-smith, bakers-buster-smith]

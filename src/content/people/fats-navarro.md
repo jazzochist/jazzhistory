@@ -16,7 +16,7 @@ sources: [wp-fats-navarro, bakers-fats-navarro, bakers-tadd-dameron]
 ---
 Navarro's family was Cuban, African and Chinese, and he spoke Spanish as well as English. [@wp-fats-navarro] He left Key West the year he finished school, 1941, and joined a band in Orlando. [@wp-fats-navarro] With Snookum Russell's band he met the young [[people/j-j-johnson|J.J. Johnson]]. [@wp-fats-navarro]
 
-He was in Andy Kirk's band in 1943 and 1944. [@bakers-fats-navarro] When [[people/dizzy-gillespie|Dizzy Gillespie]] left [[people/billy-eckstine|Billy Eckstine]] in 1945, he told Eckstine to hire Navarro. [@bakers-fats-navarro] From 1946 he stayed in New York. [@wp-fats-navarro]
+He was in [[people/andy-kirk|Andy Kirk]]'s band in 1943 and 1944. [@bakers-fats-navarro] When [[people/dizzy-gillespie|Dizzy Gillespie]] left [[people/billy-eckstine|Billy Eckstine]] in 1945, he told Eckstine to hire Navarro. [@bakers-fats-navarro] From 1946 he stayed in New York. [@wp-fats-navarro]
 
 His best known work is with the pianist and arranger [[people/tadd-dameron|Tadd Dameron]], whose band was based at the Royal Roost in 1948. [@wp-fats-navarro, bakers-tadd-dameron] In August 1949 he recorded with [[people/bud-powell|Bud Powell]] and an eighteen-year-old Sonny Rollins. [@wp-fats-navarro] By the end of the decade, some players would not share a stand with him for fear of how they would sound. [@wp-fats-navarro]
 

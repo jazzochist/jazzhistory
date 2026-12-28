@@ -16,6 +16,6 @@ sources: [wp-charlie-christian, ohs-christian, wp-thelonious-monk]
 ---
 Christian grew up in Oklahoma City. [@wp-charlie-christian, ohs-christian] His father was blind, and the boys led him through the better parts of town to play for coins. [@wp-charlie-christian] In 1937 the trombonist and guitarist Eddie Durham showed him an electric guitar. [@ohs-christian]
 
-In August 1939 the producer John Hammond sent him to [[people/benny-goodman|Benny Goodman]] in Los Angeles. [@ohs-christian, wp-charlie-christian] At a restaurant that night Goodman called "Rose Room", thinking Christian would not know it. He did. [@wp-charlie-christian] In the sextet, beside [[people/lionel-hampton|Lionel Hampton]], he played long lines of single notes, like a saxophone. [@wp-charlie-christian]
+In August 1939 the producer [[people/john-hammond|John Hammond]] sent him to [[people/benny-goodman|Benny Goodman]] in Los Angeles. [@ohs-christian, wp-charlie-christian] At a restaurant that night Goodman called "Rose Room", thinking Christian would not know it. He did. [@wp-charlie-christian] In the sextet, beside [[people/lionel-hampton|Lionel Hampton]], he played long lines of single notes, like a saxophone. [@wp-charlie-christian]
 
 After work he went to Harlem. Recordings from 1941 at Minton's and Monroe's have him pushing ahead with [[people/kenny-clarke|Kenny Clarke]] and [[people/thelonious-monk|Thelonious Monk]]. [@wp-charlie-christian] He was already ill. He died of tuberculosis at twenty-five, in a hospital on Staten Island. [@wp-charlie-christian, ohs-christian]
