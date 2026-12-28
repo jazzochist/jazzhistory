@@ -96,8 +96,10 @@ async function load() {
   for (const c of countries) {
     if (!places.some((p) => p.data.country === c.data.name)) problems.push(`countries/${c.id} is called ${c.data.name}, but no place gives that as its country`);
     if (c.id !== slug(c.data.name)) problems.push(`countries/${c.id} should be named ${slug(c.data.name)}.md`);
-    c.data.events.forEach((e, i) => {
-      if (i && isAfter(c.data.events[i - 1].date, e.date)) problems.push(`countries/${c.id} event ${i + 1} is out of order`);
+  }
+  for (const [where, events] of [...countries.map((c) => [`countries/${c.id}`, c.data.events] as const), ...places.map((p) => [`places/${p.id}`, p.data.record?.events ?? []] as const)]) {
+    events.forEach((e, i) => {
+      if (i && isAfter(events[i - 1].date, e.date)) problems.push(`${where} event ${i + 1} is out of order`);
     });
   }
   if (problems.length) throw new Error(`The entries have ${problems.length} problem(s):\n- ${problems.join('\n- ')}`);

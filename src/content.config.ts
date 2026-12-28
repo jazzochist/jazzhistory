@@ -66,6 +66,23 @@ const moves = defineCollection({
   }),
 });
 
+// What a record holds besides its journeys: its own musicians, its record keepers, and its events.
+const events = z
+  .array(
+    z.object({
+      date: when,
+      until: when.optional(),
+      certainty,
+      what: z.string(),
+      people: z.array(reference('people')).default([]),
+      place: reference('places').optional(),
+      check: reference('checks').optional(),
+      sources,
+    }),
+  )
+  .default([]);
+const color = z.enum(['red', 'sky', 'ink', 'white', 'blue']);
+
 const places = defineCollection({
   loader: md('places'),
   schema: z.object({
@@ -79,6 +96,16 @@ const places = defineCollection({
     to: when.optional(),
     // Order in the Places view, west to east. Only cities that appear there need it.
     column: z.number().int().optional(),
+    // A city with a record of its own in a country's box set.
+    record: z
+      .object({
+        years: z.string(),
+        color,
+        people: z.array(reference('people')).default([]),
+        keepers: z.array(reference('people')).default([]),
+        events,
+      })
+      .optional(),
     sources,
   }),
 });
@@ -91,23 +118,10 @@ const countries = defineCollection({
     name: z.string(), // exactly as the places in it give their country
     line: z.string(),
     years: z.string(),
-    color: z.enum(['red', 'sky', 'ink', 'white', 'blue']),
+    color,
     people: z.array(reference('people')).default([]), // its own musicians
     keepers: z.array(reference('people')).default([]), // its writers, collectors and discographers
-    events: z
-      .array(
-        z.object({
-          date: when,
-          until: when.optional(),
-          certainty,
-          what: z.string(),
-          people: z.array(reference('people')).default([]),
-          place: reference('places').optional(),
-          check: reference('checks').optional(),
-          sources,
-        }),
-      )
-      .default([]),
+    events,
     sources,
   }),
 });

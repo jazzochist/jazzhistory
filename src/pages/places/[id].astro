@@ -1,11 +1,14 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Moves from '../../components/Moves.astro';
+import Arrivals from '../../components/Arrivals.astro';
+import CitySleeves from '../../components/CitySleeves.astro';
 import Sources from '../../components/Sources.astro';
+import Tracks from '../../components/Tracks.astro';
 import Picture from '../../components/Picture.astro';
 import { pictureFor } from '../../lib/art';
 import { knowledge } from '../../lib/content';
-import { readable, year } from '../../lib/dates';
+import { busiest, cityRecords, tally } from '../../lib/countries';
+import { lifespan, readable, year } from '../../lib/dates';
 import { References, renderBody } from '../../lib/markup';
 
 export async function getStaticPaths() {
@@ -22,28 +25,45 @@ const left = moves.filter((m) => m.from?.id === place.id);
 const inside = places.filter((p) => p.data.in?.id === place.id);
 const made = recordings.filter((r) => r.data.place.id === place.id);
 const within = data.in && get(data.in);
+const cities = (await cityRecords()).sort(busiest);
+const city = cities.find((c) => c.id === place.id);
+const box = cities.filter((c) => c.id !== place.id).slice(0, 4);
+const people = (data.record?.people ?? []).map((p) => get(p));
+const keepers = (data.record?.keepers ?? []).map((p) => get(p));
 const span = data.from && (data.to ? `${readable(data.from)} to ${readable(data.to)}` : `From ${readable(data.from)}`);
 ---
 <Base title={data.name} description={data.line} kind="Place">
-  <div class="split blue">
+  <div class:list={['split', city?.color ?? 'blue']}>
     <div class="hero">
       <h1>{data.name}</h1>
       <p>{data.line}</p>
-      <p class="facts">{within ? <><a href={`/places/${within.id}/`}>{within.data.name}</a>, {data.country}</> : data.country}{span && <><br />{span}</>}</p>
+      <p class="facts">{within ? <><a href={`/places/${within.id}/`}>{within.data.name}</a>, {data.country}</> : data.country}{span && <><br />{span}</>}{data.record && <><br />{data.record.years}</>}{city && city.arrived > 0 && <><br />{tally(city)}.{city.wentAway > 0 && ` ${city.wentAway} of its own moved away.`}</>}</p>
     </div>
     {picture && <div class="art"><Picture src={picture} sizes="(max-width: 900px) 100vw, 40vw" first label /></div>}
+    {!picture && city && city.dots.length > 7 && (
+      <div class="art dots">
+        <Arrivals dots={city.dots} on={city.color} labels />
+        <p>Each dot is one arrival.{city.dots.some((d) => d.stayed) && ` The ${city.color === 'sky' || city.color === 'white' ? 'red' : 'gold'} ones came to stay.`}</p>
+      </div>
+    )}
   </div>
   <div class="two">
     <article class="prose" set:html={html} />
     <aside>
+      {people.length > 0 && <div><h2>Its own musicians</h2><ul class="rows wide">{people.map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b><span>{p.data.does}, {lifespan(p.data.born.date, p.data.died?.date)}</span></li>)}</ul></div>}
+      {keepers.length > 0 && <div><h2>Its record keepers</h2><ul class="rows wide">{keepers.map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b><span>{p.data.line}</span></li>)}</ul></div>}
       {inside.length > 0 && <div><h2>Inside {data.name}</h2><ul class="rows wide">{inside.map((p) => <li><b><a href={`/places/${p.id}/`}>{p.data.name}</a></b><span>{p.data.line}</span></li>)}</ul></div>}
       {made.length > 0 && <div><h2>Recorded here</h2><ul class="rows">{made.map((r) => <li><b>{year(r.data.date)}</b><span><a href={`/recordings/${r.id}/`}>{r.data.title}</a>, {r.data.credit}</span></li>)}</ul></div>}
     </aside>
   </div>
-  {came.length > 0 && <section class="band sky"><h2>Who arrived</h2><div class="across"><Moves moves={came} references={references} showPerson /></div></section>}
-  {left.length > 0 && <section class="band"><h2>Who left</h2><div class="across"><Moves moves={left} references={references} showPerson /></div></section>}
-  {came.length + left.length > 0 && <p class="band sky chart"><a class="button" href={`/places/?place=${place.id}`}>See these journeys on the chart</a></p>}
+  <Tracks name={data.name.split(',')[0]} into={city?.into ?? came} out={city?.out ?? left} events={data.record?.events} references={references} chart={`/places/?place=${place.id}`} />
+  {city && <section class="band"><h2>More from the box</h2><CitySleeves cities={box} /><p class="chart"><a class="button" href="/countries/united-states/">The whole box set</a></p></section>}
   {(data.sources.forEach((s) => references.number(s.id)), null)}
   <Sources references={references} />
 </Base>
-<style>.chart { padding-block: 28px; }</style>
+<style>
+  .chart { margin-top: 32px; }
+  .dots { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 32px var(--gutter) 32px 16px; }
+  .dots p { font-size: 15px; font-weight: 600; }
+  @media (max-width: 900px) { .dots { min-height: 0; padding: 0 var(--gutter) 40px; } }
+</style>

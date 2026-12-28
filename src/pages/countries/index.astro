@@ -1,8 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
+import CitySleeves from '../../components/CitySleeves.astro';
 import CountrySleeves from '../../components/CountrySleeves.astro';
-import { countryRecords } from '../../lib/countries';
+import { big, busiest, cityRecords, countryRecords } from '../../lib/countries';
 const records = await countryRecords();
+const cities = (await cityRecords()).sort(busiest);
 const written = records.filter((r) => r.entry);
 const boxes = [...new Set(records.map((r) => r.continent))]
   .map((continent) => ({ continent, inside: records.filter((r) => r.continent === continent).sort((a, b) => Number(!!b.entry) - Number(!!a.entry) || b.arrived - a.arrived || a.name.localeCompare(b.name)) }))
@@ -21,7 +23,9 @@ const boxes = [...new Set(records.map((r) => r.continent))]
     </section>
   ))}
   <section class="band white">
-    <h2>The United States</h2>
-    <p class="aside-note">It will be a box set of its own, with a record for each city. Until then you can <a href="/places/">follow its journeys from town to town</a>.</p>
+    <h2>The United States, city by city</h2>
+    <CitySleeves cities={cities.filter(big)} />
+    <p class="chart"><a class="button" href="/countries/united-states/">Open the whole box</a></p>
   </section>
 </Base>
+<style>.chart { margin-top: 32px; }</style>
