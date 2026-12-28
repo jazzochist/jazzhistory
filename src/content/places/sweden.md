@@ -11,4 +11,6 @@ sources: [bakers-george-russell, wp-george-russell, st-george-russell, st-gene-a
 
 [[people/gene-ammons|Gene Ammons]] played at the festival at Åhus in 1974, the year he died. [@st-gene-ammons]
 
-[[people/albert-ayler|Albert Ayler]] moved here in 1962 and made his first records. [@wp-albert-ayler, st-albert-ayler] [[people/ornette-coleman|Ornette Coleman]] recorded at the Golden Circle in Stockholm in 1965. [@wp-ornette-coleman] [[people/don-cherry|Don Cherry]] and his wife, Moki, lived and taught in an old schoolhouse at Tågarp, for [[checks/cherry-sweden|some years around 1970]]. [@wp-don-cherry, st-don-cherry]
+[[people/albert-ayler|Albert Ayler]] moved here in 1962 and made his first records. [@wp-albert-ayler, st-albert-ayler] [[people/don-cherry|Don Cherry]] and his wife, Moki, lived and taught in an old schoolhouse at Tågarp, for [[checks/cherry-sweden|some years around 1970]]. [@wp-don-cherry, st-don-cherry]
+
+Journeys to [[places/stockholm|Stockholm]] and [[places/gothenburg|Gothenburg]] have pages of their own. The whole story is on [the record for Sweden](/countries/sweden/).

@@ -13,7 +13,7 @@ ties:
   - { to: art-tatum, year: 1933, how: "Tatum was his favorite pianist of all.", source: wp-hank-jones }
 sources: [wp-hank-jones, bakers-hank-jones]
 ---
-Jones grew up in Pontiac, Michigan, one of ten children. His younger brothers were the trumpeter Thad Jones and the drummer Elvin Jones. [@wp-hank-jones, bakers-hank-jones] When he first heard [[people/art-tatum|Art Tatum]]'s "Tiger Rag", he asked who the three pianists were. [@wp-hank-jones]
+Jones grew up in Pontiac, Michigan, one of ten children. His younger brothers were the trumpeter [[people/thad-jones|Thad Jones]] and the drummer Elvin Jones. [@wp-hank-jones, bakers-hank-jones] When he first heard [[people/art-tatum|Art Tatum]]'s "Tiger Rag", he asked who the three pianists were. [@wp-hank-jones]
 
 In 1944 [[people/lucky-thompson|Lucky Thompson]] found him a job in New York, with Hot Lips Page at the Onyx Club. [@wp-hank-jones, bakers-hank-jones] He listened to [[people/bud-powell|Bud Powell]] and [[people/thelonious-monk|Thelonious Monk]] and learned the new music from them. [@wp-hank-jones] From 1948 to 1953 he was [[people/ella-fitzgerald|Ella Fitzgerald]]'s pianist. [@wp-hank-jones, bakers-hank-jones]
 

@@ -10,13 +10,16 @@ export type Source = CollectionEntry<'sources'>;
 
 export type Move = CollectionEntry<'moves'>['data']['moves'][number] & { person: Person };
 
-const NAMES = ['people', 'moves', 'places', 'recordings', 'bands', 'eras', 'ideas', 'stories', 'checks', 'sources'] as const;
+const NAMES = ['people', 'moves', 'places', 'countries', 'recordings', 'bands', 'eras', 'ideas', 'stories', 'checks', 'sources'] as const;
 
 /** Collections whose entries have a page of their own. */
-const PAGES = ['people', 'places', 'recordings', 'bands', 'eras', 'ideas', 'stories', 'checks'];
+const PAGES = ['people', 'places', 'countries', 'recordings', 'bands', 'eras', 'ideas', 'stories', 'checks'];
 
 export const href = (collection: string, id: string) =>
   collection === 'sources' ? `/sources/#${id}` : `/${collection}/${id}/`;
+
+/** 'United Kingdom' lives at /countries/united-kingdom/. */
+export const slug = (name: string) => name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
 const isReference = (v: unknown): v is { collection: string; id: string } =>
   typeof v === 'object' && v !== null && 'collection' in v && 'id' in v;
@@ -39,6 +42,7 @@ async function load() {
   const people = (await read('people')).sort((a, b) => a.data.sort.localeCompare(b.data.sort));
   const journeys = await read('moves');
   const places = (await read('places')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+  const countries = (await read('countries')).sort((a, b) => a.data.name.localeCompare(b.data.name));
   const recordings = (await read('recordings')).sort((a, b) => a.data.date.localeCompare(b.data.date));
   const bands = (await read('bands')).sort((a, b) => a.data.from.localeCompare(b.data.from));
   const eras = (await read('eras')).sort((a, b) => a.data.order - b.data.order);
@@ -47,7 +51,7 @@ async function load() {
   const checks = (await read('checks')).sort((a, b) => a.data.order - b.data.order);
   const sources = (await read('sources')).sort((a, b) => a.data.publisher.localeCompare(b.data.publisher) || a.data.title.localeCompare(b.data.title));
 
-  const all = { people, moves: journeys, places, recordings, bands, eras, ideas, stories, checks, sources };
+  const all = { people, moves: journeys, places, countries, recordings, bands, eras, ideas, stories, checks, sources };
   const index = new Map<string, unknown>();
   for (const name of NAMES) for (const e of all[name]) index.set(`${name}/${e.id}`, e);
 
@@ -87,6 +91,13 @@ async function load() {
     moves.forEach((m, i) => {
       if (m.until && isAfter(m.left, m.until)) problems.push(`moves/${j.id} number ${i + 1} ends before it starts`);
       if (i && isAfter(moves[i - 1].left, m.left)) problems.push(`moves/${j.id} number ${i + 1} is out of order`);
+    });
+  }
+  for (const c of countries) {
+    if (!places.some((p) => p.data.country === c.data.name)) problems.push(`countries/${c.id} is called ${c.data.name}, but no place gives that as its country`);
+    if (c.id !== slug(c.data.name)) problems.push(`countries/${c.id} should be named ${slug(c.data.name)}.md`);
+    c.data.events.forEach((e, i) => {
+      if (i && isAfter(c.data.events[i - 1].date, e.date)) problems.push(`countries/${c.id} event ${i + 1} is out of order`);
     });
   }
   if (problems.length) throw new Error(`The entries have ${problems.length} problem(s):\n- ${problems.join('\n- ')}`);

@@ -15,7 +15,7 @@ ties:
   - { to: bud-powell, year: 1963, how: "They recorded Our Man in Paris.", source: wp-dexter-gordon }
   - { to: lester-young, year: 1940, how: "Gordon began from his sound.", source: wp-dexter-gordon }
 checks: [gordon-army]
-sources: [wp-dexter-gordon, cm-gordon, bakers-dexter-gordon, jso-central, larb-gordon, jazzwax-gordon, pbs-gordon, npr-gordon]
+sources: [wp-dexter-gordon, cm-gordon, bakers-dexter-gordon, jso-central, larb-gordon, jazzwax-gordon, pbs-gordon, npr-gordon, downbeat-1977]
 ---
 Gordon's father was one of the first Black doctors in Los Angeles, and [[people/duke-ellington|Duke Ellington]] and [[people/lionel-hampton|Lionel Hampton]] were among his patients. [@wp-dexter-gordon] His mother's father had won the Medal of Honor. [@wp-dexter-gordon] In December 1940, at seventeen, he went on the road with Hampton. [@wp-dexter-gordon, cm-gordon]
 
@@ -31,7 +31,7 @@ The 1950s were mostly lost to heroin and prison. [@wp-dexter-gordon, larb-gordon
 
 Blue Note signed him in 1961, and he moved to New York. [@wp-dexter-gordon] He made *Go!* there in August 1962. [@wp-dexter-gordon] Accounts differ on whether the police let him have the card he needed to work in the city's clubs. [@wp-dexter-gordon, cm-gordon, larb-gordon]
 
-Ronnie Scott had asked him to play at his club in London, and he went that September. [@jazzwax-gordon] While he was there, one of the owners of the Jazzhus Montmartre in Copenhagen telephoned with an offer. [@jazzwax-gordon] He arrived in October, several days late. [@jazzwax-gordon] He stayed in Europe until 1976, mostly in Copenhagen and Paris. [@wp-dexter-gordon, cm-gordon]
+Ronnie Scott had asked him to play at his club in London, and he went that September. [@jazzwax-gordon] While he was there, one of the owners of the Jazzhus Montmartre in Copenhagen telephoned with an offer. [@jazzwax-gordon] He arrived in October, several days late. [@jazzwax-gordon] He stayed in Europe until 1976, mostly in Copenhagen, with a couple of years in Paris. [@wp-dexter-gordon, cm-gordon, downbeat-1977] [Those years have a story of their own](/stories/fourteen-years/).
 
 He said that there he found less racism, and that artists were treated with respect. [@wp-dexter-gordon, cm-gordon] He could also play in one place for months at a time. [@larb-gordon] In Paris in 1963 he recorded *Our Man in Paris* with two other Americans who had settled there, [[people/bud-powell|Bud Powell]] and [[people/kenny-clarke|Kenny Clarke]]. [@wp-dexter-gordon]
 

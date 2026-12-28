@@ -21,9 +21,10 @@ Every entry is one text file in `src/content/`. The file name becomes the addres
 
 | Folder | One file is |
 | --- | --- |
-| `people` | a musician: dates, instrument, bands, who they knew, what to hear |
+| `people` | a musician: dates, instrument, bands, who they knew, what to hear. Critics, discographers and archivists go here too, in the group `Keepers` |
 | `moves` | one musician's journeys, in order |
 | `places` | a city, district, venue or studio |
+| `countries` | a country's record: a line for the sleeve, liner notes, its own musicians and record keepers, and its events by year |
 | `recordings` | one record: date, place, label, players, what to listen for |
 | `bands` | a band and who was in it |
 | `stories` | a longer piece |
@@ -51,6 +52,7 @@ A page shows its picture as soon as a file with the right name is in `src/assets
 | `eras/bebop.jpg` | that era's sleeve and page, square |
 | `people/trumpet.jpg` | everyone whose first instrument is the trumpet or cornet, 5:4. The other names are in `src/lib/art.ts` |
 | `places/chicago.jpg`, `stories/congo-square.jpg` | the top of that page, 5:4 |
+| `countries/denmark.jpg` | the top of that country's page, 5:4. Its sleeve too, square. Without it both show the arrivals as dots |
 
 Add `-2`, `-3` and so on for more than one, such as `people/trumpet-2.jpg`. They are shared out among the people who play it. Save files at about 2000 pixels wide.
 
@@ -75,6 +77,22 @@ moves:
 ```
 
 A new city needs a file in `places/` with a `column` number, which sets its position from west to east on the Places chart. Filters for musician, city, country and year pick up new entries by themselves.
+
+### A country
+
+Every country that someone has traveled to or from already has a record, made from `moves`. It counts who arrived, who stayed and who left again. A file in `countries/` adds the liner notes and the events. Its name is the country's name in small letters, such as `united-kingdom.md`, and `name` must be the country as `places/` writes it.
+
+```yaml
+events:                        # in order of date
+  - date: "1972"
+    certainty: firm
+    what: Nils Winther founds SteepleChase Records.
+    people: []                 # links to entries in people/
+    place: jazzhus-montmartre  # optional
+    sources: [wp-steeplechase]
+```
+
+Journeys do not go here. They are read from `moves`, and the page puts them between the events.
 
 ### Sources
 

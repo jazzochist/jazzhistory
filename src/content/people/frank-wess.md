@@ -14,7 +14,7 @@ sources: [wp-frank-wess, st-frank-wess]
 ---
 Wess was a schoolboy in Oklahoma when he learned the saxophone. [@wp-frank-wess] In 1935 the family moved to Washington. [@wp-frank-wess, st-frank-wess] He was tired of music by then. What brought him back was the lunch-hour jam sessions at his new school, where one of the players was Billy Taylor. [@wp-frank-wess, st-frank-wess]
 
-He was in an Army band from 1941. It was sent to Africa, and played for the singer Josephine Baker. [@wp-frank-wess, st-frank-wess] When he came out he joined [[people/billy-eckstine|Billy Eckstine]]'s bebop orchestra. [@wp-frank-wess, st-frank-wess] In 1949, sick of the road and the way Black musicians were treated on it, he went home to Washington to study the flute. [@wp-frank-wess, st-frank-wess]
+He was in an Army band from 1941. It was sent to Africa, and played for the singer [[people/josephine-baker|Josephine Baker]]. [@wp-frank-wess, st-frank-wess] When he came out he joined [[people/billy-eckstine|Billy Eckstine]]'s bebop orchestra. [@wp-frank-wess, st-frank-wess] In 1949, sick of the road and the way Black musicians were treated on it, he went home to Washington to study the flute. [@wp-frank-wess, st-frank-wess]
 
 ## Basie
 

@@ -26,3 +26,8 @@ export function isAfter(a: string, b: string): boolean {
   const n = Math.min(a.length, b.length);
   return a.slice(0, n) > b.slice(0, n);
 }
+
+/** The end date of a stay, unless it says no more than the date it began: "1965, until 1965". */
+export function endOf(start: string, until?: string): string | undefined {
+  return until && !start.startsWith(until) ? readable(until) : undefined;
+}

@@ -1,0 +1,51 @@
+person: steve-lacy
+moves:
+  - from: new-york
+    to: copenhagen
+    left: "1965"
+    until: "1965"
+    kind: tour
+    what: "Makes his first trip to Europe."
+    with: ["Kenny Drew"]
+    sources: [wp-steve-lacy, amoeba-lacy]
+  - from: copenhagen
+    to: italy
+    left: "1965"
+    until: "1966"
+    kind: long stay
+    what: "Forms a quartet with Enrico Rava."
+    sources: [wp-steve-lacy, amoeba-lacy]
+  - from: italy
+    to: buenos-aires
+    left: "1966"
+    until: "1966"
+    kind: tour
+    what: "Takes the quartet to Argentina. There is little work and no money to get home. They record The Forest and the Zoo."
+    sources: [wp-steve-lacy, amoeba-lacy]
+  - from: buenos-aires
+    to: new-york
+    left: "1967"
+    certainty: about
+    kind: long stay
+    what: "Comes back to New York for a short time."
+    sources: [wp-steve-lacy, amoeba-lacy]
+  - from: new-york
+    to: italy
+    left: "1968"
+    until: "1970"
+    certainty: about
+    kind: long stay
+    what: "Goes back to Rome."
+    sources: [wp-steve-lacy, amoeba-lacy]
+  - from: italy
+    to: paris
+    left: "1970"
+    kind: home
+    what: "Settles in Paris."
+    sources: [wp-steve-lacy, amoeba-lacy]
+  - from: paris
+    to: boston
+    left: "2002"
+    kind: home
+    what: "Goes home to teach at the New England Conservatory."
+    sources: [wp-steve-lacy, st-steve-lacy]

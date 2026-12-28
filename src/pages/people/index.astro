@@ -10,16 +10,17 @@ const groups = [
   ['Rhythm', 'Rhythm and strings'],
   ['Voice', 'Voice'],
   ['Leaders', 'Leaders'],
+  ['Keepers', 'Record keepers'],
 ] as const;
 const upperFirst = (s: string) => s[0].toUpperCase() + s.slice(1);
 const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id === id)).map((e) => e.id).join(' ');
 ---
-<Base title="People" description="The musicians of early jazz, by instrument.">
-  <div class="hero sky"><h1>People</h1><p>{people.length} musicians so far, from the ragtime players of Missouri to the beboppers, the cool school and hard bop.</p></div>
+<Base title="People" description="The musicians of jazz, by instrument, and the people who kept the record.">
+  <div class="hero sky"><h1>People</h1><p>{people.length} people so far, from the ragtime players of Missouri to the beboppers, the cool school and hard bop.</p></div>
   <form class="find" id="find">
     <label>Name<input type="search" name="name" autocomplete="off" /></label>
     <label>Era<select name="era"><option value="">Every era</option>{eras.map((e) => <option value={e.id}>{e.data.name}</option>)}</select></label>
-    <p id="count" aria-live="polite">{people.length} musicians</p>
+    <p id="count" aria-live="polite">{people.length} people</p>
   </form>
   {groups.map(([group, title], i) => {
     const members = people.filter((p) => p.data.group === group);
@@ -68,7 +69,7 @@ const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id
       group.hidden = here === 0;
       shown += here;
     }
-    count.textContent = shown === 0 ? 'Nobody by that name yet' : `${shown} ${shown === 1 ? 'musician' : 'musicians'}`;
+    count.textContent = shown === 0 ? 'Nobody by that name yet' : `${shown} ${shown === 1 ? 'person' : 'people'}`;
   }
   form.addEventListener('input', apply);
   form.addEventListener('submit', (e) => e.preventDefault());

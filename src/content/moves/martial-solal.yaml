@@ -1,0 +1,15 @@
+person: martial-solal
+moves:
+  - from: algiers
+    to: paris
+    left: "1950"
+    kind: home
+    what: "Comes to Paris at twenty-two."
+    sources: [wp-martial-solal, st-martial-solal]
+  - from: paris
+    to: new-york
+    left: "1963"
+    until: "1963"
+    kind: tour
+    what: "Plays Newport and the Hickory House."
+    sources: [wp-martial-solal, st-martial-solal]

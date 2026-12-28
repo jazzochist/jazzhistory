@@ -1,0 +1,12 @@
+person: ed-thigpen
+moves:
+  - to: new-york
+    left: "1951"
+    kind: home
+    what: "Joins Cootie Williams at the Savoy Ballroom."
+    sources: [wp-ed-thigpen]
+  - to: copenhagen
+    left: "1972"
+    kind: home
+    what: "Leaves Ella Fitzgerald and settles in Denmark."
+    sources: [wp-ed-thigpen, st-ed-thigpen]

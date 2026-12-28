@@ -35,10 +35,34 @@ moves:
   - from: copenhagen
     to: paris
     left: "1963"
-    kind: long stay
-    what: "Records Our Man in Paris. He lived in both cities in these years."
+    until: "1963"
+    kind: tour
+    what: "Records Our Man in Paris."
     with: ["Bud Powell", "Kenny Clarke"]
     sources: [wp-dexter-gordon]
+  - from: copenhagen
+    to: los-angeles
+    left: "1965"
+    until: "1965"
+    kind: long stay
+    what: "Goes home for about six months, mostly to the West Coast."
+    sources: [downbeat-1977]
+  - from: los-angeles
+    to: paris
+    left: "1965"
+    until: "1967"
+    certainty: about
+    kind: long stay
+    what: "Lives in Paris for a couple of years."
+    why: "He was put off by the strife in America, and by what the Beatles had done to the work."
+    sources: [downbeat-1977]
+  - from: paris
+    to: copenhagen
+    left: "1967"
+    certainty: about
+    kind: home
+    what: "Goes back to Copenhagen, his home base for the next nine or ten years."
+    sources: [downbeat-1977, downbeat-1972]
   - from: copenhagen
     to: new-york
     left: "1976"

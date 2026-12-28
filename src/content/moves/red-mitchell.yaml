@@ -1,0 +1,21 @@
+person: red-mitchell
+moves:
+  - from: new-york
+    to: los-angeles
+    left: "1952"
+    certainty: about
+    kind: home
+    what: "Joins the jazz scene on the West Coast."
+    sources: [wp-red-mitchell, st-red-mitchell]
+  - from: los-angeles
+    to: stockholm
+    left: "1968"
+    kind: home
+    what: "Moves to Sweden."
+    sources: [wp-red-mitchell, st-red-mitchell]
+  - from: stockholm
+    to: salem-oregon
+    left: "1992"
+    kind: home
+    what: "Goes back to the United States for his last months."
+    sources: [wp-red-mitchell, st-red-mitchell]

@@ -1,0 +1,17 @@
+person: hugues-panassie
+moves:
+  - from: paris
+    to: new-york
+    left: "1938"
+    until: "1939"
+    certainty: about
+    kind: long stay
+    what: "Spends about five months in the city, and records Tommy Ladnier and Mezz Mezzrow."
+    sources: [wp-hugues-panassie, st-hugues-panassie]
+  - from: paris
+    to: montauban
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Leaves Paris after the split over bebop, and the Hot Club’s headquarters move too."
+    sources: [wp-hot-club, wp-hugues-panassie]

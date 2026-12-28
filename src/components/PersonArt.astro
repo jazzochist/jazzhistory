@@ -35,7 +35,7 @@ const keys = Array.from({ length: 10 }, (_, i) => i);
     {data.group === 'Voice' && (
       <g fill="none" stroke-width="30">{[0, 1, 2, 3].map((i) => <path d={`M-20 ${70 + i * 90}q70 ${-60 - pick(i, 40)} 140 0t140 0 140 0 140 0`} stroke={[other, accent, other, accent][i]} />)}</g>
     )}
-    {data.group === 'Leaders' && (
+    {(data.group === 'Leaders' || data.group === 'Keepers') && (
       <>{[0, 1, 2].map((r) => Array.from({ length: 5 - r }, (_, c) => <circle cx={56 + c * 72 + r * 36} cy={320 - r * 88} r="33" fill={[other, accent, '#f8f0de'][r]} />))}</>
     )}
   </svg>}

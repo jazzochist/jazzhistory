@@ -19,7 +19,7 @@ He played in Johnny Holmes's dance band in Montreal through the war. [@cen-peter
 
 ## The trio
 
-[[people/ray-brown|Ray Brown]] was his bassist from the start of the 1950s to 1965. [@wp-oscar-peterson] [[people/barney-kessel|Barney Kessel]] and then Herb Ellis played guitar, and after 1958 there was a drummer, Ed Thigpen, instead. [@wp-oscar-peterson, cen-peterson] In the American South, Granz once faced down an armed policeman who wanted to keep the trio out of a taxi for whites. [@wp-oscar-peterson]
+[[people/ray-brown|Ray Brown]] was his bassist from the start of the 1950s to 1965. [@wp-oscar-peterson] [[people/barney-kessel|Barney Kessel]] and then Herb Ellis played guitar, and after 1958 there was a drummer, [[people/ed-thigpen|Ed Thigpen]], instead. [@wp-oscar-peterson, cen-peterson] In the American South, Granz once faced down an armed policeman who wanted to keep the trio out of a taxi for whites. [@wp-oscar-peterson]
 
 Peterson moved to Toronto in 1958, and later to Mississauga, outside it. [@cen-peterson] He and his trio ran a school there from 1960. [@cen-peterson] "Hymn to Freedom", from 1962, was sung in the civil rights movement. [@cen-peterson] *Canadiana Suite* followed in 1964. [@cen-peterson, wp-oscar-peterson]
 

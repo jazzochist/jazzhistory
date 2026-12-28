@@ -1,0 +1,29 @@
+person: johnny-griffin
+moves:
+  - from: chicago
+    to: new-york
+    left: "1957"
+    kind: home
+    what: "Joins Art Blakey's Jazz Messengers."
+    sources: [wp-johnny-griffin]
+  - from: new-york
+    to: paris
+    left: "1963"
+    kind: home
+    what: "Moves to France."
+    why: "Tax trouble, a failing marriage, and bitterness at the acclaim for free jazz."
+    sources: [wp-johnny-griffin, st-johnny-griffin]
+  - from: paris
+    to: bergambacht
+    left: "1973"
+    certainty: disputed
+    kind: home
+    what: "Moves to the Netherlands."
+    sources: [st-johnny-griffin]
+  - from: bergambacht
+    to: nice
+    left: "1980"
+    certainty: about
+    kind: home
+    what: "Moves to the Côte d’Azur."
+    sources: [st-johnny-griffin]

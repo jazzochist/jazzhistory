@@ -1,0 +1,31 @@
+person: alice-babs
+moves:
+  - from: stockholm
+    to: paris
+    left: "1949"
+    until: "1949"
+    kind: tour
+    what: "Sings at the jazz festival."
+    sources: [st-alice-babs]
+  - from: stockholm
+    to: new-york
+    left: "1968"
+    until: "1968"
+    kind: tour
+    what: "Sings in Duke Ellington's sacred music."
+    sources: [st-alice-babs]
+  - from: stockholm
+    to: spain
+    left: "1973"
+    until: "2004"
+    certainty: about
+    kind: home
+    what: "Moves to the Costa del Sol, and goes on working in Sweden and abroad."
+    sources: [wp-alice-babs]
+  - from: spain
+    to: stockholm
+    left: "2004"
+    certainty: about
+    kind: home
+    what: "Comes home to Sweden."
+    sources: [wp-alice-babs]

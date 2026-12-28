@@ -1,0 +1,19 @@
+person: arthur-briggs
+moves:
+  - from: philadelphia
+    to: london
+    left: "1919-05-31"
+    kind: long stay
+    what: "Crosses with the Southern Syncopated Orchestra."
+    with: ["Will Marion Cook"]
+    sources: [st-arthur-briggs]
+  - to: istanbul
+    left: "1926"
+    kind: tour
+    what: "Plays in Turkey, and is ordered on to Ankara by an army officer."
+    sources: [telegraph-briggs]
+  - to: paris
+    left: "1931"
+    kind: home
+    what: "Settles in Paris and leads a band with Freddy Johnson."
+    sources: [wp-arthur-briggs, syncopated-briggs]

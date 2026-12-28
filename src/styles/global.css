@@ -149,7 +149,7 @@ aside h2 { font-size: 34px; margin-bottom: 12px; }
   .rows.wide > li { grid-template-columns: 1fr; }
   .band { padding-top: 44px; padding-bottom: 48px; }
 }
-@media (max-width: 380px) { .top nav { font-size: 15px; gap: 0 14px; } }
+@media (max-width: 440px) { .top nav { display: grid; grid-template-columns: repeat(3, auto); font-size: 16px; gap: 0 14px; } }
 
 @media print {
   .top nav, .find, .foot, .skip { display: none; }

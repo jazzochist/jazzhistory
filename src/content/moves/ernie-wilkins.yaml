@@ -1,0 +1,14 @@
+person: ernie-wilkins
+moves:
+  - from: st-louis
+    to: new-york
+    left: "1951"
+    kind: home
+    what: "Joins Count Basie."
+    sources: [wp-ernie-wilkins]
+  - from: new-york
+    to: copenhagen
+    left: "1979"
+    kind: home
+    what: "Settles in Denmark, and forms his Almost Big Band the next year."
+    sources: [lex-wilkins, wp-ernie-wilkins]

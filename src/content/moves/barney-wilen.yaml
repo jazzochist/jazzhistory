@@ -1,0 +1,15 @@
+person: barney-wilen
+moves:
+  - from: nice
+    to: paris
+    left: "1953"
+    kind: home
+    what: "Moves to Paris to play at the Tabou."
+    sources: [wp-barney-wilen, st-barney-wilen]
+  - from: paris
+    to: nice
+    left: "1972"
+    certainty: about
+    kind: home
+    what: "Goes home to the south after two years in Africa."
+    sources: [wp-barney-wilen]

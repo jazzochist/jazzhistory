@@ -1,0 +1,21 @@
+person: valaida-snow
+moves:
+  - from: new-york
+    to: london
+    left: "1934"
+    kind: long stay
+    what: "Conducts the band for the show Blackbirds of 1934."
+    sources: [wp-valaida-snow]
+  - to: copenhagen
+    left: "1940"
+    until: "1942-05"
+    certainty: about
+    kind: long stay
+    what: "Is touring Scandinavia when the Germans occupy Denmark. She cannot leave, and is later arrested."
+    sources: [wp-valaida-snow, ushmm-snow]
+  - from: copenhagen
+    to: new-york
+    left: "1942-05"
+    kind: home
+    what: "Is sent home in an exchange of prisoners."
+    sources: [wp-valaida-snow, ushmm-snow]

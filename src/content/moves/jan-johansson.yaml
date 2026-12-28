@@ -1,0 +1,16 @@
+person: jan-johansson
+moves:
+  - from: gothenburg
+    to: copenhagen
+    left: "1959"
+    until: "1960"
+    certainty: about
+    kind: long stay
+    what: "Plays at the Montmartre with Stan Getz and Oscar Pettiford."
+    sources: [wp-jan-johansson, st-jan-johansson]
+  - from: copenhagen
+    to: stockholm
+    left: "1961"
+    kind: home
+    what: "Joins Arne Domnérus's orchestra."
+    sources: [wp-jan-johansson]

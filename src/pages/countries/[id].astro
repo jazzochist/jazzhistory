@@ -1,0 +1,181 @@
+---
+import Base from '../../layouts/Base.astro';
+import Arrivals from '../../components/Arrivals.astro';
+import CountrySleeves from '../../components/CountrySleeves.astro';
+import Picture from '../../components/Picture.astro';
+import Sources from '../../components/Sources.astro';
+import { knowledge, type Move } from '../../lib/content';
+import { countryRecords, isStay, tally } from '../../lib/countries';
+import { pictureFor } from '../../lib/art';
+import { endOf, lifespan, withDoubt, year, type Certainty } from '../../lib/dates';
+import { References, renderBody } from '../../lib/markup';
+
+export async function getStaticPaths() {
+  return (await countryRecords()).map((country) => ({ params: { id: country.id }, props: { country } }));
+}
+const { country } = Astro.props;
+const { get, moves } = await knowledge();
+const { entry, name } = country;
+const picture = pictureFor(`countries/${country.id}`);
+const references = new References();
+const html = entry && renderBody(entry.body ?? '', references);
+
+type Track = {
+  date: string;
+  certainty: Certainty;
+  /** What the filter calls it. */
+  kind: 'stay' | 'visit' | 'left' | 'event';
+  move?: Move;
+  what: string;
+  why?: string;
+  until?: string;
+  people: { id: string; name: string }[];
+  place?: string;
+  check?: string;
+  sources: string[];
+};
+const fromMove = (kind: Track['kind']) => (m: Move): Track => ({
+  date: m.left, certainty: m.certainty, kind, move: m, what: m.what, why: m.why, until: m.until, people: [], check: m.check?.id, sources: m.sources.map((s) => s.id),
+});
+const leaving = new Set(country.out);
+const kindOf = (m: Move) => (leaving.has(m) ? 'left' : isStay(m) ? 'stay' : 'visit');
+const tracks: Track[] = [
+  // In the order each person made them, so that two journeys in one year stay the right way round.
+  ...moves.filter((m) => leaving.has(m) || country.into.includes(m) || country.within.includes(m)).map((m) => fromMove(kindOf(m))(m)),
+  ...(entry?.data.events ?? []).map((e): Track => ({
+    date: e.date, certainty: e.certainty, kind: 'event', what: e.what, until: e.until, place: e.place?.id, check: e.check?.id,
+    people: e.people.map((p) => ({ id: p.id, name: get(p).data.name })), sources: e.sources.map((s) => s.id),
+  })),
+].sort((a, b) => a.date.localeCompare(b.date));
+
+const KINDS = { stay: 'Came to stay', visit: 'Tours and war service', left: 'Left', event: 'Events in the country' } as const;
+const kinds = (Object.keys(KINDS) as (keyof typeof KINDS)[]).filter((k) => tracks.some((t) => t.kind === k));
+const years = tracks.map((t) => year(t.date));
+const span = years.length ? Array.from({ length: years.at(-1)! - years[0] + 1 }, (_, i) => years[0] + i) : [];
+const short = (ref: { collection: 'places'; id: string }) => get(ref).data.name.split(',')[0];
+
+const own = (entry?.data.people ?? []).map((p) => get(p));
+const keepers = (entry?.data.keepers ?? []).map((p) => get(p));
+const box = (await countryRecords()).filter((c) => c.continent === country.continent && c.id !== country.id).sort((a, b) => b.arrived - a.arrived).slice(0, 4);
+---
+<Base title={name} description={country.line ?? `Jazz musicians who came to ${name}, stayed and left.`} kind="Country">
+  <div class:list={['split', country.color]}>
+    <div class="hero">
+      <h1>{name}</h1>
+      {country.line && <p>{country.line}</p>}
+      <p class="facts">{country.years}<br />{tally(country)}.</p>
+    </div>
+    {picture ? <div class="art"><Picture src={picture} sizes="(max-width: 900px) 100vw, 40vw" first label /></div> : country.dots.length > 0 && (
+      <div class="art dots">
+        <Arrivals dots={country.dots} on={country.color} labels />
+        <p>Each dot is one arrival. The {country.color === 'sky' || country.color === 'white' ? 'red' : 'gold'} ones came to stay.</p>
+      </div>
+    )}
+  </div>
+  <div class="two">
+    {html ? <article class="prose" set:html={html} /> : (
+      <article class="prose">
+        <h2>Liner notes to come</h2>
+        <p>The history of jazz in {name} has not been written here yet. The tracks below are the journeys already on record.</p>
+      </article>
+    )}
+    <aside>
+      {own.length > 0 && <div><h2>Its own musicians</h2><ul class="rows wide">{own.map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b><span>{p.data.does}, {lifespan(p.data.born.date, p.data.died?.date)}</span></li>)}</ul></div>}
+      {keepers.length > 0 && <div><h2>Its record keepers</h2><ul class="rows wide">{keepers.map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b><span>{p.data.line}</span></li>)}</ul></div>}
+      {country.places.length > 0 && <div><h2>Where to go</h2><ul class="rows wide">{country.places.map((p) => <li><b><a href={`/places/${p.id}/`}>{p.data.name}</a></b><span>{p.data.line}</span></li>)}</ul></div>}
+    </aside>
+  </div>
+  {tracks.length > 0 && (
+    <section class="band sky" id="tracks">
+      <h2>Tracks</h2>
+      <form class="filters" id="filters">
+        <label>Kind<select name="kind"><option value="">Everything</option>{kinds.map((k) => <option value={k}>{KINDS[k]}</option>)}</select></label>
+        <label>From<select name="from">{span.map((y) => <option selected={y === span[0]}>{y}</option>)}</select></label>
+        <label>To<select name="to">{span.map((y) => <option selected={y === span.at(-1)}>{y}</option>)}</select></label>
+        <button class="clear" type="reset">Show all</button>
+      </form>
+      <p id="count" class="count" aria-live="polite">{tracks.length} tracks</p>
+      <ol class="tracks">
+        {tracks.map((t) => (
+          <li data-kind={t.kind} data-year={year(t.date)}>
+            <b class="year">{t.certainty === 'about' && <small>about</small>}{year(t.date)}{t.certainty === 'disputed' && <small>disputed</small>}</b>
+            <div>
+              {t.move && (
+                <p class="who"><a href={`/people/${t.move.person.id}/`}>{t.move.person.data.name}</a> <span>{t.move.from && <><a href={`/places/${t.move.from.id}/`}>{short(t.move.from)}</a> to </>}<a href={`/places/${t.move.to.id}/`}>{short(t.move.to)}</a></span></p>
+              )}
+              <p>{t.what}<Fragment set:html={references.marks(t.sources)} /></p>
+              <p class="more">
+                {t.why && <>{t.why} </>}
+                {t.date.length > 4 && <>{withDoubt(t.date, t.certainty)}. </>}
+                {endOf(t.date, t.until) && <>Until {endOf(t.date, t.until)}. </>}
+                {t.people.length > 0 && <>See {t.people.map((p, i) => <>{i > 0 && ', '}<a href={`/people/${p.id}/`}>{p.name}</a></>)}. </>}
+                {t.place && <><a href={`/places/${t.place}/`}>{get({ collection: 'places', id: t.place }).data.name}</a>. </>}
+                {t.check && <a href={`/checks/${t.check}/`}>How we chose the date</a>}
+              </p>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <p id="none" hidden>Nothing on this record matches. Widen the years.</p>
+      <p class="chart"><a class="button" href={`/places/?country=${encodeURIComponent(name)}`}>See these journeys on the chart</a></p>
+    </section>
+  )}
+  {box.length > 0 && <section class="band"><h2>More from {country.continent}</h2><CountrySleeves countries={box} /><p class="chart"><a class="button" href="/countries/">Every country</a></p></section>}
+  {(entry?.data.sources.forEach((s) => references.number(s.id)), null)}
+  <Sources references={references} />
+</Base>
+<style>
+  .dots { display: flex; flex-direction: column; justify-content: center; gap: 14px; padding: 32px var(--gutter) 32px 16px; }
+  .dots p { font-size: 15px; font-weight: 600; }
+  .chart { margin-top: 32px; }
+  .tracks { columns: 2 440px; column-gap: 56px; }
+  .tracks li { break-inside: avoid; border-top: 1px solid; display: grid; grid-template-columns: 78px minmax(0, 1fr); gap: 0 14px; padding: 12px 0 14px; }
+  .year { font: 400 31px/1 var(--display); }
+  .year small { display: block; font: 600 13px/1.2 'Archivo Variable', Arial, sans-serif; }
+  .who { line-height: 1.3; }
+  .who > a { font-size: 18px; font-weight: 800; text-decoration: none; }
+  .who > a:hover { text-decoration: underline; }
+  .who span { font-weight: 600; font-size: 15px; margin-left: 6px; }
+  .more { font-size: 15px; }
+  .more:empty { display: none; }
+  li[data-kind='event'] { border-top-width: 4px; }
+  [hidden] { display: none !important; }
+  .filters { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: end; }
+  .filters label { font-size: 15px; font-weight: 700; display: grid; gap: 4px; }
+  select, .clear { height: 44px; border: 2px solid var(--ink); background: var(--cream); padding: 0 10px; font-size: 16px; font-weight: 500; max-width: 100%; }
+  .clear { font-weight: 700; padding: 0 16px; cursor: pointer; }
+  .clear:hover { background: var(--ink); color: var(--cream); }
+  .count { font-size: 20px; font-weight: 700; margin: 22px 0 14px; }
+  #none { font-size: 20px; padding: 24px 0; }
+  @media (max-width: 900px) { .dots { min-height: 0; padding: 0 var(--gutter) 40px; } }
+  @media (max-width: 640px) {
+    .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .filters label:first-child, .clear { grid-column: 1 / -1; }
+    select { width: 100%; }
+  }
+</style>
+<script>
+  const form = document.querySelector<HTMLFormElement>('#filters');
+  if (form) {
+    const count = document.querySelector<HTMLElement>('#count')!;
+    const none = document.querySelector<HTMLElement>('#none')!;
+    const rows = [...document.querySelectorAll<HTMLElement>('.tracks li')];
+    const field = (name: string) => form.elements.namedItem(name) as HTMLSelectElement;
+    const apply = () => {
+      if (Number(field('from').value) > Number(field('to').value)) field('to').value = field('from').value;
+      const [kind, from, to] = ['kind', 'from', 'to'].map((n) => field(n).value);
+      let shown = 0;
+      for (const row of rows) {
+        const y = Number(row.dataset.year);
+        row.hidden = !((!kind || row.dataset.kind === kind) && y >= Number(from) && y <= Number(to));
+        if (!row.hidden) shown++;
+      }
+      count.textContent = `${shown} ${shown === 1 ? 'track' : 'tracks'}, ${from === to ? from : `${from} to ${to}`}`;
+      none.hidden = shown > 0;
+    };
+    form.addEventListener('change', apply);
+    form.addEventListener('reset', () => setTimeout(apply));
+    form.addEventListener('submit', (e) => e.preventDefault());
+    apply();
+  }
+</script>

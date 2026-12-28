@@ -1,0 +1,24 @@
+---
+/** One dot for each arrival, stacked by decade. The dots of those who stayed are in the first color. */
+import type { Arrival, SleeveColor } from '../lib/countries';
+interface Props { dots: Arrival[]; on: SleeveColor; labels?: boolean }
+const { dots, on, labels = false } = Astro.props;
+const FIRST = 1910;
+const decades = Array.from({ length: 12 }, (_, i) => FIRST + i * 10);
+const stacks = decades.map((d, i) =>
+  dots.filter((a) => a.year >= d && a.year < d + 10 || (i === 0 && a.year < d)).sort((a, b) => Number(b.stayed) - Number(a.stayed)),
+);
+const tallest = Math.max(1, ...stacks.map((s) => s.length));
+const height = labels ? 150 : 120;
+const floor = labels ? 130 : 116;
+const step = Math.min(18, (floor - 6) / tallest);
+const r = Math.min(8, step * 0.44);
+const pale = on === 'sky' || on === 'white';
+const [stay, pass, rule] = pale ? ['#951f15', '#171210', '#171210'] : ['#d3a651', '#f8f0de', '#f8f0de'];
+---
+<svg viewBox={`0 0 240 ${height}`} width="100%" aria-hidden="true">
+  {stacks.map((stack, i) => stack.map((a, j) => <circle cx={10 + i * 20} cy={floor - step / 2 - j * step} r={r} fill={a.stayed ? stay : pass} />))}
+  <path d={`M0 ${floor + 1}H240`} stroke={rule} stroke-width="1.5" />
+  {labels && decades.map((d, i) => i % 2 === 0 && <text x={i === 0 ? 0 : 10 + i * 20} y={floor + 13} text-anchor={i === 0 ? 'start' : 'middle'} font-size="8.5" fill={rule}>{d}s</text>)}
+</svg>
+<style>text { font-family: 'Archivo Variable', Arial, sans-serif; font-weight: 600; }</style>

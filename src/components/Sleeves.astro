@@ -1,0 +1,46 @@
+---
+/** A shelf of sleeves. Each has a record that slides out, and a picture or, until there is one, a drawing. */
+import type { ImageMetadata } from 'astro';
+import type { EraMotif } from '../lib/eras';
+import type { Arrival, SleeveColor } from '../lib/countries';
+import Arrivals from './Arrivals.astro';
+import Motif from './Motif.astro';
+import Picture from './Picture.astro';
+interface Sleeve { href: string; color: SleeveColor; title: string; line: string; picture?: ImageMetadata; motif?: EraMotif; dots?: Arrival[] }
+interface Props { sleeves: Sleeve[] }
+const { sleeves } = Astro.props;
+---
+<ul class="sleeves">
+  {sleeves.map(({ href, color, title, line, picture, motif, dots }) => (
+    <li>
+      <span class="disc" aria-hidden="true"></span>
+      <a href={href} class:list={['worn', color, picture && 'pictured']}>
+        {picture ? <Picture src={picture} sizes="(max-width: 560px) 92vw, 340px" /> : motif ? <Motif name={motif} /> : <Arrivals dots={dots ?? []} on={color} />}
+        <span class="title"><b>{title}</b><i>{line}</i></span>
+      </a>
+    </li>
+  ))}
+</ul>
+<style>
+  .sleeves { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(225px, 100%), 1fr)); gap: 34px 30px; }
+  li { position: relative; }
+  .disc { position: absolute; inset: 2% 1% 2% 3%; border-radius: 50%; background: radial-gradient(circle, var(--ink) 0 3%, var(--gold) 3.5% 17%, #0000 17.5%), conic-gradient(from 20deg, #171210, #453b35 8%, #171210 18% 50%, #453b35 58%, #171210 68%); transition: translate .35s ease-out; }
+  a { aspect-ratio: 1; display: flex; flex-direction: column; justify-content: space-between; text-decoration: none; overflow: hidden; }
+  a > :global(svg) { padding: 20px 20px 0; }
+  a > :global(img) { flex: 1 1 0; min-height: 0; width: 100%; object-fit: cover; }
+  .title { display: block; padding: 14px 18px 18px; }
+  .pictured .title { background: inherit; border-top: 3px double; padding: 9px 14px 10px; }
+  .pictured b { font-size: 34px; margin: 0; }
+  .pictured i { display: none; }
+  b { display: block; font-size: 40px; line-height: .95; font-family: var(--display); font-weight: 400; margin-bottom: 5px; }
+  i { display: block; font: italic 400 18.5px/1.2 var(--text); }
+  li:hover .disc, li:focus-within .disc { translate: 0 -13%; }
+  @media (max-width: 560px) {
+    .sleeves { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+    a > :global(svg) { padding: 14px 14px 0; }
+    .title, .pictured .title { padding: 8px 12px 12px; }
+    b, .pictured b { font-size: 27px; margin: 0; }
+    i { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { .disc { transition: none; } }
+</style>

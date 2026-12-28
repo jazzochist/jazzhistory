@@ -1,0 +1,27 @@
+person: james-reese-europe
+moves:
+  - to: new-york
+    left: "1904"
+    kind: home
+    what: "Moves from Washington."
+    sources: [wp-james-reese-europe]
+  - from: new-york
+    to: nantes
+    left: "1918"
+    certainty: about
+    kind: service
+    what: "Goes to war with the 369th Infantry, and plays at the Théâtre Graslin in February."
+    sources: [wp-james-reese-europe, arabnews-nantes]
+  - from: nantes
+    to: paris
+    left: "1918-08"
+    until: "1918"
+    kind: service
+    what: "Is sent to Paris for one concert and stays for eight weeks."
+    sources: [st-james-reese-europe]
+  - from: paris
+    to: new-york
+    left: "1919-02"
+    kind: home
+    what: "Comes home with the regiment."
+    sources: [wp-james-reese-europe, nara-europe]
