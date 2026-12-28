@@ -1,0 +1,15 @@
+person: joshua-redman
+moves:
+  - from: san-francisco
+    to: boston
+    left: "1986"
+    until: "1991"
+    kind: long stay
+    what: "Leaves Berkeley to study at Harvard."
+    sources: [st-joshua-redman, wp-joshua-redman]
+  - from: boston
+    to: new-york
+    left: "1991"
+    kind: home
+    what: "Moves in with friends in Brooklyn, and puts off law school for a year."
+    sources: [wp-joshua-redman, st-joshua-redman]

@@ -1,0 +1,16 @@
+person: joel-ross
+moves:
+  - from: chicago
+    to: stockton
+    left: "2013"
+    until: "2015"
+    certainty: about
+    kind: long stay
+    what: "Studies with Stefon Harris at the Brubeck Institute."
+    sources: [wp-joel-ross, st-joel-ross]
+  - from: stockton
+    to: new-york
+    left: "2015"
+    kind: home
+    what: "Goes to the New School, and stays to play."
+    sources: [wp-joel-ross, st-joel-ross]

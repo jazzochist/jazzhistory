@@ -1,0 +1,9 @@
+person: immanuel-wilkins
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "2015"
+    certainty: about
+    kind: home
+    what: "Goes to Juilliard, and stays."
+    sources: [st-immanuel-wilkins, wp-immanuel-wilkins]

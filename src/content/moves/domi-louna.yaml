@@ -1,0 +1,17 @@
+person: domi-louna
+moves:
+  - from: nancy
+    to: boston
+    left: "2017"
+    until: "2020"
+    certainty: about
+    kind: long stay
+    what: "Goes to Berklee on a scholarship, after the conservatories of Nancy and Paris."
+    sources: [wp-domi-louna, st-domi-louna]
+  - from: boston
+    to: dallas
+    left: "2020"
+    certainty: about
+    kind: home
+    what: "Lives in the suburbs north of the city, as JD Beck does."
+    sources: [dmn-domi-beck]

@@ -1,0 +1,31 @@
+person: vijay-iyer
+moves:
+  - from: rochester
+    to: new-haven
+    left: "1988"
+    until: "1992"
+    certainty: about
+    kind: long stay
+    what: "Studies mathematics and physics at Yale."
+    sources: [wp-vijay-iyer, st-vijay-iyer]
+  - from: new-haven
+    to: san-francisco
+    left: "1992"
+    until: "1998"
+    certainty: about
+    kind: home
+    what: "Goes to Berkeley to study physics, and leaves it for music."
+    sources: [wp-vijay-iyer, berkeley-iyer]
+  - from: san-francisco
+    to: new-york
+    left: "1998"
+    certainty: about
+    kind: home
+    what: "Makes New York his home after his doctorate."
+    sources: [wp-vijay-iyer, st-vijay-iyer]
+  - from: new-york
+    to: boston
+    left: "2014"
+    kind: long stay
+    what: "Teaches at Harvard, across the river from Boston."
+    sources: [wp-vijay-iyer, st-vijay-iyer]

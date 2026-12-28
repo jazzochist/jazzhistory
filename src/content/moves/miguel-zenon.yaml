@@ -1,0 +1,16 @@
+person: miguel-zenon
+moves:
+  - from: san-juan
+    to: boston
+    left: "1996"
+    until: "1998"
+    kind: long stay
+    what: "Studies at Berklee, after a year and a half of looking for the money."
+    sources: [wp-miguel-zenon, st-miguel-zenon]
+  - from: boston
+    to: new-york
+    left: "1998"
+    certainty: about
+    kind: home
+    what: "Goes to the Manhattan School of Music, and stays."
+    sources: [st-miguel-zenon, wp-miguel-zenon]

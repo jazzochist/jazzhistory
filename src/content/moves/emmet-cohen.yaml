@@ -1,0 +1,16 @@
+person: emmet-cohen
+moves:
+  - to: miami
+    left: "2008"
+    until: "2012"
+    certainty: about
+    kind: long stay
+    what: "Goes back to the city where he was born, to study."
+    sources: [wp-emmet-cohen, st-emmet-cohen]
+  - from: miami
+    to: new-york
+    left: "2012"
+    certainty: about
+    kind: home
+    what: "Studies at the Manhattan School of Music, and stays."
+    sources: [st-emmet-cohen, wp-emmet-cohen]

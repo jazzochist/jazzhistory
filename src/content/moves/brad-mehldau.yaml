@@ -1,0 +1,37 @@
+person: brad-mehldau
+moves:
+  - to: hartford
+    left: "1980"
+    certainty: about
+    kind: home
+    what: "Moves with his family to West Hartford when he is ten."
+    sources: [wp-brad-mehldau, st-brad-mehldau]
+  - from: hartford
+    to: new-york
+    left: "1988"
+    kind: home
+    what: "Goes to the New School to study jazz."
+    sources: [wp-brad-mehldau, st-brad-mehldau]
+  - from: new-york
+    to: los-angeles
+    left: "1996"
+    until: "1998"
+    certainty: disputed
+    kind: home
+    what: "Moves west, and keeps touring with his trio."
+    why: "To get away from drugs, by one account. By another, he liked how spread out the city was."
+    sources: [wp-brad-mehldau, st-brad-mehldau]
+  - from: los-angeles
+    to: germany
+    left: "1998"
+    until: "1998"
+    kind: long stay
+    what: "Spends the summer there, and has the idea for Elegiac Cycle."
+    sources: [wp-brad-mehldau, st-brad-mehldau]
+  - from: new-york
+    to: amsterdam
+    left: "2010"
+    certainty: about
+    kind: home
+    what: "Divides his time between Amsterdam and New York."
+    sources: [wp-brad-mehldau]

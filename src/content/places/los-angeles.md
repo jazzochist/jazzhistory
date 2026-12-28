@@ -4,8 +4,8 @@ kind: city
 country: United States
 continent: North America
 line: The first stop for New Orleans jazz outside the South, years before Chicago.
-column: 11
-sources: [gushee-creole, 64p-ory, dahr-ory, wp-benny-goodman, pj-benny-goodman, wp-lionel-hampton, wp-illinois-jacquet, wp-barney-kessel, wp-harry-edison, wp-charlie-parker, jso-central, nwr-bebop, wp-wardell-gray, wp-howard-rumsey, st-howard-rumsey, wp-gerry-mulligan, st-shelly-manne, ricci-collette, st-buddy-collette, wp-clifford-brown, st-clifford-brown, wp-art-farmer, wp-sonny-clark, st-benny-golson, wp-benny-golson, wp-blue-mitchell, wp-charles-mingus, wp-don-cherry, wp-eric-dolphy, wp-ornette-coleman, wp-charlie-haden]
+column: 12
+sources: [gushee-creole, 64p-ory, dahr-ory, wp-benny-goodman, pj-benny-goodman, wp-lionel-hampton, wp-illinois-jacquet, wp-barney-kessel, wp-harry-edison, wp-charlie-parker, jso-central, nwr-bebop, wp-wardell-gray, wp-howard-rumsey, st-howard-rumsey, wp-gerry-mulligan, st-shelly-manne, ricci-collette, st-buddy-collette, wp-clifford-brown, st-clifford-brown, wp-art-farmer, wp-sonny-clark, st-benny-golson, wp-benny-golson, wp-blue-mitchell, wp-charles-mingus, wp-don-cherry, wp-eric-dolphy, wp-ornette-coleman, wp-charlie-haden, st-kamasi-washington, wp-kamasi-washington, wp-thundercat, st-thundercat, st-gerald-clayton]
 ---
 The westward route came first. [[people/bill-johnson|Bill Johnson]] was living here before 1912, and it was here in the spring of 1914 that the [[bands/creole-band|Creole Band]] came together. [@gushee-creole]
 
@@ -24,3 +24,5 @@ The studio jobs went mostly to white players. The city's two musicians' unions, 
 [[people/max-roach|Max Roach]] and [[people/clifford-brown|Clifford Brown]] formed their quintet here in 1954. [@wp-clifford-brown, st-clifford-brown] [[people/art-farmer|Art Farmer]] had already left for New York, and [[people/sonny-clark|Sonny Clark]] followed in 1957. [@wp-art-farmer, wp-sonny-clark] Later the traffic went the other way, for the studios. [[people/benny-golson|Benny Golson]] came in the 1960s to write for television. [[people/blue-mitchell|Blue Mitchell]] came in 1974. [@st-benny-golson, wp-benny-golson, wp-blue-mitchell]
 
 [[people/charles-mingus|Charles Mingus]] and [[people/don-cherry|Don Cherry]] grew up in Watts, and [[people/eric-dolphy|Eric Dolphy]] was born in the city. [@wp-charles-mingus, wp-don-cherry, wp-eric-dolphy] [[people/ornette-coleman|Ornette Coleman]] worked as an elevator operator here in the 1950s, and found the players for his first quartet. [@wp-ornette-coleman] [[people/charlie-haden|Charlie Haden]] came to look for jazz in 1957, and in 1982 started a jazz program at the California Institute of the Arts. [@wp-charlie-haden]
+
+[[people/kamasi-washington|Kamasi Washington]] and [[people/thundercat|Thundercat]] knew each other here as children. Washington heard [[people/pharoah-sanders|Pharoah Sanders]] at the World Stage, the club the drummer Billy Higgins had in Leimert Park. In 2015 both men were on Kendrick Lamar's *To Pimp a Butterfly*, and Washington put out *The Epic*. [@st-kamasi-washington, wp-kamasi-washington, wp-thundercat, st-thundercat] [[people/gerald-clayton|Gerald Clayton]] grew up near here, and came back in 2017. [@st-gerald-clayton]

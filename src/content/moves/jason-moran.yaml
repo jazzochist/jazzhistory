@@ -1,0 +1,15 @@
+person: jason-moran
+moves:
+  - from: houston
+    to: new-york
+    left: "1993"
+    kind: home
+    what: "Goes to study with Jaki Byard at the Manhattan School of Music."
+    sources: [wp-jason-moran, st-jason-moran]
+  - from: new-york
+    to: washington
+    left: "2014"
+    certainty: about
+    kind: long stay
+    what: "Directs the jazz programs at the Kennedy Center."
+    sources: [st-jason-moran, macarthur-jason-moran]

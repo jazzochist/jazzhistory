@@ -1,0 +1,31 @@
+person: kurt-rosenwinkel
+moves:
+  - from: philadelphia
+    to: boston
+    left: "1988"
+    until: "1991"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee until Gary Burton takes him on tour."
+    sources: [wp-kurt-rosenwinkel, st-kurt-rosenwinkel]
+  - from: boston
+    to: new-york
+    left: "1991"
+    certainty: about
+    kind: home
+    what: "Settles in Brooklyn."
+    sources: [wp-kurt-rosenwinkel]
+  - from: new-york
+    to: switzerland
+    left: "2003"
+    kind: home
+    what: "Moves to Zurich."
+    why: "He wanted a healthier life for himself and his family."
+    sources: [st-kurt-rosenwinkel]
+  - from: switzerland
+    to: berlin
+    left: "2007"
+    certainty: about
+    kind: home
+    what: "Moves to Berlin to be a professor."
+    sources: [st-kurt-rosenwinkel, wp-kurt-rosenwinkel]

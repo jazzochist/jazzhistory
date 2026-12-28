@@ -1,0 +1,16 @@
+person: esperanza-spalding
+moves:
+  - from: portland-oregon
+    to: boston
+    left: "2002"
+    until: "2005"
+    kind: long stay
+    what: "Transfers to Berklee, and is teaching there three years later."
+    sources: [st-esperanza-spalding, wp-esperanza-spalding]
+  - from: new-york
+    to: boston
+    left: "2017"
+    until: "2022"
+    kind: long stay
+    what: "Is a professor at Harvard."
+    sources: [wp-esperanza-spalding]

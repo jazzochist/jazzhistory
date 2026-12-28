@@ -1,0 +1,24 @@
+person: kishon-khan
+moves:
+  - from: bangladesh
+    to: london
+    left: "1974"
+    certainty: about
+    kind: home
+    what: "Grows up in North London, and has piano lessons there from the age of four."
+    sources: [st-kishon-khan, wp-kishon-khan]
+  - from: london
+    to: cuba
+    left: "1993"
+    until: "1999"
+    certainty: about
+    kind: long stay
+    what: "Lives there on and off after his degree, and learns timba."
+    sources: [wp-kishon-khan, star-khan]
+  - from: cuba
+    to: london
+    left: "1999"
+    certainty: about
+    kind: home
+    what: "Starts Motimba with Cuban and London players."
+    sources: [wp-kishon-khan, star-khan]

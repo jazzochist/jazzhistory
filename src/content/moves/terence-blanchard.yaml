@@ -1,0 +1,16 @@
+person: terence-blanchard
+moves:
+  - from: new-orleans
+    to: new-brunswick
+    left: "1980"
+    until: "1982"
+    kind: long stay
+    what: "Studies at Rutgers University with Paul Jeffrey and Bill Fielder."
+    sources: [wp-terence-blanchard, st-terence-blanchard]
+  - from: new-orleans
+    to: los-angeles
+    left: "2019"
+    until: "2023"
+    kind: long stay
+    what: "Holds a chair in jazz at UCLA."
+    sources: [wp-terence-blanchard, st-terence-blanchard]
