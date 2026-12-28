@@ -1,0 +1,40 @@
+person: toshiko-akiyoshi
+moves:
+  - to: japan
+    left: "1946"
+    certainty: disputed
+    kind: home
+    what: "Leaves Manchuria with her family and settles in Beppu, on Kyushu."
+    why: "Japan had lost the war, and the family had lost its home."
+    sources: [si-akiyoshi, wp-toshiko-akiyoshi]
+  - from: japan
+    to: tokyo
+    left: "1948"
+    kind: home
+    what: "Rents a room, and plays in dance bands for the occupation troops."
+    sources: [si-akiyoshi, nippon-akiyoshi]
+  - from: tokyo
+    to: boston
+    left: "1956-01"
+    kind: long stay
+    what: "Studies at Berklee on a full scholarship, the first Japanese student there."
+    sources: [si-akiyoshi, wp-toshiko-akiyoshi]
+  - from: boston
+    to: new-york
+    left: "1959"
+    certainty: about
+    kind: home
+    what: "Works in clubs in New York after about three and a half years of study."
+    sources: [si-akiyoshi]
+  - from: new-york
+    to: los-angeles
+    left: "1972"
+    kind: home
+    what: "Starts a big band with Lew Tabackin."
+    sources: [wp-toshiko-akiyoshi]
+  - from: los-angeles
+    to: new-york
+    left: "1982"
+    kind: home
+    what: "Forms the Toshiko Akiyoshi Jazz Orchestra."
+    sources: [wp-toshiko-akiyoshi, kc-tabackin]

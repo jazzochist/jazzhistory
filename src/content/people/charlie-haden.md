@@ -15,7 +15,7 @@ ties:
   - { to: don-cherry, year: 1976, how: "They were in Old and New Dreams.", source: st-don-cherry }
 sources: [st-charlie-haden, wp-charlie-haden, st-pat-metheny, st-don-cherry]
 ---
-Haden sang on the radio with his family's country band from the age of two, as Cowboy Charlie. [@st-charlie-haden] At fifteen he caught polio, and it damaged his throat. [@wp-charlie-haden, st-charlie-haden] When he was well he gave himself to the bass. [@wp-charlie-haden] He earned the money to leave by playing on a country music show on television in Springfield, Missouri, and in 1957 he went to Los Angeles. [@wp-charlie-haden, st-charlie-haden] He said he was looking for the pianist Hampton Hawes. [@wp-charlie-haden]
+Haden sang on the radio with his family's country band from the age of two, as Cowboy Charlie. [@st-charlie-haden] At fifteen he caught polio, and it damaged his throat. [@wp-charlie-haden, st-charlie-haden] When he was well he gave himself to the bass. [@wp-charlie-haden] He earned the money to leave by playing on a country music show on television in Springfield, Missouri, and in 1957 he went to Los Angeles. [@wp-charlie-haden, st-charlie-haden] He said he was looking for the pianist [[people/hampton-hawes|Hampton Hawes]]. [@wp-charlie-haden]
 
 There he met [[people/ornette-coleman|Ornette Coleman]], and in the fall of 1959 he went with him to the Five Spot in New York. [@wp-charlie-haden, st-charlie-haden] In 1960 heroin made him leave. He got well at Synanon, a treatment center in California. [@wp-charlie-haden, st-charlie-haden] He was back in New York by 1966, and began to play with Keith Jarrett. [@st-charlie-haden]
 

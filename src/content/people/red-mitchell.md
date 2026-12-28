@@ -13,7 +13,7 @@ ties:
   - { to: ornette-coleman, year: 1959, how: "He played on one of Coleman's first albums.", source: wp-red-mitchell }
 sources: [wp-red-mitchell, st-red-mitchell]
 ---
-Keith Moore Mitchell grew up in New Jersey and won an engineering scholarship to Cornell. [@wp-red-mitchell] By 1947 he was in the Army, playing bass. [@wp-red-mitchell] After [[people/woody-herman|Woody Herman]], [[people/red-norvo|Red Norvo]] and [[people/gerry-mulligan|Gerry Mulligan]] he moved to Los Angeles, and worked there with Hampton Hawes and [[people/andre-previn|André Previn]] and in the film studios. [@wp-red-mitchell, st-red-mitchell]
+Keith Moore Mitchell grew up in New Jersey and won an engineering scholarship to Cornell. [@wp-red-mitchell] By 1947 he was in the Army, playing bass. [@wp-red-mitchell] After [[people/woody-herman|Woody Herman]], [[people/red-norvo|Red Norvo]] and [[people/gerry-mulligan|Gerry Mulligan]] he moved to Los Angeles, and worked there with [[people/hampton-hawes|Hampton Hawes]] and [[people/andre-previn|André Previn]] and in the film studios. [@wp-red-mitchell, st-red-mitchell]
 
 In 1966 he changed the tuning of his bass from fourths to fifths, the tuning of a cello, an octave lower. [@wp-red-mitchell, st-red-mitchell]
 

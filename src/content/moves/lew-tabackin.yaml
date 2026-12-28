@@ -1,0 +1,34 @@
+person: lew-tabackin
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1965"
+    kind: home
+    what: "Moves to New York after the Army."
+    sources: [st-lew-tabackin]
+  - from: new-york
+    to: copenhagen
+    left: "1968"
+    until: "1969"
+    kind: long stay
+    what: "Is a soloist with the Danish radio’s orchestra."
+    sources: [st-lew-tabackin]
+  - from: new-york
+    to: japan
+    left: "1970"
+    until: "1971"
+    kind: tour
+    what: "Tours with Toshiko Akiyoshi."
+    sources: [st-lew-tabackin]
+  - from: new-york
+    to: los-angeles
+    left: "1972"
+    kind: home
+    what: "Goes west with the Tonight Show, and starts a big band with Toshiko Akiyoshi."
+    sources: [wp-lew-tabackin, st-lew-tabackin]
+  - from: los-angeles
+    to: new-york
+    left: "1982"
+    kind: home
+    what: "Moves back east with the band."
+    sources: [st-lew-tabackin, kc-tabackin]

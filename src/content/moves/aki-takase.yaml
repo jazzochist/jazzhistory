@@ -1,0 +1,16 @@
+person: aki-takase
+moves:
+  - from: tokyo
+    to: berlin
+    left: "1981"
+    until: "1981"
+    kind: tour
+    what: "Plays in Europe for the first time, at the Berlin festival."
+    sources: [wp-aki-takase, st-aki-takase]
+  - from: tokyo
+    to: berlin
+    left: "1987"
+    certainty: disputed
+    kind: home
+    what: "Settles in Berlin."
+    sources: [st-aki-takase, wp-aki-takase]

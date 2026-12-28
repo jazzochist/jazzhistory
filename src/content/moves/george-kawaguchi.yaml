@@ -1,0 +1,9 @@
+person: george-kawaguchi
+moves:
+  - from: dalian
+    to: tokyo
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Comes to Japan at the end of the war, and finds work in jazz."
+    sources: [wp-george-kawaguchi]

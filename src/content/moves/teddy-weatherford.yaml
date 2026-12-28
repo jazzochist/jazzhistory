@@ -1,0 +1,20 @@
+person: teddy-weatherford
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1922"
+    kind: home
+    what: "Joins Erskine Tate’s orchestra."
+    sources: [wp-teddy-weatherford]
+  - from: chicago
+    to: shanghai
+    left: "1926-08"
+    kind: home
+    what: "Sails from San Francisco with Jack Carter’s group. From 1929 he plays at the Canidrome."
+    sources: [aaj-slowboat]
+  - from: shanghai
+    to: india
+    left: "1937"
+    kind: home
+    what: "Takes over the band at the Taj Mahal Hotel in Bombay, after stays in Singapore and Indonesia. From 1941 he is in Calcutta."
+    sources: [aaj-slowboat, wp-teddy-weatherford]

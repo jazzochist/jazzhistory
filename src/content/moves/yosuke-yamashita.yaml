@@ -1,0 +1,9 @@
+person: yosuke-yamashita
+moves:
+  - from: tokyo
+    to: germany
+    left: "1974"
+    until: "1974"
+    kind: tour
+    what: "The first of many tours of Europe with his trio."
+    sources: [wp-yosuke-yamashita]

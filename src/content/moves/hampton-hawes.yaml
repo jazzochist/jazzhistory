@@ -1,0 +1,16 @@
+person: hampton-hawes
+moves:
+  - from: los-angeles
+    to: japan
+    left: "1952"
+    until: "1954"
+    kind: service
+    what: "Serves in Army bands, and plays in the clubs of Tokyo and Yokohama."
+    why: "He was drafted."
+    sources: [wp-hampton-hawes, stowe-akiyoshi]
+  - from: japan
+    to: los-angeles
+    left: "1954"
+    kind: home
+    what: "Is sent home to finish a sentence, then forms his trio."
+    sources: [wp-hampton-hawes]

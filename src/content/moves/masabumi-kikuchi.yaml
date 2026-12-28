@@ -1,0 +1,17 @@
+person: masabumi-kikuchi
+moves:
+  - from: tokyo
+    to: boston
+    left: "1968"
+    until: "1969"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee on a scholarship."
+    sources: [st-masabumi-kikuchi, wp-masabumi-kikuchi]
+  - from: tokyo
+    to: new-york
+    left: "1973"
+    certainty: about
+    kind: home
+    what: "Settles in New York for good."
+    sources: [st-masabumi-kikuchi, jij-kikuchi]
