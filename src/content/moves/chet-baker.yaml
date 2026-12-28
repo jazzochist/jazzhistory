@@ -1,0 +1,96 @@
+person: chet-baker
+moves:
+  - to: los-angeles
+    left: "1940"
+    kind: home
+    what: "The family moves from Oklahoma to Glendale."
+    sources: [wp-chet-baker, st-chet-baker]
+  - from: los-angeles
+    to: berlin
+    left: "1946"
+    until: "1948"
+    kind: service
+    what: "Plays in the 298th Army Band."
+    sources: [wp-chet-baker, st-chet-baker]
+  - from: los-angeles
+    to: san-francisco
+    left: "1950"
+    until: "1951"
+    certainty: about
+    kind: service
+    what: "Joins up again and plays in the band at the Presidio."
+    sources: [wp-chet-baker, st-chet-baker]
+  - from: san-francisco
+    to: los-angeles
+    left: "1952"
+    certainty: about
+    kind: home
+    what: "Joins Gerry Mulligan at the Haig."
+    sources: [wp-chet-baker, st-chet-baker]
+  - from: los-angeles
+    to: paris
+    left: "1955-09"
+    until: "1956"
+    kind: tour
+    what: "Spends eight months in Europe and records in Paris."
+    sources: [wp-chet-baker, st-chet-baker]
+  - from: los-angeles
+    to: new-york
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Moves east, and records with Mulligan again."
+    sources: [wp-chet-baker]
+  - from: new-york
+    to: italy
+    left: "1959"
+    kind: long stay
+    what: "Records in Milan. He is jailed in Lucca from August 1960."
+    sources: [wp-chet-baker, st-chet-baker]
+  - from: italy
+    to: london
+    left: "1962-08"
+    until: "1963-03"
+    kind: long stay
+    what: "Goes on to England after West Germany and Switzerland expel him."
+    sources: [wp-chet-baker]
+  - from: london
+    to: paris
+    left: "1963-03"
+    until: "1964"
+    kind: long stay
+    what: "Is deported from England, and plays in France and Spain."
+    sources: [wp-chet-baker]
+  - from: paris
+    to: new-york
+    left: "1964"
+    kind: home
+    what: "Germany sends him back to the United States."
+    sources: [wp-chet-baker]
+  - from: new-york
+    to: los-angeles
+    left: "1965"
+    certainty: about
+    kind: long stay
+    what: "Records for Pacific Jazz again, and later lives with his mother in San Jose."
+    sources: [wp-chet-baker]
+  - from: los-angeles
+    to: new-york
+    left: "1973"
+    kind: home
+    what: "Drives across the country to start again."
+    sources: [wp-chet-baker]
+  - from: new-york
+    to: paris
+    left: "1978"
+    certainty: about
+    kind: home
+    what: "Stays in Europe after a tour, and comes home only about once a year."
+    sources: [wp-chet-baker]
+  - from: paris
+    to: amsterdam
+    left: "1988-05"
+    until: "1988-05"
+    kind: tour
+    what: "Falls to his death from a hotel window."
+    sources: [wp-chet-baker, st-chet-baker]

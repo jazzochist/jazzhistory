@@ -1,0 +1,32 @@
+person: gerry-mulligan
+moves:
+  - to: philadelphia
+    left: "1943"
+    certainty: about
+    kind: home
+    what: "The family settles here after many moves. He sells arrangements to a radio station at sixteen."
+    sources: [wp-gerry-mulligan]
+  - from: philadelphia
+    to: new-york
+    left: "1946-01"
+    kind: home
+    what: "Joins Gene Krupa's band as an arranger."
+    sources: [wp-gerry-mulligan]
+  - from: new-york
+    to: los-angeles
+    left: "1952"
+    kind: home
+    what: "Goes west to look for work, and starts the quartet without a piano."
+    sources: [wp-gerry-mulligan]
+  - from: los-angeles
+    to: paris
+    left: "1954"
+    until: "1954"
+    kind: tour
+    what: "Plays the Paris jazz fair with Bob Brookmeyer."
+    sources: [wp-gerry-mulligan]
+  - to: italy
+    left: "1974"
+    kind: tour
+    what: "Records in Milan with Astor Piazzolla, and meets his future wife."
+    sources: [wp-gerry-mulligan, st-gerry-mulligan]

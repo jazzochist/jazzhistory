@@ -1,0 +1,21 @@
+person: bud-shank
+moves:
+  - to: los-angeles
+    left: "1946"
+    kind: home
+    what: "Leaves college in North Carolina and heads for California."
+    sources: [wp-bud-shank]
+  - from: los-angeles
+    to: italy
+    left: "1958"
+    until: "1958"
+    kind: tour
+    what: "Records in Milan with an Italian orchestra."
+    sources: [wp-bud-shank]
+  - from: los-angeles
+    to: tucson
+    left: "2009"
+    certainty: about
+    kind: home
+    what: "Makes his last home here. He had moved by 2009."
+    sources: [wp-bud-shank]

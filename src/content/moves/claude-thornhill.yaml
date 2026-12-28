@@ -1,0 +1,15 @@
+person: claude-thornhill
+moves:
+  - from: cleveland
+    to: new-york
+    left: "1931"
+    kind: home
+    what: "Goes with Artie Shaw to look for work."
+    sources: [wp-claude-thornhill]
+  - from: new-york
+    to: los-angeles
+    left: "1938"
+    certainty: about
+    kind: long stay
+    what: "Works on Bob Hope's radio show with Skinnay Ennis's band."
+    sources: [wp-claude-thornhill, wp-gil-evans]

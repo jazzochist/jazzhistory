@@ -1,0 +1,8 @@
+person: herb-pomeroy
+moves:
+  - to: boston
+    left: "1949"
+    certainty: about
+    kind: home
+    what: "Comes from Gloucester, Massachusetts, to study at Harvard, and stays for the music."
+    sources: [st-herb-pomeroy, wp-herb-pomeroy]

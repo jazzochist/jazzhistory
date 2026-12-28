@@ -1,0 +1,15 @@
+person: julius-watkins
+moves:
+  - from: detroit
+    to: new-york
+    left: "1950"
+    kind: home
+    what: "Settles in New York and studies at the Manhattan School of Music."
+    sources: [st-julius-watkins, wp-julius-watkins]
+  - from: new-york
+    to: paris
+    left: "1960"
+    until: "1960"
+    kind: tour
+    what: "Is stranded in Europe with Quincy Jones when the show Free and Easy closes."
+    sources: [st-julius-watkins]

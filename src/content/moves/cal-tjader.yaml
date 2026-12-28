@@ -1,0 +1,37 @@
+person: cal-tjader
+moves:
+  - from: st-louis
+    to: san-francisco
+    left: "1927"
+    certainty: about
+    kind: home
+    what: "His parents settle in San Mateo and open a dance studio."
+    sources: [wp-cal-tjader, st-cal-tjader]
+  - from: san-francisco
+    to: new-york
+    left: "1953"
+    until: "1954"
+    kind: long stay
+    what: "Plays with George Shearing, and hears the great Cuban bands."
+    sources: [wp-cal-tjader, st-cal-tjader]
+  - from: new-york
+    to: san-francisco
+    left: "1954"
+    kind: home
+    what: "Leaves Shearing and forms a mambo quintet."
+    sources: [wp-cal-tjader, st-cal-tjader]
+  - from: san-francisco
+    to: japan
+    left: "1977"
+    until: "1977"
+    certainty: about
+    kind: tour
+    what: "Tours with Art Pepper."
+    sources: [wp-cal-tjader]
+  - from: san-francisco
+    to: manila
+    left: "1982"
+    until: "1982-05"
+    kind: tour
+    what: "Dies here of a heart attack while on tour."
+    sources: [wp-cal-tjader, st-cal-tjader]

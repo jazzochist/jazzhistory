@@ -1,0 +1,15 @@
+person: moe-koffman
+moves:
+  - from: toronto
+    to: new-york
+    left: "1950"
+    until: "1955"
+    kind: long stay
+    what: "Plays in American big bands and studies the flute."
+    sources: [st-moe-koffman, wp-moe-koffman]
+  - from: new-york
+    to: toronto
+    left: "1955"
+    kind: home
+    what: "Comes home and forms a group of his own."
+    sources: [st-moe-koffman, wp-moe-koffman]

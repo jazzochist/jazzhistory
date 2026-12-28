@@ -1,0 +1,34 @@
+person: joao-gilberto
+moves:
+  - to: salvador
+    left: "1949"
+    certainty: about
+    kind: home
+    what: "Leaves Juazeiro and sings on the radio."
+    sources: [st-joao-gilberto, wp-joao-gilberto]
+  - from: salvador
+    to: rio-de-janeiro
+    left: "1950"
+    kind: home
+    what: "Joins a vocal group, the Garotos da Lua."
+    sources: [wp-joao-gilberto, st-joao-gilberto]
+  - from: rio-de-janeiro
+    to: new-york
+    left: "1962"
+    kind: home
+    what: "Comes for the Carnegie Hall concert, and stays."
+    sources: [st-joao-gilberto, wp-astrud-gilberto]
+  - from: new-york
+    to: mexico
+    left: "1969"
+    until: "1971"
+    certainty: about
+    kind: long stay
+    what: "Spends two years here and makes an album in 1970. The years on either side are our guess."
+    sources: [st-joao-gilberto]
+  - from: new-york
+    to: rio-de-janeiro
+    left: "1980"
+    kind: home
+    what: "Goes home to Brazil."
+    sources: [st-joao-gilberto]

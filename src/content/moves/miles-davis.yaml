@@ -1,0 +1,64 @@
+person: miles-davis
+moves:
+  - to: st-louis
+    left: "1927"
+    kind: home
+    what: "His family moves to East St. Louis, Illinois."
+    sources: [wp-miles-davis, st-miles-davis]
+  - from: st-louis
+    to: new-york
+    left: "1944-09"
+    kind: home
+    what: "Goes to study at Juilliard, and looks for Charlie Parker."
+    sources: [wp-miles-davis, st-miles-davis]
+  - from: new-york
+    to: los-angeles
+    left: "1945"
+    until: "1946"
+    certainty: about
+    kind: long stay
+    what: "Travels west with Benny Carter's band, and plays with Parker there."
+    sources: [wp-miles-davis]
+  - from: new-york
+    to: paris
+    left: "1949-05"
+    until: "1949-05"
+    kind: tour
+    what: "Plays the jazz festival with Tadd Dameron. It is his first trip abroad."
+    sources: [wp-miles-davis]
+  - from: new-york
+    to: detroit
+    left: "1953"
+    until: "1954-02"
+    certainty: about
+    kind: long stay
+    what: "Lives here for about six months and plays at the Blue Bird."
+    why: "To break his heroin habit, away from New York."
+    sources: [wp-miles-davis]
+  - from: detroit
+    to: new-york
+    left: "1954-02"
+    kind: home
+    what: "Comes back well, and starts to record again."
+    sources: [wp-miles-davis]
+  - from: new-york
+    to: paris
+    left: "1957-11"
+    until: "1957-11"
+    kind: tour
+    what: "Records the music for the film Ascenseur pour l'échafaud."
+    sources: [wp-miles-davis]
+  - from: new-york
+    to: japan
+    left: "1975-02"
+    until: "1975-02"
+    kind: tour
+    what: "Records two concerts in Osaka on 1 February, the year he stops playing."
+    sources: [wp-miles-davis]
+  - from: new-york
+    to: los-angeles
+    left: "1988"
+    certainty: about
+    kind: home
+    what: "Lives in Malibu, by 1988."
+    sources: [st-miles-davis]

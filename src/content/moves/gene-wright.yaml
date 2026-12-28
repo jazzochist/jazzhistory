@@ -1,0 +1,16 @@
+person: gene-wright
+moves:
+  - from: chicago
+    to: san-francisco
+    left: "1955"
+    certainty: about
+    kind: home
+    what: "Works around San Francisco with Cal Tjader, then joins Dave Brubeck."
+    sources: [wp-gene-wright, st-gene-wright]
+  - from: san-francisco
+    to: india
+    left: "1958"
+    until: "1958"
+    kind: tour
+    what: "Tours Asia and the Middle East with Brubeck for the State Department."
+    sources: [wp-dave-brubeck]

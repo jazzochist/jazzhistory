@@ -1,0 +1,32 @@
+person: herbie-mann
+moves:
+  - from: new-york
+    to: italy
+    left: "1948"
+    until: "1952"
+    certainty: about
+    kind: service
+    what: "Plays in the 98th Army Band."
+    sources: [wp-herbie-mann, st-herbie-mann]
+  - from: new-york
+    to: rio-de-janeiro
+    left: "1961"
+    until: "1961"
+    kind: tour
+    what: "Plays with an all-star group and hears bossa nova at its source."
+    sources: [st-herbie-mann, wp-herbie-mann]
+  - from: new-york
+    to: memphis
+    left: "1969"
+    until: "1969"
+    certainty: about
+    kind: tour
+    what: "Records Memphis Underground."
+    sources: [wp-herbie-mann]
+  - from: new-york
+    to: santa-fe
+    left: "1991"
+    certainty: about
+    kind: home
+    what: "Lives in Santa Fe, where he runs a record company, and later in Pecos nearby."
+    sources: [st-herbie-mann, wp-herbie-mann]

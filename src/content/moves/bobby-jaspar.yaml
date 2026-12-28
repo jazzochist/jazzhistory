@@ -1,0 +1,27 @@
+person: bobby-jaspar
+moves:
+  - from: belgium
+    to: paris
+    left: "1950"
+    kind: home
+    what: "Gives up chemistry for music."
+    sources: [wp-bobby-jaspar, st-bobby-jaspar, selmer-jaspar]
+  - from: paris
+    to: new-york
+    left: "1956"
+    kind: home
+    what: "Tries his luck in America and joins J. J. Johnson."
+    sources: [wp-bobby-jaspar, selmer-jaspar]
+  - from: new-york
+    to: paris
+    left: "1961"
+    until: "1962"
+    kind: long stay
+    what: "Spends a year in Europe with René Thomas, and records with Chet Baker."
+    sources: [wp-bobby-jaspar, st-bobby-jaspar]
+  - from: paris
+    to: new-york
+    left: "1962"
+    kind: home
+    what: "Goes back to New York, where he dies the next winter."
+    sources: [wp-bobby-jaspar, st-bobby-jaspar]

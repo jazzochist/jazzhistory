@@ -34,4 +34,7 @@ const { name } = Astro.props;
   {name === 'bebop' && (
     <><path d="M0 100L30 40 52 84 80 10 104 70 122 34 150 108 176 22 200 90 240 14" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="bevel" /><g fill="#d8341a"><circle cx="80" cy="14" r="13" /><circle cx="176" cy="24" r="13" /></g></>
   )}
+  {name === 'cool' && (
+    <><g fill="none" stroke="#1d3f72" stroke-width="7">{[30, 52, 74, 96].map((y) => <path d={`M0 ${y}q30 -18 60 0t60 0 60 0 60 0`} />)}</g><circle cx="182" cy="42" r="30" fill="#fff" /><rect x="34" width="10" height="120" fill="#d8341a" /></>
+  )}
 </svg>

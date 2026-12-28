@@ -1,0 +1,23 @@
+person: marian-mcpartland
+moves:
+  - from: london
+    to: paris
+    left: "1944"
+    until: "1945"
+    certainty: about
+    kind: service
+    what: "Plays for the troops across France, Belgium and Germany, and marries Jimmy McPartland."
+    sources: [wp-marian-mcpartland, st-marian-mcpartland]
+  - from: london
+    to: chicago
+    left: "1946-04"
+    kind: home
+    what: "Comes to America with her husband."
+    sources: [wp-marian-mcpartland, st-marian-mcpartland]
+  - from: chicago
+    to: new-york
+    left: "1949"
+    certainty: about
+    kind: home
+    what: "They settle in Manhattan."
+    sources: [wp-marian-mcpartland]

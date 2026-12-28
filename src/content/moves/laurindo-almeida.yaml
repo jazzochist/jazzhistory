@@ -1,0 +1,16 @@
+person: laurindo-almeida
+moves:
+  - from: rio-de-janeiro
+    to: paris
+    left: "1936"
+    until: "1936"
+    certainty: about
+    kind: tour
+    what: "Works his way to Europe in a cruise ship's orchestra, and hears Django Reinhardt."
+    sources: [wp-laurindo-almeida]
+  - from: rio-de-janeiro
+    to: los-angeles
+    left: "1947"
+    kind: home
+    what: "Emigrates on the money from a hit song, and finds work in the film studios."
+    sources: [wp-laurindo-almeida, st-laurindo-almeida]

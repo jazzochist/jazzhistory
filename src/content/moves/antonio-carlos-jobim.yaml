@@ -1,0 +1,25 @@
+person: antonio-carlos-jobim
+moves:
+  - from: rio-de-janeiro
+    to: new-york
+    left: "1962-11"
+    until: "1963"
+    certainty: about
+    kind: long stay
+    what: "Plays at Carnegie Hall and records with Stan Getz."
+    sources: [st-antonio-carlos-jobim, wp-antonio-carlos-jobim]
+  - from: rio-de-janeiro
+    to: los-angeles
+    left: "1965"
+    until: "1967"
+    certainty: about
+    kind: long stay
+    what: "Works in the American record business."
+    sources: [st-antonio-carlos-jobim]
+  - from: rio-de-janeiro
+    to: new-york
+    left: "1989"
+    certainty: about
+    kind: long stay
+    what: "Takes a home in Manhattan with his family."
+    sources: [st-antonio-carlos-jobim]

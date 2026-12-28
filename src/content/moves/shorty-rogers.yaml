@@ -1,0 +1,9 @@
+person: shorty-rogers
+moves:
+  - from: new-york
+    to: los-angeles
+    left: "1951"
+    certainty: about
+    kind: home
+    what: "Leaves Stan Kenton and stays on the West Coast."
+    sources: [wp-shorty-rogers, st-shorty-rogers]

@@ -1,0 +1,21 @@
+person: jimmy-raney
+moves:
+  - to: chicago
+    left: "1944"
+    kind: home
+    what: "Leaves Louisville at seventeen and plays with local groups."
+    sources: [st-jimmy-raney]
+  - from: chicago
+    to: new-york
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Works for Woody Herman, and records with Al Haig."
+    sources: [st-jimmy-raney]
+  - from: new-york
+    to: japan
+    left: "1976"
+    until: "1976"
+    kind: tour
+    what: "Makes his only trip to Japan."
+    sources: [st-jimmy-raney]

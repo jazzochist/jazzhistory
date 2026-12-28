@@ -1,0 +1,15 @@
+person: june-christy
+moves:
+  - to: chicago
+    left: "1943"
+    certainty: about
+    kind: home
+    what: "Leaves Decatur, Illinois, after high school."
+    sources: [wp-june-christy, st-june-christy]
+  - from: chicago
+    to: los-angeles
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Joins Stan Kenton, whose band is based in California. She later settles there."
+    sources: [nypl-christy, wp-june-christy]

@@ -1,0 +1,30 @@
+person: lee-konitz
+moves:
+  - from: chicago
+    to: new-york
+    left: "1948"
+    kind: home
+    what: "Moves to be near Lennie Tristano."
+    sources: [st-lee-konitz]
+  - from: new-york
+    to: los-angeles
+    left: "1962"
+    until: "1964"
+    certainty: about
+    kind: long stay
+    what: "Lives in California for about two years."
+    sources: [st-lee-konitz]
+  - from: los-angeles
+    to: new-york
+    left: "1964"
+    certainty: about
+    kind: home
+    what: "Goes back east."
+    sources: [st-lee-konitz]
+  - from: new-york
+    to: london
+    left: "1976"
+    until: "1976"
+    kind: long stay
+    what: "Comes for three weeks at Ronnie Scott's, and stays on tour in Europe for eight months."
+    sources: [st-lee-konitz]

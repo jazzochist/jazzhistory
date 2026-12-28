@@ -5,7 +5,7 @@ country: United States
 continent: North America
 line: The record companies were here, so this is where jazz was first put on disc.
 column: 74
-sources: [dahr-livery-stable, dahr-crazy-blues, wp-henderson, wp-chick-webb, wp-maxine-sullivan, wp-benny-goodman, wp-kenny-clarke, wp-thelonious-monk]
+sources: [dahr-livery-stable, dahr-crazy-blues, wp-henderson, wp-chick-webb, wp-maxine-sullivan, wp-benny-goodman, wp-kenny-clarke, wp-thelonious-monk, wp-gil-evans, st-gil-evans, downbeat-cool, wp-bill-evans]
 ---
 The first issued jazz record was made here on 26 February 1917. [@dahr-livery-stable] "Crazy Blues" followed on 10 August 1920. [@dahr-crazy-blues]
 
@@ -14,3 +14,5 @@ The first issued jazz record was made here on 26 February 1917. [@dahr-livery-st
 By the late 1930s every big band had to prove itself here. In Harlem the Savoy Ballroom belonged to [[people/chick-webb|Chick Webb]], and visiting bands came to fight him. [@wp-chick-webb] Downtown, small groups played along 52nd Street, where [[people/maxine-sullivan|Maxine Sullivan]] sang at the Onyx Club. [@wp-maxine-sullivan] [[people/benny-goodman|Benny Goodman]] took swing into Carnegie Hall on 16 January 1938. [@wp-benny-goodman]
 
 After hours, from about 1941, [[people/kenny-clarke|Kenny Clarke]] and [[people/thelonious-monk|Thelonious Monk]] ran the music at Minton's Playhouse in Harlem. What they and their visitors tried out there became bebop. [@wp-kenny-clarke, wp-thelonious-monk]
+
+In 1948 a few young men used to meet in [[people/gil-evans|Gil Evans]]'s one room on West 55th Street, behind a Chinese laundry. [@wp-gil-evans, st-gil-evans] [[people/miles-davis|Miles Davis]]'s nonet came out of it. It played at the Royal Roost that September. [@downbeat-cool] In June 1961 [[people/bill-evans|Bill Evans]] recorded his trio at the Village Vanguard, ten days before [[people/scott-lafaro|Scott LaFaro]] was killed. [@wp-bill-evans]

@@ -1,0 +1,28 @@
+person: frank-wess
+moves:
+  - to: washington
+    left: "1935"
+    kind: home
+    what: "The family moves from Oklahoma."
+    sources: [wp-frank-wess, st-frank-wess]
+  - from: washington
+    to: new-york
+    left: "1944"
+    certainty: about
+    kind: home
+    what: "Leaves the Army and goes on the road with Billy Eckstine."
+    sources: [wp-frank-wess]
+  - from: new-york
+    to: washington
+    left: "1949"
+    until: "1953"
+    kind: long stay
+    what: "Studies the flute at the Modern School of Music."
+    why: "Tired of touring, and of how Black musicians were treated."
+    sources: [wp-frank-wess, st-frank-wess]
+  - from: washington
+    to: new-york
+    left: "1953"
+    kind: home
+    what: "Joins Count Basie."
+    sources: [wp-frank-wess, st-frank-wess]

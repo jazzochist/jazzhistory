@@ -1,0 +1,23 @@
+person: astrud-gilberto
+moves:
+  - from: salvador
+    to: rio-de-janeiro
+    left: "1947"
+    certainty: about
+    kind: home
+    what: "The family moves to Copacabana."
+    sources: [wp-astrud-gilberto, st-astrud-gilberto]
+  - from: rio-de-janeiro
+    to: new-york
+    left: "1963"
+    until: "1963"
+    kind: long stay
+    what: "Comes with João Gilberto, and speaks English for him."
+    sources: [wp-astrud-gilberto, st-astrud-gilberto]
+  - from: rio-de-janeiro
+    to: new-york
+    left: "1965"
+    certainty: about
+    kind: home
+    what: "Settles in the city after her divorce."
+    sources: [st-astrud-gilberto]

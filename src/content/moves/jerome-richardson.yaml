@@ -1,0 +1,14 @@
+person: jerome-richardson
+moves:
+  - to: san-francisco
+    left: "1925"
+    certainty: about
+    kind: home
+    what: "Is brought up in Oakland. The date is a guess."
+    sources: [wp-jerome-richardson]
+  - from: san-francisco
+    to: new-york
+    left: "1954"
+    kind: home
+    what: "Moves east after a spell in Earl Hines's band."
+    sources: [wp-jerome-richardson]
