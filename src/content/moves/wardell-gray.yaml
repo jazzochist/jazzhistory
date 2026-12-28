@@ -1,0 +1,35 @@
+person: wardell-gray
+moves:
+  - from: oklahoma-city
+    to: detroit
+    left: "1929"
+    kind: home
+    what: "His family moves north."
+    sources: [wp-wardell-gray, gray-org]
+  - from: detroit
+    to: los-angeles
+    left: "1946"
+    kind: home
+    what: "Leaves Earl Hines and settles in California."
+    sources: [gray-org, wp-wardell-gray]
+  - from: los-angeles
+    to: new-york
+    left: "1948"
+    until: "1951"
+    certainty: about
+    kind: long stay
+    what: "Works in the East with Benny Goodman and Count Basie."
+    sources: [wp-wardell-gray, gray-org]
+  - from: new-york
+    to: los-angeles
+    left: "1951"
+    kind: home
+    what: "Leaves Basie, tired of traveling."
+    sources: [gray-org, wp-wardell-gray]
+  - from: los-angeles
+    to: las-vegas
+    left: "1955-05"
+    until: "1955-05"
+    kind: tour
+    what: "Plays the Moulin Rouge with Benny Carter's band, and dies."
+    sources: [gray-org, groove-gray]

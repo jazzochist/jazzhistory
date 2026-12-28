@@ -1,0 +1,29 @@
+person: max-roach
+moves:
+  - to: new-york
+    left: "1928"
+    certainty: about
+    kind: home
+    what: "His family moves to Brooklyn when he is four."
+    sources: [ncpedia-roach, wp-max-roach]
+  - from: new-york
+    to: haiti
+    left: "1947"
+    certainty: about
+    kind: tour
+    what: "Goes to study with the drummer Ti Roro, in the late 1940s."
+    sources: [wp-max-roach]
+  - from: new-york
+    to: toronto
+    left: "1953-05"
+    until: "1953-05"
+    kind: tour
+    what: "Plays Massey Hall with Parker, Gillespie, Powell and Mingus."
+    sources: [wp-max-roach]
+  - from: new-york
+    to: los-angeles
+    left: "1954"
+    certainty: about
+    kind: long stay
+    what: "Joins the Lighthouse All-Stars, in the year he and Clifford Brown start their quintet."
+    sources: [wp-max-roach]

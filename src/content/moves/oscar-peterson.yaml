@@ -1,0 +1,15 @@
+person: oscar-peterson
+moves:
+  - from: montreal
+    to: new-york
+    left: "1949-09"
+    until: "1949-09"
+    kind: tour
+    what: "Norman Granz brings him on at Carnegie Hall as a surprise."
+    sources: [cen-peterson, wp-oscar-peterson]
+  - from: montreal
+    to: toronto
+    left: "1958"
+    kind: home
+    what: "Moves, and later opens a school there."
+    sources: [cen-peterson]

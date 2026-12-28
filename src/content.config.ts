@@ -70,7 +70,7 @@ const places = defineCollection({
   loader: md('places'),
   schema: z.object({
     name: z.string(),
-    kind: z.enum(['city', 'district', 'venue', 'studio']),
+    kind: z.enum(['city', 'country', 'district', 'venue', 'studio']),
     in: reference('places').optional(),
     country: z.string(),
     continent: z.enum(['Africa', 'Asia', 'Europe', 'North America', 'Oceania', 'South America']),

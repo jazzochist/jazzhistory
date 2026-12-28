@@ -14,7 +14,7 @@ const groups = [
 const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id === id)).map((e) => e.id).join(' ');
 ---
 <Base title="People" description="The musicians of early jazz, by instrument.">
-  <div class="hero sky"><h1>People</h1><p>{people.length} musicians so far, from the ragtime players of Missouri to the swing bands and the first beboppers.</p></div>
+  <div class="hero sky"><h1>People</h1><p>{people.length} musicians so far, from the ragtime players of Missouri to the swing bands and the beboppers.</p></div>
   <form class="find" id="find">
     <label>Name<input type="search" name="name" autocomplete="off" /></label>
     <label>Era<select name="era"><option value="">Every era</option>{eras.map((e) => <option value={e.id}>{e.data.name}</option>)}</select></label>

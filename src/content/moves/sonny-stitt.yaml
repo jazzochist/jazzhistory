@@ -1,0 +1,14 @@
+person: sonny-stitt
+moves:
+  - to: boston
+    left: "1924"
+    kind: home
+    what: "Born there, and adopted by a family in Saginaw, Michigan."
+    sources: [wp-sonny-stitt, bakers-sonny-stitt]
+  - from: boston
+    to: new-york
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Joins Dizzy Gillespie."
+    sources: [bakers-sonny-stitt, wp-sonny-stitt]

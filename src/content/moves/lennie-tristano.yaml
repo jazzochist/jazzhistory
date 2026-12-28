@@ -1,0 +1,8 @@
+person: lennie-tristano
+moves:
+  - from: chicago
+    to: new-york
+    left: "1946"
+    kind: home
+    what: "Moves for the new music, and opens a school there."
+    sources: [wp-lennie-tristano, bakers-lennie-tristano]

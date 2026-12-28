@@ -1,0 +1,21 @@
+person: kenny-dorham
+moves:
+  - to: austin
+    left: "1936"
+    certainty: about
+    kind: home
+    what: "His family settles there."
+    sources: [chronicle-dorham, wp-kenny-dorham]
+  - from: austin
+    to: los-angeles
+    left: "1943"
+    certainty: about
+    kind: long stay
+    what: "Heads for California after the Army."
+    sources: [chronicle-dorham, wp-kenny-dorham]
+  - from: los-angeles
+    to: new-york
+    left: "1944"
+    kind: home
+    what: "Arrives to play bebop."
+    sources: [chronicle-dorham]

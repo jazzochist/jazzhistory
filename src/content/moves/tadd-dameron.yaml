@@ -1,0 +1,30 @@
+person: tadd-dameron
+moves:
+  - from: cleveland
+    to: kansas-city
+    left: "1940"
+    until: "1941"
+    kind: long stay
+    what: "Plays and writes for Harlan Leonard's Rockets."
+    sources: [wp-tadd-dameron]
+  - from: kansas-city
+    to: new-york
+    left: "1942"
+    certainty: about
+    kind: home
+    what: "Writes for the big bands, in Chicago and New York, and then for the beboppers."
+    sources: [bakers-tadd-dameron]
+  - from: new-york
+    to: paris
+    left: "1949-05"
+    kind: tour
+    what: "Plays the jazz festival with Miles Davis."
+    with: ["Miles Davis"]
+    sources: [bakers-tadd-dameron, wp-tadd-dameron]
+  - from: paris
+    to: london
+    left: "1949"
+    certainty: about
+    kind: long stay
+    what: "Stays in Europe and arranges for Ted Heath."
+    sources: [bakers-tadd-dameron]

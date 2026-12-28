@@ -1,0 +1,38 @@
+person: stan-getz
+moves:
+  - to: new-york
+    left: "1933"
+    certainty: about
+    kind: home
+    what: "His family leaves Philadelphia to look for work."
+    sources: [wp-stan-getz, bakers-stan-getz]
+  - from: new-york
+    to: los-angeles
+    left: "1944"
+    until: "1945"
+    certainty: about
+    kind: long stay
+    what: "Plays with Stan Kenton."
+    sources: [wp-stan-getz, bakers-stan-getz]
+  - from: new-york
+    to: copenhagen
+    left: "1958"
+    until: "1961-01"
+    kind: home
+    what: "Settles in Denmark and plays at the Montmartre."
+    why: "Partly to escape the drugs around him in America."
+    sources: [wp-stan-getz]
+  - from: copenhagen
+    to: new-york
+    left: "1961-01"
+    kind: home
+    what: "Comes back, and records Focus."
+    sources: [wp-stan-getz, bakers-stan-getz]
+  - from: new-york
+    to: san-francisco
+    left: "1984"
+    until: "1988"
+    certainty: about
+    kind: long stay
+    what: "Teaches at Stanford and plays around the Bay."
+    sources: [wp-stan-getz, bakers-stan-getz]

@@ -1,0 +1,8 @@
+person: erroll-garner
+moves:
+  - from: pittsburgh
+    to: new-york
+    left: "1944"
+    kind: home
+    what: "Goes to play on 52nd Street."
+    sources: [wp-erroll-garner, ency-garner]
