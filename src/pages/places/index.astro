@@ -17,6 +17,9 @@ const last = Math.max(...years);
 const everyYear = Array.from({ length: last - first + 1 }, (_, i) => first + i);
 const who = [...new Map(moves.map((m) => [m.person.id, m.person])).values()].sort((a, b) => a.data.sort.localeCompare(b.data.sort));
 const countries = [...new Set(cities.map((c) => c.data.country))].sort();
+const continents = [...new Set(cities.map((c) => c.data.continent))].sort();
+const continentOf = (id: string) => get({ collection: 'places', id }).data.continent;
+const KINDS = { home: 'To live', 'long stay': 'Long stays', tour: 'Tours', service: 'War and military service' };
 const countryOf = (id: string) => get({ collection: 'places', id }).data.country;
 
 const stations = cities.map((c) => ({
@@ -31,6 +34,7 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
   <div class="hero sky">
     <h1>Follow them from town to town</h1>
     <p>{moves.length} journeys by {who.length} musicians. Cities run from west to east, and the busiest are named along the top. An open ring is where someone left, and a full one is where they arrived.</p>
+    <p class="facts"><a href="/countries/">Every country also has a record of its own</a></p>
   </div>
 
   <section class="band white" aria-label="Journeys">
@@ -38,6 +42,8 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
       <label>Musician<select name="who"><option value="">Everyone</option>{who.map((p) => <option value={p.id}>{p.data.name}</option>)}</select></label>
       <label>Place<select name="place"><option value="">Every place</option>{cities.map((c) => <option value={c.id}>{c.data.name.split(',')[0]}</option>)}</select></label>
       <label>Country<select name="country"><option value="">Every country</option>{countries.map((c) => <option>{c}</option>)}</select></label>
+      <label>Continent<select name="continent"><option value="">Every continent</option>{continents.map((c) => <option>{c}</option>)}</select></label>
+      <label>Kind<select name="kind"><option value="">Every kind</option>{Object.entries(KINDS).map(([k, label]) => <option value={k}>{label}</option>)}</select></label>
       <label>From<select name="from">{everyYear.map((y) => <option selected={y === first}>{y}</option>)}</select></label>
       <label>To<select name="to">{everyYear.map((y) => <option selected={y === last}>{y}</option>)}</select></label>
       <button class="clear" type="reset">Show all</button>
@@ -59,6 +65,8 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
               data-who={m.person.id}
               data-year={year(m.left)}
               data-places={[m.from?.id, m.to.id].filter(Boolean).join(' ')}
+              data-kind={m.kind}
+              data-continents={[m.from && continentOf(m.from.id), continentOf(m.to.id)].filter(Boolean).join('|')}
               data-countries={[m.from && countryOf(m.from.id), countryOf(m.to.id)].filter(Boolean).join('|')}
             >
               <b class="year">{m.certainty === 'about' && <small>about</small>}{year(m.left)}{m.certainty === 'disputed' && <small>disputed</small>}</b>
@@ -187,7 +195,7 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
 
   function apply() {
     if (Number(field('from').value) > Number(field('to').value)) field('to').value = field('from').value;
-    const [who, place, country, from, to] = ['who', 'place', 'country', 'from', 'to'].map((n) => field(n).value);
+    const [who, place, country, continent, kind, from, to] = ['who', 'place', 'country', 'continent', 'kind', 'from', 'to'].map((n) => field(n).value);
     let shown = 0;
     for (const row of rows) {
       const d = row.dataset;
@@ -196,6 +204,8 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
         (!who || d.who === who) &&
         (!place || d.places!.split(' ').includes(place)) &&
         (!country || d.countries!.split('|').includes(country)) &&
+        (!continent || d.continents!.split('|').includes(continent)) &&
+        (!kind || d.kind === kind) &&
         y >= Number(from) && y <= Number(to);
       row.hidden = !match;
       if (match) shown++;
@@ -203,7 +213,8 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
     const label = (n: string) => field(n).selectedOptions[0].text;
     count.textContent =
       `${shown} ${shown === 1 ? 'journey' : 'journeys'}, ${from === to ? from : `${from} to ${to}`}` +
-      (who ? `, ${label('who')}` : '') + (place ? `, to or from ${label('place')}` : '') + (country ? `, to, from or within ${label('country')}` : '');
+      (who ? `, ${label('who')}` : '') + (place ? `, to or from ${label('place')}` : '') + (country ? `, to, from or within ${label('country')}` : '') +
+      (continent ? `, to, from or within ${continent}` : '') + (kind ? `, ${label('kind').toLowerCase()} only` : '');
     none.hidden = shown > 0;
     nameColumns();
 
@@ -212,6 +223,8 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
     if (who) query.set('who', who);
     if (place) query.set('place', place);
     if (country) query.set('country', country);
+    if (continent) query.set('continent', continent);
+    if (kind) query.set('kind', kind);
     if (from !== first) query.set('from', from);
     if (to !== last) query.set('to', to);
     history.replaceState(null, '', query.size ? `?${query}` : location.pathname);

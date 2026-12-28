@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import CountrySleeves from '../../components/CountrySleeves.astro';
+import { countryRecords } from '../../lib/countries';
+const records = await countryRecords();
+const written = records.filter((r) => r.entry);
+const boxes = [...new Set(records.map((r) => r.continent))]
+  .map((continent) => ({ continent, inside: records.filter((r) => r.continent === continent).sort((a, b) => Number(!!b.entry) - Number(!!a.entry) || b.arrived - a.arrived || a.name.localeCompare(b.name)) }))
+  .sort((a, b) => b.inside.length - a.inside.length);
+---
+<Base title="Countries" description="Every country is a record: who came, who stayed, who left, and the jazz that was already there.">
+  <div class="hero blue">
+    <h1>Every country is a record</h1>
+    <p>Who came, who stayed, who left again, and what the country’s own musicians did. The dots on each sleeve are arrivals, stacked by decade. The darker or golden ones came to stay.</p>
+    <p class="facts">{records.length} records in {boxes.length} box sets. {written.map((r, i) => <>{i > 0 && (i === written.length - 1 ? ' and ' : ', ')}<a href={`/countries/${r.id}/`}>{r.name}</a></>)} are written in full. The others have their journeys and are waiting for their liner notes.</p>
+  </div>
+  {boxes.map(({ continent, inside }, i) => (
+    <section class:list={['band', i % 2 === 1 && 'sky']}>
+      <h2>{continent}</h2>
+      <CountrySleeves countries={inside} />
+    </section>
+  ))}
+  <section class="band white">
+    <h2>The United States</h2>
+    <p class="aside-note">It will be a box set of its own, with a record for each city. Until then you can <a href="/places/">follow its journeys from town to town</a>.</p>
+  </section>
+</Base>

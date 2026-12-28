@@ -2,43 +2,13 @@
 import { knowledge } from '../lib/content';
 import { ERA_COLORS } from '../lib/eras';
 import { pictureFor } from '../lib/art';
-import Motif from './Motif.astro';
-import Picture from './Picture.astro';
+import Sleeves from './Sleeves.astro';
 interface Props { /** The era whose page this is on. */ without?: string }
 const { without } = Astro.props;
-const eras = (await knowledge()).eras.filter((e) => e.id !== without).map((era) => ({ era, picture: pictureFor(`eras/${era.id}`) }));
+const eras = (await knowledge()).eras.filter((e) => e.id !== without);
 ---
-<ul class="sleeves">
-  {eras.map(({ era, picture }) => (
-    <li>
-      <span class="disc" aria-hidden="true"></span>
-      <a href={`/eras/${era.id}/`} class:list={['worn', ERA_COLORS[era.data.motif], picture && 'pictured']}>
-        {picture ? <Picture src={picture} sizes="(max-width: 560px) 92vw, 340px" /> : <Motif name={era.data.motif} />}
-        <span class="title"><b>{era.data.name}</b><i>{era.data.line}</i></span>
-      </a>
-    </li>
-  ))}
-</ul>
-<style>
-  .sleeves { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(225px, 100%), 1fr)); gap: 34px 30px; }
-  li { position: relative; }
-  .disc { position: absolute; inset: 2% 1% 2% 3%; border-radius: 50%; background: radial-gradient(circle, var(--ink) 0 3%, var(--gold) 3.5% 17%, #0000 17.5%), conic-gradient(from 20deg, #171210, #453b35 8%, #171210 18% 50%, #453b35 58%, #171210 68%); transition: translate .35s ease-out; }
-  a { aspect-ratio: 1; display: flex; flex-direction: column; justify-content: space-between; text-decoration: none; overflow: hidden; }
-  a > :global(svg) { padding: 20px 20px 0; }
-  a > :global(img) { flex: 1 1 0; min-height: 0; width: 100%; object-fit: cover; }
-  .title { display: block; padding: 14px 18px 18px; }
-  .pictured .title { background: inherit; border-top: 3px double; padding: 9px 14px 10px; }
-  .pictured b { font-size: 34px; margin: 0; }
-  .pictured i { display: none; }
-  b { display: block; font-size: 40px; line-height: .95; font-family: var(--display); font-weight: 400; margin-bottom: 5px; }
-  i { display: block; font: italic 400 18.5px/1.2 var(--text); }
-  li:hover .disc, li:focus-within .disc { translate: 0 -13%; }
-  @media (max-width: 560px) {
-    .sleeves { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
-    a > :global(svg) { padding: 14px 14px 0; }
-    .title, .pictured .title { padding: 8px 12px 12px; }
-    b, .pictured b { font-size: 27px; margin: 0; }
-    i { display: none; }
-  }
-  @media (prefers-reduced-motion: reduce) { .disc { transition: none; } }
-</style>
+<Sleeves
+  sleeves={eras.map(({ id, data }) => ({
+    href: `/eras/${id}/`, color: ERA_COLORS[data.motif], title: data.name, line: data.line, motif: data.motif, picture: pictureFor(`eras/${id}`),
+  }))}
+/>

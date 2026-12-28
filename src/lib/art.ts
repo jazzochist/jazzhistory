@@ -32,7 +32,7 @@ const INSTRUMENTS: [string, RegExp][] = [
   ['voice', /sing|voice|vocal/],
   ['piano', /pian|organ|keyboard/],
 ];
-const BY_GROUP = { Brass: 'trumpet', Reeds: 'saxophone', Piano: 'piano', Rhythm: 'drums', Voice: 'voice', Leaders: 'score' };
+const BY_GROUP = { Brass: 'trumpet', Reeds: 'saxophone', Piano: 'piano', Rhythm: 'drums', Voice: 'voice', Leaders: 'score', Keepers: 'score' };
 
 /** The instrument named first in what they do. Bass clarinet and the like go with the clarinet. */
 export function instrumentOf({ data }: Person): string {

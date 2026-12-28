@@ -10,7 +10,7 @@ const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id
 const x = (y: number) => `${(((y - START) / (END - START)) * 100).toFixed(2)}%`;
 const w = (n: number) => `${((n / (END - START)) * 100).toFixed(2)}%`;
 const ticks = [1880, 1900, 1920, 1940, 1960, 1980, 2000, 2020];
-const groups = ['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders']
+const groups = ['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders', 'Keepers']
   .map((name) => ({ name, members: people.filter((p) => p.data.group === name).sort((a, b) => year(a.data.born.date) - year(b.data.born.date)) }))
   .filter((g) => g.members.length);
 const details = Object.fromEntries(
@@ -31,7 +31,7 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
     <div id="lives">
       {groups.map((g) => (
         <section>
-          <h2>{g.name === 'Rhythm' ? 'Rhythm and strings' : g.name}</h2>
+          <h2>{g.name === 'Rhythm' ? 'Rhythm and strings' : g.name === 'Keepers' ? 'Record keepers' : g.name}</h2>
           {g.members.map(({ id, data }) => (
             <button type="button" data-id={id} data-eras={erasOf(id)} aria-pressed="false">
               <span class="name">{data.name}</span>

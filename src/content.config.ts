@@ -27,7 +27,7 @@ const people = defineCollection({
     sort: z.string(),
     line: z.string(),
     does: z.string(),
-    group: z.enum(['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders']),
+    group: z.enum(['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders', 'Keepers']),
     born: life,
     died: life.optional(), // left out while the musician is living
     active: z.tuple([z.number().int(), z.number().int()]),
@@ -79,6 +79,35 @@ const places = defineCollection({
     to: when.optional(),
     // Order in the Places view, west to east. Only cities that appear there need it.
     column: z.number().int().optional(),
+    sources,
+  }),
+});
+
+// A country's record: its liner notes, its own musicians, and what happened there. The journeys
+// to and from it are added when the site is built, so a country without a file still has a page.
+const countries = defineCollection({
+  loader: md('countries'),
+  schema: z.object({
+    name: z.string(), // exactly as the places in it give their country
+    line: z.string(),
+    years: z.string(),
+    color: z.enum(['red', 'sky', 'ink', 'white', 'blue']),
+    people: z.array(reference('people')).default([]), // its own musicians
+    keepers: z.array(reference('people')).default([]), // its writers, collectors and discographers
+    events: z
+      .array(
+        z.object({
+          date: when,
+          until: when.optional(),
+          certainty,
+          what: z.string(),
+          people: z.array(reference('people')).default([]),
+          place: reference('places').optional(),
+          check: reference('checks').optional(),
+          sources,
+        }),
+      )
+      .default([]),
     sources,
   }),
 });
@@ -178,5 +207,5 @@ const sourcesCollection = defineCollection({
 });
 
 export const collections = {
-  people, moves, places, recordings, bands, eras, ideas, stories, checks, sources: sourcesCollection,
+  people, moves, places, countries, recordings, bands, eras, ideas, stories, checks, sources: sourcesCollection,
 };
