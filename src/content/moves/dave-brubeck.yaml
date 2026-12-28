@@ -1,0 +1,16 @@
+person: dave-brubeck
+moves:
+  - to: san-francisco
+    left: "1946"
+    certainty: about
+    kind: home
+    what: "Comes back from the Army in Europe, and studies with Darius Milhaud at Mills College in Oakland."
+    sources: [st-dave-brubeck, wp-dave-brubeck]
+  - from: san-francisco
+    to: india
+    left: "1958"
+    until: "1958"
+    kind: tour
+    what: "Tours Poland, Turkey, India, Pakistan, Iran and Iraq for the State Department."
+    with: ["Paul Desmond", "Joe Morello", "Eugene Wright"]
+    sources: [wp-dave-brubeck]

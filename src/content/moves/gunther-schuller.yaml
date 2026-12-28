@@ -1,0 +1,21 @@
+person: gunther-schuller
+moves:
+  - from: new-york
+    to: cincinnati
+    left: "1943"
+    until: "1945"
+    kind: long stay
+    what: "Is principal horn of the Cincinnati Symphony at seventeen."
+    sources: [wp-gunther-schuller, st-gunther-schuller]
+  - from: cincinnati
+    to: new-york
+    left: "1945"
+    kind: home
+    what: "Joins the Metropolitan Opera orchestra."
+    sources: [wp-gunther-schuller, st-gunther-schuller]
+  - from: new-york
+    to: boston
+    left: "1967"
+    kind: home
+    what: "Becomes president of the New England Conservatory."
+    sources: [st-gunther-schuller]

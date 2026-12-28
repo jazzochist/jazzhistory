@@ -1,0 +1,16 @@
+person: paul-motian
+moves:
+  - to: washington
+    left: "1950"
+    until: "1954"
+    certainty: about
+    kind: service
+    what: "Studies at the Navy school of music."
+    sources: [wp-paul-motian]
+  - from: washington
+    to: new-york
+    left: "1954"
+    certainty: about
+    kind: home
+    what: "Leaves the Navy and turns professional."
+    sources: [wp-paul-motian, npr-motian]

@@ -1,0 +1,8 @@
+person: joe-morello
+moves:
+  - to: new-york
+    left: "1952"
+    certainty: about
+    kind: home
+    what: "Moves from Springfield, Massachusetts, after touring with country and dance bands."
+    sources: [st-joe-morello]

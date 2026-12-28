@@ -1,0 +1,29 @@
+person: bill-evans
+moves:
+  - from: newark
+    to: new-orleans
+    left: "1946"
+    until: "1950"
+    kind: long stay
+    what: "Studies at Southeastern Louisiana College in Hammond, north of the city."
+    sources: [wp-bill-evans, st-bill-evans]
+  - to: chicago
+    left: "1951"
+    until: "1954"
+    certainty: about
+    kind: service
+    what: "Plays in an Army band at Fort Sheridan."
+    sources: [wp-bill-evans, st-bill-evans]
+  - from: newark
+    to: new-york
+    left: "1955-07"
+    kind: home
+    what: "Moves to the city after a year of practice at his parents' house in New Jersey."
+    sources: [wp-bill-evans]
+  - from: new-york
+    to: lenox
+    left: "1959"
+    until: "1959"
+    kind: tour
+    what: "Teaches at the summer school of jazz."
+    sources: [st-bill-evans]

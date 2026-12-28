@@ -1,0 +1,14 @@
+person: scott-lafaro
+moves:
+  - to: los-angeles
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Leaves Buddy Morrow's band and settles on the West Coast."
+    sources: [st-scott-lafaro, wp-scott-lafaro]
+  - from: los-angeles
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Comes back east and joins Bill Evans."
+    sources: [wp-scott-lafaro, st-scott-lafaro]

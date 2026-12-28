@@ -1,6 +1,6 @@
 # Storyville
 
-A jazz history knowledgebase. It runs from ragtime and New Orleans through the swing era to bebop, and is still growing.
+A jazz history knowledgebase. It runs from ragtime and New Orleans through swing and bebop to cool jazz and bossa nova, and is still growing.
 
 ## Run it
 

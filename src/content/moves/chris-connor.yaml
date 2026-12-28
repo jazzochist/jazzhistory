@@ -1,0 +1,17 @@
+person: chris-connor
+moves:
+  - from: kansas-city
+    to: new-york
+    left: "1949"
+    certainty: about
+    kind: home
+    what: "Goes to find work as a singer and joins Claude Thornhill's group. One source has her there in 1947."
+    sources: [wp-chris-connor, st-chris-connor]
+  - from: new-york
+    to: los-angeles
+    left: "1952"
+    until: "1953"
+    certainty: about
+    kind: tour
+    what: "Joins Stan Kenton in California."
+    sources: [st-chris-connor]

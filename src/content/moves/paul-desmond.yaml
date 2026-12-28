@@ -1,0 +1,32 @@
+person: paul-desmond
+moves:
+  - from: san-francisco
+    to: new-york
+    left: "1933"
+    until: "1936"
+    certainty: about
+    kind: long stay
+    what: "Lives with relatives in New Rochelle."
+    why: "His mother was ill."
+    sources: [wp-paul-desmond, st-paul-desmond]
+  - from: new-york
+    to: san-francisco
+    left: "1936"
+    certainty: about
+    kind: home
+    what: "Goes back to San Francisco."
+    sources: [st-paul-desmond]
+  - from: san-francisco
+    to: new-york
+    left: "1950"
+    until: "1950"
+    kind: tour
+    what: "Travels with Jack Fina's dance band, which finishes in New York."
+    sources: [st-paul-desmond]
+  - from: new-york
+    to: toronto
+    left: "1974"
+    until: "1975"
+    kind: tour
+    what: "Plays several clubs with the guitarist Ed Bickert."
+    sources: [wp-paul-desmond]

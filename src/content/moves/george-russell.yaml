@@ -1,0 +1,38 @@
+person: george-russell
+moves:
+  - from: cincinnati
+    to: chicago
+    left: "1942"
+    until: "1943"
+    certainty: about
+    kind: long stay
+    what: "Is in the hospital with tuberculosis, and learns to arrange from another patient."
+    sources: [bakers-george-russell]
+  - from: chicago
+    to: new-york
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Moves to New York and meets Gil Evans."
+    sources: [bakers-george-russell, wp-george-russell]
+  - from: new-york
+    to: lenox
+    left: "1958"
+    until: "1959"
+    kind: tour
+    what: "Teaches at the summer school of jazz."
+    sources: [st-george-russell, bakers-george-russell]
+  - from: new-york
+    to: sweden
+    left: "1964"
+    until: "1969"
+    kind: home
+    what: "Tours Europe, then settles in Sweden and teaches at Lund."
+    why: "Dismay at race relations in the United States."
+    sources: [bakers-george-russell, wp-george-russell]
+  - from: sweden
+    to: boston
+    left: "1969"
+    kind: home
+    what: "Joins the New England Conservatory."
+    sources: [st-george-russell, bakers-george-russell]

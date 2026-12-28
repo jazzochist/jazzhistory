@@ -1,0 +1,30 @@
+person: andre-previn
+moves:
+  - from: berlin
+    to: paris
+    left: "1938"
+    until: "1938-10"
+    kind: long stay
+    what: "Flees with his family, and waits for American visas."
+    why: "He had been put out of the Berlin Conservatory because he was Jewish."
+    sources: [wp-andre-previn, st-andre-previn]
+  - from: paris
+    to: los-angeles
+    left: "1938-10"
+    kind: home
+    what: "Sails to New York and goes on to California, where a relative runs the music at Universal."
+    sources: [wp-andre-previn, st-andre-previn]
+  - from: los-angeles
+    to: san-francisco
+    left: "1951"
+    until: "1953"
+    kind: service
+    what: "Plays in the Sixth Army Band and studies with Pierre Monteux."
+    sources: [wp-andre-previn, st-andre-previn]
+  - from: los-angeles
+    to: london
+    left: "1968"
+    until: "1979"
+    kind: long stay
+    what: "Is principal conductor of the London Symphony Orchestra."
+    sources: [wp-andre-previn, st-andre-previn]

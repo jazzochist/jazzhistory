@@ -1,0 +1,39 @@
+person: art-pepper
+moves:
+  - from: los-angeles
+    to: london
+    left: "1944"
+    certainty: about
+    kind: service
+    what: "Is stationed in England with the Army."
+    sources: [st-art-pepper, wp-art-pepper]
+  - from: london
+    to: los-angeles
+    left: "1946"
+    certainty: about
+    kind: home
+    what: "Comes home, and rejoins Kenton in 1947."
+    sources: [st-art-pepper, wp-art-pepper]
+  - from: los-angeles
+    to: fort-worth
+    left: "1953"
+    until: "1954-05"
+    kind: long stay
+    what: "Spends about fifteen months in the federal hospital for addicts."
+    sources: [st-art-pepper]
+  - from: los-angeles
+    to: san-francisco
+    left: "1961"
+    until: "1966"
+    certainty: about
+    kind: long stay
+    what: "Is held in San Quentin prison, north of the city, for two terms."
+    sources: [st-art-pepper, wp-art-pepper]
+  - from: los-angeles
+    to: japan
+    left: "1977"
+    until: "1977"
+    certainty: about
+    kind: tour
+    what: "Tours with Cal Tjader, who helps to bring him back."
+    sources: [wp-cal-tjader]

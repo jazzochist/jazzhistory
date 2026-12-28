@@ -1,0 +1,35 @@
+person: paul-horn
+moves:
+  - from: new-york
+    to: washington
+    left: "1934"
+    certainty: about
+    kind: home
+    what: "The family moves when he is four."
+    sources: [wp-paul-horn]
+  - to: los-angeles
+    left: "1956"
+    certainty: about
+    kind: home
+    what: "Joins Chico Hamilton and settles as a studio player."
+    sources: [wp-paul-horn, st-paul-horn]
+  - from: los-angeles
+    to: india
+    left: "1968"
+    until: "1968"
+    kind: long stay
+    what: "Studies meditation, and records alone in the Taj Mahal."
+    sources: [wp-paul-horn, st-paul-horn]
+  - from: los-angeles
+    to: victoria
+    left: "1970"
+    kind: home
+    what: "Moves to Vancouver Island with his family."
+    sources: [st-paul-horn, wp-paul-horn]
+  - from: victoria
+    to: tucson
+    left: "2005"
+    certainty: about
+    kind: long stay
+    what: "Spends part of each year in Arizona, from some time in the 2000s."
+    sources: [st-paul-horn]

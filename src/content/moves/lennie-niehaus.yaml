@@ -1,0 +1,9 @@
+person: lennie-niehaus
+moves:
+  - from: st-louis
+    to: los-angeles
+    left: "1935"
+    certainty: about
+    kind: home
+    what: "The family moves when silent films end and the theater orchestras close."
+    sources: [wp-lennie-niehaus, st-lennie-niehaus]

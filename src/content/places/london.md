@@ -4,7 +4,7 @@ kind: city
 country: United Kingdom
 continent: Europe
 line: Two very different American bands brought jazz here in the same year, 1919.
-column: 80
+column: 82
 sources: [rye-sso, green-bechet, wp-odjb, wp-bechet, bakers-george-shearing, jazzwax-gordon]
 ---
 The [[bands/odjb|Original Dixieland Jazz Band]] opened at the London Hippodrome on 7 April 1919. [@wp-odjb] On 4 July Will Marion Cook opened at the Philharmonic Hall with the [[bands/southern-syncopated-orchestra|Southern Syncopated Orchestra]], a large Black ensemble whose clarinetist was [[people/sidney-bechet|Sidney Bechet]]. [@rye-sso, green-bechet]

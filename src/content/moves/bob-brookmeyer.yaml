@@ -1,0 +1,30 @@
+person: bob-brookmeyer
+moves:
+  - from: kansas-city
+    to: new-york
+    left: "1951"
+    certainty: about
+    kind: home
+    what: "Arrives as a pianist in Tex Beneke's band."
+    sources: [st-bob-brookmeyer]
+  - from: new-york
+    to: los-angeles
+    left: "1952"
+    until: "1953"
+    certainty: about
+    kind: long stay
+    what: "Goes to California with Stan Getz."
+    sources: [st-bob-brookmeyer]
+  - from: new-york
+    to: los-angeles
+    left: "1968"
+    until: "1978"
+    kind: home
+    what: "Works in the studios for ten years."
+    sources: [wp-bob-brookmeyer, st-bob-brookmeyer]
+  - from: los-angeles
+    to: new-york
+    left: "1978"
+    kind: home
+    what: "Comes back to play with Stan Getz and Jim Hall."
+    sources: [st-bob-brookmeyer]

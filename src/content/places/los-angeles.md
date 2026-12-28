@@ -5,7 +5,7 @@ country: United States
 continent: North America
 line: The first stop for New Orleans jazz outside the South, years before Chicago.
 column: 20
-sources: [gushee-creole, 64p-ory, dahr-ory, wp-benny-goodman, pj-benny-goodman, wp-lionel-hampton, wp-illinois-jacquet, wp-barney-kessel, wp-harry-edison, wp-charlie-parker, jso-central, nwr-bebop, wp-wardell-gray]
+sources: [gushee-creole, 64p-ory, dahr-ory, wp-benny-goodman, pj-benny-goodman, wp-lionel-hampton, wp-illinois-jacquet, wp-barney-kessel, wp-harry-edison, wp-charlie-parker, jso-central, nwr-bebop, wp-wardell-gray, wp-howard-rumsey, st-howard-rumsey, wp-gerry-mulligan, st-shelly-manne, ricci-collette, st-buddy-collette]
 ---
 The westward route came first. [[people/bill-johnson|Bill Johnson]] was living here before 1912, and it was here in the spring of 1914 that the [[bands/creole-band|Creole Band]] came together. [@gushee-creole]
 
@@ -16,3 +16,7 @@ The swing era is often said to have begun here. On 21 August 1935 [[people/benny
 [[people/charlie-parker|Charlie Parker]] and [[people/dizzy-gillespie|Dizzy Gillespie]] brought bebop to Billy Berg's club in December 1945, without much success. [@wp-charlie-parker]
 
 Bebop came here in stages. [[people/howard-mcghee|Howard McGhee]] had a band playing it in 1945. On 10 December that year [[people/dizzy-gillespie|Dizzy Gillespie]] and [[people/charlie-parker|Charlie Parker]] opened at Billy Berg's in Hollywood. [@jso-central] The city was not ready, on the whole. [@nwr-bebop] But in the clubs on Central Avenue, such as Jack's Basket Room, the Downbeat and Lovejoy's, players from the local schools met it every night. [[people/dexter-gordon|Dexter Gordon]] and [[people/wardell-gray|Wardell Gray]] made their names there. [@jso-central, wp-wardell-gray]
+
+In the 1950s the city had a sound of its own. [[people/howard-rumsey|Howard Rumsey]] ran the sessions at [[places/lighthouse-cafe|the Lighthouse]] in Hermosa Beach from 1949. [@wp-howard-rumsey, st-howard-rumsey] In 1952 [[people/gerry-mulligan|Gerry Mulligan]] and [[people/chet-baker|Chet Baker]] played without a piano at the Haig. [@wp-gerry-mulligan] Many of the players had come west with [[people/stan-kenton|Stan Kenton]]'s band and stayed for the studio work, like [[people/shelly-manne|Shelly Manne]], who had a club here from 1960 to 1974. [@st-shelly-manne]
+
+The studio jobs went mostly to white players. The city's two musicians' unions, one Black and one white, joined together in 1953. [[people/buddy-collette|Buddy Collette]] was one of those who made it happen. [@ricci-collette, st-buddy-collette]

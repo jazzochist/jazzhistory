@@ -1,0 +1,38 @@
+person: gil-evans
+moves:
+  - from: toronto
+    to: san-francisco
+    left: "1927"
+    certainty: about
+    kind: home
+    what: "The family reaches California after years in British Columbia and Washington State."
+    why: "His stepfather was a miner who followed the work."
+    sources: [wp-gil-evans, st-gil-evans]
+  - from: san-francisco
+    to: los-angeles
+    left: "1938"
+    certainty: about
+    kind: home
+    what: "Works on Bob Hope's radio show in Hollywood."
+    sources: [st-gil-evans, wp-gil-evans]
+  - from: los-angeles
+    to: new-york
+    left: "1941"
+    kind: home
+    what: "Joins Claude Thornhill's band as an arranger."
+    sources: [st-gil-evans, wp-gil-evans]
+  - from: new-york
+    to: japan
+    left: "1983"
+    until: "1984"
+    certainty: about
+    kind: tour
+    what: "Tours with his orchestra in 1983, and plays in Tokyo again the next year."
+    sources: [st-gil-evans, wp-gil-evans]
+  - from: new-york
+    to: mexico
+    left: "1988"
+    until: "1988-03"
+    kind: long stay
+    what: "Goes to Cuernavaca to recover from an operation, and dies there."
+    sources: [wp-gil-evans]

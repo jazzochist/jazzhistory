@@ -1,0 +1,16 @@
+person: buddy-collette
+moves:
+  - from: los-angeles
+    to: san-francisco
+    left: "1942"
+    until: "1945-12"
+    kind: service
+    what: "Plays in a Navy band stationed at Moraga, east of the city."
+    sources: [wp-buddy-collette]
+  - from: los-angeles
+    to: italy
+    left: "1961"
+    until: "1961"
+    kind: tour
+    what: "Makes his first trip to Europe, and records."
+    sources: [wp-buddy-collette]

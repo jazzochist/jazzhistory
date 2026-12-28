@@ -1,0 +1,36 @@
+person: jim-hall
+moves:
+  - to: cleveland
+    left: "1940"
+    certainty: about
+    kind: home
+    what: "The family moves from Buffalo, New York."
+    sources: [wp-jim-hall]
+  - from: cleveland
+    to: los-angeles
+    left: "1955"
+    kind: home
+    what: "Leaves his course and joins Chico Hamilton."
+    sources: [st-jim-hall, wp-jim-hall]
+  - from: los-angeles
+    to: new-york
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Settles in New York. John Lewis had urged him to come back."
+    sources: [wp-jim-hall, st-jim-hall]
+  - from: new-york
+    to: rio-de-janeiro
+    left: "1960"
+    until: "1960"
+    certainty: about
+    kind: tour
+    what: "Tours South America with Ella Fitzgerald and hears the new Brazilian music."
+    sources: [st-jim-hall]
+  - from: new-york
+    to: japan
+    left: "1970"
+    until: "1970"
+    kind: tour
+    what: "Records with Kenny Burrell and Attila Zoller."
+    sources: [wp-jim-hall]

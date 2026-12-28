@@ -1,0 +1,16 @@
+person: tal-farlow
+moves:
+  - to: new-york
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Leaves North Carolina, and plays in the city with Dardanelle's group."
+    sources: [st-tal-farlow]
+  - from: new-york
+    to: japan
+    left: "1985"
+    until: "1985"
+    certainty: about
+    kind: tour
+    what: "Tours Japan, and Europe, in the 1980s."
+    sources: [st-tal-farlow]
