@@ -1,0 +1,22 @@
+person: bud-powell
+moves:
+  - from: new-york
+    to: toronto
+    left: "1953-05"
+    until: "1953-05"
+    kind: tour
+    what: "Plays at Massey Hall with Parker and Gillespie."
+    sources: [pj-bud-powell, wp-charlie-parker]
+  - from: new-york
+    to: paris
+    left: "1959"
+    kind: home
+    what: "Settles in Paris."
+    why: "Life was easier there for a Black musician, and he had work."
+    sources: [wp-bud-powell, pj-bud-powell]
+  - from: paris
+    to: new-york
+    left: "1964-08"
+    kind: home
+    what: "Goes back to New York."
+    sources: [pj-bud-powell, wp-bud-powell]

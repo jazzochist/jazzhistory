@@ -1,0 +1,20 @@
+person: jimmy-blanton
+moves:
+  - to: st-louis
+    left: "1938"
+    certainty: about
+    kind: long stay
+    what: "Leaves college in Tennessee to play full time."
+    sources: [wp-jimmy-blanton, bakers-jimmy-blanton]
+  - from: st-louis
+    to: new-york
+    left: "1939-10"
+    kind: home
+    what: "Joins Duke Ellington."
+    sources: [wp-jimmy-blanton, bakers-jimmy-blanton]
+  - from: new-york
+    to: los-angeles
+    left: "1941"
+    kind: long stay
+    what: "Works with Ellington there until he falls ill."
+    sources: [bakers-jimmy-blanton]

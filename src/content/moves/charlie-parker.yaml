@@ -1,0 +1,41 @@
+person: charlie-parker
+moves:
+  - from: kansas-city
+    to: new-york
+    left: "1939"
+    until: "1940"
+    kind: long stay
+    what: "Goes to New York, and washes dishes to live."
+    sources: [wp-charlie-parker]
+  - from: new-york
+    to: kansas-city
+    left: "1940"
+    kind: home
+    what: "Returns for his father's funeral and rejoins Jay McShann."
+    sources: [wp-charlie-parker]
+  - from: kansas-city
+    to: new-york
+    left: "1942"
+    kind: home
+    what: "Arrives with the McShann band and stays."
+    sources: [ohs-mcshann, wp-charlie-parker]
+  - from: new-york
+    to: los-angeles
+    left: "1945-12"
+    until: "1947"
+    kind: long stay
+    what: "Plays with Gillespie, breaks down, and spends six months in Camarillo."
+    sources: [wp-charlie-parker, ency-parker]
+  - from: los-angeles
+    to: new-york
+    left: "1947"
+    kind: home
+    what: "Returns to lead a quintet."
+    sources: [wp-charlie-parker, ency-parker]
+  - from: new-york
+    to: paris
+    left: "1949"
+    until: "1949"
+    kind: tour
+    what: "Plays in Paris."
+    sources: [ency-parker]

@@ -1,0 +1,28 @@
+person: ivie-anderson
+moves:
+  - to: los-angeles
+    left: "1921"
+    kind: home
+    what: "Begins her career."
+    sources: [wp-ivie-anderson, ency-anderson]
+  - from: los-angeles
+    to: new-york
+    left: "1925"
+    until: "1926"
+    certainty: about
+    kind: long stay
+    what: "Works at the Cotton Club."
+    sources: [wp-ivie-anderson, ency-anderson]
+  - from: los-angeles
+    to: chicago
+    left: "1930"
+    until: "1931-02"
+    kind: long stay
+    what: "Sings with Earl Hines at the Grand Terrace."
+    sources: [wp-ivie-anderson, ency-anderson]
+  - from: new-york
+    to: los-angeles
+    left: "1942-08"
+    kind: home
+    what: "Leaves Ellington because of her asthma."
+    sources: [ency-anderson]

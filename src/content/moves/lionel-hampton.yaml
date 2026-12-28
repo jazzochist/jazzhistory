@@ -1,0 +1,15 @@
+person: lionel-hampton
+moves:
+  - from: chicago
+    to: los-angeles
+    left: "1927"
+    certainty: about
+    kind: home
+    what: "Moves west to play the drums."
+    sources: [wp-lionel-hampton, ewb-hampton]
+  - from: los-angeles
+    to: new-york
+    left: "1936-11"
+    kind: home
+    what: "Benny Goodman hires him."
+    sources: [wp-lionel-hampton, ewb-hampton]

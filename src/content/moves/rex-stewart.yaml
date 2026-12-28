@@ -1,0 +1,22 @@
+person: rex-stewart
+moves:
+  - from: philadelphia
+    to: washington
+    left: "1914"
+    kind: home
+    what: "His family moves when he is seven."
+    sources: [wp-rex-stewart, bakers-rex-stewart]
+  - from: washington
+    to: new-york
+    left: "1921"
+    certainty: about
+    kind: home
+    what: "Comes to New York as a teenager with a touring band."
+    sources: [bakers-rex-stewart]
+  - from: new-york
+    to: los-angeles
+    left: "1959"
+    certainty: about
+    kind: home
+    what: "Settles in California."
+    sources: [bakers-rex-stewart]

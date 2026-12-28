@@ -1,0 +1,15 @@
+person: charlie-christian
+moves:
+  - from: oklahoma-city
+    to: los-angeles
+    left: "1939-08"
+    until: "1939"
+    kind: tour
+    what: "Auditions for Benny Goodman and is hired."
+    sources: [ohs-christian, wp-charlie-christian]
+  - from: oklahoma-city
+    to: new-york
+    left: "1939"
+    kind: home
+    what: "Joins the Goodman sextet."
+    sources: [wp-charlie-christian, ohs-christian]

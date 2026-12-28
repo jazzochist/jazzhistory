@@ -1,0 +1,15 @@
+person: cab-calloway
+moves:
+  - from: baltimore
+    to: chicago
+    left: "1927"
+    kind: long stay
+    what: "Follows his sister Blanche into show business."
+    sources: [bakers-cab-calloway, wp-cab-calloway]
+  - from: chicago
+    to: new-york
+    left: "1929"
+    certainty: about
+    kind: home
+    what: "Brings the Alabamians east."
+    sources: [bakers-cab-calloway, wp-cab-calloway]

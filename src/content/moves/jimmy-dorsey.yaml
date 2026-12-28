@@ -1,0 +1,15 @@
+person: jimmy-dorsey
+moves:
+  - from: new-york
+    to: detroit
+    left: "1925"
+    kind: long stay
+    what: "Joins Jean Goldkette."
+    sources: [bakers-jimmy-dorsey]
+  - from: new-york
+    to: los-angeles
+    left: "1935-12"
+    until: "1937-07"
+    kind: long stay
+    what: "His band is hired for Bing Crosby's radio show."
+    sources: [bakers-jimmy-dorsey]

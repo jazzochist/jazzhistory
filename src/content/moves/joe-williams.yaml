@@ -1,0 +1,21 @@
+person: joe-williams
+moves:
+  - to: chicago
+    left: "1921"
+    certainty: about
+    kind: home
+    what: "His mother leaves Georgia for the South Side."
+    sources: [wp-joe-williams, bakers-joe-williams]
+  - from: chicago
+    to: new-york
+    left: "1954-12"
+    kind: home
+    what: "Joins Count Basie."
+    sources: [bakers-joe-williams, wp-joe-williams]
+  - from: new-york
+    to: las-vegas
+    left: "1968"
+    certainty: about
+    kind: home
+    what: "Settles in Las Vegas."
+    sources: [bakers-joe-williams]

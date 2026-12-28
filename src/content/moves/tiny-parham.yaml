@@ -1,0 +1,9 @@
+person: tiny-parham
+moves:
+  - from: kansas-city
+    to: chicago
+    left: "1925"
+    certainty: about
+    kind: home
+    what: "Comes north after touring in the Southwest."
+    sources: [wp-tiny-parham, st-parham]

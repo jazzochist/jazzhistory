@@ -1,0 +1,14 @@
+person: sy-oliver
+moves:
+  - to: new-york
+    left: "1933"
+    kind: home
+    what: "Joins Jimmie Lunceford."
+    sources: [bakers-sy-oliver, wp-sy-oliver]
+  - from: new-york
+    to: paris
+    left: "1968"
+    until: "1969"
+    kind: long stay
+    what: "Directs a band in Paris."
+    sources: [bakers-sy-oliver]

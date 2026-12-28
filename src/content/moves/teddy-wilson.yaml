@@ -1,0 +1,20 @@
+person: teddy-wilson
+moves:
+  - to: detroit
+    left: "1929"
+    kind: long stay
+    what: "Leaves Alabama to play piano for a living."
+    sources: [tsha-wilson, wp-teddy-wilson]
+  - from: detroit
+    to: chicago
+    left: "1931"
+    certainty: about
+    kind: long stay
+    what: "Works with Louis Armstrong and at the Grand Terrace."
+    sources: [tsha-wilson, wp-teddy-wilson]
+  - from: chicago
+    to: new-york
+    left: "1933"
+    kind: home
+    what: "Joins Benny Carter."
+    sources: [tsha-wilson, wp-teddy-wilson]

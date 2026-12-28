@@ -1,0 +1,28 @@
+person: herschel-evans
+moves:
+  - from: kansas-city
+    to: san-antonio
+    left: "1929"
+    until: "1932"
+    kind: long stay
+    what: "Plays with Troy Floyd's band."
+    sources: [wp-herschel-evans, tsha-evans]
+  - from: san-antonio
+    to: los-angeles
+    left: "1933"
+    certainty: about
+    kind: long stay
+    what: "Works in California."
+    sources: [wp-herschel-evans, tsha-evans]
+  - from: los-angeles
+    to: kansas-city
+    left: "1936-09"
+    kind: long stay
+    what: "Joins Count Basie."
+    sources: [wp-herschel-evans]
+  - from: kansas-city
+    to: new-york
+    left: "1936-12"
+    kind: home
+    what: "Arrives with the Basie band."
+    sources: [bakers-count-basie]

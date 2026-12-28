@@ -1,0 +1,21 @@
+person: dizzy-gillespie
+moves:
+  - to: philadelphia
+    left: "1935"
+    kind: long stay
+    what: "Moves north with his family."
+    sources: [wp-dizzy-gillespie, bakers-dizzy-gillespie]
+  - from: philadelphia
+    to: new-york
+    left: "1937"
+    kind: home
+    what: "Joins Teddy Hill."
+    sources: [bakers-dizzy-gillespie, wp-dizzy-gillespie]
+  - from: new-york
+    to: los-angeles
+    left: "1945-12"
+    until: "1946-02"
+    certainty: about
+    kind: tour
+    what: "Takes bebop to California, at Billy Berg's club."
+    sources: [wp-charlie-parker]

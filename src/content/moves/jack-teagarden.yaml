@@ -1,0 +1,22 @@
+person: jack-teagarden
+moves:
+  - from: oklahoma-city
+    to: san-antonio
+    left: "1920"
+    certainty: about
+    kind: long stay
+    what: "First professional job."
+    sources: [bakers-jack-teagarden, wp-jack-teagarden]
+  - from: san-antonio
+    to: houston
+    left: "1921"
+    until: "1923"
+    kind: long stay
+    what: "Joins Peck Kelley's band."
+    sources: [bakers-jack-teagarden, wp-peck-kelley]
+  - from: houston
+    to: new-york
+    left: "1927"
+    kind: home
+    what: "Arrives after years on the road in the Southwest."
+    sources: [bakers-jack-teagarden]

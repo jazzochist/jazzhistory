@@ -1,0 +1,9 @@
+person: barney-kessel
+moves:
+  - from: oklahoma-city
+    to: los-angeles
+    left: "1942"
+    certainty: about
+    kind: home
+    what: "Leaves Oklahoma for California."
+    sources: [ohs-kessel, wp-barney-kessel]

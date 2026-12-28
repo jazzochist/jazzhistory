@@ -1,0 +1,15 @@
+person: charlie-barnet
+moves:
+  - from: new-york
+    to: los-angeles
+    left: "1931"
+    until: "1932"
+    kind: long stay
+    what: "Tries his luck in Hollywood and works as a film extra."
+    sources: [wp-charlie-barnet]
+  - from: los-angeles
+    to: new-york
+    left: "1932"
+    kind: home
+    what: "Returns to start a band of his own."
+    sources: [wp-charlie-barnet]

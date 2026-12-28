@@ -1,0 +1,27 @@
+person: count-basie
+moves:
+  - from: new-york
+    to: kansas-city
+    left: "1927"
+    kind: home
+    what: "A vaudeville tour breaks up and leaves him there."
+    sources: [bakers-count-basie, wp-count-basie]
+  - from: kansas-city
+    to: chicago
+    left: "1936"
+    kind: long stay
+    what: "Takes the band to the Grand Terrace."
+    why: "John Hammond had heard them on the radio."
+    sources: [bakers-count-basie, wp-count-basie]
+  - from: chicago
+    to: new-york
+    left: "1936-12"
+    kind: home
+    what: "Opens at the Roseland Ballroom."
+    sources: [bakers-count-basie]
+  - from: new-york
+    to: london
+    left: "1957"
+    kind: tour
+    what: "First British tour."
+    sources: [bakers-count-basie]

@@ -1,0 +1,16 @@
+person: billy-eckstine
+moves:
+  - from: pittsburgh
+    to: washington
+    left: "1931"
+    certainty: about
+    kind: long stay
+    what: "Goes to school there and begins to sing."
+    sources: [wp-billy-eckstine]
+  - from: washington
+    to: chicago
+    left: "1937"
+    certainty: about
+    kind: long stay
+    what: "Sings in clubs, and joins Earl Hines there."
+    sources: [bakers-billy-eckstine, wp-billy-eckstine]

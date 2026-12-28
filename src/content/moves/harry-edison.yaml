@@ -1,0 +1,33 @@
+person: harry-edison
+moves:
+  - to: cleveland
+    left: "1933"
+    kind: long stay
+    what: "Joins the Jeter-Pillars Orchestra."
+    sources: [wp-harry-edison, bakers-harry-edison]
+  - from: cleveland
+    to: new-york
+    left: "1937-02"
+    kind: home
+    what: "Joins Lucky Millinder."
+    sources: [bakers-harry-edison]
+  - from: new-york
+    to: los-angeles
+    left: "1951"
+    certainty: about
+    kind: home
+    what: "Settles on the West Coast and works in the studios."
+    sources: [bakers-harry-edison, wp-harry-edison]
+  - from: los-angeles
+    to: new-york
+    left: "1958-09"
+    kind: long stay
+    what: "Returns to lead a small group."
+    sources: [bakers-harry-edison]
+  - from: new-york
+    to: los-angeles
+    left: "1966"
+    certainty: about
+    kind: home
+    what: "Goes back to California."
+    sources: [bakers-harry-edison]

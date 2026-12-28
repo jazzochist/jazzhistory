@@ -1,0 +1,27 @@
+person: kenny-clarke
+moves:
+  - from: pittsburgh
+    to: new-york
+    left: "1935"
+    kind: home
+    what: "Moves to New York late in the year."
+    sources: [wp-kenny-clarke, bakers-kenny-clarke]
+  - from: new-york
+    to: paris
+    left: "1949-05"
+    until: "1951"
+    kind: long stay
+    what: "Stays on after the Paris jazz festival."
+    sources: [wp-kenny-clarke, bakers-kenny-clarke]
+  - from: paris
+    to: new-york
+    left: "1951"
+    kind: home
+    what: "Returns to New York."
+    sources: [wp-kenny-clarke, bakers-kenny-clarke]
+  - from: new-york
+    to: paris
+    left: "1956"
+    kind: home
+    what: "Moves to France for the rest of his life."
+    sources: [bakers-kenny-clarke, wp-kenny-clarke]

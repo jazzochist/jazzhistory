@@ -1,0 +1,29 @@
+person: tiny-grimes
+moves:
+  - to: washington
+    left: "1935"
+    certainty: about
+    kind: long stay
+    what: "Works as a pianist and dancer."
+    sources: [bakers-tiny-grimes]
+  - from: washington
+    to: new-york
+    left: "1938"
+    kind: home
+    what: "Tries his luck in New York."
+    sources: [bakers-tiny-grimes]
+  - from: new-york
+    to: los-angeles
+    left: "1941"
+    until: "1944"
+    certainty: about
+    kind: long stay
+    what: "Goes to California, where he joins Art Tatum."
+    sources: [bakers-tiny-grimes]
+  - from: los-angeles
+    to: new-york
+    left: "1944"
+    certainty: about
+    kind: home
+    what: "Records with his own groups in New York."
+    sources: [wp-tiny-grimes]

@@ -1,0 +1,14 @@
+person: milt-hinton
+moves:
+  - to: chicago
+    left: "1919"
+    kind: home
+    what: "His family leaves Mississippi."
+    why: "To get away from poverty and lynching."
+    sources: [wp-milt-hinton]
+  - from: chicago
+    to: new-york
+    left: "1936"
+    kind: home
+    what: "Joins Cab Calloway."
+    sources: [wp-milt-hinton, pj-milt-hinton]

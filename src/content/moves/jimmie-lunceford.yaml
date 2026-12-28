@@ -1,0 +1,22 @@
+person: jimmie-lunceford
+moves:
+  - from: denver
+    to: memphis
+    left: "1926"
+    certainty: about
+    kind: home
+    what: "Hired to teach at Manassas High School."
+    sources: [memphis-lunceford, bakers-jimmie-lunceford]
+  - from: memphis
+    to: cleveland
+    left: "1930"
+    certainty: about
+    kind: long stay
+    what: "Takes his former pupils on the road."
+    sources: [bakers-jimmie-lunceford]
+  - from: cleveland
+    to: new-york
+    left: "1933-09"
+    kind: home
+    what: "The band reaches New York and gets into the Cotton Club."
+    sources: [bakers-jimmie-lunceford]

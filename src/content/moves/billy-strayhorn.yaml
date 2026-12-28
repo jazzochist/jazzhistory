@@ -1,0 +1,15 @@
+person: billy-strayhorn
+moves:
+  - to: pittsburgh
+    left: "1920"
+    certainty: about
+    kind: home
+    what: "Grows up in the Homewood neighborhood."
+    sources: [bakers-billy-strayhorn, wp-billy-strayhorn]
+  - from: pittsburgh
+    to: new-york
+    left: "1939-01"
+    certainty: about
+    kind: home
+    what: "Goes to work with Duke Ellington."
+    sources: [wp-billy-strayhorn, bakers-billy-strayhorn]

@@ -1,0 +1,9 @@
+person: chick-webb
+moves:
+  - from: baltimore
+    to: new-york
+    left: "1924"
+    certainty: about
+    kind: home
+    what: "Goes north to play the drums."
+    sources: [cm-webb, wp-chick-webb]

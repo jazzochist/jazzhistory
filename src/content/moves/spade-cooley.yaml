@@ -1,0 +1,7 @@
+person: spade-cooley
+moves:
+  - to: los-angeles
+    left: "1930"
+    kind: home
+    what: "Moves to California with his family."
+    sources: [wp-spade-cooley, ohs-cooley]

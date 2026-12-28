@@ -1,0 +1,10 @@
+person: arthur-rollini
+moves:
+  - from: new-york
+    to: london
+    left: "1929"
+    until: "1930"
+    certainty: about
+    kind: long stay
+    what: "Joins his brother in Fred Elizalde's band."
+    sources: [wp-arthur-rollini, dahr-arthur-rollini]

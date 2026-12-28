@@ -1,0 +1,29 @@
+person: jay-mcshann
+moves:
+  - from: tulsa
+    to: kansas-city
+    left: "1936"
+    kind: home
+    what: "Arrives in a city full of work."
+    sources: [pendergast-mcshann, wp-jay-mcshann]
+  - from: kansas-city
+    to: new-york
+    left: "1942"
+    kind: tour
+    what: "Takes the band to the Savoy Ballroom."
+    sources: [ohs-mcshann]
+  - from: kansas-city
+    to: los-angeles
+    left: "1945"
+    until: "1950"
+    certainty: about
+    kind: long stay
+    what: "Works on the West Coast after the Army."
+    sources: [ohs-mcshann]
+  - from: los-angeles
+    to: kansas-city
+    left: "1950"
+    certainty: about
+    kind: home
+    what: "Goes home to Kansas City."
+    sources: [pendergast-mcshann]

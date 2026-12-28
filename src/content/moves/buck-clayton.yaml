@@ -1,0 +1,34 @@
+person: buck-clayton
+moves:
+  - from: los-angeles
+    to: shanghai
+    left: "1935"
+    certainty: about
+    kind: long stay
+    what: "Leads a big band at the Canidrome ballroom."
+    sources: [bakers-buck-clayton, wp-buck-clayton]
+  - from: shanghai
+    to: los-angeles
+    left: "1936"
+    kind: home
+    what: "Returns to California."
+    sources: [bakers-buck-clayton]
+  - from: los-angeles
+    to: kansas-city
+    left: "1936"
+    kind: long stay
+    what: "Stops on the way to New York and joins Count Basie."
+    sources: [bakers-buck-clayton]
+  - from: kansas-city
+    to: new-york
+    left: "1936-12"
+    kind: home
+    what: "Arrives with the Basie band."
+    sources: [bakers-count-basie]
+  - from: new-york
+    to: paris
+    left: "1949-09"
+    until: "1950-06"
+    kind: long stay
+    what: "Leads a band in France."
+    sources: [bakers-buck-clayton]

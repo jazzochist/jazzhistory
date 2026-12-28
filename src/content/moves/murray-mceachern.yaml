@@ -1,0 +1,21 @@
+person: murray-mceachern
+moves:
+  - from: toronto
+    to: chicago
+    left: "1936"
+    kind: long stay
+    what: "Goes to look for work, and is hired by Benny Goodman."
+    sources: [wp-murray-mceachern, cen-mceachern]
+  - from: chicago
+    to: new-york
+    left: "1936"
+    kind: home
+    what: "Tours and records with Goodman."
+    sources: [cen-mceachern]
+  - from: new-york
+    to: los-angeles
+    left: "1942"
+    certainty: about
+    kind: home
+    what: "Settles in Hollywood and works in the studios."
+    sources: [cen-mceachern, wp-murray-mceachern]

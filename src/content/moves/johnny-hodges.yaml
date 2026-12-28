@@ -1,0 +1,9 @@
+person: johnny-hodges
+moves:
+  - from: boston
+    to: new-york
+    left: "1924"
+    certainty: about
+    kind: home
+    what: "Comes to New York to play, at first on weekends."
+    sources: [cm-hodges, wp-johnny-hodges]

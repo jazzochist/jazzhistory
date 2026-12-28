@@ -1,0 +1,21 @@
+person: jess-stacy
+moves:
+  - to: chicago
+    left: "1924"
+    certainty: about
+    kind: home
+    what: "Comes off the riverboats."
+    sources: [wp-jess-stacy, bakers-jess-stacy]
+  - from: chicago
+    to: new-york
+    left: "1935-07"
+    kind: home
+    what: "Joins Benny Goodman."
+    sources: [eah-stacy, wp-jess-stacy]
+  - from: new-york
+    to: los-angeles
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Moves west and later leaves music."
+    sources: [eah-stacy, wp-jess-stacy]

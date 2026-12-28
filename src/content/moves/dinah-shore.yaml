@@ -1,0 +1,14 @@
+person: dinah-shore
+moves:
+  - to: new-york
+    left: "1938"
+    certainty: about
+    kind: home
+    what: "Leaves Nashville to try for radio work."
+    sources: [bakers-dinah-shore, wp-dinah-shore]
+  - from: new-york
+    to: los-angeles
+    left: "1942-04"
+    kind: home
+    what: "Moves to Hollywood."
+    sources: [bakers-dinah-shore]

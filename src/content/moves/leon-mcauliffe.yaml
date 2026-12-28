@@ -1,0 +1,15 @@
+person: leon-mcauliffe
+moves:
+  - from: houston
+    to: fort-worth
+    left: "1933"
+    certainty: about
+    kind: long stay
+    what: "Joins the Light Crust Doughboys."
+    sources: [ohs-mcauliffe, wp-leon-mcauliffe]
+  - from: fort-worth
+    to: tulsa
+    left: "1935"
+    kind: home
+    what: "Joins Bob Wills."
+    sources: [ohs-mcauliffe, wp-leon-mcauliffe]

@@ -8,7 +8,7 @@ composer: Con Conrad and J. Russel Robinson
 players:
   - { name: Frankie Trumbauer, plays: C-melody saxophone, person: frankie-trumbauer }
   - { name: Bix Beiderbecke, plays: cornet, person: bix-beiderbecke }
-  - { name: Jimmy Dorsey, plays: clarinet and alto saxophone }
+  - { name: Jimmy Dorsey, plays: clarinet and alto saxophone, person: jimmy-dorsey }
   - { name: Miff Mole, plays: trombone, person: miff-mole }
   - { name: Paul Mertz, plays: piano }
   - { name: Eddie Lang, plays: guitar, person: eddie-lang }

@@ -4,7 +4,7 @@ import { knowledge } from '../../lib/content';
 import { year } from '../../lib/dates';
 const { people, eras, tiesOf } = await knowledge();
 const START = 1865;
-const END = 2005;
+const END = 2010;
 const DEFAULT_ERA = 'chicago-twenties';
 const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id === id)).map((e) => e.id).join(' ');
 const x = (y: number) => `${(((y - START) / (END - START)) * 100).toFixed(2)}%`;
@@ -23,7 +23,7 @@ const details = Object.fromEntries(
 );
 const data = JSON.stringify(details).replace(/</g, '\\u003c');
 ---
-<Base title="Time" description="The working lives of early jazz musicians on one page, and who knew whom.">
+<Base title="Time" description="The working lives of jazz musicians on one page, and who knew whom.">
   <div class="hero ink"><h1>Every life is a line. Some lines meet.</h1><p>Each line runs from birth to death, and thickens while the musician was working. Choose a name to see who taught, hired or played with whom.</p></div>
   <div class="board ink" data-start={START} data-span={END - START}>
     <label class="era">Show<select id="era"><option value="">Everyone, all {people.length}</option>{eras.map((e) => <option value={e.id} selected={e.id === DEFAULT_ERA}>{e.data.name}</option>)}</select></label>

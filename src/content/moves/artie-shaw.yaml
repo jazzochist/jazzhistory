@@ -1,0 +1,14 @@
+person: artie-shaw
+moves:
+  - to: cleveland
+    left: "1926"
+    kind: long stay
+    what: "Works in dance bands as a teenager."
+    sources: [bakers-artie-shaw]
+  - from: cleveland
+    to: new-york
+    left: "1930"
+    certainty: about
+    kind: home
+    what: "Comes east after touring with Irving Aaronson, and becomes a studio musician."
+    sources: [bakers-artie-shaw, wp-artie-shaw]

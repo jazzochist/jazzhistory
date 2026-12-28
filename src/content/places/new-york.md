@@ -5,8 +5,12 @@ country: United States
 continent: North America
 line: The record companies were here, so this is where jazz was first put on disc.
 column: 74
-sources: [dahr-livery-stable, dahr-crazy-blues, wp-henderson]
+sources: [dahr-livery-stable, dahr-crazy-blues, wp-henderson, wp-chick-webb, wp-maxine-sullivan, wp-benny-goodman, wp-kenny-clarke, wp-thelonious-monk]
 ---
 The first issued jazz record was made here on 26 February 1917. [@dahr-livery-stable] "Crazy Blues" followed on 10 August 1920. [@dahr-crazy-blues]
 
 [[people/fletcher-henderson|Fletcher Henderson]] arrived in 1920 to study chemistry and stayed to lead the city's best known Black dance orchestra. In the fall of 1924 he brought [[people/louis-armstrong|Louis Armstrong]] from Chicago for a year. [@wp-henderson]
+
+By the late 1930s every big band had to prove itself here. In Harlem the Savoy Ballroom belonged to [[people/chick-webb|Chick Webb]], and visiting bands came to fight him. [@wp-chick-webb] Downtown, small groups played along 52nd Street, where [[people/maxine-sullivan|Maxine Sullivan]] sang at the Onyx Club. [@wp-maxine-sullivan] [[people/benny-goodman|Benny Goodman]] took swing into Carnegie Hall on 16 January 1938. [@wp-benny-goodman]
+
+After hours, from about 1941, [[people/kenny-clarke|Kenny Clarke]] and [[people/thelonious-monk|Thelonious Monk]] ran the music at Minton's Playhouse in Harlem. What they and their visitors tried out there became bebop. [@wp-kenny-clarke, wp-thelonious-monk]

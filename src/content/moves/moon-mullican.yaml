@@ -1,0 +1,8 @@
+person: moon-mullican
+moves:
+  - to: houston
+    left: "1925"
+    certainty: about
+    kind: home
+    what: "Leaves home at sixteen to play in clubs."
+    sources: [wp-moon-mullican, tsha-mullican]
