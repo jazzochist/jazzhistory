@@ -1,0 +1,8 @@
+person: george-shearing
+moves:
+  - from: london
+    to: new-york
+    left: "1947"
+    kind: home
+    what: "Emigrates, after a first visit the winter before."
+    sources: [bakers-george-shearing, wp-george-shearing]

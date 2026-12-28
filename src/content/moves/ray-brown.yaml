@@ -1,0 +1,25 @@
+person: ray-brown
+moves:
+  - from: pittsburgh
+    to: new-york
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Buys a one-way ticket, and is hired by Dizzy Gillespie."
+    sources: [wp-ray-brown, bakers-ray-brown]
+  - from: new-york
+    to: los-angeles
+    left: "1945-12"
+    until: "1946-02"
+    certainty: about
+    kind: tour
+    what: "Goes west with Gillespie and Parker to play Billy Berg's."
+    with: ["Dizzy Gillespie", "Charlie Parker", "Milt Jackson"]
+    sources: [jso-central]
+  - from: new-york
+    to: los-angeles
+    left: "1966"
+    certainty: about
+    kind: home
+    what: "Leaves Oscar Peterson for studio work."
+    sources: [wp-ray-brown, bakers-ray-brown]

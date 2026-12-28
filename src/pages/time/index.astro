@@ -4,7 +4,7 @@ import { knowledge } from '../../lib/content';
 import { year } from '../../lib/dates';
 const { people, eras, tiesOf } = await knowledge();
 const START = 1865;
-const END = 2010;
+const END = 2015;
 const DEFAULT_ERA = 'chicago-twenties';
 const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id === id)).map((e) => e.id).join(' ');
 const x = (y: number) => `${(((y - START) / (END - START)) * 100).toFixed(2)}%`;

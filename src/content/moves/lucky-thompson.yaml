@@ -1,0 +1,57 @@
+person: lucky-thompson
+moves:
+  - to: detroit
+    left: "1929"
+    certainty: about
+    kind: home
+    what: "His family moves up from South Carolina when he is a child."
+    sources: [wp-lucky-thompson, aaj-thompson]
+  - from: detroit
+    to: new-york
+    left: "1943-08"
+    kind: home
+    what: "Arrives with Lionel Hampton."
+    sources: [aaj-thompson]
+  - from: new-york
+    to: los-angeles
+    left: "1945-10"
+    until: "1947"
+    certainty: about
+    kind: long stay
+    what: "Leaves Count Basie and records with everyone in town."
+    sources: [aaj-thompson]
+  - from: los-angeles
+    to: new-york
+    left: "1947"
+    certainty: about
+    kind: home
+    what: "Returns and leads a band."
+    sources: [aaj-thompson]
+  - from: new-york
+    to: paris
+    left: "1957"
+    until: "1962"
+    kind: home
+    what: "Lives and records in France."
+    why: "He was disgusted with the record business in America."
+    sources: [wp-lucky-thompson]
+  - from: paris
+    to: new-york
+    left: "1962"
+    kind: home
+    what: "Tries again in New York."
+    sources: [wp-lucky-thompson]
+  - from: new-york
+    to: lausanne
+    left: "1968"
+    until: "1970"
+    kind: home
+    what: "Lives in Switzerland and records several albums."
+    sources: [wp-lucky-thompson, aaj-thompson]
+  - from: new-york
+    to: seattle
+    left: "1990"
+    certainty: about
+    kind: home
+    what: "Ends his life there, out of music."
+    sources: [wp-lucky-thompson]

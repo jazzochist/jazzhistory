@@ -1,0 +1,18 @@
+person: charlie-shavers
+moves:
+  - from: new-york
+    to: philadelphia
+    left: "1935"
+    until: "1936"
+    certainty: about
+    kind: long stay
+    what: "Plays in Frankie Fairfax's band."
+    with: ["Dizzy Gillespie"]
+    sources: [wp-charlie-shavers, st-shavers]
+  - from: philadelphia
+    to: new-york
+    left: "1937"
+    certainty: about
+    kind: home
+    what: "Joins Lucky Millinder, and then John Kirby."
+    sources: [bakers-charlie-shavers, wp-charlie-shavers]

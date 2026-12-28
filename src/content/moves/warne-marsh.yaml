@@ -1,0 +1,37 @@
+person: warne-marsh
+moves:
+  - from: los-angeles
+    to: new-york
+    left: "1948-12"
+    kind: home
+    what: "Joins Lennie Tristano's circle."
+    sources: [bakers-warne-marsh]
+  - from: new-york
+    to: los-angeles
+    left: "1961"
+    certainty: about
+    kind: long stay
+    what: "Goes back to the West Coast."
+    sources: [bakers-warne-marsh]
+  - from: los-angeles
+    to: las-vegas
+    left: "1962"
+    until: "1963"
+    certainty: about
+    kind: long stay
+    what: "Works there."
+    sources: [bakers-warne-marsh]
+  - from: las-vegas
+    to: new-york
+    left: "1963"
+    certainty: about
+    kind: long stay
+    what: "Returns to New York."
+    sources: [bakers-warne-marsh]
+  - from: new-york
+    to: los-angeles
+    left: "1968"
+    certainty: about
+    kind: home
+    what: "Goes home, and later joins Supersax."
+    sources: [bakers-warne-marsh, wp-warne-marsh]

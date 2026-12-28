@@ -27,7 +27,7 @@ const stations = cities.map((c) => ({
 }));
 const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
 ---
-<Base title="Places" description="Follow early jazz musicians from city to city, by year, person and place.">
+<Base title="Places" description="Follow jazz musicians from city to city, by year, person and place.">
   <div class="hero sky">
     <h1>Follow them from town to town</h1>
     <p>{moves.length} journeys by {who.length} musicians. Cities run from west to east. An open ring is where someone left, and a full one is where they arrived.</p>
@@ -36,7 +36,7 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
   <section class="band white" aria-label="Journeys">
     <form class="filters" id="filters">
       <label>Musician<select name="who"><option value="">Everyone</option>{who.map((p) => <option value={p.id}>{p.data.name}</option>)}</select></label>
-      <label>City<select name="place"><option value="">Every city</option>{cities.map((c) => <option value={c.id}>{c.data.name.split(',')[0]}</option>)}</select></label>
+      <label>Place<select name="place"><option value="">Every place</option>{cities.map((c) => <option value={c.id}>{c.data.name.split(',')[0]}</option>)}</select></label>
       <label>Country<select name="country"><option value="">Every country</option>{countries.map((c) => <option>{c}</option>)}</select></label>
       <label>From<select name="from">{everyYear.map((y) => <option selected={y === first}>{y}</option>)}</select></label>
       <label>To<select name="to">{everyYear.map((y) => <option selected={y === last}>{y}</option>)}</select></label>

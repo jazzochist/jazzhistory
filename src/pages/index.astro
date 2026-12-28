@@ -5,7 +5,7 @@ import { knowledge } from '../lib/content';
 const { stories, checks, moves, sources } = await knowledge();
 const rings = Array.from({ length: 12 }, (_, i) => 350 - i * 16);
 ---
-<Base title="Storyville, a jazz history" description="Who played jazz, where they went and how we know. From ragtime and New Orleans to swing and the first years of bebop." bar="red">
+<Base title="Storyville, a jazz history" description="Who played jazz, where they went and how we know. From ragtime and New Orleans to swing and bebop." bar="red">
   <section class="hero-record red">
     <svg role="img" aria-label="A shellac record of West End Blues, cropped by the edge of the page" viewBox="0 0 760 760">
       <circle cx="392" cy="392" r="366" fill="#a8240f"></circle>
@@ -46,7 +46,7 @@ const rings = Array.from({ length: 12 }, (_, i) => 350 - i * 16);
   <section class="band ink follow">
     <h2>Follow the musicians</h2>
     <div>
-      <p>{moves.length} journeys by {new Set(moves.map((m) => m.person.id)).size} musicians. Each one is dated and sourced, and you can filter them by year and by city.</p>
+      <p>{moves.length} journeys by {new Set(moves.map((m) => m.person.id)).size} musicians. Each one is dated and sourced, and you can filter them by year and by place.</p>
       <p><a class="button" href="/places/">See who went where</a> <a class="button" href="/time/">See who knew whom</a></p>
     </div>
   </section>

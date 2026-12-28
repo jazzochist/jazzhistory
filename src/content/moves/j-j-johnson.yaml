@@ -1,0 +1,30 @@
+person: j-j-johnson
+moves:
+  - from: indianapolis
+    to: new-york
+    left: "1946"
+    certainty: about
+    kind: home
+    what: "Leaves Basie to play in the clubs."
+    sources: [wp-j-j-johnson, bakers-j-j-johnson]
+  - from: new-york
+    to: japan
+    left: "1951"
+    kind: tour
+    what: "Plays for the troops in Japan and Korea."
+    with: ["Oscar Pettiford", "Howard McGhee"]
+    sources: [wp-j-j-johnson, bakers-j-j-johnson]
+  - from: new-york
+    to: los-angeles
+    left: "1970"
+    certainty: about
+    kind: home
+    what: "Goes to write for films and television."
+    sources: [bakers-j-j-johnson, wp-j-j-johnson]
+  - from: los-angeles
+    to: indianapolis
+    left: "1987"
+    certainty: about
+    kind: home
+    what: "Returns to playing, and to his home town."
+    sources: [wp-j-j-johnson]

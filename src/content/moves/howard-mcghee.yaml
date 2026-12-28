@@ -1,0 +1,40 @@
+person: howard-mcghee
+moves:
+  - from: tulsa
+    to: detroit
+    left: "1919"
+    certainty: about
+    kind: home
+    what: "His family moves when he is a baby."
+    sources: [bakers-howard-mcghee, wp-howard-mcghee]
+  - from: detroit
+    to: new-york
+    left: "1941"
+    certainty: about
+    kind: home
+    what: "Goes on the road with Lionel Hampton and Andy Kirk."
+    sources: [bakers-howard-mcghee]
+  - from: new-york
+    to: los-angeles
+    left: "1945"
+    until: "1947"
+    kind: long stay
+    what: "Arrives with Coleman Hawkins, stays, and starts his own band."
+    with: ["Coleman Hawkins"]
+    sources: [bakers-howard-mcghee, jso-central]
+  - from: los-angeles
+    to: new-york
+    left: "1947"
+    certainty: about
+    kind: home
+    what: "Leaves California."
+    why: "Prejudice against him and his wife, a mixed couple."
+    sources: [wp-howard-mcghee]
+  - from: new-york
+    to: japan
+    left: "1951-11"
+    until: "1952"
+    kind: tour
+    what: "Plays for the troops in the Pacific."
+    with: ["Oscar Pettiford", "J.J. Johnson"]
+    sources: [bakers-howard-mcghee, wp-howard-mcghee]

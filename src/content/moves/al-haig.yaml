@@ -1,0 +1,7 @@
+person: al-haig
+moves:
+  - to: new-york
+    left: "1944"
+    kind: home
+    what: "Leaves the Coast Guard and goes to 52nd Street."
+    sources: [aaj-haig, chapman-haig]

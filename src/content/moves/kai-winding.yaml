@@ -1,0 +1,15 @@
+person: kai-winding
+moves:
+  - from: aarhus
+    to: new-york
+    left: "1934-09"
+    kind: home
+    what: "His mother brings the children to America."
+    sources: [wp-kai-winding, cm-winding]
+  - from: new-york
+    to: spain
+    left: "1977"
+    certainty: about
+    kind: home
+    what: "Settles there and plays when he likes."
+    sources: [cm-winding]

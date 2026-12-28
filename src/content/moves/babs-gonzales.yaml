@@ -1,0 +1,24 @@
+person: babs-gonzales
+moves:
+  - from: newark
+    to: los-angeles
+    left: "1942"
+    certainty: about
+    kind: long stay
+    what: "Leaves the Lunceford band and becomes Ram Singh."
+    why: "He passed as an Indian to get around segregation."
+    sources: [wfiu-gonzales, wp-babs-gonzales]
+  - from: los-angeles
+    to: newark
+    left: "1944"
+    certainty: about
+    kind: home
+    what: "Called home for the draft, and turned down."
+    sources: [wp-babs-gonzales, wfiu-gonzales]
+  - from: newark
+    to: new-york
+    left: "1946"
+    certainty: about
+    kind: home
+    what: "Goes to 52nd Street and forms Three Bips and a Bop."
+    sources: [wp-babs-gonzales, wfiu-gonzales]

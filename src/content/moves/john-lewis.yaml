@@ -1,0 +1,27 @@
+person: john-lewis
+moves:
+  - to: albuquerque
+    left: "1920"
+    kind: home
+    what: "His mother takes him there as a baby."
+    sources: [wp-john-lewis, bakers-john-lewis]
+  - from: albuquerque
+    to: new-york
+    left: "1945"
+    kind: home
+    what: "Leaves the Army to study music, and joins Gillespie."
+    sources: [wp-john-lewis, bakers-john-lewis]
+  - from: new-york
+    to: paris
+    left: "1948"
+    certainty: about
+    kind: long stay
+    what: "Stays on after the tour with Gillespie's band."
+    sources: [bakers-john-lewis, wp-john-lewis]
+  - from: paris
+    to: new-york
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Returns to work with Miles Davis."
+    sources: [wp-john-lewis]

@@ -1,0 +1,23 @@
+person: percy-heath
+moves:
+  - to: philadelphia
+    left: "1923"
+    certainty: about
+    kind: home
+    what: "Grows up there after his family leaves Wilmington."
+    sources: [wp-percy-heath, ncmhf-heath]
+  - from: philadelphia
+    to: chicago
+    left: "1948"
+    until: "1948"
+    kind: tour
+    what: "Records with Howard McGhee."
+    with: ["Howard McGhee"]
+    sources: [wp-percy-heath]
+  - from: philadelphia
+    to: new-york
+    left: "1949"
+    certainty: about
+    kind: home
+    what: "Finds work with Dizzy Gillespie."
+    sources: [wp-percy-heath, ncmhf-heath]

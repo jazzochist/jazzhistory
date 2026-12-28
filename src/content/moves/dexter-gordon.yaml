@@ -1,0 +1,47 @@
+person: dexter-gordon
+moves:
+  - from: los-angeles
+    to: new-york
+    left: "1944"
+    until: "1946"
+    kind: long stay
+    what: "Joins Billy Eckstine's band."
+    sources: [bakers-dexter-gordon, cm-gordon]
+  - from: new-york
+    to: los-angeles
+    left: "1946"
+    kind: home
+    what: "Goes home to the clubs of Central Avenue."
+    sources: [jso-central, bakers-dexter-gordon]
+  - from: los-angeles
+    to: new-york
+    left: "1961"
+    kind: home
+    what: "Signs with Blue Note and starts again."
+    sources: [wp-dexter-gordon]
+  - from: new-york
+    to: london
+    left: "1962-09"
+    kind: tour
+    what: "Plays at Ronnie Scott's club, for what was to be a short trip."
+    sources: [jazzwax-gordon]
+  - from: london
+    to: copenhagen
+    left: "1962-10"
+    kind: home
+    what: "Opens at the Jazzhus Montmartre, and makes the city his base."
+    why: "An offer by telephone. He stayed because he met less racism and more respect, and had steady work."
+    sources: [jazzwax-gordon, bakers-dexter-gordon]
+  - from: copenhagen
+    to: paris
+    left: "1963"
+    kind: long stay
+    what: "Records Our Man in Paris. He lived in both cities in these years."
+    with: ["Bud Powell", "Kenny Clarke"]
+    sources: [wp-dexter-gordon]
+  - from: copenhagen
+    to: new-york
+    left: "1976"
+    kind: home
+    what: "Returns for good, and plays the Village Vanguard."
+    sources: [wp-dexter-gordon, npr-gordon]

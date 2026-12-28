@@ -1,0 +1,14 @@
+person: hank-jones
+moves:
+  - to: detroit
+    left: "1919"
+    certainty: about
+    kind: home
+    what: "His family moves from Mississippi to Pontiac, near Detroit."
+    sources: [wp-hank-jones, bakers-hank-jones]
+  - from: detroit
+    to: new-york
+    left: "1944"
+    kind: home
+    what: "Joins Hot Lips Page at the Onyx Club."
+    sources: [wp-hank-jones, bakers-hank-jones]
