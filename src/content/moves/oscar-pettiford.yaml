@@ -7,8 +7,16 @@ moves:
     what: "Arrives with the Charlie Barnet band."
     sources: [ohs-pettiford, wp-oscar-pettiford]
   - from: new-york
-    to: copenhagen
+    to: germany
     left: "1958"
+    kind: long stay
+    what: "Comes over on a tour and settles in Baden-Baden."
+    sources: [lex-pettiford]
+  - from: germany
+    to: copenhagen
+    left: "1959"
+    certainty: disputed
     kind: home
-    what: "Settles in Denmark."
-    sources: [wp-oscar-pettiford, ohs-pettiford]
+    what: "Settles in Denmark, and plays at the first Café Montmartre."
+    check: pettiford-copenhagen
+    sources: [lex-pettiford, lex-montmartre]

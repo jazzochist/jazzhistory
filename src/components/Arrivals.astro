@@ -19,6 +19,6 @@ const [stay, pass, rule] = pale ? ['#951f15', '#171210', '#171210'] : ['#d3a651'
 <svg viewBox={`0 0 240 ${height}`} width="100%" aria-hidden="true">
   {stacks.map((stack, i) => stack.map((a, j) => <circle cx={10 + i * 20} cy={floor - step / 2 - j * step} r={r} fill={a.stayed ? stay : pass} />))}
   <path d={`M0 ${floor + 1}H240`} stroke={rule} stroke-width="1.5" />
-  {labels && decades.map((d, i) => i % 2 === 0 && <text x={10 + i * 20} y={floor + 13} text-anchor="middle" font-size="8.5" fill={rule}>{d}s</text>)}
+  {labels && decades.map((d, i) => i % 2 === 0 && <text x={i === 0 ? 0 : 10 + i * 20} y={floor + 13} text-anchor={i === 0 ? 'start' : 'middle'} font-size="8.5" fill={rule}>{d}s</text>)}
 </svg>
 <style>text { font-family: 'Archivo Variable', Arial, sans-serif; font-weight: 600; }</style>

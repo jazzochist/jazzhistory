@@ -1,0 +1,9 @@
+person: svend-asmussen
+moves:
+  - from: copenhagen
+    to: switzerland
+    left: "1966"
+    until: "1966"
+    kind: tour
+    what: "Plays the Violin Summit with Stephane Grappelli, Stuff Smith and Jean-Luc Ponty."
+    sources: [wp-svend-asmussen]

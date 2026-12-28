@@ -1,0 +1,22 @@
+person: horace-parlan
+moves:
+  - from: pittsburgh
+    to: washington
+    left: "1952"
+    until: "1957"
+    kind: long stay
+    what: "Works with Sonny Stitt."
+    sources: [wp-horace-parlan]
+  - from: washington
+    to: new-york
+    left: "1957"
+    kind: home
+    what: "Comes to New York to play with Charles Mingus."
+    sources: [st-horace-parlan, lex-parlan]
+  - from: new-york
+    to: copenhagen
+    left: "1973"
+    kind: home
+    what: "Moves to Denmark for the rest of his life."
+    why: "Less work as rock took over, and racism, drugs and crime. He had been mugged twice."
+    sources: [wp-horace-parlan, lex-parlan]

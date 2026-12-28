@@ -1,0 +1,10 @@
+person: duke-jordan
+moves:
+  - from: new-york
+    to: copenhagen
+    left: "1978"
+    certainty: disputed
+    kind: home
+    what: "Settles in Denmark, after recording there since 1973."
+    why: "Steady work and a label that wanted him."
+    sources: [wp-duke-jordan, st-duke-jordan]

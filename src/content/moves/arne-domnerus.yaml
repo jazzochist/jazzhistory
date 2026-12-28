@@ -1,0 +1,9 @@
+person: arne-domnerus
+moves:
+  - from: stockholm
+    to: paris
+    left: "1949-05"
+    until: "1949-05"
+    kind: tour
+    what: "Plays at the jazz festival."
+    sources: [wp-arne-domnerus]

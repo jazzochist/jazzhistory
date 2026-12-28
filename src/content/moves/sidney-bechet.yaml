@@ -43,3 +43,9 @@ moves:
     what: Deported after serving a prison sentence.
     check: bechet-deported
     sources: [64p-bechet, wp-bechet]
+  - from: new-york
+    to: paris
+    left: "1951"
+    kind: home
+    what: Settles in France, and becomes a celebrity there.
+    sources: [wp-bechet]

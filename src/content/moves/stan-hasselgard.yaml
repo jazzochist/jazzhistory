@@ -1,0 +1,14 @@
+person: stan-hasselgard
+moves:
+  - from: stockholm
+    to: new-york
+    left: "1947"
+    kind: home
+    what: "Moves to America."
+    sources: [wp-stan-hasselgard]
+  - from: new-york
+    to: los-angeles
+    left: "1947-12"
+    kind: long stay
+    what: "Records for Capitol with Red Norvo."
+    sources: [st-stan-hasselgard]

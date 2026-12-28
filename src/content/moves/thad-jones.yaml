@@ -1,0 +1,28 @@
+person: thad-jones
+moves:
+  - to: new-york
+    left: "1954-05"
+    kind: home
+    what: "Joins Count Basie's orchestra."
+    sources: [wp-thad-jones]
+  - from: new-york
+    to: copenhagen
+    left: "1979-01"
+    certainty: disputed
+    kind: home
+    what: "Leaves his New York band and leads the Danish Radio Big Band."
+    why: "He never gave a reason."
+    sources: [wp-thad-jones, local-vanguard]
+  - from: copenhagen
+    to: new-york
+    left: "1985-02"
+    until: "1986"
+    kind: long stay
+    what: "Takes over the Count Basie Orchestra after Basie's death."
+    sources: [wp-thad-jones]
+  - from: new-york
+    to: copenhagen
+    left: "1986"
+    kind: home
+    what: "Comes home, ill, for his last months."
+    sources: [wp-thad-jones]

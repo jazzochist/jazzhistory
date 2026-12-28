@@ -1,0 +1,35 @@
+person: josephine-baker
+moves:
+  - from: st-louis
+    to: new-york
+    left: "1922"
+    certainty: about
+    kind: home
+    what: "Joins Shuffle Along."
+    sources: [wp-josephine-baker]
+  - from: new-york
+    to: paris
+    left: "1925-09"
+    kind: home
+    what: "Sails on the Berengaria with the Revue Nègre."
+    with: ["Sidney Bechet"]
+    sources: [cite-mer-baker, wuppertal-baker]
+  - from: paris
+    to: new-york
+    left: "1936"
+    until: "1936"
+    kind: long stay
+    what: "Plays in the Ziegfeld Follies on Broadway, without success."
+    sources: [wp-josephine-baker]
+  - from: new-york
+    to: paris
+    left: "1936"
+    kind: home
+    what: "Goes back to lead a revue that opens in October."
+    sources: [wp-josephine-baker]
+  - from: paris
+    to: north-africa
+    left: "1941"
+    kind: service
+    what: "Works for the Resistance from Morocco, and entertains troops."
+    sources: [wp-josephine-baker]

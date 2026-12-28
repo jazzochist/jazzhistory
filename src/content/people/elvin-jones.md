@@ -16,7 +16,7 @@ ties:
   - { to: duke-ellington, year: 1966, how: "He was in Ellington's band in Europe for a short time.", source: cbb-elvin }
 sources: [wp-elvin-jones, st-elvin-jones, cbb-elvin, wp-wayne-shorter]
 ---
-Elvin came from a family of musicians in Pontiac, Michigan. His older brothers were the pianist [[people/hank-jones|Hank Jones]] and the trumpeter Thad Jones. [@wp-elvin-jones, st-elvin-jones] He was in the Army from 1946 to 1949, and bought his first drums with the money he got on leaving, and thirty-five dollars from his sister. [@wp-elvin-jones] He worked in Detroit clubs after that. [@wp-elvin-jones, st-elvin-jones]
+Elvin came from a family of musicians in Pontiac, Michigan. His older brothers were the pianist [[people/hank-jones|Hank Jones]] and the trumpeter [[people/thad-jones|Thad Jones]]. [@wp-elvin-jones, st-elvin-jones] He was in the Army from 1946 to 1949, and bought his first drums with the money he got on leaving, and thirty-five dollars from his sister. [@wp-elvin-jones] He worked in Detroit clubs after that. [@wp-elvin-jones, st-elvin-jones]
 
 He came to New York in 1955 to try out for [[people/benny-goodman|Benny Goodman]], and did not get the job. [@wp-elvin-jones, cbb-elvin] He played with [[people/charles-mingus|Charles Mingus]] and [[people/bud-powell|Bud Powell]], went to Europe with [[people/j-j-johnson|J.J. Johnson]] in 1957, and in the same year was on [[people/sonny-rollins|Sonny Rollins]]'s record from the Village Vanguard. [@wp-elvin-jones, cbb-elvin, st-elvin-jones]
 

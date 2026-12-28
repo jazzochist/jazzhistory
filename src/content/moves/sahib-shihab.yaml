@@ -1,0 +1,35 @@
+person: sahib-shihab
+moves:
+  - from: new-york
+    to: stockholm
+    left: "1960"
+    kind: home
+    what: "Settles in Sweden after touring with Quincy Jones's orchestra."
+    why: "He was disillusioned with racial politics in the United States."
+    sources: [wp-sahib-shihab, caprice-9]
+  - from: stockholm
+    to: copenhagen
+    left: "1964"
+    certainty: disputed
+    kind: home
+    what: "Moves on to Denmark."
+    sources: [wp-sahib-shihab]
+  - from: copenhagen
+    to: los-angeles
+    left: "1973"
+    until: "1976"
+    kind: long stay
+    what: "Goes back to the United States for three years."
+    sources: [wp-sahib-shihab]
+  - from: los-angeles
+    to: copenhagen
+    left: "1976"
+    kind: home
+    what: "Returns to Copenhagen."
+    sources: [wp-sahib-shihab]
+  - from: copenhagen
+    to: new-brunswick
+    left: "1986"
+    kind: long stay
+    what: "Is a visiting artist at Rutgers University."
+    sources: [wp-sahib-shihab]

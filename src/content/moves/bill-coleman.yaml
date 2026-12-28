@@ -1,0 +1,49 @@
+person: bill-coleman
+moves:
+  - from: cincinnati
+    to: new-york
+    left: "1927-12"
+    kind: home
+    what: "Comes with the Scott brothers."
+    sources: [wp-bill-coleman, bakers-bill-coleman]
+  - from: new-york
+    to: paris
+    left: "1933-06"
+    until: "1933-10"
+    kind: tour
+    what: "Tours Europe with Lucky Millinder's band."
+    sources: [wp-bill-coleman, bakers-bill-coleman]
+  - from: new-york
+    to: paris
+    left: "1935-09"
+    kind: home
+    what: "Works with the singer Freddy Taylor."
+    sources: [bakers-bill-coleman, wp-bill-coleman]
+  - from: paris
+    to: india
+    left: "1936-11"
+    until: "1937-04"
+    kind: long stay
+    what: "Plays in Bombay with Leon Abbey's band."
+    sources: [bakers-bill-coleman, wp-bill-coleman]
+  - from: paris
+    to: cairo
+    left: "1938-12"
+    until: "1940-03"
+    certainty: about
+    kind: long stay
+    what: "Works in Egypt."
+    sources: [bakers-bill-coleman, wp-bill-coleman]
+  - from: cairo
+    to: new-york
+    left: "1940-03"
+    kind: home
+    what: "Goes home as the war spreads."
+    sources: [wp-bill-coleman, bakers-bill-coleman]
+  - from: new-york
+    to: paris
+    left: "1948-12"
+    kind: home
+    what: "Returns to France, and never moves back."
+    why: "Partly to get away from segregation."
+    sources: [bakers-bill-coleman, wp-bill-coleman]

@@ -1,0 +1,15 @@
+person: kenny-drew
+moves:
+  - from: new-york
+    to: paris
+    left: "1961"
+    kind: home
+    what: "Moves to Paris."
+    sources: [wp-kenny-drew, st-kenny-drew]
+  - from: paris
+    to: copenhagen
+    left: "1964"
+    kind: home
+    what: "Settles in Copenhagen and becomes the house pianist at the Montmartre."
+    with: ["Niels-Henning Ørsted Pedersen", "Alex Riel"]
+    sources: [wp-kenny-drew, st-kenny-drew, bluenote-drew]

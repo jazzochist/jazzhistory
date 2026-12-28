@@ -7,14 +7,14 @@ import Sources from '../../components/Sources.astro';
 import { knowledge, type Move } from '../../lib/content';
 import { countryRecords, isStay, tally } from '../../lib/countries';
 import { pictureFor } from '../../lib/art';
-import { lifespan, readable, withDoubt, year, type Certainty } from '../../lib/dates';
+import { endOf, lifespan, withDoubt, year, type Certainty } from '../../lib/dates';
 import { References, renderBody } from '../../lib/markup';
 
 export async function getStaticPaths() {
   return (await countryRecords()).map((country) => ({ params: { id: country.id }, props: { country } }));
 }
 const { country } = Astro.props;
-const { get } = await knowledge();
+const { get, moves } = await knowledge();
 const { entry, name } = country;
 const picture = pictureFor(`countries/${country.id}`);
 const references = new References();
@@ -37,9 +37,11 @@ type Track = {
 const fromMove = (kind: Track['kind']) => (m: Move): Track => ({
   date: m.left, certainty: m.certainty, kind, move: m, what: m.what, why: m.why, until: m.until, people: [], check: m.check?.id, sources: m.sources.map((s) => s.id),
 });
+const leaving = new Set(country.out);
+const kindOf = (m: Move) => (leaving.has(m) ? 'left' : isStay(m) ? 'stay' : 'visit');
 const tracks: Track[] = [
-  ...[...country.into, ...country.within].map((m) => fromMove(isStay(m) ? 'stay' : 'visit')(m)),
-  ...country.out.map(fromMove('left')),
+  // In the order each person made them, so that two journeys in one year stay the right way round.
+  ...moves.filter((m) => leaving.has(m) || country.into.includes(m) || country.within.includes(m)).map((m) => fromMove(kindOf(m))(m)),
   ...(entry?.data.events ?? []).map((e): Track => ({
     date: e.date, certainty: e.certainty, kind: 'event', what: e.what, until: e.until, place: e.place?.id, check: e.check?.id,
     people: e.people.map((p) => ({ id: p.id, name: get(p).data.name })), sources: e.sources.map((s) => s.id),
@@ -105,7 +107,7 @@ const box = (await countryRecords()).filter((c) => c.continent === country.conti
               <p class="more">
                 {t.why && <>{t.why} </>}
                 {t.date.length > 4 && <>{withDoubt(t.date, t.certainty)}. </>}
-                {t.until && <>Until {readable(t.until)}. </>}
+                {endOf(t.date, t.until) && <>Until {endOf(t.date, t.until)}. </>}
                 {t.people.length > 0 && <>See {t.people.map((p, i) => <>{i > 0 && ', '}<a href={`/people/${p.id}/`}>{p.name}</a></>)}. </>}
                 {t.place && <><a href={`/places/${t.place}/`}>{get({ collection: 'places', id: t.place }).data.name}</a>. </>}
                 {t.check && <a href={`/checks/${t.check}/`}>How we chose the date</a>}

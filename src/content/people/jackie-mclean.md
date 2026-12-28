@@ -15,7 +15,7 @@ ties:
   - { to: sonny-clark, year: 1958, how: "He recorded with Clark for Blue Note.", source: wp-jackie-mclean }
 sources: [wp-jackie-mclean, st-jackie-mclean, wp-lee-morgan]
 ---
-McLean's father played guitar in Tiny Bradshaw's band and died when the boy was eight. His stepfather owned a record store. [@wp-jackie-mclean] He grew up on Sugar Hill in Harlem, and played in a teenage band with [[people/sonny-rollins|Sonny Rollins]] and Kenny Drew. [@wp-jackie-mclean, st-jackie-mclean] At twenty he recorded with Rollins and [[people/miles-davis|Miles Davis]]. [@wp-jackie-mclean, st-jackie-mclean]
+McLean's father played guitar in Tiny Bradshaw's band and died when the boy was eight. His stepfather owned a record store. [@wp-jackie-mclean] He grew up on Sugar Hill in Harlem, and played in a teenage band with [[people/sonny-rollins|Sonny Rollins]] and [[people/kenny-drew|Kenny Drew]]. [@wp-jackie-mclean, st-jackie-mclean] At twenty he recorded with Rollins and [[people/miles-davis|Miles Davis]]. [@wp-jackie-mclean, st-jackie-mclean]
 
 He worked for [[people/charles-mingus|Charles Mingus]], who is said to have punched him, and then for [[people/art-blakey|Art Blakey]]. [@wp-jackie-mclean, st-jackie-mclean] He was a heroin addict, and lost the card a musician needed to work in New York clubs. [@wp-jackie-mclean] Records were what he had left, and he made a great many for Blue Note between 1959 and 1967. [@wp-jackie-mclean] In 1959 and 1960 he was in Jack Gelber's play *The Connection*. [@st-jackie-mclean] In *Let Freedom Ring*, in 1962, he brought the freer playing of the time into hard bop. [@wp-jackie-mclean]
 

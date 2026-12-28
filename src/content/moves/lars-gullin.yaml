@@ -1,0 +1,21 @@
+person: lars-gullin
+moves:
+  - to: stockholm
+    left: "1947"
+    kind: home
+    what: "Comes from the island of Gotland to work as a pianist."
+    sources: [wp-lars-gullin]
+  - from: stockholm
+    to: paris
+    left: "1955-10"
+    until: "1955-10"
+    kind: tour
+    what: "Tours Europe with Chet Baker's group."
+    sources: [wp-lars-gullin]
+  - from: stockholm
+    to: italy
+    left: "1959"
+    until: "1959"
+    kind: long stay
+    what: "Works in Italy for most of the year, again with Chet Baker."
+    sources: [wp-lars-gullin]

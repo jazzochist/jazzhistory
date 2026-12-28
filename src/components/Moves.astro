@@ -1,7 +1,7 @@
 ---
 /** A short list of journeys, for the side of a page. */
 import { knowledge, type Move } from '../lib/content';
-import { withDoubt, readable, year } from '../lib/dates';
+import { withDoubt, endOf, year } from '../lib/dates';
 import type { References } from '../lib/markup';
 interface Props { moves: Move[]; references: References; showPerson?: boolean }
 const { moves, references, showPerson = false } = Astro.props;
@@ -18,7 +18,7 @@ const name = (r?: { collection: 'places'; id: string }) => (r ? get(r).data.name
         <small>
           {m.why && <>{m.why} </>}
           {(m.left.length > 4 || m.certainty === 'disputed') && <>Date: {withDoubt(m.left, m.certainty)}. </>}
-          {m.until && <>Until {readable(m.until)}. </>}
+          {endOf(m.left, m.until) && <>Until {endOf(m.left, m.until)}. </>}
           {m.check && <a href={`/checks/${m.check.id}/`}>How we chose the date</a>}
         </small>
       </span>

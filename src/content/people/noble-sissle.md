@@ -12,7 +12,7 @@ ties:
   - { to: buster-bailey, year: 1927, how: "Bailey toured Europe in Sissle's band.", source: wp-buster-bailey }
 sources: [ech-sissle, wp-noble-sissle, bakers-bubber-miley, st-buster-bailey, wp-buster-bailey]
 ---
-Sissle's family moved to Cleveland in 1909. [@ech-sissle] In 1916 he joined one of James Reese Europe's society orchestras in New York. [@wp-noble-sissle, ech-sissle]
+Sissle's family moved to Cleveland in 1909. [@ech-sissle] In 1916 he joined one of [[people/james-reese-europe|James Reese Europe]]'s society orchestras in New York. [@wp-noble-sissle, ech-sissle]
 
 He helped Europe organize the band of the 15th New York Infantry, later the 369th, known as the Hellfighters. He was its lead singer in France. [@wp-noble-sissle] Europe was murdered in May 1919, and Sissle and [[people/eubie-blake|Eubie Blake]] took charge of the band for a time. [@wp-noble-sissle]
 
