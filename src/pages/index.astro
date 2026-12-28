@@ -1,30 +1,55 @@
 ---
 import Base from '../layouts/Base.astro';
 import EraSleeves from '../components/EraSleeves.astro';
+import Picture from '../components/Picture.astro';
+import { pictureFor } from '../lib/art';
 import { knowledge } from '../lib/content';
 const { stories, checks, moves, sources } = await knowledge();
-const rings = Array.from({ length: 12 }, (_, i) => 350 - i * 16);
+const cover = pictureFor('home');
+const rings = Array.from({ length: 26 }, (_, i) => 356 - i * 7.6);
+const rays = Array.from({ length: 24 }, (_, i) => i * 15);
 ---
 <Base title="Storyville, a jazz history" description="Who played jazz, where they went and how we know. From ragtime and New Orleans to bebop, cool jazz, bossa nova and hard bop." bar="red">
   <section class="hero-record red">
-    <svg role="img" aria-label="A shellac record of West End Blues, cropped by the edge of the page" viewBox="0 0 760 760">
-      <circle cx="392" cy="392" r="366" fill="#a8240f"></circle>
-      <circle cx="380" cy="380" r="366" fill="#141414"></circle>
-      <g fill="none" stroke="#2e2e2e" stroke-width="2">{rings.map((r) => <circle cx="380" cy="380" r={r} />)}</g>
-      <path d="M380 380L120 124A366 366 0 0 1 206 58Z" fill="#fff" opacity=".13"></path>
-      <path d="M380 380L640 636A366 366 0 0 1 554 702Z" fill="#fff" opacity=".13"></path>
-      <circle cx="380" cy="380" r="140" fill="#a9cbe0"></circle>
-      <circle cx="380" cy="380" r="128" fill="none" stroke="#141414" stroke-width="1.5"></circle>
-      <g fill="#141414" text-anchor="middle">
-        <text x="380" y="314" font-size="24" font-weight="800">West End Blues</text>
-        <text x="380" y="338" font-size="14">Joe Oliver</text>
-        <text x="380" y="432" font-size="15" font-weight="700">Louis Armstrong</text>
-        <text x="380" y="451" font-size="14">and his Hot Five</text>
-        <text x="380" y="476" font-size="13">Chicago, 1928</text>
-      </g>
-      <circle cx="380" cy="380" r="9" fill="#d8341a"></circle>
-    </svg>
-    <div>
+    <div class="player" role="img" aria-label="A shellac record of West End Blues, halfway out of its sleeve">
+      <svg class="disc" viewBox="0 0 760 760">
+        <defs>
+          <radialGradient id="shellac"><stop offset=".4" stop-color="#2b231f" /><stop offset="1" stop-color="#120d0b" /></radialGradient>
+          <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe9c4" stop-opacity=".34" /><stop offset="1" stop-color="#ffe9c4" stop-opacity="0" /></linearGradient>
+        </defs>
+        <circle cx="380" cy="380" r="370" fill="url(#shellac)" />
+        <g fill="none" stroke="#453a33" stroke-width="1.3">{rings.map((r, i) => <circle cx="380" cy="380" r={r} opacity={i % 6 === 5 ? 0.95 : 0.5} />)}</g>
+        <path d="M380 380L104 134A370 370 0 0 1 214 50Z" fill="url(#shine)" />
+        <path d="M380 380L656 626A370 370 0 0 1 546 710Z" fill="url(#shine)" opacity=".55" />
+        <circle cx="380" cy="380" r="146" fill="#6f170e" />
+        <g fill="none" stroke="#d3a651"><circle cx="380" cy="380" r="138" stroke-width="3" /><circle cx="380" cy="380" r="131" stroke-width="1" /><path d="M262 380h84M414 380h84" stroke-width="1.5" /></g>
+        <g fill="#d3a651" text-anchor="middle">
+          <text class="name" x="380" y="318" font-size="50">West End Blues</text>
+          <text class="fine" x="380" y="346" font-size="21">Joe Oliver</text>
+          <text class="name" x="380" y="432" font-size="33">Louis Armstrong</text>
+          <text class="fine" x="380" y="458" font-size="21">and his Hot Five</text>
+          <text class="fine" x="380" y="484" font-size="19">Chicago, 1928</text>
+        </g>
+        <circle cx="380" cy="380" r="10" fill="#951f15" />
+      </svg>
+      <div class="sleeve worn art sky">
+        {cover ? <Picture src={cover} sizes="(max-width: 700px) 80vw, 560px" first label /> : (
+          <svg viewBox="0 0 600 600">
+            <g fill="none" stroke="#171210"><rect x="22" y="22" width="556" height="556" stroke-width="5" /><rect x="32" y="32" width="536" height="536" stroke-width="1.5" /></g>
+            <g fill="#951f15">{rays.map((a) => <path d="M293 112L286 56H314L307 112Z" transform={`rotate(${a} 300 238)`} />)}</g>
+            <circle cx="300" cy="238" r="112" fill="#171210" /><circle cx="300" cy="238" r="104" fill="none" stroke="#d3a651" stroke-width="2" />
+            <g transform="rotate(-14 300 238)" fill="none" stroke="#d3a651" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M218 226H330" /><path d="M250 226c-18 0-18 34 0 34h64c18 0 18-34 0-34" />
+              <path d="M330 222C356 220 370 208 382 190V262C370 244 356 232 330 230Z" fill="#d3a651" stroke-width="2" />
+              <path d="M212 219v14M268 262v-54M284 262v-54M300 262v-54" stroke-width="8" /><path d="M262 206h12M278 206h12M294 206h12" stroke-width="5" />
+            </g>
+            <text class="name" x="300" y="498" text-anchor="middle" font-size="112" fill="#171210">Storyville</text>
+            <text class="fine" x="300" y="542" text-anchor="middle" font-size="32" fill="#171210">A jazz history</text>
+          </svg>
+        )}
+      </div>
+    </div>
+    <div class="words">
       <h1>Fifteen seconds alone</h1>
       <p>On 28 June 1928 Louis Armstrong opened “West End Blues” with no band behind him. Jazz had its soloist.</p>
       <a class="button" href="/stories/fifteen-seconds-alone/">Read the story</a>
@@ -62,13 +87,18 @@ const rings = Array.from({ length: 12 }, (_, i) => 350 - i * 16);
   </section>
 </Base>
 <style>
-  .hero-record { position: relative; overflow: hidden; min-height: 600px; display: flex; align-items: flex-end; }
-  .hero-record svg { position: absolute; right: -150px; top: -70px; width: min(760px, 92vw); aspect-ratio: 1; }
-  .hero-record div { position: relative; padding: 300px var(--gutter) 48px; width: min(760px, 100%); }
-  .hero-record h1 { line-height: .82; margin-bottom: 20px; }
-  .hero-record p { margin-bottom: 24px; font-size: 20px; line-height: 1.4; max-width: 30em; font-weight: 500; }
+  .hero-record { overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); align-items: center; gap: 24px; padding: 48px var(--gutter) 56px; }
+  .words { order: -1; position: relative; z-index: 1; }
+  .words h1 { line-height: .84; margin-bottom: 20px; }
+  .words p { font: 400 clamp(22px, 2.1vw, 27px)/1.3 var(--text); margin-bottom: 26px; max-width: 24em; }
+  .player { position: relative; aspect-ratio: 1.36; max-width: 800px; width: 100%; justify-self: end; }
+  .player .disc { position: absolute; left: 0; top: 2%; height: 96%; width: auto; aspect-ratio: 1; filter: drop-shadow(0 8px 10px #0007); }
+  .sleeve { position: absolute; right: 0; top: 0; height: 100%; aspect-ratio: 1; rotate: 1.6deg; }
+  .sleeve > svg { width: 100%; }
+  .name { font-family: var(--display); }
+  .fine { font-family: var(--text); font-style: italic; }
   .start { display: flex; flex-wrap: wrap; gap: 32px 72px; }
-  .start h2, .follow h2 { font-size: clamp(56px, 8vw, 104px); line-height: .86; font-stretch: 62%; flex: 1 1 300px; margin: 0; }
+  .start h2, .follow h2 { font-size: clamp(56px, 8vw, 104px); line-height: .86; flex: 1 1 300px; margin: 0; }
   .start ul { flex: 2 1 560px; min-width: 0; }
   .follow { display: flex; flex-wrap: wrap; gap: 28px 72px; align-items: end; }
   .follow div { flex: 2 1 480px; font-size: 20px; line-height: 1.4; font-weight: 500; }
@@ -77,11 +107,10 @@ const rings = Array.from({ length: 12 }, (_, i) => 350 - i * 16);
   .ask { font-size: 20px; margin-bottom: 26px; }
   .answers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 20px; }
   .answers div { padding: 22px 24px; font-size: 16px; line-height: 1.45; }
-  .answers b { display: block; font-size: clamp(60px, 7.4vw, 92px); line-height: 1.04; font-weight: 900; font-stretch: 62%; }
+  .answers b { display: block; margin-bottom: 6px; font-size: clamp(60px, 7.4vw, 92px); line-height: 1.04; font-family: var(--display); font-weight: 400; }
   .more { margin-top: 24px; font-weight: 600; }
   @media (max-width: 700px) {
-    .hero-record { min-height: 0; }
-    .hero-record svg { width: 118vw; right: -34vw; top: -16vw; }
-    .hero-record div { padding-top: 84vw; }
+    .hero-record { grid-template-columns: minmax(0, 1fr); padding-top: 32px; }
+    .words { order: 0; }
   }
 </style>

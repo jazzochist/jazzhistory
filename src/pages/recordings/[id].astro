@@ -28,7 +28,7 @@ data.sources.forEach((s) => references.number(s.id));
       <p class="facts">{data.credit}<br />{readable(data.date)}, <a href={`/places/${place.id}/`}>{place.data.name}</a></p>
     </div>
     <div class="art disc" aria-hidden="true">
-      <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="198" fill="#141414"></circle><g fill="none" stroke="#333" stroke-width="2">{[184, 170, 156, 142, 128, 114, 100].map((r) => <circle cx="200" cy="200" r={r} />)}</g><circle cx="200" cy="200" r="80" fill="#a9cbe0"></circle><circle cx="200" cy="200" r="6" fill="#d8341a"></circle></svg>
+      <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="198" fill="#171210"></circle><g fill="none" stroke="#352c27" stroke-width="2">{[184, 170, 156, 142, 128, 114, 100].map((r) => <circle cx="200" cy="200" r={r} />)}</g><circle cx="200" cy="200" r="80" fill="#951f15"></circle><circle cx="200" cy="200" r="74" fill="none" stroke="#d3a651" stroke-width="2"></circle><circle cx="200" cy="200" r="6" fill="#d3a651"></circle></svg>
     </div>
   </div>
   <div class="two">
@@ -59,9 +59,9 @@ data.sources.forEach((s) => references.number(s.id));
   .disc svg { position: absolute; width: max(118%, 440px); left: 14%; top: 50%; translate: 0 -50%; }
   .hear { counter-reset: n; }
   .hear li { counter-increment: n; border-top: 1px solid; padding: 12px 0 12px 46px; position: relative; }
-  .hear li::before { content: counter(n); position: absolute; left: 0; top: 12px; font-weight: 900; font-size: 30px; line-height: 1; font-stretch: 75%; }
+  .hear li::before { content: counter(n); position: absolute; left: 0; top: 12px; font-family: var(--display); font-weight: 400; font-size: 34px; line-height: 1; }
   .near { display: flex; flex-wrap: wrap; gap: 24px 60px; }
   .near a { flex: 1 1 280px; text-decoration: none; }
-  .near b { display: block; font-size: 34px; line-height: 1; font-weight: 900; font-stretch: 70%; margin-top: 4px; }
+  .near b { display: block; font-size: 40px; line-height: 1; font-family: var(--display); font-weight: 400; margin-top: 4px; }
   .near a:hover b { text-decoration: underline; }
 </style>
