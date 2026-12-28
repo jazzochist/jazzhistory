@@ -1,0 +1,17 @@
+person: chucho-valdes
+moves:
+  - from: havana
+    to: new-york
+    left: "1978-06"
+    until: "1978"
+    certainty: about
+    kind: tour
+    what: "Plays at Carnegie Hall with Irakere, and sees his father again."
+    sources: [jwa-valdes]
+  - from: havana
+    to: fort-lauderdale
+    left: "2010"
+    certainty: about
+    kind: home
+    what: "Has a home in Coral Springs, near Fort Lauderdale. The year is our guess."
+    sources: [nea-chucho]

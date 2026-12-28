@@ -1,0 +1,22 @@
+person: victor-assis-brasil
+moves:
+  - from: rio-de-janeiro
+    to: vienna
+    left: "1966"
+    until: "1966"
+    kind: service
+    what: "Plays in the contest of Friedrich Gulda."
+    sources: [pinto-victor]
+  - from: rio-de-janeiro
+    to: boston
+    left: "1969"
+    until: "1974"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [pinto-victor, wp-victor-assis-brasil]
+  - from: boston
+    to: rio-de-janeiro
+    left: "1974"
+    kind: home
+    what: "Goes home."
+    sources: [pinto-victor]

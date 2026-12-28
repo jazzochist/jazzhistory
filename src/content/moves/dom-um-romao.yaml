@@ -1,0 +1,17 @@
+person: dom-um-romao
+moves:
+  - from: rio-de-janeiro
+    to: los-angeles
+    left: "1965"
+    until: "1970"
+    certainty: about
+    kind: long stay
+    what: "Leaves for the United States and plays with Sérgio Mendes. The sources name no city, so Los Angeles is our guess."
+    sources: [wmc-domum, zo-domum]
+  - from: miami
+    to: new-york
+    left: "1971"
+    until: "1974"
+    kind: long stay
+    what: "Drives up from Miami to join Weather Report."
+    sources: [zo-domum]

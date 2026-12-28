@@ -1,0 +1,24 @@
+person: gonzalo-rubalcaba
+moves:
+  - from: havana
+    to: montreal
+    left: "1989"
+    until: "1989"
+    kind: tour
+    what: "Plays at the festival with Charlie Haden."
+    sources: [mnt-rubalcaba]
+  - from: havana
+    to: dominican-republic
+    left: "1992"
+    until: "1996"
+    certainty: about
+    kind: home
+    what: "Becomes a legal resident."
+    sources: [mnt-rubalcaba, wp-gonzalo-rubalcaba]
+  - from: dominican-republic
+    to: fort-lauderdale
+    left: "1996"
+    certainty: about
+    kind: home
+    what: "Moves to Coral Springs with his family."
+    sources: [mnt-rubalcaba, wp-gonzalo-rubalcaba]

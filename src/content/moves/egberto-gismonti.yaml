@@ -1,0 +1,25 @@
+person: egberto-gismonti
+moves:
+  - from: rio-de-janeiro
+    to: paris
+    left: "1968"
+    until: "1970"
+    certainty: about
+    kind: long stay
+    what: "Leads an orchestra, and studies with Nadia Boulanger."
+    sources: [ascoa-gismonti, wp-egberto-gismonti]
+  - from: rio-de-janeiro
+    to: berlin
+    left: "1974"
+    until: "1974"
+    kind: tour
+    what: "Plays at a festival and meets Manfred Eicher."
+    sources: [ascoa-gismonti]
+  - from: rio-de-janeiro
+    to: norway
+    left: "1976"
+    until: "1976"
+    certainty: about
+    kind: service
+    what: "Records Dança das Cabeças."
+    sources: [ascoa-gismonti, fordham-nana]

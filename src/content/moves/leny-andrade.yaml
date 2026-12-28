@@ -1,0 +1,17 @@
+person: leny-andrade
+moves:
+  - from: rio-de-janeiro
+    to: mexico
+    left: "1966"
+    until: "1972"
+    certainty: about
+    kind: long stay
+    what: "Goes with the show Gemini V, and stays."
+    sources: [wp-leny-andrade, npr-leny]
+  - from: rio-de-janeiro
+    to: new-york
+    left: "1983"
+    until: "1983"
+    kind: tour
+    what: "Sings at the Blue Note for the first time."
+    sources: [wp-leny-andrade, npr-leny]

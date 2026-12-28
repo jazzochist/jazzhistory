@@ -1,0 +1,9 @@
+person: johnny-alf
+moves:
+  - from: rio-de-janeiro
+    to: sao-paulo
+    left: "1955"
+    kind: home
+    what: "Becomes the pianist at a new club, the Baiúca."
+    why: "It paid better."
+    sources: [wp-johnny-alf]

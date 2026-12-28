@@ -1,0 +1,9 @@
+person: eumir-deodato
+moves:
+  - from: rio-de-janeiro
+    to: new-york
+    left: "1967"
+    certainty: disputed
+    kind: home
+    what: "Goes to work with Luiz Bonfá."
+    sources: [wp-eumir-deodato, aaj-deodato]

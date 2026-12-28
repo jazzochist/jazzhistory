@@ -1,0 +1,25 @@
+person: raul-de-souza
+moves:
+  - from: rio-de-janeiro
+    to: mexico
+    left: "1970"
+    until: "1973"
+    certainty: about
+    kind: long stay
+    what: "Lives in Mexico. The years are our guess."
+    sources: [correio-raul]
+  - from: mexico
+    to: los-angeles
+    left: "1973"
+    until: "1990"
+    certainty: about
+    kind: long stay
+    what: "Records in the United States for almost twenty years. Only one source hints at the city."
+    sources: [istoe-raul, correio-raul, wp-raul-de-souza]
+  - from: sao-paulo
+    to: paris
+    left: "1998"
+    certainty: about
+    kind: home
+    what: "Moves to France. The year is our guess."
+    sources: [correio-raul, istoe-raul, sesc-raul]

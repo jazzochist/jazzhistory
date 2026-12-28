@@ -1,0 +1,23 @@
+person: alberto-socarras
+moves:
+  - to: havana
+    left: "1925"
+    certainty: about
+    kind: home
+    what: "Joins a theater orchestra, and plays in the first Cuban jazz bands."
+    sources: [wp-alberto-socarras]
+  - from: havana
+    to: new-york
+    left: "1927"
+    kind: home
+    what: "Leaves Cuba and records with Clarence Williams."
+    why: "He left because of racism, a museum says."
+    sources: [wp-alberto-socarras]
+  - from: new-york
+    to: paris
+    left: "1934"
+    until: "1934"
+    certainty: about
+    kind: tour
+    what: "Takes the all-women band Anacaona around Europe. Paris stands here for the whole tour."
+    sources: [wp-alberto-socarras, bakers-alberto-socarras]

@@ -14,6 +14,6 @@ sources: [wp-astrud-gilberto, st-astrud-gilberto]
 ---
 "The Girl from Ipanema" was recorded in New York in March 1963. The producer wanted English words, and [[people/joao-gilberto|João Gilberto]] could not sing in English. [@wp-astrud-gilberto] His wife could.
 
-[[people/astrud-gilberto|She]] said João had planned it. The Brazilian historian Ruy Castro says it was she who asked. Others gave the credit to [[people/stan-getz|Stan Getz]] or to the producer, sometimes with the claim that they had discovered her. [@wp-astrud-gilberto] Another reference article also says that she offered. [@st-astrud-gilberto] She had already sung with João in front of three thousand people in Rio, in May 1960. [@wp-astrud-gilberto] So nobody discovered her that day.
+[[people/astrud-gilberto|She]] said João had planned it. The Brazilian historian [[people/ruy-castro|Ruy Castro]] says it was she who asked. Others gave the credit to [[people/stan-getz|Stan Getz]] or to the producer, sometimes with the claim that they had discovered her. [@wp-astrud-gilberto] Another reference article also says that she offered. [@st-astrud-gilberto] She had already sung with João in front of three thousand people in Rio, in May 1960. [@wp-astrud-gilberto] So nobody discovered her that day.
 
 The accounts agree better on the money. She is said to have been paid a hundred and twenty dollars. [@wp-astrud-gilberto, st-astrud-gilberto]

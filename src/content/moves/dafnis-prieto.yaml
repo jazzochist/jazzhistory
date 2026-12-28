@@ -1,0 +1,21 @@
+person: dafnis-prieto
+moves:
+  - to: havana
+    left: "1990"
+    until: "1999"
+    certainty: about
+    kind: home
+    what: "Leaves Santa Clara for the National School of Music."
+    sources: [wp-dafnis-prieto, mac-prieto]
+  - from: havana
+    to: new-york
+    left: "1999"
+    kind: home
+    what: "Moves to New York."
+    sources: [wp-dafnis-prieto, mac-prieto]
+  - from: new-york
+    to: miami
+    left: "2015"
+    kind: home
+    what: "Teaches at the University of Miami."
+    sources: [wp-dafnis-prieto]

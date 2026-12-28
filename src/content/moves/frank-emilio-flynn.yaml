@@ -1,0 +1,16 @@
+person: frank-emilio-flynn
+moves:
+  - from: havana
+    to: new-york
+    left: "1998"
+    until: "1998"
+    kind: tour
+    what: "Plays in the United States for the first time, at Lincoln Center."
+    sources: [ency-flynn]
+  - from: havana
+    to: los-angeles
+    left: "2001"
+    until: "2001"
+    kind: long stay
+    what: "Teaches at a university for some months."
+    sources: [ency-flynn]

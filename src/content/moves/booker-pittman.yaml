@@ -1,0 +1,32 @@
+person: booker-pittman
+moves:
+  - from: new-york
+    to: paris
+    left: "1933"
+    until: "1935"
+    kind: long stay
+    what: "Goes over with Lucky Millinder’s orchestra, and stays."
+    sources: [wp-booker-pittman, gazeta-pittman]
+  - from: paris
+    to: rio-de-janeiro
+    left: "1935"
+    until: "1936"
+    certainty: about
+    kind: long stay
+    what: "Comes with the Brazilian bandleader Romeu Silva."
+    sources: [gazeta-pittman, brazzil-silva, wp-booker-pittman]
+  - from: rio-de-janeiro
+    to: buenos-aires
+    left: "1936"
+    until: "1946"
+    certainty: about
+    kind: long stay
+    what: "Leads his own band."
+    sources: [wp-booker-pittman, gazeta-pittman, macknight-pittman]
+  - from: buenos-aires
+    to: rio-de-janeiro
+    left: "1946"
+    certainty: about
+    kind: home
+    what: "Goes back to Brazil for good."
+    sources: [wp-booker-pittman]

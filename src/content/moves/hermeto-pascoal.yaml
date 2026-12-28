@@ -1,0 +1,36 @@
+person: hermeto-pascoal
+moves:
+  - to: recife
+    left: "1950"
+    kind: home
+    what: "Moves with his family, and plays on the radio."
+    sources: [fordham-hermeto, wp-hermeto-pascoal]
+  - from: recife
+    to: rio-de-janeiro
+    left: "1958"
+    kind: home
+    what: "Goes south to work."
+    sources: [fordham-hermeto, bj-hermeto]
+  - from: rio-de-janeiro
+    to: sao-paulo
+    left: "1961"
+    until: "1969"
+    certainty: about
+    kind: home
+    what: "Forms his own groups, and then the Quarteto Novo."
+    sources: [fordham-hermeto, wp-hermeto-pascoal]
+  - from: sao-paulo
+    to: los-angeles
+    left: "1969"
+    until: "1971"
+    certainty: about
+    kind: long stay
+    what: "Joins Airto Moreira and Flora Purim."
+    sources: [fordham-hermeto, wp-hermeto-pascoal, bj-hermeto]
+  - from: los-angeles
+    to: rio-de-janeiro
+    left: "1971"
+    certainty: about
+    kind: home
+    what: "Goes home. The year is our guess."
+    sources: [bj-hermeto]

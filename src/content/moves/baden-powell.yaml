@@ -1,0 +1,32 @@
+person: baden-powell
+moves:
+  - from: rio-de-janeiro
+    to: paris
+    left: "1963"
+    until: "1964"
+    certainty: about
+    kind: tour
+    what: "Plays at the Olympia."
+    sources: [univ-baden, wp-baden-powell]
+  - from: rio-de-janeiro
+    to: paris
+    left: "1968"
+    until: "1983"
+    certainty: disputed
+    kind: home
+    what: "Lives in France. One source starts it in 1973."
+    sources: [wp-baden-powell, univ-baden]
+  - from: paris
+    to: baden-baden
+    left: "1983"
+    until: "1988"
+    certainty: about
+    kind: long stay
+    what: "Lives in Germany."
+    sources: [univ-baden, wp-baden-powell]
+  - from: baden-baden
+    to: rio-de-janeiro
+    left: "1988"
+    kind: home
+    what: "Goes back to Brazil."
+    sources: [univ-baden]

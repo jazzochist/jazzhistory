@@ -16,7 +16,7 @@ sources: [wp-vince-guaraldi, st-vince-guaraldi]
 ---
 Guaraldi grew up in North Beach in San Francisco, among uncles who worked in the city's music. [@wp-vince-guaraldi] He was an Army cook in the Korean War. [@wp-vince-guaraldi] His first records were made with [[people/cal-tjader|Cal Tjader]] in 1951. [@wp-vince-guaraldi, st-vince-guaraldi] In 1954 he had a trio, without drums, at a club called the hungry i. [@wp-vince-guaraldi, st-vince-guaraldi] He toured with [[people/woody-herman|Woody Herman]], then went back to Tjader's band from 1956 to the start of 1959. [@st-vince-guaraldi, wp-vince-guaraldi]
 
-In 1962 he made an album of tunes from the film *Black Orpheus*, by [[people/antonio-carlos-jobim|Antônio Carlos Jobim]] and Luiz Bonfá. It also held a tune of his own, "Cast Your Fate to the Wind". Disc jockeys turned the single over to play it. It won a Grammy. [@wp-vince-guaraldi, st-vince-guaraldi]
+In 1962 he made an album of tunes from the film *Black Orpheus*, by [[people/antonio-carlos-jobim|Antônio Carlos Jobim]] and [[people/luiz-bonfa|Luiz Bonfá]]. It also held a tune of his own, "Cast Your Fate to the Wind". Disc jockeys turned the single over to play it. It won a Grammy. [@wp-vince-guaraldi, st-vince-guaraldi]
 
 ## Charlie Brown
 
