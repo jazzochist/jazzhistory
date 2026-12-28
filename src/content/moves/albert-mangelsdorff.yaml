@@ -1,0 +1,9 @@
+person: albert-mangelsdorff
+moves:
+  - from: frankfurt
+    to: new-york
+    left: "1958"
+    until: "1958"
+    kind: tour
+    what: "Plays at Newport in an international band."
+    sources: [wp-albert-mangelsdorff, it-mangelsdorff]

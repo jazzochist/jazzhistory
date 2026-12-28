@@ -1,0 +1,9 @@
+person: francis-wolff
+moves:
+  - from: berlin
+    to: new-york
+    left: "1939"
+    kind: home
+    what: "Gets out of Germany and joins Blue Note."
+    why: "He was Jewish."
+    sources: [bn-wolff, mmm-wolff, wp-francis-wolff]

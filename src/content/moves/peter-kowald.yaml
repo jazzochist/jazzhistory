@@ -1,0 +1,10 @@
+person: peter-kowald
+moves:
+  - from: wuppertal
+    to: japan
+    left: "1980"
+    until: "1989"
+    certainty: about
+    kind: tour
+    what: "Plays in Japan, and records duets there and in New York."
+    sources: [ency-kowald]

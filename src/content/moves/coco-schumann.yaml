@@ -1,0 +1,17 @@
+person: coco-schumann
+moves:
+  - from: berlin
+    to: australia
+    left: "1950"
+    until: "1954"
+    certainty: about
+    kind: home
+    what: "Emigrates with his family, and plays in a club in Melbourne."
+    sources: [wp-coco-schumann, jmb-schumann, jc-schumann]
+  - from: australia
+    to: berlin
+    left: "1954"
+    certainty: about
+    kind: home
+    what: "Comes back to Berlin."
+    sources: [wp-coco-schumann, jmb-schumann]

@@ -1,0 +1,15 @@
+person: conny-bauer
+moves:
+  - from: dresden
+    to: berlin
+    left: "1968"
+    kind: home
+    what: "Comes to take private lessons, and joins a band."
+    sources: [wp-conny-bauer]
+  - from: berlin
+    to: japan
+    left: "1986"
+    until: "1986"
+    kind: tour
+    what: "Tours for some weeks and plays with Japanese musicians."
+    sources: [wp-conny-bauer]

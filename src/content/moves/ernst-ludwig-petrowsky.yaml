@@ -1,0 +1,9 @@
+person: ernst-ludwig-petrowsky
+moves:
+  - from: germany
+    to: switzerland
+    left: "1968-06"
+    until: "1968-06"
+    kind: tour
+    what: "Plays at Montreux with the East German group Studio IV."
+    sources: [wp-ernst-ludwig-petrowsky]

@@ -1,0 +1,31 @@
+person: joachim-kuhn
+moves:
+  - from: leipzig
+    to: vienna
+    left: "1966"
+    until: "1966"
+    kind: home
+    what: "Goes to a piano competition and does not return."
+    why: "He wanted to get out of East Germany."
+    sources: [fjb-kuhn]
+  - from: vienna
+    to: hamburg
+    left: "1966"
+    until: "1968"
+    kind: home
+    what: "Settles in West Germany, and plays with his brother."
+    sources: [wp-joachim-kuhn]
+  - from: hamburg
+    to: paris
+    left: "1968"
+    kind: home
+    what: "Moves to France."
+    sources: [wp-joachim-kuhn, bechstein-kuhn]
+  - from: paris
+    to: los-angeles
+    left: "1976"
+    until: "1980"
+    certainty: about
+    kind: long stay
+    what: "Lives in California and plays jazz-rock."
+    sources: [wp-joachim-kuhn, bechstein-kuhn]

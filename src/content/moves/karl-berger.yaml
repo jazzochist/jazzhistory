@@ -1,0 +1,23 @@
+person: karl-berger
+moves:
+  - from: heidelberg
+    to: paris
+    left: "1965"
+    until: "1966"
+    certainty: about
+    kind: home
+    what: "Joins the band of Don Cherry."
+    sources: [nyt-berger, wp-karl-berger]
+  - from: paris
+    to: new-york
+    left: "1966"
+    until: "1972"
+    kind: home
+    what: "Comes to record with Don Cherry, and stays."
+    sources: [nyt-berger, wp-karl-berger]
+  - from: new-york
+    to: hudson-valley
+    left: "1972"
+    kind: home
+    what: "Moves to Woodstock and opens the Creative Music Studio."
+    sources: [nyt-berger, wp-karl-berger]

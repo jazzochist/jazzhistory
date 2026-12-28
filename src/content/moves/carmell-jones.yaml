@@ -1,0 +1,32 @@
+person: carmell-jones
+moves:
+  - from: kansas-city
+    to: los-angeles
+    left: "1960"
+    until: "1964"
+    certainty: about
+    kind: home
+    what: "Becomes a studio musician and makes his first albums."
+    why: "Joachim-Ernst Berendt and others had told him to go."
+    sources: [cuscuna-jones, wp-carmell-jones]
+  - from: los-angeles
+    to: new-york
+    left: "1964"
+    until: "1965"
+    kind: home
+    what: "Joins the quintet of Horace Silver."
+    sources: [cuscuna-jones]
+  - from: new-york
+    to: berlin
+    left: "1965"
+    until: "1980"
+    certainty: about
+    kind: home
+    what: "Lives on work in radio orchestras."
+    sources: [wp-carmell-jones, cuscuna-jones]
+  - from: berlin
+    to: kansas-city
+    left: "1980"
+    kind: home
+    what: "Goes home and teaches."
+    sources: [wp-carmell-jones, cuscuna-jones]

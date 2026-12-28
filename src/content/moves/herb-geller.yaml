@@ -1,0 +1,32 @@
+person: herb-geller
+moves:
+  - from: los-angeles
+    to: sao-paulo
+    left: "1960"
+    until: "1960"
+    certainty: about
+    kind: tour
+    what: "Goes to South America with Benny Goodman, and plays in a club for six weeks."
+    sources: [jazzwax-geller]
+  - from: sao-paulo
+    to: paris
+    left: "1961-01"
+    until: "1962"
+    kind: home
+    what: "Joins Kenny Clarke and Kenny Drew, and works for French radio."
+    why: "His wife had died, and Los Angeles held too many memories."
+    sources: [jazzwax-geller, wp-herb-geller]
+  - from: paris
+    to: berlin
+    left: "1962-09"
+    until: "1965"
+    kind: home
+    what: "Takes a chair in a radio band."
+    why: "It was a steady job."
+    sources: [jazzwax-geller, wp-herb-geller]
+  - from: berlin
+    to: hamburg
+    left: "1965"
+    kind: home
+    what: "Joins the North German Radio, and stays."
+    sources: [ramsey-geller, wp-herb-geller]

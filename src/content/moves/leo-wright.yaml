@@ -1,0 +1,31 @@
+person: leo-wright
+moves:
+  - to: germany
+    left: "1956"
+    until: "1958"
+    certainty: about
+    kind: service
+    what: "Is stationed in Stuttgart with the Army, and plays with Cedar Walton."
+    sources: [aaj-wright]
+  - from: new-york
+    to: sweden
+    left: "1963"
+    until: "1964"
+    certainty: about
+    kind: tour
+    what: "Spends six months in Scandinavia."
+    sources: [aaj-wright]
+  - from: sweden
+    to: berlin
+    left: "1964"
+    until: "1981"
+    certainty: about
+    kind: home
+    what: "Settles in West Berlin."
+    sources: [aaj-wright, wp-leo-wright]
+  - from: berlin
+    to: vienna
+    left: "1981"
+    kind: home
+    what: "Moves to Austria."
+    sources: [aaj-wright, wp-leo-wright]

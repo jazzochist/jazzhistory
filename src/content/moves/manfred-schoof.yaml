@@ -1,0 +1,8 @@
+person: manfred-schoof
+moves:
+  - from: germany
+    to: cologne
+    left: "1958"
+    kind: home
+    what: "Comes to study, and stays."
+    sources: [sg-schoof, wp-manfred-schoof]

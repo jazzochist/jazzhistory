@@ -1,0 +1,10 @@
+person: ernst-hollerhagen
+moves:
+  - from: germany
+    to: switzerland
+    left: "1939"
+    certainty: about
+    kind: home
+    what: "Stays in Switzerland with the Teddy Stauffer band when the war begins."
+    why: "Jazz was unwelcome at home, and so was he."
+    sources: [hls-hollerhagen, wp-german-jazz]

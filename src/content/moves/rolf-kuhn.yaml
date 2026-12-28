@@ -1,0 +1,23 @@
+person: rolf-kuhn
+moves:
+  - from: leipzig
+    to: berlin
+    left: "1950"
+    until: "1956"
+    certainty: about
+    kind: home
+    what: "Joins the dance orchestra of the American radio station."
+    sources: [fjb-kuhn, ljn-kuhn]
+  - from: berlin
+    to: new-york
+    left: "1956"
+    until: "1962"
+    kind: home
+    what: "Plays with Benny Goodman and Tommy Dorsey’s band."
+    sources: [ency-kuhn, fjb-kuhn]
+  - from: new-york
+    to: hamburg
+    left: "1962"
+    kind: home
+    what: "Leads a television orchestra."
+    sources: [wp-rolf-kuhn, ency-kuhn]

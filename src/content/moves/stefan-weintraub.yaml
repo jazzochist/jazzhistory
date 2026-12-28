@@ -1,0 +1,17 @@
+person: stefan-weintraub
+moves:
+  - from: berlin
+    to: japan
+    left: "1935"
+    until: "1937"
+    certainty: about
+    kind: tour
+    what: "Takes the band through Europe, the Soviet Union, China and Japan."
+    why: "Its Jewish members could no longer work in Germany."
+    sources: [dreyfus-weintraub, jc-weintraub, wp-stefan-weintraub]
+  - from: japan
+    to: sydney
+    left: "1937-07"
+    kind: home
+    what: "Arrives with the band, and applies to stay."
+    sources: [wp-stefan-weintraub, dreyfus-weintraub]

@@ -1,0 +1,24 @@
+person: jutta-hipp
+moves:
+  - from: leipzig
+    to: munich
+    left: "1946"
+    until: "1952"
+    kind: home
+    what: "Flees to the American zone, and plays in soldiers’ clubs."
+    why: "She did not want to make posters for the Communists."
+    sources: [wp-jutta-hipp, ej-hipp]
+  - from: munich
+    to: frankfurt
+    left: "1952"
+    until: "1955"
+    kind: home
+    what: "Moves with the band of Hans Koller, and then starts her own."
+    sources: [wp-jutta-hipp]
+  - from: frankfurt
+    to: new-york
+    left: "1955-11"
+    kind: home
+    what: "Emigrates, and never goes back to live."
+    why: "Leonard Feather had heard her and helped."
+    sources: [wp-jutta-hipp, maharam-hipp]
