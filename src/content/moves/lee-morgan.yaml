@@ -1,0 +1,30 @@
+person: lee-morgan
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1956-10"
+    certainty: about
+    kind: home
+    what: "Joins Dizzy Gillespie's big band."
+    sources: [st-lee-morgan, wp-lee-morgan]
+  - from: new-york
+    to: philadelphia
+    left: "1961"
+    until: "1963"
+    certainty: about
+    kind: long stay
+    what: "Goes home to get away from heroin."
+    sources: [wp-lee-morgan, st-lee-morgan]
+  - from: philadelphia
+    to: new-york
+    left: "1963"
+    kind: home
+    what: "Returns, and records The Sidewinder."
+    sources: [wp-lee-morgan, st-lee-morgan]
+  - from: new-york
+    to: los-angeles
+    left: "1970-07"
+    until: "1970-07"
+    kind: tour
+    what: "Records for two weeks at the Lighthouse."
+    sources: [wp-lee-morgan]

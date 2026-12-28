@@ -1,0 +1,23 @@
+person: cannonball-adderley
+moves:
+  - from: tallahassee
+    to: fort-lauderdale
+    left: "1948"
+    kind: home
+    what: "Becomes band teacher at Dillard High School."
+    sources: [wp-cannonball-adderley, st-cannonball-adderley]
+  - from: fort-lauderdale
+    to: new-york
+    left: "1955"
+    until: "1955"
+    kind: long stay
+    what: "Sits in at the Café Bohemia, and is talked about all over town."
+    with: ["Nat Adderley"]
+    sources: [st-cannonball-adderley, wp-cannonball-adderley]
+  - from: fort-lauderdale
+    to: new-york
+    left: "1956"
+    kind: home
+    what: "Gives up teaching and starts a quintet with his brother."
+    with: ["Nat Adderley"]
+    sources: [st-cannonball-adderley, wp-nat-adderley]

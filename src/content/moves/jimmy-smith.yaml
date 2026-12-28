@@ -1,0 +1,29 @@
+person: jimmy-smith
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1956-01"
+    until: "1956"
+    kind: tour
+    what: "Opens at Small's Paradise in Harlem."
+    sources: [st-jimmy-smith]
+  - to: los-angeles
+    left: "1976"
+    certainty: about
+    kind: home
+    what: "Runs a supper club in the San Fernando Valley."
+    sources: [irishtimes-smith, wp-jimmy-smith]
+  - from: los-angeles
+    to: south-africa
+    left: "1978"
+    until: "1978"
+    certainty: about
+    kind: tour
+    what: "Records Jimmy Smith Plays for the People."
+    sources: [wp-jimmy-smith]
+  - from: los-angeles
+    to: phoenix
+    left: "2004"
+    kind: home
+    what: "Retires to Scottsdale, near Phoenix."
+    sources: [wp-jimmy-smith, irishtimes-smith]

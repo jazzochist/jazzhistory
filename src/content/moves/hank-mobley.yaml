@@ -1,0 +1,44 @@
+person: hank-mobley
+moves:
+  - from: newark
+    to: new-york
+    left: "1951"
+    kind: home
+    what: "Max Roach brings him over from New Jersey."
+    sources: [wp-hank-mobley]
+  - from: new-york
+    to: london
+    left: "1968-04"
+    until: "1968"
+    kind: long stay
+    what: "Opens at Ronnie Scott's club."
+    sources: [st-hank-mobley]
+  - from: london
+    to: copenhagen
+    left: "1968"
+    until: "1968"
+    certainty: disputed
+    kind: tour
+    what: "Plays at the Montmartre in March or April. It may have been before London."
+    sources: [st-hank-mobley]
+  - from: copenhagen
+    to: paris
+    left: "1969"
+    until: "1970"
+    kind: long stay
+    what: "Records The Flip, and works with Archie Shepp."
+    sources: [st-hank-mobley]
+  - from: paris
+    to: new-york
+    left: "1970"
+    kind: home
+    what: "Comes home after nearly two years."
+    sources: [st-hank-mobley]
+  - from: new-york
+    to: chicago
+    left: "1973"
+    until: "1973"
+    certainty: about
+    kind: long stay
+    what: "Works with Muhal Richard Abrams."
+    sources: [downbeat-mobley, wp-hank-mobley]

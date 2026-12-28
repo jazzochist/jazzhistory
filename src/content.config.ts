@@ -29,7 +29,7 @@ const people = defineCollection({
     does: z.string(),
     group: z.enum(['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders']),
     born: life,
-    died: life,
+    died: life.optional(), // left out while the musician is living
     active: z.tuple([z.number().int(), z.number().int()]),
     bands: z.array(reference('bands')).default([]),
     ties: z
@@ -118,7 +118,7 @@ const eras = defineCollection({
     order: z.number().int(),
     line: z.string(),
     years: z.string(),
-    motif: z.enum(['roots', 'ragtime', 'early', 'blues', 'chicago', 'newyork', 'kansas', 'swing', 'western', 'bebop', 'cool']),
+    motif: z.enum(['roots', 'ragtime', 'early', 'blues', 'chicago', 'newyork', 'kansas', 'swing', 'western', 'bebop', 'cool', 'hardbop']),
     people: z.array(reference('people')).default([]),
     recordings: z.array(reference('recordings')).default([]),
     sources,

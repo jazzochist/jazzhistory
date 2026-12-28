@@ -1,0 +1,21 @@
+person: joe-henderson
+moves:
+  - to: detroit
+    left: "1956"
+    until: "1960"
+    kind: long stay
+    what: "Studies at Wayne State University."
+    sources: [st-joe-henderson, wp-joe-henderson]
+  - from: detroit
+    to: new-york
+    left: "1962"
+    kind: home
+    what: "Comes straight from the Army."
+    sources: [wp-joe-henderson, st-joe-henderson]
+  - from: new-york
+    to: san-francisco
+    left: "1972"
+    certainty: about
+    kind: home
+    what: "Leaves Blood, Sweat and Tears, and stays for good."
+    sources: [st-joe-henderson, wp-joe-henderson]

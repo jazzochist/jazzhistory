@@ -1,0 +1,16 @@
+person: paul-chambers
+moves:
+  - from: pittsburgh
+    to: detroit
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Goes to live here after his mother dies."
+    sources: [st-paul-chambers, wp-paul-chambers]
+  - from: detroit
+    to: new-york
+    left: "1955"
+    certainty: about
+    kind: home
+    what: "Paul Quinichette asks him to come."
+    sources: [wp-paul-chambers]

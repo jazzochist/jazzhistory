@@ -1,0 +1,14 @@
+person: booker-little
+moves:
+  - from: memphis
+    to: chicago
+    left: "1954"
+    kind: long stay
+    what: "Studies at the Chicago Conservatory."
+    sources: [wp-booker-little, st-booker-little]
+  - from: chicago
+    to: new-york
+    left: "1958"
+    kind: home
+    what: "Joins Max Roach's band."
+    sources: [st-booker-little, wp-booker-little]

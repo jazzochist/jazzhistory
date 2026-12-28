@@ -1,0 +1,24 @@
+person: donald-byrd
+moves:
+  - from: detroit
+    to: new-york
+    left: "1955"
+    certainty: about
+    kind: home
+    what: "Studies at the Manhattan School of Music, and joins Art Blakey."
+    sources: [st-donald-byrd, wp-donald-byrd]
+  - from: new-york
+    to: paris
+    left: "1963"
+    until: "1964"
+    certainty: disputed
+    kind: long stay
+    what: "Studies composition with Nadia Boulanger."
+    sources: [st-donald-byrd, wp-donald-byrd]
+  - from: new-york
+    to: norway
+    left: "1965"
+    until: "1966"
+    kind: long stay
+    what: "Writes arrangements for Norwegian Radio."
+    sources: [st-donald-byrd]

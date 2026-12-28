@@ -1,0 +1,31 @@
+person: wes-montgomery
+moves:
+  - from: indianapolis
+    to: columbus
+    left: "1932"
+    certainty: about
+    kind: home
+    what: "Goes to Ohio with his father and brothers after his parents separate."
+    sources: [wp-wes-montgomery]
+  - from: columbus
+    to: indianapolis
+    left: "1943"
+    certainty: about
+    kind: home
+    what: "The brothers are home again, and Wes works as a welder."
+    sources: [wp-wes-montgomery]
+  - from: indianapolis
+    to: new-york
+    left: "1959"
+    kind: long stay
+    what: "Makes his first record as a leader."
+    with: ["Melvin Rhyne"]
+    sources: [wp-wes-montgomery, st-wes-montgomery]
+  - from: indianapolis
+    to: san-francisco
+    left: "1960"
+    until: "1961"
+    certainty: about
+    kind: long stay
+    what: "Works with his brothers on the coast, and plays with John Coltrane."
+    sources: [wp-wes-montgomery]

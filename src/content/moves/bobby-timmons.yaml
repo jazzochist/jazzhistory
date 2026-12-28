@@ -1,0 +1,15 @@
+person: bobby-timmons
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1954"
+    kind: home
+    what: "Leaves home at eighteen."
+    sources: [wp-bobby-timmons]
+  - from: new-york
+    to: sweden
+    left: "1974"
+    until: "1974"
+    kind: tour
+    what: "Travels to Malmö with Clark Terry's big band, already very ill."
+    sources: [wp-bobby-timmons]

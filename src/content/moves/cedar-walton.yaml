@@ -1,0 +1,16 @@
+person: cedar-walton
+moves:
+  - from: denver
+    to: new-york
+    left: "1955"
+    kind: home
+    what: "Leaves the university here and drives east with a friend."
+    sources: [wp-cedar-walton, st-cedar-walton]
+  - from: new-york
+    to: germany
+    left: "1955"
+    until: "1957"
+    certainty: about
+    kind: service
+    what: "Plays in Army bands with Leo Wright, Don Ellis and Eddie Harris."
+    sources: [wp-cedar-walton, st-cedar-walton]

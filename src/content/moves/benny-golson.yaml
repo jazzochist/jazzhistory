@@ -1,0 +1,23 @@
+person: benny-golson
+moves:
+  - from: philadelphia
+    to: washington
+    left: "1947"
+    until: "1950"
+    certainty: about
+    kind: long stay
+    what: "Studies at Howard University."
+    sources: [st-benny-golson, wp-benny-golson]
+  - to: new-york
+    left: "1956"
+    certainty: about
+    kind: home
+    what: "Joins Dizzy Gillespie's big band."
+    sources: [st-benny-golson, wp-benny-golson]
+  - from: new-york
+    to: los-angeles
+    left: "1963"
+    certainty: about
+    kind: home
+    what: "Writes music for television, and hardly plays for some ten years."
+    sources: [st-benny-golson, wp-benny-golson]

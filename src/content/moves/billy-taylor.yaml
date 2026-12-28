@@ -1,0 +1,17 @@
+person: billy-taylor
+moves:
+  - from: washington
+    to: new-york
+    left: "1942"
+    certainty: about
+    kind: home
+    what: "Comes when he has finished college."
+    sources: [wp-billy-taylor, st-billy-taylor]
+  - from: new-york
+    to: paris
+    left: "1946"
+    until: "1946"
+    certainty: about
+    kind: long stay
+    what: "Stays on after a tour with Don Redman's band."
+    sources: [wp-billy-taylor, st-billy-taylor]

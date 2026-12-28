@@ -4,7 +4,7 @@ kind: country
 country: Italy
 continent: Europe
 line: "Chet Baker recorded here, and was in prison here."
-column: 87
+column: 74
 sources: [wp-herbie-mann, wp-bud-shank, wp-chet-baker, st-chet-baker, wp-buddy-collette, wp-gerry-mulligan, st-gerry-mulligan]
 ---
 [[people/herbie-mann|Herbie Mann]] spent most of his Army years with a band in Italy. [@wp-herbie-mann] [[people/bud-shank|Bud Shank]] recorded in Milan in 1958. [@wp-bud-shank] [[people/chet-baker|Chet Baker]] came the next year, and was jailed in Lucca for about a year and a half. [@wp-chet-baker, st-chet-baker]

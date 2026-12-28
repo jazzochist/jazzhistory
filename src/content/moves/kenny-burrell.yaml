@@ -1,0 +1,16 @@
+person: kenny-burrell
+moves:
+  - from: detroit
+    to: new-york
+    left: "1956"
+    kind: home
+    what: "Moves with the pianist Tommy Flanagan."
+    with: ["Tommy Flanagan"]
+    sources: [wp-kenny-burrell]
+  - from: new-york
+    to: los-angeles
+    left: "1978"
+    certainty: about
+    kind: home
+    what: "Begins to teach at the University of California."
+    sources: [wp-kenny-burrell, st-kenny-burrell]

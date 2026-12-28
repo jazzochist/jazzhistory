@@ -73,11 +73,12 @@ async function load() {
       }
     }
   }
+  const THIS_YEAR = new Date().getFullYear();
   for (const p of people) {
     const { born, died, active } = p.data;
-    if (!isAfter(died.date, born.date)) problems.push(`people/${p.id} died before being born`);
-    if (active[0] > active[1] || active[0] < year(born.date) || active[1] > year(died.date)) {
-      problems.push(`people/${p.id} has working years outside the dates of birth and death`);
+    if (died && !isAfter(died.date, born.date)) problems.push(`people/${p.id} died before being born`);
+    if (active[0] > active[1] || active[0] < year(born.date) || active[1] > (died ? year(died.date) : THIS_YEAR)) {
+      problems.push(`people/${p.id} has working years outside the dates of birth and death, or in the future`);
     }
   }
   for (const j of journeys) {

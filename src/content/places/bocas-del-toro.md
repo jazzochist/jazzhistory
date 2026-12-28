@@ -4,7 +4,7 @@ kind: city
 country: Panama
 continent: North America
 line: "Luis Russell left here for New Orleans on a lottery win."
-column: 62
+column: 43
 sources: [wp-luis-russell]
 ---
 [[people/luis-russell|Luis Russell]] was born on an island near the town, to a family of African Caribbean descent. His father taught music. He played for silent films and in a casino in Colón before he left for New Orleans in 1919. [@wp-luis-russell]

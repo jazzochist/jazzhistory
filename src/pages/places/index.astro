@@ -30,7 +30,7 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
 <Base title="Places" description="Follow jazz musicians from city to city, by year, person and place.">
   <div class="hero sky">
     <h1>Follow them from town to town</h1>
-    <p>{moves.length} journeys by {who.length} musicians. Cities run from west to east. An open ring is where someone left, and a full one is where they arrived.</p>
+    <p>{moves.length} journeys by {who.length} musicians. Cities run from west to east, and the busiest are named along the top. An open ring is where someone left, and a full one is where they arrived.</p>
   </div>
 
   <section class="band white" aria-label="Journeys">
@@ -47,8 +47,9 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
     <div class="chart" style={`--n:${cities.length}`}>
       <div class="cities" aria-hidden="true">
         <span></span><span></span>
-        <span class="track">{cities.map((c) => <span>{c.data.name.split(',')[0]}</span>)}</span>
+        <span class="track">{cities.map((c) => <span data-id={c.id}>{c.data.name.split(',')[0]}</span>)}</span>
       </div>
+      <div class="lines" aria-hidden="true"><span class="track">{cities.map((c) => <i data-id={c.id} style={`left:${at(c.id)}%`} />)}</span></div>
       <ol>
         {moves.map((m) => {
           const a = m.from ? at(m.from.id) : undefined;
@@ -110,11 +111,17 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
   .clear:hover { background: var(--ink); color: #fff; }
   .count { font-size: 20px; font-weight: 700; margin: 22px 0 14px; }
 
-  .cities, .chart li { display: grid; grid-template-columns: 78px minmax(210px, 300px) minmax(0, 1fr); gap: 0 16px; }
+  .chart { position: relative; }
+  .cities, .lines, .chart li { display: grid; grid-template-columns: 78px minmax(210px, 300px) minmax(0, 1fr); gap: 0 16px; }
   .cities { position: sticky; top: 0; z-index: 2; background: #fff; border-bottom: 3px solid; }
   .cities .track { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); align-items: end; padding: 8px 0 7px; }
   .cities .track span { justify-self: center; writing-mode: vertical-rl; rotate: 180deg; white-space: nowrap; font-size: 14px; line-height: 1; font-weight: 700; font-stretch: 80%; }
-  .chart li { border-bottom: 1px solid; padding: 0; }
+  .cities .off { visibility: hidden; }
+  .lines { position: absolute; inset: 0; }
+  .lines .track { grid-column: 3; position: relative; }
+  .lines .track i { top: 0; bottom: 0; width: 1px; background: #bdbdb8; }
+  .lines .off { display: none; }
+  .chart li { border-bottom: 1px solid; padding: 0; position: relative; }
   .chart li[hidden] { display: none; }
   .year { font-size: 26px; line-height: 1; font-weight: 900; font-stretch: 75%; padding: 14px 0; }
   .year small { display: block; font-size: 13px; font-weight: 600; font-stretch: 100%; line-height: 1.2; }
@@ -127,7 +134,7 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
   summary { cursor: pointer; font-weight: 600; width: max-content; max-width: 100%; }
   details p { margin-top: 6px; }
   .hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .chart li .track { position: relative; background: repeating-linear-gradient(to right, transparent 0 calc(50% / var(--n) - .5px), #bdbdb8 calc(50% / var(--n) - .5px) calc(50% / var(--n) + .5px), transparent calc(50% / var(--n) + .5px) calc(100% / var(--n))); }
+  .chart li .track { position: relative; }
   .track i { position: absolute; top: 34px; }
   .line { height: 8px; margin-top: -4px; background: var(--red); }
   .left, .came { width: 18px; height: 18px; border-radius: 50%; translate: -50% -50%; }
@@ -138,16 +145,15 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
   .also { margin-top: 32px; }
 
   @media (max-width: 860px) {
-    .cities, .chart li .track { display: none; }
+    .cities, .lines, .chart li .track { display: none; }
     .chart ol { border-top: 3px solid; }
-    .cities, .chart li { grid-template-columns: 74px minmax(0, 1fr); }
+    .chart li { grid-template-columns: 74px minmax(0, 1fr); }
     .filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .filters label:first-child, .clear { grid-column: 1 / -1; }
     select { width: 100%; }
     .who { font-size: 16px; }
     summary { padding: 6px 0; }
   }
-  @media (min-width: 861px) { .route { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .chart li { position: relative; } }
 </style>
 
 <script>
@@ -158,6 +164,26 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
   const field = (name: string) => form.elements.namedItem(name) as HTMLSelectElement;
   const first = field('from').value;
   const last = field('to').value;
+
+  const names = [...document.querySelectorAll<HTMLElement>('.cities [data-id]')];
+  const lines = [...document.querySelectorAll<HTMLElement>('.lines [data-id]')];
+
+  // There are more places than there is room for names. The busiest in view get theirs first.
+  function nameColumns() {
+    const step = names[0].parentElement!.clientWidth / names.length;
+    const trips = new Map<string, number>();
+    for (const row of rows) if (!row.hidden) for (const id of row.dataset.places!.split(' ')) trips.set(id, (trips.get(id) ?? 0) + 1);
+    const chosen = field('place').value;
+    const busy = (i: number) => (names[i].dataset.id === chosen ? Infinity : trips.get(names[i].dataset.id!) ?? 0);
+    const named: number[] = [];
+    for (const i of names.map((_, i) => i).sort((a, b) => busy(b) - busy(a) || a - b)) {
+      if (named.every((j) => Math.abs(i - j) * step >= 17)) named.push(i);
+    }
+    names.forEach((name, i) => {
+      name.classList.toggle('off', !named.includes(i));
+      lines[i].classList.toggle('off', !named.includes(i));
+    });
+  }
 
   function apply() {
     if (Number(field('from').value) > Number(field('to').value)) field('to').value = field('from').value;
@@ -179,6 +205,7 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
       `${shown} ${shown === 1 ? 'journey' : 'journeys'}, ${from === to ? from : `${from} to ${to}`}` +
       (who ? `, ${label('who')}` : '') + (place ? `, to or from ${label('place')}` : '') + (country ? `, to, from or within ${label('country')}` : '');
     none.hidden = shown > 0;
+    nameColumns();
 
     // Kept in the address so that a view can be bookmarked or sent.
     const query = new URLSearchParams();
@@ -197,5 +224,6 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
   form.addEventListener('change', apply);
   form.addEventListener('reset', () => setTimeout(apply));
   form.addEventListener('submit', (e) => e.preventDefault());
+  addEventListener('resize', nameColumns);
   apply();
 </script>

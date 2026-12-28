@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { References, citedIn, linkedIn, renderBody, smarten, uncitedParagraphs } from '../src/lib/markup.ts';
-import { isAfter, readable, withDoubt, year } from '../src/lib/dates.ts';
+import { isAfter, lifespan, readable, withDoubt, year } from '../src/lib/dates.ts';
 
 test('sources are numbered in the order they first appear, and reused', () => {
   const refs = new References();
@@ -35,6 +35,11 @@ test('dates are read only as exactly as they are written', () => {
   assert.equal(readable('1922-07'), 'July 1922');
   assert.equal(withDoubt('1921', 'about'), 'about 1921');
   assert.equal(year('1922-07'), 1922);
+});
+
+test('a living musician has a birth year and no end', () => {
+  assert.equal(lifespan('1926-11-01', '2024-11-09'), '1926 to 2024');
+  assert.equal(lifespan('1937-05-04'), 'born 1937');
 });
 
 test('a year and a month in that year are not out of order', () => {

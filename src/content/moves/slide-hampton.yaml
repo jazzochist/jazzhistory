@@ -1,0 +1,21 @@
+person: slide-hampton
+moves:
+  - from: pittsburgh
+    to: indianapolis
+    left: "1938"
+    kind: home
+    what: "The family band comes from Jeannette, near Pittsburgh, and settles."
+    sources: [wp-slide-hampton]
+  - from: new-york
+    to: paris
+    left: "1968"
+    until: "1977"
+    kind: home
+    what: "Leaves Woody Herman's band on tour and stays in Europe."
+    sources: [wp-slide-hampton, st-slide-hampton]
+  - from: paris
+    to: new-york
+    left: "1977"
+    kind: home
+    what: "Comes home, and starts his band of nine trombones."
+    sources: [wp-slide-hampton, st-slide-hampton]

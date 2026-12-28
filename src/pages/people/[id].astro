@@ -29,7 +29,7 @@ const life = (l: typeof data.born) => `${withDoubt(l.date, l.certainty)}${l.plac
     <div class="hero">
       <h1 data-pagefind-weight="10">{data.name}</h1>
       <p>{data.line}</p>
-      <p class="facts">{data.does}.<br />Born {life(data.born)}.<br />Died {life(data.died)}.</p>
+      <p class="facts">{data.does}.<br />Born {life(data.born)}.{data.died && <><br />Died {life(data.died)}.</>}</p>
     </div>
     <PersonArt person={person} />
   </div>

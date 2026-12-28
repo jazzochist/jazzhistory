@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { knowledge } from '../../lib/content';
-import { year } from '../../lib/dates';
+import { lifespan } from '../../lib/dates';
 const { people, eras } = await knowledge();
 const groups = [
   ['Brass', 'Brass'],
@@ -11,10 +11,11 @@ const groups = [
   ['Voice', 'Voice'],
   ['Leaders', 'Leaders'],
 ] as const;
+const upperFirst = (s: string) => s[0].toUpperCase() + s.slice(1);
 const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id === id)).map((e) => e.id).join(' ');
 ---
 <Base title="People" description="The musicians of early jazz, by instrument.">
-  <div class="hero sky"><h1>People</h1><p>{people.length} musicians so far, from the ragtime players of Missouri to the beboppers and the cool school.</p></div>
+  <div class="hero sky"><h1>People</h1><p>{people.length} musicians so far, from the ragtime players of Missouri to the beboppers, the cool school and hard bop.</p></div>
   <form class="find" id="find">
     <label>Name<input type="search" name="name" autocomplete="off" /></label>
     <label>Era<select name="era"><option value="">Every era</option>{eras.map((e) => <option value={e.id}>{e.data.name}</option>)}</select></label>
@@ -27,7 +28,7 @@ const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id
         <h2>{title}</h2>
         <ul class="names">
           {members.map(({ id, data }) => (
-            <li data-name={data.name} data-eras={erasOf(id)}><a href={`/people/${id}/`}><b>{data.name}</b><span>{year(data.born.date)} to {year(data.died.date)}. {data.does}.</span></a></li>
+            <li data-name={data.name} data-eras={erasOf(id)}><a href={`/people/${id}/`}><b>{data.name}</b><span>{upperFirst(lifespan(data.born.date, data.died?.date))}. {data.does}.</span></a></li>
           ))}
         </ul>
       </section>

@@ -1,0 +1,46 @@
+person: sonny-rollins
+moves:
+  - from: new-york
+    to: chicago
+    left: "1955"
+    until: "1955"
+    certainty: disputed
+    kind: long stay
+    what: "Lives here after getting free of heroin at Lexington, and is hired by Brown and Roach."
+    sources: [wp-sonny-rollins]
+  - from: new-york
+    to: paris
+    left: "1959"
+    until: "1959"
+    kind: tour
+    what: "First tour of Europe: Sweden, the Netherlands, Germany, Italy and France."
+    sources: [wp-sonny-rollins]
+  - from: new-york
+    to: japan
+    left: "1963"
+    until: "1963"
+    kind: tour
+    what: "The first of many tours here."
+    sources: [wp-sonny-rollins]
+  - from: new-york
+    to: london
+    left: "1965"
+    until: "1965"
+    kind: tour
+    what: "Plays a season at Ronnie Scott's club."
+    sources: [wp-sonny-rollins]
+  - from: new-york
+    to: india
+    left: "1969"
+    until: "1971"
+    certainty: about
+    kind: long stay
+    what: "Spends some months of a two-year break in an ashram at Powai, near Bombay."
+    why: "He wanted to study yoga and meditation."
+    sources: [wp-sonny-rollins]
+  - from: new-york
+    to: hudson-valley
+    left: "1972"
+    kind: home
+    what: "Moves up the Hudson to Germantown, and in 2013 to Woodstock."
+    sources: [wp-sonny-rollins]

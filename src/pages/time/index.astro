@@ -1,10 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { knowledge } from '../../lib/content';
-import { year } from '../../lib/dates';
+import { lifespan, year } from '../../lib/dates';
 const { people, eras, tiesOf } = await knowledge();
 const START = 1865;
-const END = 2025;
+const END = new Date().getFullYear(); // the lines of living musicians run up to now
 const DEFAULT_ERA = 'chicago-twenties';
 const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id === id)).map((e) => e.id).join(' ');
 const x = (y: number) => `${(((y - START) / (END - START)) * 100).toFixed(2)}%`;
@@ -16,7 +16,7 @@ const groups = ['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders']
 const details = Object.fromEntries(
   people.map((p) => [p.id, {
     name: p.data.name,
-    facts: `${p.data.does}. ${year(p.data.born.date)} to ${year(p.data.died.date)}`,
+    facts: `${p.data.does}. ${lifespan(p.data.born.date, p.data.died?.date)}`,
     line: p.data.line,
     ties: tiesOf(p.id).map((t) => ({ id: t.other.id, year: t.year, name: t.other.data.name, how: t.how })),
   }]),
@@ -24,7 +24,7 @@ const details = Object.fromEntries(
 const data = JSON.stringify(details).replace(/</g, '\\u003c');
 ---
 <Base title="Time" description="The working lives of jazz musicians on one page, and who knew whom.">
-  <div class="hero ink"><h1>Every life is a line. Some lines meet.</h1><p>Each line runs from birth to death, and thickens while the musician was working. Choose a name to see who taught, hired or played with whom.</p></div>
+  <div class="hero ink"><h1>Every life is a line. Some lines meet.</h1><p>Each line runs from birth to death, or to today, and thickens while the musician was working. Choose a name to see who taught, hired or played with whom.</p></div>
   <div class="board ink" data-start={START} data-span={END - START}>
     <label class="era">Show<select id="era"><option value="">Everyone, all {people.length}</option>{eras.map((e) => <option value={e.id} selected={e.id === DEFAULT_ERA}>{e.data.name}</option>)}</select></label>
     <div class="ticks" aria-hidden="true"><span></span><span>{ticks.map((t) => <i style={`left:${x(t)}`}>{t}</i>)}</span></div>
@@ -36,7 +36,7 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
             <button type="button" data-id={id} data-eras={erasOf(id)} aria-pressed="false">
               <span class="name">{data.name}</span>
               <span class="track">
-                <i class="life" style={`left:${x(year(data.born.date))};width:${w(year(data.died.date) - year(data.born.date))}`} />
+                <i class="life" style={`left:${x(year(data.born.date))};width:${w((data.died ? year(data.died.date) : END) - year(data.born.date))}`} />
                 <i class="work" style={`left:${x(data.active[0])};width:${w(Math.max(data.active[1] - data.active[0], 0.6))}`} />
               </span>
             </button>

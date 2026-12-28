@@ -1,0 +1,29 @@
+person: frank-foster
+moves:
+  - from: cincinnati
+    to: detroit
+    left: "1949"
+    until: "1951"
+    kind: long stay
+    what: "Plays with Wardell Gray and the young players of the city."
+    sources: [wp-frank-foster, st-frank-foster]
+  - from: detroit
+    to: korea
+    left: "1951"
+    until: "1953"
+    kind: service
+    what: "Serves in the infantry."
+    sources: [wp-frank-foster, st-frank-foster]
+  - from: korea
+    to: new-york
+    left: "1953"
+    kind: home
+    what: "Joins Count Basie as soon as he is out of the Army."
+    sources: [st-frank-foster, wp-frank-foster]
+  - from: new-york
+    to: buffalo
+    left: "1972"
+    until: "1976"
+    kind: long stay
+    what: "Teaches at the state university."
+    sources: [wp-frank-foster]

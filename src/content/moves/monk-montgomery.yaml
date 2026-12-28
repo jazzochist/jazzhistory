@@ -1,0 +1,29 @@
+person: monk-montgomery
+moves:
+  - from: indianapolis
+    to: seattle
+    left: "1955"
+    kind: long stay
+    what: "Moves here, and forms the Mastersounds with his brother Buddy."
+    sources: [wp-monk-montgomery]
+  - from: seattle
+    to: san-francisco
+    left: "1957"
+    certainty: about
+    kind: long stay
+    what: "The Mastersounds find steady work."
+    sources: [wp-monk-montgomery]
+  - from: los-angeles
+    to: las-vegas
+    left: "1970"
+    certainty: disputed
+    kind: home
+    what: "Plays in Red Norvo's trio, and stays."
+    sources: [wp-monk-montgomery, st-monk-montgomery]
+  - from: las-vegas
+    to: south-africa
+    left: "1974"
+    until: "1974"
+    kind: tour
+    what: "Records in Soweto."
+    sources: [wp-monk-montgomery]

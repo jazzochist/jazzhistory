@@ -1,0 +1,29 @@
+person: harold-mabern
+moves:
+  - from: memphis
+    to: chicago
+    left: "1954"
+    kind: long stay
+    what: "Goes to study, and learns in the clubs."
+    sources: [wp-harold-mabern, st-harold-mabern]
+  - from: chicago
+    to: new-york
+    left: "1959-11-21"
+    kind: home
+    what: "Has a job by the end of the night."
+    with: ["Frank Strozier"]
+    sources: [wp-harold-mabern, st-harold-mabern]
+  - from: new-york
+    to: san-francisco
+    left: "1963"
+    until: "1963"
+    kind: tour
+    what: "Plays six weeks at the Black Hawk with Miles Davis."
+    sources: [wp-harold-mabern]
+  - from: new-york
+    to: japan
+    left: "1990"
+    until: "1990"
+    kind: tour
+    what: "One of ten pianists on a tour together."
+    sources: [wp-harold-mabern]

@@ -1,0 +1,37 @@
+person: red-garland
+moves:
+  - from: dallas
+    to: phoenix
+    left: "1941"
+    until: "1944"
+    certainty: about
+    kind: service
+    what: "Learns the piano in the Army at Fort Huachuca, Arizona."
+    sources: [wp-red-garland, aaj-garland]
+  - from: dallas
+    to: new-york
+    left: "1946-03"
+    kind: home
+    what: "Arrives at the end of a tour with Hot Lips Page."
+    sources: [wp-red-garland]
+  - from: new-york
+    to: philadelphia
+    left: "1947"
+    until: "1949"
+    kind: long stay
+    what: "Plays at the Blue Note club."
+    sources: [aaj-garland]
+  - from: new-york
+    to: dallas
+    left: "1965"
+    certainty: disputed
+    kind: home
+    what: "Goes home to look after his mother, and stays."
+    sources: [st-red-garland, wp-red-garland, aaj-garland]
+  - from: dallas
+    to: san-francisco
+    left: "1978"
+    until: "1978"
+    kind: tour
+    what: "Plays at the Keystone Korner."
+    sources: [aaj-garland]

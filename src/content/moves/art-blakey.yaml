@@ -1,0 +1,24 @@
+person: art-blakey
+moves:
+  - from: pittsburgh
+    to: new-york
+    left: "1942"
+    certainty: about
+    kind: home
+    what: "Goes to New York with Mary Lou Williams."
+    sources: [wp-art-blakey, st-art-blakey, nea-blakey]
+  - from: new-york
+    to: west-africa
+    left: "1948"
+    until: "1949"
+    certainty: disputed
+    kind: long stay
+    what: "Goes to Africa to learn about its religion and its drums."
+    sources: [cbb-blakey, wp-art-blakey, st-art-blakey]
+  - from: new-york
+    to: london
+    left: "1971"
+    until: "1971"
+    kind: tour
+    what: "Plays on Monk's last session, while they are on tour with the Giants of Jazz."
+    sources: [wp-art-blakey, st-art-blakey]

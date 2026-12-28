@@ -1,0 +1,14 @@
+person: george-coleman
+moves:
+  - from: memphis
+    to: chicago
+    left: "1956"
+    kind: home
+    what: "Finds work with Gene Ammons and Johnny Griffin."
+    sources: [wp-george-coleman, st-george-coleman]
+  - from: chicago
+    to: new-york
+    left: "1958"
+    kind: home
+    what: "Arrives in Max Roach's quintet."
+    sources: [wp-george-coleman, st-george-coleman]
