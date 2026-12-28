@@ -1,0 +1,31 @@
+person: ambrose-akinmusire
+moves:
+  - from: san-francisco
+    to: new-york
+    left: "2000"
+    certainty: about
+    kind: home
+    what: "Leaves Oakland for the Manhattan School of Music."
+    sources: [wp-ambrose-akinmusire, st-ambrose-akinmusire]
+  - from: new-york
+    to: los-angeles
+    left: "2005"
+    until: "2007"
+    certainty: about
+    kind: long stay
+    what: "Studies at the Thelonious Monk Institute."
+    sources: [wp-ambrose-akinmusire, st-ambrose-akinmusire]
+  - from: los-angeles
+    to: new-york
+    left: "2007"
+    certainty: about
+    kind: home
+    what: "Goes back after he has won the Monk competition."
+    sources: [wp-ambrose-akinmusire]
+  - from: new-york
+    to: san-francisco
+    left: "2016"
+    kind: home
+    what: "Settles in Oakland again."
+    why: "He wanted to know what it felt like to create in the place that inspired him."
+    sources: [st-ambrose-akinmusire]

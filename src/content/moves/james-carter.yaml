@@ -1,0 +1,17 @@
+person: james-carter
+moves:
+  - from: detroit
+    to: sweden
+    left: "1985"
+    until: "1985"
+    kind: tour
+    what: "Tours Scandinavia with a student band at sixteen."
+    sources: [wp-james-carter, st-james-carter]
+  - from: detroit
+    to: new-york
+    left: "1990"
+    certainty: about
+    kind: home
+    what: "Moves to the city after Lester Bowie calls him."
+    why: "There was little work for him in Detroit."
+    sources: [wp-james-carter, st-james-carter]

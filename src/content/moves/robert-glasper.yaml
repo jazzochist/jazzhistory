@@ -1,0 +1,9 @@
+person: robert-glasper
+moves:
+  - from: houston
+    to: new-york
+    left: "1997"
+    certainty: about
+    kind: home
+    what: "Comes on a scholarship to the New School."
+    sources: [st-robert-glasper, wp-robert-glasper]

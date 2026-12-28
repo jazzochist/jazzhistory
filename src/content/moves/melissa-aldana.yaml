@@ -1,0 +1,15 @@
+person: melissa-aldana
+moves:
+  - from: santiago
+    to: boston
+    left: "2006"
+    until: "2009"
+    kind: long stay
+    what: "Studies at Berklee, on a full scholarship."
+    sources: [st-melissa-aldana, wp-melissa-aldana]
+  - from: boston
+    to: new-york
+    left: "2009"
+    kind: home
+    what: "Moves after her degree."
+    sources: [wp-melissa-aldana, st-melissa-aldana]

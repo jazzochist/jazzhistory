@@ -1,0 +1,15 @@
+person: joe-lovano
+moves:
+  - from: cleveland
+    to: boston
+    left: "1971"
+    kind: long stay
+    what: "Goes to Berklee after high school."
+    sources: [st-joe-lovano, wp-joe-lovano]
+  - from: boston
+    to: new-york
+    left: "1976"
+    certainty: disputed
+    kind: home
+    what: "Settles in the city about the time he plays with Woody Herman."
+    sources: [st-joe-lovano, wp-joe-lovano]

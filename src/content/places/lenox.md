@@ -4,7 +4,7 @@ kind: city
 country: United States
 continent: North America
 line: "For four summers, the first real school of jazz was in a country inn."
-column: 70
+column: 79
 sources: [syncopated-lenox, st-george-russell, st-bill-evans, wp-jim-hall, st-jimmy-giuffre, wp-don-cherry, st-ornette-coleman]
 ---
 In 1950 Philip and Stephanie Barber, a young couple from New York, turned the barns of an old estate into a hotel called the Music Inn. [@syncopated-lenox] From 1957 to 1960 it held a summer school of jazz. [[people/john-lewis|John Lewis]] was the director. [@syncopated-lenox] In all it had a hundred and fifty-five students, from as far away as Africa, Brazil and India. [@syncopated-lenox]

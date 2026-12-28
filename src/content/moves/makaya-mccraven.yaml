@@ -1,0 +1,15 @@
+person: makaya-mccraven
+moves:
+  - from: paris
+    to: amherst
+    left: "1986"
+    certainty: about
+    kind: home
+    what: "Moves with his parents when he is three."
+    sources: [wp-makaya-mccraven, st-makaya-mccraven]
+  - from: amherst
+    to: chicago
+    left: "2007"
+    kind: home
+    what: "Settles in Chicago when his wife goes to teach at Northwestern."
+    sources: [wp-makaya-mccraven, st-makaya-mccraven]

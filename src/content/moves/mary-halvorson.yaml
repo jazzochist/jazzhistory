@@ -1,0 +1,16 @@
+person: mary-halvorson
+moves:
+  - from: boston
+    to: middletown
+    left: "1998"
+    until: "2002"
+    certainty: about
+    kind: long stay
+    what: "Studies at Wesleyan with Anthony Braxton."
+    sources: [wp-mary-halvorson, st-mary-halvorson]
+  - from: middletown
+    to: new-york
+    left: "2002"
+    kind: home
+    what: "Moves after her degree, and settles in Brooklyn."
+    sources: [st-mary-halvorson]

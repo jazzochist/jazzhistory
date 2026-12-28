@@ -1,0 +1,45 @@
+person: regina-carter
+moves:
+  - from: detroit
+    to: boston
+    left: "1981"
+    until: "1983"
+    certainty: about
+    kind: long stay
+    what: "Studies classical violin at the New England Conservatory."
+    sources: [st-regina-carter, wp-regina-carter]
+  - from: boston
+    to: detroit
+    left: "1983"
+    certainty: about
+    kind: home
+    what: "Comes home to study jazz at Oakland University."
+    sources: [st-regina-carter, wp-regina-carter]
+  - from: detroit
+    to: germany
+    left: "1985"
+    until: "1987"
+    certainty: about
+    kind: long stay
+    what: "Works as a nanny and teaches the violin on an American base."
+    sources: [wp-regina-carter, st-regina-carter]
+  - from: germany
+    to: detroit
+    left: "1987"
+    certainty: about
+    kind: home
+    what: "Comes back, and joins the band Straight Ahead."
+    sources: [wp-regina-carter, st-regina-carter]
+  - from: detroit
+    to: new-york
+    left: "1991"
+    kind: home
+    what: "Leaves the band to make a career of her own."
+    sources: [st-regina-carter, wp-regina-carter]
+  - from: new-york
+    to: italy
+    left: "2001"
+    until: "2001"
+    kind: tour
+    what: "Plays Paganini's violin in Genoa."
+    sources: [wp-regina-carter, st-regina-carter]

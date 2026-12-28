@@ -1,0 +1,18 @@
+person: walter-smith-iii
+moves:
+  - from: houston
+    to: boston
+    left: "1999"
+    until: "2003"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-walter-smith-iii, st-walter-smith-iii]
+  - from: boston
+    to: new-york
+    left: "2003"
+    until: "2005"
+    certainty: about
+    kind: long stay
+    what: "Takes a master's degree at the Manhattan School of Music."
+    sources: [st-walter-smith-iii, wp-walter-smith-iii]

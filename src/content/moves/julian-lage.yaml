@@ -1,0 +1,17 @@
+person: julian-lage
+moves:
+  - from: san-francisco
+    to: boston
+    left: "2004"
+    until: "2009"
+    certainty: about
+    kind: long stay
+    what: "Leaves Santa Rosa for Berklee, and makes Boston his base."
+    sources: [st-julian-lage, wp-julian-lage]
+  - from: boston
+    to: new-york
+    left: "2015"
+    certainty: about
+    kind: home
+    what: "Is living in New York by this time."
+    sources: [rs-lage, wp-julian-lage]

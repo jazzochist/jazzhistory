@@ -1,0 +1,16 @@
+person: wynton-marsalis
+moves:
+  - from: new-orleans
+    to: lenox
+    left: "1978"
+    until: "1979"
+    certainty: about
+    kind: long stay
+    what: "Studies at the summer school at Tanglewood."
+    sources: [st-wynton-marsalis, wp-wynton-marsalis]
+  - from: new-orleans
+    to: new-york
+    left: "1979"
+    kind: home
+    what: "Goes to the Juilliard School."
+    sources: [wp-wynton-marsalis, st-wynton-marsalis]
