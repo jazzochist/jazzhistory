@@ -1,0 +1,9 @@
+person: graciela
+moves:
+  - from: havana
+    to: new-york
+    left: "1943"
+    certainty: about
+    kind: home
+    what: "Takes Machito’s place while he is in the Army."
+    sources: [wp-graciela, wp-machito, ency-machito]

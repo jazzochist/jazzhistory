@@ -1,0 +1,17 @@
+person: mario-bauza
+moves:
+  - from: havana
+    to: new-york
+    left: "1926"
+    until: "1926"
+    certainty: about
+    kind: service
+    what: "Comes with a Cuban dance band to record."
+    sources: [wp-mario-bauza, ency-bauza]
+  - from: havana
+    to: new-york
+    left: "1930"
+    kind: home
+    what: "Comes back to live, and takes up the trumpet."
+    why: "He had seen Harlem, and wanted to be a jazz musician."
+    sources: [wp-mario-bauza, ency-bauza]

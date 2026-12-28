@@ -1,0 +1,32 @@
+person: cachao
+moves:
+  - from: havana
+    to: spain
+    left: "1962"
+    until: "1963"
+    kind: long stay
+    what: "Crosses the ocean by ship and works in Madrid."
+    why: "He left three years into Fidel Castro’s government."
+    sources: [wp-cachao, herald-cachao]
+  - from: spain
+    to: new-york
+    left: "1963"
+    until: "1973"
+    certainty: about
+    kind: home
+    what: "Joins his wife, and plays in the Latin bands."
+    sources: [wp-cachao]
+  - from: new-york
+    to: las-vegas
+    left: "1973"
+    until: "1978"
+    certainty: about
+    kind: long stay
+    what: "Plays in the casino bands."
+    sources: [wp-cachao, herald-cachao]
+  - from: las-vegas
+    to: miami
+    left: "1978"
+    kind: home
+    what: "Settles in Miami, and plays at weddings."
+    sources: [wp-cachao, herald-cachao]

@@ -1,0 +1,17 @@
+person: tania-maria
+moves:
+  - from: rio-de-janeiro
+    to: paris
+    left: "1974"
+    until: "1981"
+    certainty: about
+    kind: home
+    what: "Plays at a Brazilian restaurant, and is noticed. The sources do not say where in Brazil she left from."
+    sources: [wp-tania-maria, wmc-tania]
+  - from: paris
+    to: new-york
+    left: "1981"
+    certainty: about
+    kind: home
+    what: "Signs with Concord Records and moves."
+    sources: [wp-tania-maria]

@@ -1,0 +1,18 @@
+person: leonardo-acosta
+moves:
+  - from: havana
+    to: new-york
+    left: "1955"
+    until: "1955"
+    certainty: about
+    kind: service
+    what: "Goes to hear jazz musicians live."
+    sources: [fernandez-acosta]
+  - from: havana
+    to: new-york
+    left: "1958-06"
+    until: "1958"
+    certainty: about
+    kind: service
+    what: "Goes again."
+    sources: [fernandez-acosta]

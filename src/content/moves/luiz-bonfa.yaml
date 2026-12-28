@@ -1,0 +1,15 @@
+person: luiz-bonfa
+moves:
+  - from: rio-de-janeiro
+    to: new-york
+    left: "1957"
+    until: "1971"
+    kind: home
+    what: "Goes with little English, and lives there on and off for about fifteen years."
+    sources: [folkways-bonfa]
+  - from: new-york
+    to: rio-de-janeiro
+    left: "1971"
+    kind: home
+    what: "Goes home to stay."
+    sources: [folkways-bonfa]

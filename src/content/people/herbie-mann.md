@@ -18,6 +18,6 @@ Herbert Solomon was nine when his mother took him to hear [[people/benny-goodman
 
 ## Africa, Brazil, Memphis
 
-He formed an Afro-Cuban group in 1958. [@st-herbie-mann] The State Department sent him to Africa. [@wp-herbie-mann] In 1961 he went to Brazil, and was one of the first Americans to record with its new musicians, among them [[people/antonio-carlos-jobim|Antônio Carlos Jobim]] and the guitarist Baden Powell. [@wp-herbie-mann, st-herbie-mann] Then he went south and made *Memphis Underground*, in 1969, with soul and rock players. [@wp-herbie-mann, st-herbie-mann] In 1975 "Hi-Jack" was the top dance record in the country for three weeks. [@wp-herbie-mann]
+He formed an Afro-Cuban group in 1958. [@st-herbie-mann] The State Department sent him to Africa. [@wp-herbie-mann] In 1961 he went to Brazil, and was one of the first Americans to record with its new musicians, among them [[people/antonio-carlos-jobim|Antônio Carlos Jobim]] and the guitarist [[people/baden-powell|Baden Powell]]. [@wp-herbie-mann, st-herbie-mann] Then he went south and made *Memphis Underground*, in 1969, with soul and rock players. [@wp-herbie-mann, st-herbie-mann] In 1975 "Hi-Jack" was the top dance record in the country for three weeks. [@wp-herbie-mann]
 
 Some jazz critics thought he had sold out. [@wp-herbie-mann] He moved to New Mexico, where he started a record company in 1991. [@st-herbie-mann, wp-herbie-mann]

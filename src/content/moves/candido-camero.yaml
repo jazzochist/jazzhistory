@@ -1,0 +1,8 @@
+person: candido-camero
+moves:
+  - from: havana
+    to: new-york
+    left: "1946"
+    kind: home
+    what: "Comes with the dancers Carmen and Rolando, and stays."
+    sources: [nea-candido, wp-candido-camero]

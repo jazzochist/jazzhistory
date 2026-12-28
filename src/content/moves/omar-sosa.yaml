@@ -1,0 +1,31 @@
+person: omar-sosa
+moves:
+  - from: havana
+    to: quito
+    left: "1993"
+    until: "1995"
+    kind: home
+    what: "Moves to Ecuador and forms a group."
+    sources: [wmc-sosa, wp-omar-sosa]
+  - from: quito
+    to: spain
+    left: "1995"
+    until: "1995"
+    kind: long stay
+    what: "Joins a group in Palma de Mallorca."
+    sources: [wmc-sosa, wp-omar-sosa]
+  - from: spain
+    to: san-francisco
+    left: "1995-12"
+    until: "1999"
+    certainty: about
+    kind: home
+    what: "Moves to California and records his first albums. The end is our guess."
+    sources: [wmc-sosa, wp-omar-sosa]
+  - from: san-francisco
+    to: spain
+    left: "1999"
+    certainty: about
+    kind: home
+    what: "Settles in Barcelona. The sources give no year."
+    sources: [wmc-sosa, wp-omar-sosa]

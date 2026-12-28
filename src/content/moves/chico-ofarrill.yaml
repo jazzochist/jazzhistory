@@ -1,0 +1,29 @@
+person: chico-ofarrill
+moves:
+  - from: havana
+    to: new-york
+    left: "1948"
+    kind: home
+    what: "Goes to New York to study and to write for bands."
+    sources: [wp-chico-ofarrill, it-ofarrill, bowers-ofarrill]
+  - from: new-york
+    to: havana
+    left: "1955"
+    until: "1957"
+    certainty: about
+    kind: long stay
+    what: "Goes home to Cuba."
+    sources: [mathieson-ofarrill]
+  - from: havana
+    to: mexico
+    left: "1957"
+    until: "1965"
+    kind: long stay
+    what: "Lives in Mexico, and gives concerts in the capital."
+    sources: [wp-chico-ofarrill, mathieson-ofarrill]
+  - from: mexico
+    to: new-york
+    left: "1965"
+    kind: home
+    what: "Comes back, and writes for television."
+    sources: [wp-chico-ofarrill, it-ofarrill, mathieson-ofarrill, bowers-ofarrill]

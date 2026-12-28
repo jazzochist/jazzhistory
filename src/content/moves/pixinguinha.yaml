@@ -1,0 +1,17 @@
+person: pixinguinha
+moves:
+  - from: rio-de-janeiro
+    to: paris
+    left: "1922-02"
+    until: "1922-08"
+    kind: tour
+    what: "Plays for six months in Paris with the Oito Batutas."
+    why: "A patron paid, to show Paris the music of Brazil."
+    sources: [bastos-batutas, wp-pixinguinha]
+  - from: rio-de-janeiro
+    to: buenos-aires
+    left: "1922-11"
+    until: "1923-04"
+    kind: tour
+    what: "Plays in theaters, and records for Victor."
+    sources: [bastos-batutas, wp-pixinguinha]

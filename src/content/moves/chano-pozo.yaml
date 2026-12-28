@@ -1,0 +1,18 @@
+person: chano-pozo
+moves:
+  - from: havana
+    to: new-york
+    left: "1947-01"
+    certainty: about
+    kind: home
+    what: "Comes because the singer Miguelito Valdés told him to."
+    why: "He hoped for a better life."
+    sources: [aaj-pozo, wp-chano-pozo]
+  - from: new-york
+    to: stockholm
+    left: "1948-01"
+    until: "1948"
+    certainty: about
+    kind: tour
+    what: "Tours Europe with Dizzy Gillespie. Stockholm stands here for the whole tour."
+    sources: [aaj-pozo, wp-manteca]

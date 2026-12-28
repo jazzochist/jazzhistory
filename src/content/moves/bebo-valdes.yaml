@@ -1,0 +1,17 @@
+person: bebo-valdes
+moves:
+  - from: havana
+    to: mexico
+    left: "1960-10"
+    until: "1962"
+    certainty: about
+    kind: long stay
+    what: "Goes for a three-month job and does not come back."
+    why: "He left after the revolution."
+    sources: [jwa-valdes, npr-bebo, wp-bebo-valdes]
+  - from: mexico
+    to: stockholm
+    left: "1963"
+    kind: home
+    what: "Meets his wife on a tour, and stays."
+    sources: [wp-bebo-valdes, univ-bebo]

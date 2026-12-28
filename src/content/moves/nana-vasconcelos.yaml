@@ -1,0 +1,33 @@
+person: nana-vasconcelos
+moves:
+  - from: recife
+    to: rio-de-janeiro
+    left: "1966"
+    certainty: about
+    kind: home
+    what: "Moves to Rio to work with Milton Nascimento."
+    sources: [fordham-nana]
+  - from: rio-de-janeiro
+    to: new-york
+    left: "1971"
+    until: "1972"
+    certainty: about
+    kind: tour
+    what: "Records with Gato Barbieri."
+    sources: [fordham-nana]
+  - from: new-york
+    to: paris
+    left: "1973"
+    until: "1975"
+    certainty: about
+    kind: long stay
+    what: "Stays in Paris after a tour, and works in a children’s hospital."
+    sources: [fordham-nana]
+  - from: rio-de-janeiro
+    to: norway
+    left: "1976"
+    until: "1976"
+    certainty: about
+    kind: service
+    what: "Records Dança das Cabeças in Oslo."
+    sources: [fordham-nana, ascoa-gismonti]

@@ -1,0 +1,17 @@
+person: paquito-d-rivera
+moves:
+  - from: havana
+    to: spain
+    left: "1980-05"
+    until: "1980"
+    kind: long stay
+    what: "Asks for asylum at the American embassy while on tour."
+    why: "He was unhappy with the limits put on his music."
+    sources: [si-drivera, nea-drivera, wp-paquito-d-rivera]
+  - from: spain
+    to: new-york
+    left: "1980"
+    certainty: about
+    kind: home
+    what: "Arrives about six months later."
+    sources: [si-drivera, wp-paquito-d-rivera]

@@ -16,7 +16,7 @@ ties:
   - { to: dave-holland, year: 1970, how: "They were in Davis's band.", source: wp-dave-holland }
 sources: [wp-airto-moreira, st-airto-moreira, st-flora-purim, wp-flora-purim, wp-dave-holland]
 ---
-Airto came from a family of healers, and grew up in Curitiba in the south of Brazil. [@wp-airto-moreira, st-airto-moreira] He had his own radio show as a boy, and was a professional musician at thirteen. [@st-airto-moreira, wp-airto-moreira] At sixteen he went to São Paulo. [@st-airto-moreira] In 1967 he made a record with Hermeto Pascoal in a group called Quarteto Novo. [@wp-airto-moreira]
+Airto came from a family of healers, and grew up in Curitiba in the south of Brazil. [@wp-airto-moreira, st-airto-moreira] He had his own radio show as a boy, and was a professional musician at thirteen. [@st-airto-moreira, wp-airto-moreira] At sixteen he went to São Paulo. [@st-airto-moreira] In 1967 he made a record with [[people/hermeto-pascoal|Hermeto Pascoal]] in a group called Quarteto Novo. [@wp-airto-moreira]
 
 He met [[people/flora-purim|Flora Purim]] in 1965, and followed her when she went to the United States. [@st-airto-moreira] In New York the bassist Walter Booker introduced him to [[people/joe-zawinul|Joe Zawinul]], and Zawinul told [[people/miles-davis|Miles Davis]] about him. [@wp-airto-moreira] He was with Davis for about two years. [@wp-airto-moreira, st-airto-moreira]
 

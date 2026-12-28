@@ -1,0 +1,32 @@
+person: joao-donato
+moves:
+  - to: rio-de-janeiro
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Comes with his family from Acre, at eleven."
+    sources: [wbgo-donato]
+  - from: rio-de-janeiro
+    to: los-angeles
+    left: "1959"
+    until: "1961"
+    certainty: about
+    kind: long stay
+    what: "Goes to play at Lake Tahoe, and then in Los Angeles."
+    why: "He could not find work at home."
+    sources: [wbgo-donato, wp-joao-donato]
+  - from: los-angeles
+    to: new-york
+    left: "1961"
+    until: "1964"
+    certainty: about
+    kind: long stay
+    what: "Plays trombone with Tito Puente and Eddie Palmieri. The years are close, not certain."
+    sources: [wbgo-donato, wp-joao-donato]
+  - from: los-angeles
+    to: rio-de-janeiro
+    left: "1973"
+    certainty: about
+    kind: home
+    what: "Goes home, and works with Gal Costa. The year is our guess."
+    sources: [wp-joao-donato]

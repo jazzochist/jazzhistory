@@ -1,0 +1,32 @@
+person: mongo-santamaria
+moves:
+  - from: havana
+    to: mexico
+    left: "1948"
+    until: "1950"
+    certainty: about
+    kind: long stay
+    what: "Works in Mexico at the end of the 1940s."
+    sources: [wp-mongo-santamaria, bp-mongo, it-mongo]
+  - from: mexico
+    to: new-york
+    left: "1950"
+    kind: home
+    what: "Moves to New York and joins Tito Puente."
+    sources: [wp-mongo-santamaria, it-mongo, bp-mongo]
+  - from: new-york
+    to: san-francisco
+    left: "1957"
+    until: "1962"
+    certainty: about
+    kind: long stay
+    what: "Joins Cal Tjader in California. San Francisco stands here for the state."
+    why: "He had fallen out with Tito Puente."
+    sources: [wp-mongo-santamaria, bp-mongo]
+  - from: san-francisco
+    to: new-york
+    left: "1962"
+    certainty: about
+    kind: home
+    what: "Goes back and leads his own band."
+    sources: [bp-mongo]

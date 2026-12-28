@@ -1,0 +1,14 @@
+person: moacir-santos
+moves:
+  - to: rio-de-janeiro
+    left: "1948"
+    kind: home
+    what: "Comes to play the saxophone at the Rádio Nacional."
+    sources: [bdf-moacir, opcao-moacir]
+  - from: rio-de-janeiro
+    to: los-angeles
+    left: "1967"
+    kind: home
+    what: "Moves to Pasadena, and teaches at home."
+    why: "He hoped to write music for films."
+    sources: [wp-moacir-santos, bdf-moacir, opcao-moacir]

@@ -1,0 +1,15 @@
+person: arturo-sandoval
+moves:
+  - from: havana
+    to: italy
+    left: "1990"
+    until: "1990"
+    kind: tour
+    what: "Asks for asylum during a tour with Dizzy Gillespie."
+    sources: [ency-sandoval, sltrib-sandoval, cbs-sandoval]
+  - from: italy
+    to: miami
+    left: "1990"
+    kind: home
+    what: "Settles in Miami with his wife and son."
+    sources: [ency-sandoval]

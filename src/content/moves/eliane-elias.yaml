@@ -1,0 +1,16 @@
+person: eliane-elias
+moves:
+  - from: sao-paulo
+    to: paris
+    left: "1981"
+    until: "1981"
+    kind: tour
+    what: "Tours Europe, and meets Eddie Gomez."
+    sources: [ency-elias]
+  - from: sao-paulo
+    to: new-york
+    left: "1981"
+    certainty: about
+    kind: home
+    what: "Moves to New York."
+    sources: [wp-eliane-elias, ency-elias]

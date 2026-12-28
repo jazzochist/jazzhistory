@@ -1,0 +1,15 @@
+person: sergio-mendes
+moves:
+  - from: rio-de-janeiro
+    to: new-york
+    left: "1962-11"
+    until: "1962"
+    kind: tour
+    what: "Plays at Carnegie Hall."
+    sources: [wp-sergio-mendes, it-mendes]
+  - from: rio-de-janeiro
+    to: los-angeles
+    left: "1964"
+    kind: home
+    what: "Moves to California."
+    sources: [wp-sergio-mendes, it-mendes]

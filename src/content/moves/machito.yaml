@@ -1,0 +1,16 @@
+person: machito
+moves:
+  - from: havana
+    to: new-york
+    left: "1937-10"
+    kind: home
+    what: "Comes as a singer, and stays."
+    sources: [ency-machito, nmaahc-machito, wp-machito]
+  - from: new-york
+    to: london
+    left: "1982-02"
+    until: "1984"
+    certainty: about
+    kind: long stay
+    what: "Makes London the base for the band’s European tours."
+    sources: [wp-machito]
