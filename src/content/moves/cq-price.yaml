@@ -1,0 +1,16 @@
+person: cq-price
+moves:
+  - from: waco
+    to: oklahoma-city
+    left: "1931"
+    certainty: about
+    kind: home
+    what: "Goes to Oklahoma City in the early 1930s."
+    sources: [dale-price]
+  - from: new-york
+    to: buffalo
+    left: "1950"
+    certainty: about
+    kind: home
+    what: "Basie’s big band breaks up, and he takes a job with the Post Office."
+    sources: [dale-price]

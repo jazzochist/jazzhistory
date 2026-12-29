@@ -1,0 +1,17 @@
+person: frankie-dunlop
+moves:
+  - from: buffalo
+    to: korea
+    left: "1952"
+    until: "1955"
+    certainty: about
+    kind: service
+    what: "Drafted into the Army."
+    sources: [siegel-dunlop, wp-frankie-dunlop]
+  - from: buffalo
+    to: new-york
+    left: "1955"
+    certainty: about
+    kind: home
+    what: "Goes to New York when he is out of the Army."
+    sources: [siegel-dunlop]

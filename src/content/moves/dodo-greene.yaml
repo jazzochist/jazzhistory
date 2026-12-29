@@ -1,0 +1,15 @@
+person: dodo-greene
+moves:
+  - from: buffalo
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Joins Cab Calloway’s show."
+    sources: [wp-dodo-greene, ucb-greene, bmhof-greene]
+  - from: new-york
+    to: buffalo
+    left: "1984"
+    certainty: about
+    kind: home
+    what: "Goes home to retire at about sixty, and is soon singing again."
+    sources: [ucb-greene, bmhof-greene]

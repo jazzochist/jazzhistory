@@ -1,0 +1,9 @@
+person: oscar-valdambrini
+moves:
+  - from: turin
+    to: milan
+    left: "1954"
+    certainty: about
+    kind: home
+    what: "Leads a group with Gianni Basso."
+    sources: [fs-basso]

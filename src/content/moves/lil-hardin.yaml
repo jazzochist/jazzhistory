@@ -26,3 +26,11 @@ moves:
     kind: long stay
     what: Studies classical piano.
     sources: [ebsco-hardin]
+  - from: chicago
+    to: buffalo
+    left: "1933"
+    until: "1935"
+    certainty: about
+    kind: long stay
+    what: "Leads the band at the Little Harlem."
+    sources: [bpl-little-harlem, aaj-groove-town]

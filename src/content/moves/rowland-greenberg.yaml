@@ -1,0 +1,16 @@
+person: rowland-greenberg
+moves:
+  - from: oslo
+    to: london
+    left: "1938"
+    until: "1939"
+    kind: long stay
+    what: "Goes to England to play."
+    sources: [snl-greenberg, wp-rowland-greenberg]
+  - from: oslo
+    to: sweden
+    left: "1950"
+    until: "1950"
+    kind: tour
+    what: "Tours with Charlie Parker."
+    sources: [snl-greenberg, wp-rowland-greenberg]

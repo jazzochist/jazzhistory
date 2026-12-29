@@ -1,0 +1,16 @@
+person: don-menza
+moves:
+  - from: buffalo
+    to: munich
+    left: "1964"
+    until: "1968"
+    kind: long stay
+    what: "Answers a bandleader in Munich, and stays four years in his studio band."
+    sources: [jazzprof-menza, wp-don-menza]
+  - from: munich
+    to: los-angeles
+    left: "1968"
+    certainty: about
+    kind: home
+    what: "Joins Buddy Rich, and then settles in California."
+    sources: [wp-don-menza, jazzprof-menza]

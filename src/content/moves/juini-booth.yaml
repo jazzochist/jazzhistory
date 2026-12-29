@@ -1,0 +1,21 @@
+person: juini-booth
+moves:
+  - from: buffalo
+    to: new-york
+    left: "1966"
+    kind: home
+    what: "Goes to New York from high school."
+    sources: [bmhof-booth, wp-juini-booth, notreble-booth]
+  - from: new-york
+    to: japan
+    left: "1974"
+    until: "1974"
+    kind: tour
+    what: "Tours and records in Japan."
+    sources: [bmhof-booth, wp-juini-booth]
+  - from: new-york
+    to: buffalo
+    left: "1976"
+    kind: home
+    what: "Leaves McCoy Tyner, and moves back."
+    sources: [bmhof-booth, wp-juini-booth]

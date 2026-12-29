@@ -1,0 +1,9 @@
+person: sam-falzone
+moves:
+  - from: buffalo
+    to: washington
+    left: "1955"
+    certainty: about
+    kind: service
+    what: "Plays in the Air Force Band in the 1950s."
+    sources: [jazztimes-falzone]

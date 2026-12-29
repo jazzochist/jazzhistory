@@ -1,0 +1,21 @@
+person: wade-legge
+moves:
+  - to: buffalo
+    left: "1934"
+    certainty: about
+    kind: home
+    what: "His parents, both musicians, move to Buffalo."
+    sources: [wp-wade-legge]
+  - from: buffalo
+    to: new-york
+    left: "1954"
+    certainty: about
+    kind: home
+    what: "Leaves Gillespie, and plays on records in New York."
+    sources: [wp-wade-legge]
+  - from: new-york
+    to: buffalo
+    left: "1959"
+    kind: home
+    what: "Goes home."
+    sources: [wp-wade-legge]

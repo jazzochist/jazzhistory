@@ -18,7 +18,7 @@ sources: [wp-thad-jones, st-thad-jones, lex-thad-jones, local-vanguard]
 ---
 He was the middle one of three famous brothers, between the pianist [[people/hank-jones|Hank Jones]] and the drummer [[people/elvin-jones|Elvin Jones]]. [@wp-thad-jones] He taught himself, turned professional at sixteen, and played in Army bands during the war. [@wp-thad-jones]
 
-[[people/count-basie|Count Basie]] hired him in May 1954. [@wp-thad-jones] He is the soloist on "April in Paris" and "Shiny Stockings", and wrote some two dozen pieces and arrangements for the band. [@wp-thad-jones] He left in 1963. [@wp-thad-jones] In 1965 he and the drummer Mel Lewis put together an orchestra of New York studio players. From February 1966 it played at the Village Vanguard. [@wp-thad-jones] He wrote the ballad "A Child Is Born". [@st-thad-jones]
+[[people/count-basie|Count Basie]] hired him in May 1954. [@wp-thad-jones] He is the soloist on "April in Paris" and "Shiny Stockings", and wrote some two dozen pieces and arrangements for the band. [@wp-thad-jones] He left in 1963. [@wp-thad-jones] In 1965 he and the drummer [[people/mel-lewis|Mel Lewis]] put together an orchestra of New York studio players. From February 1966 it played at the Village Vanguard. [@wp-thad-jones] He wrote the ballad "A Child Is Born". [@st-thad-jones]
 
 ## Copenhagen
 

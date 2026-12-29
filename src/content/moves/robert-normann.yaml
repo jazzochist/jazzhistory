@@ -1,0 +1,8 @@
+person: robert-normann
+moves:
+  - to: oslo
+    left: "1938"
+    certainty: about
+    kind: home
+    what: "Comes to the city and joins the swing bands."
+    sources: [wp-robert-normann]

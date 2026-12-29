@@ -1,0 +1,9 @@
+person: sidsel-endresen
+moves:
+  - from: london
+    to: oslo
+    left: "1976"
+    certainty: about
+    kind: home
+    what: "Comes back from Britain and starts to sing."
+    sources: [wp-sidsel-endresen]

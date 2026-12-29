@@ -1,0 +1,9 @@
+person: mike-migliore
+moves:
+  - from: buffalo
+    to: new-york
+    left: "1981"
+    certainty: about
+    kind: home
+    what: "Joins the New York union."
+    sources: [allegro-migliore]

@@ -19,7 +19,7 @@ sources: [wp-don-cherry, st-don-cherry, wp-albert-ayler]
 ---
 Cherry's mother was of Choctaw descent, and his father ran a club in Oklahoma City. [@wp-don-cherry] When he was four they moved to Watts, in Los Angeles, and his father worked behind the bar at the Plantation Club. [@wp-don-cherry, st-don-cherry] He met [[people/ornette-coleman|Ornette Coleman]] in a record store there when he was seventeen. [@st-don-cherry]
 
-He went east with Coleman in 1959, to the summer school at Lenox and then to the Five Spot in New York. [@st-don-cherry] He made seven records with him before he left in 1961. [@st-don-cherry] He toured with [[people/sonny-rollins|Sonny Rollins]], and helped to start the New York Contemporary Five with [[people/archie-shepp|Archie Shepp]]. [@st-don-cherry, wp-don-cherry] In Europe with [[people/albert-ayler|Albert Ayler]] he met the Argentine saxophonist Gato Barbieri, and in 1965 they made *Complete Communion*. [@wp-don-cherry, st-don-cherry]
+He went east with Coleman in 1959, to the summer school at Lenox and then to the Five Spot in New York. [@st-don-cherry] He made seven records with him before he left in 1961. [@st-don-cherry] He toured with [[people/sonny-rollins|Sonny Rollins]], and helped to start the New York Contemporary Five with [[people/archie-shepp|Archie Shepp]]. [@st-don-cherry, wp-don-cherry] In Europe with [[people/albert-ayler|Albert Ayler]] he met the Argentine saxophonist [[people/gato-barbieri|Gato Barbieri]], and in 1965 they made *Complete Communion*. [@wp-don-cherry, st-don-cherry]
 
 ## Tågarp
 

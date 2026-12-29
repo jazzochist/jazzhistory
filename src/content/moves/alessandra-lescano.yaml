@@ -1,0 +1,7 @@
+person: alessandra-lescano
+moves:
+  - to: turin
+    left: "1935"
+    kind: home
+    what: "Arrives with an acrobatic act, and is taught to sing for the radio."
+    sources: [wp-trio-lescano]

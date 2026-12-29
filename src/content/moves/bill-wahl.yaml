@@ -1,0 +1,9 @@
+person: bill-wahl
+moves:
+  - from: buffalo
+    to: cleveland
+    left: "1978"
+    certainty: about
+    kind: home
+    what: "Goes with his magazine to Cleveland."
+    sources: [ub-jazz-report, dale-revival]

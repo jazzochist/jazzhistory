@@ -1,0 +1,7 @@
+person: renato-sellani
+moves:
+  - to: milan
+    left: "1954"
+    kind: home
+    what: "Joins the quintet of Basso and Valdambrini."
+    sources: [avvenire-sellani, wp-renato-sellani]

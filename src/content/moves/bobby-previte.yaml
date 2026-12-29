@@ -1,0 +1,8 @@
+person: bobby-previte
+moves:
+  - from: buffalo
+    to: new-york
+    left: "1979"
+    kind: home
+    what: "Goes downtown, to John Zorn’s crowd."
+    sources: [wp-bobby-previte, chronogram-previte]

@@ -1,0 +1,8 @@
+person: pappy-martin
+moves:
+  - to: niagara-falls
+    left: "1935"
+    certainty: about
+    kind: home
+    what: "The family comes north from Asheville."
+    sources: [cma-pappy]

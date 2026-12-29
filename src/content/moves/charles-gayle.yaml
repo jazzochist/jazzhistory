@@ -1,0 +1,9 @@
+person: charles-gayle
+moves:
+  - from: buffalo
+    to: new-york
+    left: "1973"
+    certainty: about
+    kind: home
+    what: "Gives up his job at the university, and goes to New York to play."
+    sources: [nyt-gayle, downbeat-gayle, wp-charles-gayle]

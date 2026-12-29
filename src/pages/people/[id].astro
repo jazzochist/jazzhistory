@@ -22,14 +22,14 @@ const ties = tiesOf(person.id);
 const checks = checksAbout(person.id);
 const listen = data.listen.map((l) => ({ ...l, recording: get(l.to) }));
 const others = recordings.filter((r) => r.data.players.some((p) => p.person?.id === person.id) && !listen.some((l) => l.to.id === r.id));
-const life = (l: typeof data.born) => `${withDoubt(l.date, l.certainty)}${l.place ? `, ${l.place}` : ''}`;
+const life = (l: typeof data.born) => [l.date && withDoubt(l.date, l.certainty), l.place].filter(Boolean).join(', ') || 'on a date we have not found';
 ---
 <Base title={data.name} description={data.line} kind="Person">
   <div class="split sky">
     <div class="hero">
       <h1 data-pagefind-weight="10">{data.name}</h1>
       <p>{data.line}</p>
-      <p class="facts">{data.does}.<br />Born {life(data.born)}.{data.died && <><br />Died {life(data.died)}.</>}</p>
+      <p class="facts">{data.does}.<br />Born {!data.born.date && data.born.place && 'in '}{life(data.born)}.{data.died && <><br />Died {life(data.died)}.</>}</p>
     </div>
     <PersonArt person={person} />
   </div>

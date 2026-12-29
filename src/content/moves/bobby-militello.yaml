@@ -1,0 +1,17 @@
+person: bobby-militello
+moves:
+  - from: buffalo
+    to: los-angeles
+    left: "1982"
+    until: "1991"
+    certainty: about
+    kind: long stay
+    what: "Moves west after joining Dave Brubeck, and plays in the big bands."
+    sources: [jack-militello, wp-bobby-militello]
+  - from: los-angeles
+    to: buffalo
+    left: "1991"
+    certainty: about
+    kind: home
+    what: "Moves home."
+    sources: [jack-militello]

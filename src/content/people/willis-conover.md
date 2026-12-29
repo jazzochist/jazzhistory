@@ -4,7 +4,7 @@ sort: Conover, Willis
 line: "The best-known American in Eastern Europe was a jazz disc jockey that America had never heard of."
 does: "Broadcaster"
 group: Keepers
-born: { date: "1920-12-18", place: "Buffalo" }
+born: { date: "1920-12-18", place: "Buffalo, New York" }
 died: { date: "1996-05-17", place: "Alexandria, Virginia" }
 active: [1940, 1996]
 ties:

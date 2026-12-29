@@ -1,0 +1,9 @@
+person: stefano-bollani
+moves:
+  - from: milan
+    to: florence
+    left: "1978"
+    certainty: about
+    kind: home
+    what: "Grows up there, and starts at the conservatory at six."
+    sources: [wp-stefano-bollani]

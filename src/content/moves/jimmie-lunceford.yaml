@@ -15,6 +15,12 @@ moves:
     what: "Takes his former pupils on the road."
     sources: [bakers-jimmie-lunceford]
   - from: cleveland
+    to: buffalo
+    left: "1931"
+    kind: long stay
+    what: "Builds his band up again, and plays at the Little Harlem."
+    sources: [bpl-little-harlem, aaj-groove-town]
+  - from: buffalo
     to: new-york
     left: "1933-09"
     kind: home

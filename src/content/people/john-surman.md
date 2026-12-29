@@ -16,4 +16,4 @@ Surman comes from Devon, and was first noticed in Mike Westbrook's band in the m
 
 In 1969 he formed The Trio with two Americans who were living in Europe, Barre Phillips and Stu Martin. [@wp-john-surman] He played with [[people/stan-tracey|Stan Tracey]] as well. [@bbcmm-tracey] S.O.S., a few years later, was one of the first jazz groups made only of saxophones. [@wp-john-surman]
 
-In 1972 he began to record alone, one instrument over another, with synthesizers underneath. [@wp-john-surman] He has worked with [[people/jack-dejohnette|Jack DeJohnette]] and with the Norwegian singer Karin Krog, and folk tunes often turn up in what he writes. [@wp-john-surman]
+In 1972 he began to record alone, one instrument over another, with synthesizers underneath. [@wp-john-surman] He has worked with [[people/jack-dejohnette|Jack DeJohnette]] and with the Norwegian singer [[people/karin-krog|Karin Krog]], and folk tunes often turn up in what he writes. [@wp-john-surman]

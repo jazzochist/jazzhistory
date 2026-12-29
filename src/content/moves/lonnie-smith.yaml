@@ -1,0 +1,9 @@
+person: lonnie-smith
+moves:
+  - from: buffalo
+    to: new-york
+    left: "1964"
+    certainty: disputed
+    kind: home
+    what: "Leaves the Pine Grill for New York, and joins George Benson."
+    sources: [nea-lonnie-smith, wp-lonnie-smith]

@@ -1,0 +1,15 @@
+person: enrico-rava
+moves:
+  - from: italy
+    to: new-york
+    left: "1967"
+    until: "1978"
+    kind: long stay
+    what: "Follows Steve Lacy, and stays for about ten years."
+    sources: [henkin-rava, deluke-rava]
+  - from: new-york
+    to: italy
+    left: "1978"
+    kind: home
+    what: "Moves back."
+    sources: [deluke-rava]

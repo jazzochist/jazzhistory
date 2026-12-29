@@ -28,7 +28,8 @@ const people = defineCollection({
     line: z.string(),
     does: z.string(),
     group: z.enum(['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders', 'Keepers']),
-    born: life,
+    // The date is left out when nobody has published one. We say so on the page and do not guess.
+    born: life.partial({ date: true }),
     died: life.optional(), // left out while the musician is living
     active: z.tuple([z.number().int(), z.number().int()]),
     bands: z.array(reference('bands')).default([]),

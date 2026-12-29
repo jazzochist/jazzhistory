@@ -1,0 +1,13 @@
+person: natalino-otto
+moves:
+  - to: new-york
+    left: "1935"
+    kind: long stay
+    what: "Sings for an Italian-language radio station."
+    sources: [wp-natalino-otto]
+  - from: new-york
+    to: italy
+    left: "1937"
+    kind: home
+    what: "Comes back with swing. The radio will not have it."
+    sources: [wp-natalino-otto]

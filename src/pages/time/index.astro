@@ -9,14 +9,16 @@ const DEFAULT_ERA = 'chicago-twenties';
 const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id === id)).map((e) => e.id).join(' ');
 const x = (y: number) => `${(((y - START) / (END - START)) * 100).toFixed(2)}%`;
 const w = (n: number) => `${((n / (END - START)) * 100).toFixed(2)}%`;
+/** Without a date of birth, the line starts where the work does. */
+const startOf = (d: (typeof people)[number]['data']) => (d.born.date ? year(d.born.date) : d.active[0]);
 const ticks = [1880, 1900, 1920, 1940, 1960, 1980, 2000, 2020];
 const groups = ['Brass', 'Reeds', 'Piano', 'Rhythm', 'Voice', 'Leaders', 'Keepers']
-  .map((name) => ({ name, members: people.filter((p) => p.data.group === name).sort((a, b) => year(a.data.born.date) - year(b.data.born.date)) }))
+  .map((name) => ({ name, members: people.filter((p) => p.data.group === name).sort((a, b) => startOf(a.data) - startOf(b.data)) }))
   .filter((g) => g.members.length);
 const details = Object.fromEntries(
   people.map((p) => [p.id, {
     name: p.data.name,
-    facts: `${p.data.does}. ${lifespan(p.data.born.date, p.data.died?.date)}`,
+    facts: [p.data.does, lifespan(p.data.born.date, p.data.died?.date)].filter(Boolean).join('. '),
     line: p.data.line,
     ties: tiesOf(p.id).map((t) => ({ id: t.other.id, year: t.year, name: t.other.data.name, how: t.how })),
   }]),
@@ -36,7 +38,7 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
             <button type="button" data-id={id} data-eras={erasOf(id)} aria-pressed="false">
               <span class="name">{data.name}</span>
               <span class="track">
-                <i class="life" style={`left:${x(year(data.born.date))};width:${w((data.died ? year(data.died.date) : END) - year(data.born.date))}`} />
+                <i class="life" style={`left:${x(startOf(data))};width:${w((data.died ? year(data.died.date) : END) - startOf(data))}`} />
                 <i class="work" style={`left:${x(data.active[0])};width:${w(Math.max(data.active[1] - data.active[0], 0.6))}`} />
               </span>
             </button>

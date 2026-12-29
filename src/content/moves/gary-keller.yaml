@@ -1,0 +1,9 @@
+person: gary-keller
+moves:
+  - from: buffalo
+    to: miami
+    left: "1978"
+    certainty: about
+    kind: home
+    what: "Goes to Miami to study, and stays to teach."
+    sources: [wp-gary-keller, miami-keller]

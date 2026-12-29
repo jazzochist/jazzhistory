@@ -1,0 +1,21 @@
+person: bjarne-nerem
+moves:
+  - from: oslo
+    to: stockholm
+    left: "1947"
+    until: "1949"
+    kind: long stay
+    what: "Plays with Thore Jederby, and hears bebop."
+    sources: [snl-nerem, wp-bjarne-nerem]
+  - from: oslo
+    to: stockholm
+    left: "1952"
+    kind: home
+    what: "Joins Simon Brehm’s band and stays for twenty years."
+    sources: [snl-nerem, wp-bjarne-nerem]
+  - from: stockholm
+    to: oslo
+    left: "1973"
+    kind: home
+    what: "Moves home, and leads quartets."
+    sources: [snl-nerem, wp-bjarne-nerem]

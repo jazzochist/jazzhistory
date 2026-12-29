@@ -1,0 +1,21 @@
+person: mel-lewis
+moves:
+  - from: buffalo
+    to: new-york
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Plays the Savoy with Lenny Lewis, and joins Boyd Raeburn."
+    sources: [schoenberg-mel-lewis, nja-mel-lewis]
+  - from: new-york
+    to: los-angeles
+    left: "1957"
+    kind: home
+    what: "Works with Terry Gibbs and Gerald Wilson, and in the studios."
+    sources: [pas-mel-lewis, wp-mel-lewis]
+  - from: los-angeles
+    to: new-york
+    left: "1963"
+    kind: home
+    what: "Comes back to play with Gerry Mulligan."
+    sources: [pas-mel-lewis, wp-mel-lewis, schoenberg-mel-lewis]
