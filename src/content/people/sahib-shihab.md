@@ -20,6 +20,6 @@ He was born Edmund Gregory. He was among the first jazz musicians to become a Mu
 
 He came to Europe with Quincy Jones's orchestra in 1959 and stayed, tired of racial politics in the United States. [@wp-sahib-shihab] He settled in Stockholm first, one of several Americans who came to live in Sweden in those years. [@wp-sahib-shihab, caprice-9] Then he moved to Copenhagen, [[checks/shihab-copenhagen|in 1964 by most accounts]]. [@wp-sahib-shihab]
 
-He wrote for radio orchestras, films and the theater, and made a ballet out of Hans Christian Andersen's "The Red Shoes". [@wp-sahib-shihab] From 1961 he was in the Clarke-Boland Big Band, which [[people/kenny-clarke|Kenny Clarke]] led with the Belgian pianist Francy Boland, for as long as it lasted. [@wp-sahib-shihab]
+He wrote for radio orchestras, films and the theater, and made a ballet out of Hans Christian Andersen's "The Red Shoes". [@wp-sahib-shihab] From 1961 he was in the Clarke-Boland Big Band, which [[people/kenny-clarke|Kenny Clarke]] led with the Belgian pianist [[people/francy-boland|Francy Boland]], for as long as it lasted. [@wp-sahib-shihab]
 
 He went home in 1973, came back to Copenhagen in 1976, and ran a record label with [[people/kenny-drew|Kenny Drew]]. [@wp-sahib-shihab] In his last years he divided his time between Copenhagen and New York, and taught at Rutgers. [@wp-sahib-shihab]

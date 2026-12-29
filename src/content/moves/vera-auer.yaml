@@ -1,0 +1,14 @@
+person: vera-auer
+moves:
+  - from: vienna
+    to: frankfurt
+    left: "1954"
+    kind: home
+    what: "Moves to Germany."
+    sources: [wp-vera-auer]
+  - from: frankfurt
+    to: new-york
+    left: "1960"
+    kind: home
+    what: "Moves to the United States."
+    sources: [wp-vera-auer, prand-feminin]

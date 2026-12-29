@@ -3,7 +3,7 @@ name: "Birmingham, England"
 kind: city
 country: United Kingdom
 continent: Europe
-line: "Shabaka Hutchings had lessons here from Courtney Pine."
+line: "Shabaka Hutchings had lessons here with Courtney Pine."
 column: 98
 sources: [wp-shabaka-hutchings, st-shabaka-hutchings]
 ---

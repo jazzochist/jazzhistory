@@ -1,0 +1,18 @@
+person: robert-goffin
+moves:
+  - from: brussels
+    to: new-york
+    left: "1940"
+    until: "1945"
+    certainty: about
+    kind: home
+    what: "Flees the German army, and lives by writing and lecturing."
+    why: "He had written against Nazi Germany."
+    sources: [wp-robert-goffin]
+  - from: new-york
+    to: brussels
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Goes home, and takes up the law again."
+    sources: [wp-robert-goffin]

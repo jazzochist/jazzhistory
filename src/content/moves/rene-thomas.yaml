@@ -1,0 +1,31 @@
+person: rene-thomas
+moves:
+  - from: liege
+    to: paris
+    left: "1951"
+    certainty: about
+    kind: home
+    what: "Joins the modern players in Paris."
+    sources: [wp-rene-thomas, jib-thomas]
+  - from: paris
+    to: montreal
+    left: "1956"
+    kind: home
+    what: "Moves to Canada."
+    why: "He wanted to be near Bobby Jaspar."
+    sources: [jib-thomas, jj-thomas]
+  - from: montreal
+    to: new-york
+    left: "1958"
+    until: "1961"
+    certainty: about
+    kind: long stay
+    what: "Plays with Sonny Rollins, and records."
+    sources: [jib-thomas, wp-rene-thomas]
+  - from: new-york
+    to: belgium
+    left: "1962"
+    certainty: about
+    kind: home
+    what: "Goes back to Europe."
+    sources: [jib-thomas, jj-thomas]

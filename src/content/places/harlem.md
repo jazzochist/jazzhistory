@@ -4,7 +4,7 @@ kind: district
 in: new-york
 country: United States
 continent: North America
-line: "The biggest Black city in the world, with a piano in every other apartment."
+line: "More of the people who left the South came here than anywhere else, and at night there were 125 places to go."
 sources: [wp-harlem-renaissance, wp-harlem, wp-savoy-ballroom, wp-cotton-club, kenyon-bebop, wp-mintons, wp-great-day]
 ---
 In the 1920s more people who left the South came to Harlem than anywhere else. [@wp-harlem-renaissance] Between Lenox and Seventh Avenues there were more than 125 places to go at night. [@wp-harlem]

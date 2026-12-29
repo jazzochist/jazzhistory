@@ -1,0 +1,15 @@
+person: fritz-pauer
+moves:
+  - from: vienna
+    to: berlin
+    left: "1964"
+    until: "1968"
+    kind: long stay
+    what: "Leads his own groups, and plays for visiting Americans."
+    sources: [ma-pauer, wp-fritz-pauer]
+  - from: vienna
+    to: switzerland
+    left: "1986"
+    kind: home
+    what: "Settles in Switzerland for some years."
+    sources: [wp-fritz-pauer]

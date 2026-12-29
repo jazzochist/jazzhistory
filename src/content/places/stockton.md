@@ -3,7 +3,7 @@ name: "Stockton, California"
 kind: city
 country: United States
 continent: North America
-line: "The Brubeck Institute took a handful of young players here."
+line: "Joel Ross came here to study at the Brubeck Institute."
 column: 11
 sources: [wp-joel-ross, st-joel-ross]
 ---

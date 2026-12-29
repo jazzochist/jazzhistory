@@ -16,7 +16,7 @@ ties:
 checks: [jaspar-birth]
 sources: [wp-bobby-jaspar, st-bobby-jaspar, selmer-jaspar, wp-herbie-mann, wp-chet-baker]
 ---
-Jaspar learned the piano and the clarinet as a boy in Liège. [@wp-bobby-jaspar, st-bobby-jaspar] He trained as a chemical engineer. [@selmer-jaspar] From 1945 he played in the Bob Shots, which soon took up bebop, with the guitarist René Thomas and the alto player Jacques Pelzer. [@st-bobby-jaspar, selmer-jaspar]
+Jaspar learned the piano and the clarinet as a boy in Liège. [@wp-bobby-jaspar, st-bobby-jaspar] He trained as a chemical engineer. [@selmer-jaspar] From 1945 he played in the Bob Shots, which soon took up bebop, with the guitarist [[people/rene-thomas|René Thomas]] and the alto player [[people/jacques-pelzer|Jacques Pelzer]]. [@st-bobby-jaspar, selmer-jaspar]
 
 In 1950 he chose music and moved to Paris. [@wp-bobby-jaspar, st-bobby-jaspar, selmer-jaspar] He became one of the leading modern players there. [@st-bobby-jaspar] In 1954 he married the American singer Blossom Dearie. [@wp-bobby-jaspar]
 

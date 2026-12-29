@@ -1,0 +1,14 @@
+person: fats-sadi
+moves:
+  - from: liege
+    to: paris
+    left: "1950"
+    kind: home
+    what: "Moves to Paris."
+    sources: [wp-fats-sadi, jib-sadi]
+  - from: paris
+    to: brussels
+    left: "1961"
+    kind: home
+    what: "Goes home to Belgium."
+    sources: [wp-fats-sadi, jib-sadi]

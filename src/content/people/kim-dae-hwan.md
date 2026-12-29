@@ -1,7 +1,7 @@
 ---
 name: Kim Dae-hwan
 sort: Kim Dae-hwan
-line: "He held several sticks at once, rode a Harley, and wrote a Buddhist text on a grain of rice."
+line: "He played free jazz, rode a Harley, and wrote a Buddhist text on a grain of rice."
 does: "Drummer and percussionist"
 group: Rhythm
 born: { date: "1933", place: "Incheon, Korea" }

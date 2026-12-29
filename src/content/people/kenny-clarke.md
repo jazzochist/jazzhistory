@@ -17,4 +17,4 @@ With Teddy Hill's band he began to keep time on the ride cymbal and drop sudden 
 
 He was in the Army from 1943 to 1946. [@wp-kenny-clarke, bakers-kenny-clarke] In 1952 he was a founding member of the Modern Jazz Quartet. [@bakers-kenny-clarke, wp-kenny-clarke]
 
-He had lived in Paris from 1949 to 1951. [@wp-kenny-clarke] In 1956 he moved there for good. [@bakers-kenny-clarke, wp-kenny-clarke] He played with visiting Americans, and with the Belgian pianist Francy Boland led a big band that lasted into the early 1970s. [@wp-kenny-clarke, bakers-kenny-clarke]
+He had lived in Paris from 1949 to 1951. [@wp-kenny-clarke] In 1956 he moved there for good. [@bakers-kenny-clarke, wp-kenny-clarke] He played with visiting Americans, and with the Belgian pianist [[people/francy-boland|Francy Boland]] led a big band that lasted into the early 1970s. [@wp-kenny-clarke, bakers-kenny-clarke]

@@ -1,0 +1,14 @@
+person: lou-bennett
+moves:
+  - from: philadelphia
+    to: paris
+    left: "1960"
+    kind: home
+    what: "Moves to Paris, and plays at the Blue Note."
+    sources: [wp-lou-bennett, condouant-bennett]
+  - from: paris
+    to: barcelona
+    left: "1962"
+    kind: tour
+    what: "Plays the first of many summers at the Jamboree."
+    sources: [condouant-bennett]

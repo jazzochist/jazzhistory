@@ -1,0 +1,23 @@
+person: wolfgang-muthspiel
+moves:
+  - from: graz
+    to: boston
+    left: "1986"
+    kind: long stay
+    what: "Studies at Berklee, and joins Gary Burton."
+    sources: [ma-muthspiel, wp-wolfgang-muthspiel]
+  - from: boston
+    to: new-york
+    left: "1990"
+    until: "2002"
+    certainty: about
+    kind: home
+    what: "Lives in New York."
+    sources: [ma-muthspiel, wp-wolfgang-muthspiel]
+  - from: new-york
+    to: vienna
+    left: "2002"
+    certainty: about
+    kind: home
+    what: "Goes home."
+    sources: [ma-muthspiel]

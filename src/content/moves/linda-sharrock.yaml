@@ -1,0 +1,10 @@
+person: linda-sharrock
+moves:
+  - from: new-york
+    to: vienna
+    left: "1986"
+    certainty: about
+    kind: home
+    what: "Settles in Vienna, after a time in Turkey. By 1986 she was recording there."
+    why: "No source gives the year of the move. 1986 is when her records with Wolfgang Puschnig begin."
+    sources: [artdaily-sharrock]

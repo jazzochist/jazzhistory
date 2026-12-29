@@ -1,0 +1,9 @@
+person: toots-thielemans
+moves:
+  - from: brussels
+    to: new-york
+    left: "1952"
+    certainty: disputed
+    kind: home
+    what: "Moves to America. He becomes a citizen in 1957."
+    sources: [wp-toots-thielemans, npr-toots]

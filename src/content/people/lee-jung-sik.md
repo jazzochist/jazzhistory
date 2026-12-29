@@ -1,7 +1,7 @@
 ---
 name: Lee Jung-sik
 sort: Lee Jung-sik
-line: "He bought his first saxophone with the money for the school trip."
+line: "His parents gave him money for school trips. He bought a saxophone."
 does: "Tenor saxophonist"
 group: Reeds
 born: { date: "1961", certainty: about, place: "Hampyeong, South Korea" }

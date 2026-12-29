@@ -1,0 +1,9 @@
+person: friedrich-gulda
+moves:
+  - from: vienna
+    to: new-york
+    left: "1956"
+    until: "1956"
+    kind: tour
+    what: "Leads a band at Birdland, and plays at Newport."
+    sources: [wp-friedrich-gulda, gram-gulda]

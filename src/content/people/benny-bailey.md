@@ -17,4 +17,4 @@ Bailey was in the big band of [[people/dizzy-gillespie|Dizzy Gillespie]] in 1947
 
 He worked in [[places/sweden|Sweden]] with the big band of Harry Arnold. [@wp-benny-bailey, aaj-bailey] In 1959 Quincy Jones came through, and Bailey joined him. [@aaj-bailey, wp-benny-bailey] He saw America again in 1960. It was a short visit, and then he settled in Germany. [@aaj-bailey, wp-benny-bailey]
 
-He was a star of the big band of [[people/kenny-clarke|Kenny Clarke]] and Francy Boland. [@wp-benny-bailey, aaj-bailey] In 1969 he played with Les McCann and Eddie Harris at Montreux. [@wp-benny-bailey] His solo on "Compared to What" is the best-known thing he did. [@aaj-bailey, wp-benny-bailey] In the end he settled in [[places/amsterdam|Amsterdam]]. [@wp-benny-bailey]
+He was a star of the big band of [[people/kenny-clarke|Kenny Clarke]] and [[people/francy-boland|Francy Boland]]. [@wp-benny-bailey, aaj-bailey] In 1969 he played with Les McCann and Eddie Harris at Montreux. [@wp-benny-bailey] His solo on "Compared to What" is the best-known thing he did. [@aaj-bailey, wp-benny-bailey] In the end he settled in [[places/amsterdam|Amsterdam]]. [@wp-benny-bailey]

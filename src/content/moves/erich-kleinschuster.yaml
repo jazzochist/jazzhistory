@@ -1,0 +1,22 @@
+person: erich-kleinschuster
+moves:
+  - from: graz
+    to: newport
+    left: "1958"
+    until: "1958"
+    kind: tour
+    what: "Plays at the festival in the International Youth Band."
+    sources: [wp-erich-kleinschuster, aeiou-kleinschuster]
+  - from: graz
+    to: vienna
+    left: "1958"
+    certainty: about
+    kind: home
+    what: "Joins the orchestra of Johannes Fehring."
+    sources: [aeiou-kleinschuster, wp-erich-kleinschuster]
+  - from: vienna
+    to: graz
+    left: "1981"
+    kind: home
+    what: "Goes home to teach."
+    sources: [wp-erich-kleinschuster, aeiou-kleinschuster]

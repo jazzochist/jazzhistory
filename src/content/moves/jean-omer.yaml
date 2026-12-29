@@ -1,0 +1,9 @@
+person: jean-omer
+moves:
+  - from: brussels
+    to: berlin
+    left: "1942"
+    until: "1942"
+    kind: long stay
+    what: "Plays at the Delphi with his band."
+    sources: [jib-omer]

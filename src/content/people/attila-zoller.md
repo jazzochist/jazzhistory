@@ -14,9 +14,9 @@ ties:
   - { to: albert-mangelsdorff, year: 1968, how: "They shared a group with Lee Konitz.", source: bmc-zoller }
 sources: [wp-attila-zoller, bmc-zoller, vjc-zoller]
 ---
-Zoller's father taught him the violin. [@wp-attila-zoller, bmc-zoller] He played the guitar in the clubs of Budapest after the war. [@wp-attila-zoller, bmc-zoller] In October 1948, days before the border was closed, he crossed the mountains to Austria on foot. [@vjc-zoller, wp-attila-zoller] He became an Austrian, and had a band in [[places/vienna|Vienna]] with Vera Auer. [@wp-attila-zoller, bmc-zoller, vjc-zoller]
+Zoller's father taught him the violin. [@wp-attila-zoller, bmc-zoller] He played the guitar in the clubs of Budapest after the war. [@wp-attila-zoller, bmc-zoller] In October 1948, days before the border was closed, he crossed the mountains to Austria on foot. [@vjc-zoller, wp-attila-zoller] He became an Austrian, and had a band in [[places/vienna|Vienna]] with [[people/vera-auer|Vera Auer]]. [@wp-attila-zoller, bmc-zoller, vjc-zoller]
 
-In the middle of the 1950s he moved to Germany, and played with [[people/jutta-hipp|Jutta Hipp]] and Hans Koller. [@wp-attila-zoller, bmc-zoller] He won the German guitar polls for years. [@vjc-zoller] [[people/oscar-pettiford|Oscar Pettiford]] and [[people/lee-konitz|Lee Konitz]] came through, and told him to go to America. [@wp-attila-zoller, bmc-zoller]
+In the middle of the 1950s he moved to Germany, and played with [[people/jutta-hipp|Jutta Hipp]] and [[people/hans-koller|Hans Koller]]. [@wp-attila-zoller, bmc-zoller] He won the German guitar polls for years. [@vjc-zoller] [[people/oscar-pettiford|Oscar Pettiford]] and [[people/lee-konitz|Lee Konitz]] came through, and told him to go to America. [@wp-attila-zoller, bmc-zoller]
 
 He went in 1959, on a scholarship to the school at [[places/lenox|Lenox]]. [[people/jim-hall|Jim Hall]] taught him there, and his roommate was [[people/ornette-coleman|Ornette Coleman]]. [@wp-attila-zoller, bmc-zoller] He played with [[people/herbie-mann|Herbie Mann]] for three years, [@wp-attila-zoller, bmc-zoller] and in 1968 he shared a group with Konitz and [[people/albert-mangelsdorff|Albert Mangelsdorff]]. [@bmc-zoller]
 
