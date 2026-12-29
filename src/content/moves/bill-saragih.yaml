@@ -1,0 +1,15 @@
+person: bill-saragih
+moves:
+  - to: sydney
+    left: "1980"
+    certainty: about
+    kind: long stay
+    what: "Plays with the Lesmanas. We do not know when he came to Australia."
+    sources: [jp-saragih]
+  - from: sydney
+    to: jakarta
+    left: "1995"
+    certainty: about
+    kind: home
+    what: "Makes an album of his own."
+    sources: [jp-saragih]

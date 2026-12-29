@@ -13,12 +13,35 @@ moves:
     what: "Sails from San Francisco with Jack Carter’s group. From 1929 he plays at the Canidrome."
     sources: [aaj-slowboat]
   - from: shanghai
+    to: jakarta
+    left: "1927"
+    until: "1927"
+    certainty: about
+    kind: tour
+    what: "Plays in Batavia with Jack Carter’s band."
+    sources: [atavist-demon]
+  - from: shanghai
+    to: singapore
+    left: "1935"
+    until: "1935"
+    certainty: about
+    kind: tour
+    what: "Plays at Raffles Hotel in the summer."
+    sources: [atavist-demon]
+  - from: shanghai
     to: mumbai
     left: "1937"
     certainty: disputed
     kind: home
     what: "Takes over the band at the Taj Mahal Hotel, after stays in Singapore and Indonesia."
     sources: [aaj-slowboat, wp-teddy-weatherford]
+  - from: mumbai
+    to: colombo
+    left: "1939-07"
+    until: "1940"
+    kind: long stay
+    what: "Opens at the Galle Face Hotel on 29 July."
+    sources: [atavist-demon]
   - from: mumbai
     to: kolkata
     left: "1941"

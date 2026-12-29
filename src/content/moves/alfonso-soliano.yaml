@@ -1,0 +1,22 @@
+person: alfonso-soliano
+moves:
+  - from: singapore
+    to: kuala-lumpur
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Plays at the Selangor Club, and from 1951 for the radio."
+    sources: [fong-soliano]
+  - from: kuala-lumpur
+    to: bangkok
+    left: "1965"
+    kind: long stay
+    what: "Leaves the radio orchestra after a quarrel over his Western style."
+    sources: [fong-soliano]
+  - from: bangkok
+    to: kuala-lumpur
+    left: "1971"
+    certainty: about
+    kind: home
+    what: "Comes back because a minister asks him."
+    sources: [fong-soliano]

@@ -1,0 +1,16 @@
+person: bhumibol-adulyadej
+moves:
+  - from: lausanne
+    to: bangkok
+    left: "1951"
+    certainty: about
+    kind: home
+    what: "Comes home for good and forms a jazz band."
+    sources: [bkkpost-king, wp-bhumibol-adulyadej]
+  - from: bangkok
+    to: new-york
+    left: "1960"
+    until: "1960"
+    kind: tour
+    what: "On a state visit, plays at Benny Goodman’s house."
+    sources: [bkkpost-king, meridian-goodman, wp-bhumibol-adulyadej]

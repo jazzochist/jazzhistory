@@ -1,0 +1,9 @@
+person: dulce-din
+moves:
+  - from: jakarta
+    to: manila
+    left: "1940"
+    certainty: about
+    kind: home
+    what: "Comes as a child. We do not know the year."
+    sources: [cayabyab-filipina]

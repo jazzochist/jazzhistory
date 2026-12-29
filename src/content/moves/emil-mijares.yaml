@@ -1,0 +1,15 @@
+person: emil-mijares
+moves:
+  - to: manila
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Becomes known on the radio."
+    sources: [cayabyab-filipina, wp-emil-mijares]
+  - from: manila
+    to: los-angeles
+    left: "1988"
+    certainty: about
+    kind: home
+    what: "Moves to the United States."
+    sources: [wp-emil-mijares]

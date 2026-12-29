@@ -1,0 +1,10 @@
+person: johnny-alegre
+moves:
+  - from: manila
+    to: new-york
+    left: "2008"
+    until: "2008"
+    certainty: about
+    kind: tour
+    what: "Records a trio album."
+    sources: [wp-johnny-alegre]

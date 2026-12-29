@@ -1,0 +1,16 @@
+person: dewa-budjana
+moves:
+  - from: bali
+    to: surabaya
+    left: "1976"
+    certainty: about
+    kind: home
+    what: "Goes to school and starts to play in public."
+    sources: [wp-dewa-budjana]
+  - from: surabaya
+    to: jakarta
+    left: "1985"
+    certainty: about
+    kind: home
+    what: "Goes to be a professional, and meets Jack Lesmana."
+    sources: [wp-dewa-budjana]

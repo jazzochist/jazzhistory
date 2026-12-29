@@ -1,0 +1,24 @@
+person: angel-pena
+moves:
+  - from: manila
+    to: tokyo
+    left: "1953"
+    until: "1954"
+    certainty: about
+    kind: long stay
+    what: "Plays in Japan, and takes up the bass."
+    sources: [philstar-pena]
+  - from: manila
+    to: hong-kong
+    left: "1966"
+    until: "1966"
+    certainty: about
+    kind: long stay
+    what: "Lives there with his family and plays in jazz groups."
+    sources: [lehmann-pena]
+  - from: manila
+    to: hawaii
+    left: "1969-03-04"
+    kind: home
+    what: "Joins the Honolulu Symphony."
+    sources: [chronicle-pena, philstar-pena]

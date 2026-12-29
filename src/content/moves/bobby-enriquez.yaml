@@ -1,0 +1,29 @@
+person: bobby-enriquez
+moves:
+  - to: manila
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Runs away from home to play."
+    sources: [wp-bobby-enriquez]
+  - from: manila
+    to: hong-kong
+    left: "1964"
+    certainty: about
+    kind: long stay
+    what: "Plays in Taipei and Hong Kong. We do not know the years."
+    sources: [wp-bobby-enriquez]
+  - from: hong-kong
+    to: hawaii
+    left: "1968"
+    certainty: about
+    kind: long stay
+    what: "Works in Honolulu, and becomes Don Ho’s musical director."
+    sources: [wp-bobby-enriquez]
+  - from: hawaii
+    to: san-francisco
+    left: "1976"
+    until: "1977"
+    kind: long stay
+    what: "Plays with the singer Amapola Cabase."
+    sources: [wp-bobby-enriquez]

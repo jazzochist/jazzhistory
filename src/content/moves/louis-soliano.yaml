@@ -1,0 +1,9 @@
+person: louis-soliano
+moves:
+  - from: singapore
+    to: bangkok
+    left: "1965"
+    certainty: about
+    kind: long stay
+    what: "Plays there, and learns to sing from Anita O’Day. We do not know the years."
+    sources: [desilva-soliano]
