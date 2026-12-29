@@ -24,4 +24,4 @@ He married [[people/ella-fitzgerald|Ella Fitzgerald]] in 1947. They divorced in 
 
 He began to play with [[people/oscar-peterson|Oscar Peterson]] around 1950, and was in his trio until 1965. [@wp-ray-brown, bakers-ray-brown] He also helped to start the group that became the Modern Jazz Quartet, but left before it had that name. [@wp-ray-brown]
 
-He moved to Los Angeles in the mid-1960s and did studio work, and was in the L.A. Four from 1974 to 1982. [@wp-ray-brown] He told a young Canadian pianist, Diana Krall, to come and study there. [@wp-ray-brown] He died in his sleep after a round of golf, before a show in Indianapolis. [@wp-ray-brown]
+He moved to Los Angeles in the mid-1960s and did studio work, and was in the L.A. Four from 1974 to 1982. [@wp-ray-brown] He told a young Canadian pianist, [[people/diana-krall|Diana Krall]], to come and study there. [@wp-ray-brown] He died in his sleep after a round of golf, before a show in Indianapolis. [@wp-ray-brown]

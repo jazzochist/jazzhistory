@@ -1,0 +1,14 @@
+person: lou-hooper
+moves:
+  - to: harlem
+    left: "1921"
+    certainty: about
+    kind: long stay
+    what: "Lives in Harlem, and plays for the blues singers on record."
+    sources: [cen-hooper]
+  - from: harlem
+    to: montreal
+    left: "1933"
+    kind: home
+    what: "Comes back to Canada in 1932, and settles in Montreal the next year."
+    sources: [cen-hooper]

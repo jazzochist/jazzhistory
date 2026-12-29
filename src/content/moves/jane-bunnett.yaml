@@ -1,0 +1,15 @@
+person: jane-bunnett
+moves:
+  - from: toronto
+    to: cuba
+    left: "1982"
+    kind: tour
+    what: "Her first trip to Cuba. Many follow."
+    sources: [cen-jazz, wp-jane-bunnett]
+  - from: toronto
+    to: paris
+    left: "1992"
+    until: "1995"
+    kind: long stay
+    what: "Studies with Steve Lacy."
+    sources: [cen-bunnett]

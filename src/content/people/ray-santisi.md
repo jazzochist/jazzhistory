@@ -17,4 +17,4 @@ Santisi was in Jesse Smith's band in Boston in 1951. [@st-ray-santisi] Early in 
 
 He can be heard on the records Boston made in those years, among them Serge Chaloff's *Boston Blow-Up!* [@st-ray-santisi] He played with [[people/charlie-parker|Charlie Parker]], [[people/stan-getz|Stan Getz]] and [[people/dexter-gordon|Dexter Gordon]]. [@wp-ray-santisi]
 
-He joined the staff of Berklee in 1957 and was there until his death. [@wp-ray-santisi, st-ray-santisi] Diana Krall, [[people/joe-zawinul|Joe Zawinul]] and Keith Jarrett were among his students. [@wp-ray-santisi] He played on the first Sunday of every month at Ryles Jazz Club until the month he died. [@wp-ray-santisi]
+He joined the staff of Berklee in 1957 and was there until his death. [@wp-ray-santisi, st-ray-santisi] [[people/diana-krall|Diana Krall]], [[people/joe-zawinul|Joe Zawinul]] and Keith Jarrett were among his students. [@wp-ray-santisi] He played on the first Sunday of every month at Ryles Jazz Club until the month he died. [@wp-ray-santisi]

@@ -1,0 +1,13 @@
+person: charly-antolini
+moves:
+  - from: zurich
+    to: paris
+    left: "1956"
+    kind: long stay
+    what: "Plays with Sidney Bechet and Bill Coleman."
+    sources: [wp-charly-antolini]
+  - to: germany
+    left: "1962"
+    kind: home
+    what: "Settles in Stuttgart, and plays in the radio bands."
+    sources: [wp-charly-antolini]

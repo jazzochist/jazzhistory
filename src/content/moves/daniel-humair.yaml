@@ -1,0 +1,8 @@
+person: daniel-humair
+moves:
+  - from: geneva
+    to: paris
+    left: "1958"
+    kind: home
+    what: "Moves to Paris, and works at once with the Americans there."
+    sources: [laborie-humair]

@@ -1,0 +1,30 @@
+person: oscar-aleman
+moves:
+  - to: buenos-aires
+    left: "1925"
+    certainty: about
+    kind: long stay
+    what: "Comes to Buenos Aires with Gastón Bueno Lobo."
+    sources: [wp-oscar-aleman, mooney-aleman-1]
+  - from: buenos-aires
+    to: spain
+    left: "1929"
+    until: "1931"
+    kind: tour
+    what: "Goes to Europe with the dancer Harry Flemming, and stays on in Spain."
+    sources: [mooney-aleman-1, wp-oscar-aleman]
+  - from: spain
+    to: paris
+    left: "1931"
+    until: "1940"
+    certainty: about
+    kind: long stay
+    what: "Leads the band of Josephine Baker."
+    sources: [mooney-aleman-1, wp-oscar-aleman]
+  - from: paris
+    to: buenos-aires
+    left: "1940"
+    certainty: about
+    kind: home
+    what: "Goes home after the Germans take Paris."
+    sources: [mooney-aleman-2, wp-oscar-aleman]

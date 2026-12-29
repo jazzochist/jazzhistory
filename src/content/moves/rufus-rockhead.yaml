@@ -1,0 +1,9 @@
+person: rufus-rockhead
+moves:
+  - from: jamaica
+    to: montreal
+    left: "1916"
+    certainty: about
+    kind: home
+    what: "Comes to Canada, and settles in Montreal."
+    sources: [parks-rockhead, mem-rockhead]

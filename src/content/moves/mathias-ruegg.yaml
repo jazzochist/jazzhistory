@@ -1,0 +1,8 @@
+person: mathias-ruegg
+moves:
+  - from: zurich
+    to: vienna
+    left: "1976"
+    kind: home
+    what: "Moves to Vienna, after his studies in Graz. The next year he starts the Vienna Art Orchestra."
+    sources: [aeiou-ruegg, wp-mathias-ruegg]

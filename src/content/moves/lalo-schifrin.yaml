@@ -1,0 +1,23 @@
+person: lalo-schifrin
+moves:
+  - from: buenos-aires
+    to: paris
+    left: "1952"
+    until: "1956"
+    certainty: about
+    kind: long stay
+    what: "Studies with Messiaen, and plays in the clubs at night."
+    sources: [wp-lalo-schifrin]
+  - from: buenos-aires
+    to: new-york
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Joins the quintet of Dizzy Gillespie."
+    sources: [wp-lalo-schifrin, myers-gillespiana]
+  - from: new-york
+    to: los-angeles
+    left: "1963"
+    kind: home
+    what: "Goes to write for the movies."
+    sources: [wp-lalo-schifrin]

@@ -1,0 +1,8 @@
+person: eleanor-collins
+moves:
+  - to: vancouver
+    left: "1938"
+    certainty: about
+    kind: home
+    what: "Moves from Edmonton to Vancouver."
+    sources: [wp-eleanor-collins, cen-collins]

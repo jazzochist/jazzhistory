@@ -13,7 +13,7 @@ ties:
 checks: [barbieri-birth]
 sources: [wp-gato-barbieri, ency-barbieri, deluke-rava, wp-enrico-rava]
 ---
-His name was Leandro, and Gato means cat. [@wp-gato-barbieri] He started because of a record by [[people/charlie-parker|Charlie Parker]], "Now’s the Time". [@wp-gato-barbieri] In Buenos Aires he played with the pianist Lalo Schifrin. [@wp-gato-barbieri]
+His name was Leandro, and Gato means cat. [@wp-gato-barbieri] He started because of a record by [[people/charlie-parker|Charlie Parker]], "Now’s the Time". [@wp-gato-barbieri] In Buenos Aires he played with the pianist [[people/lalo-schifrin|Lalo Schifrin]]. [@wp-gato-barbieri]
 
 In 1962 he and his wife Michelle moved to Rome. [@ency-barbieri] The young trumpeter [[people/enrico-rava|Enrico Rava]] met him that year and joined his band. [@deluke-rava, wp-enrico-rava] [[people/don-cherry|Don Cherry]] took him into his own from 1963. [@ency-barbieri] In 1965 he went on to New York. [@ency-barbieri]
 

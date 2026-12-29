@@ -1,0 +1,14 @@
+person: trump-davidson
+moves:
+  - to: toronto
+    left: "1929"
+    kind: home
+    what: "Joins the orchestra of Luigi Romanelli."
+    sources: [cen-davidson]
+  - from: toronto
+    to: london
+    left: "1938"
+    until: "1939"
+    kind: tour
+    what: "His band tours Britain as the Ray Noble Orchestra."
+    sources: [cen-davidson, wp-trump-davidson]

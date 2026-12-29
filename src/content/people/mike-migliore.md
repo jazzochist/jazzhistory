@@ -12,6 +12,6 @@ ties:
   - { to: john-sedola, year: 1965, how: "Sedola was his teacher.", source: allegro-migliore }
 sources: [allegro-migliore, dignity-migliore]
 ---
-Migliore grew up in Buffalo and studied with [[people/john-sedola|John Sedola]]. [@allegro-migliore, dignity-migliore] He was paid for playing at fourteen, and went to Sweden with a college band at seventeen. [@dignity-migliore] After one semester of college he joined Maynard Ferguson. [@dignity-migliore]
+Migliore grew up in Buffalo and studied with [[people/john-sedola|John Sedola]]. [@allegro-migliore, dignity-migliore] He was paid for playing at fourteen, and went to Sweden with a college band at seventeen. [@dignity-migliore] After one semester of college he joined [[people/maynard-ferguson|Maynard Ferguson]]. [@dignity-migliore]
 
 He was a New York musician after that. [@allegro-migliore] He toured with [[people/gerry-mulligan|Gerry Mulligan]] and [[people/woody-herman|Woody Herman]], played for [[people/frank-sinatra|Sinatra]] and [[people/ella-fitzgerald|Ella Fitzgerald]], and worked on Broadway. [@allegro-migliore, dignity-migliore] He was often in the band at Birdland. [@allegro-migliore]

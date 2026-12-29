@@ -1,0 +1,21 @@
+person: paul-bley
+moves:
+  - from: montreal
+    to: new-york
+    left: "1950"
+    kind: long stay
+    what: "Studies at Juilliard, and settles in New York in 1953."
+    sources: [cen-bley]
+  - from: new-york
+    to: los-angeles
+    left: "1957"
+    until: "1959"
+    kind: long stay
+    what: "Leads the house band at the Hillcrest Club, and hires Ornette Coleman."
+    sources: [cen-bley, wp-paul-bley]
+  - from: los-angeles
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Goes back to New York."
+    sources: [cen-bley]

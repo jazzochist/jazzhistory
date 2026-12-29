@@ -1,0 +1,15 @@
+person: oliver-jones
+moves:
+  - from: montreal
+    to: san-juan
+    left: "1964"
+    until: "1980"
+    kind: long stay
+    what: "Music director for the singer Kenny Hamilton, in Puerto Rico."
+    sources: [cen-oliver-jones, wp-oliver-jones]
+  - from: san-juan
+    to: montreal
+    left: "1980"
+    kind: home
+    what: "Comes home, and starts to play jazz with Charlie Biddle."
+    sources: [cen-oliver-jones, wp-oliver-jones]

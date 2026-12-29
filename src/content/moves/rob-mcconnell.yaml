@@ -1,0 +1,21 @@
+person: rob-mcconnell
+moves:
+  - to: new-york
+    left: "1964"
+    kind: long stay
+    what: "Plays with Maynard Ferguson."
+    sources: [cen-mcconnell]
+  - from: new-york
+    to: toronto
+    left: "1965"
+    certainty: about
+    kind: home
+    what: "Comes back to the studios in Toronto."
+    sources: [cen-mcconnell]
+  - from: toronto
+    to: los-angeles
+    left: "1988"
+    until: "1989"
+    kind: long stay
+    what: "Teaches at a music school in California."
+    sources: [wp-rob-mcconnell]

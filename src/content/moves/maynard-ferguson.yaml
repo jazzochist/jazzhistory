@@ -1,0 +1,42 @@
+person: maynard-ferguson
+moves:
+  - from: montreal
+    to: new-york
+    left: "1948"
+    kind: home
+    what: "Goes to the United States, and joins the big bands."
+    sources: [cen-ferguson, wp-maynard-ferguson]
+  - to: los-angeles
+    left: "1953"
+    until: "1956"
+    kind: long stay
+    what: "Plays in the studio orchestra at Paramount."
+    sources: [cen-ferguson, wp-maynard-ferguson]
+  - from: los-angeles
+    to: new-york
+    left: "1956"
+    kind: home
+    what: "Forms the Birdland Dream Band."
+    sources: [cen-ferguson, wp-maynard-ferguson]
+  - from: new-york
+    to: india
+    left: "1967"
+    until: "1968"
+    certainty: about
+    kind: long stay
+    what: "Teaches at a school, and studies meditation."
+    sources: [wp-maynard-ferguson, cen-ferguson]
+  - from: india
+    to: london
+    left: "1968"
+    until: "1973"
+    certainty: about
+    kind: long stay
+    what: "Settles in England, and leads an English band."
+    sources: [cen-ferguson]
+  - from: london
+    to: new-york
+    left: "1973"
+    kind: home
+    what: "Bases himself in New York again."
+    sources: [cen-ferguson]

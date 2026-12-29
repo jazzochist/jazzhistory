@@ -1,0 +1,7 @@
+person: shelton-brooks
+moves:
+  - to: detroit
+    left: "1901"
+    kind: home
+    what: "His family moves from Ontario to Detroit."
+    sources: [cen-brooks, wp-shelton-brooks]

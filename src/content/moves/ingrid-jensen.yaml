@@ -1,0 +1,16 @@
+person: ingrid-jensen
+moves:
+  - from: boston
+    to: vienna
+    left: "1991"
+    until: "1994"
+    certainty: about
+    kind: long stay
+    what: "Tours with the Vienna Art Orchestra, and teaches in Austria."
+    sources: [wp-ingrid-jensen]
+  - from: vienna
+    to: new-york
+    left: "1994"
+    kind: home
+    what: "Goes back to the United States."
+    sources: [wp-ingrid-jensen]

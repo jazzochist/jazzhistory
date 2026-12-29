@@ -22,6 +22,6 @@ The trumpet made her name. She was billed as "Little Louis", and W. C. Handy cal
 
 She was working in Scandinavia when the Germans occupied Denmark in 1940. [@wp-valaida-snow] She was arrested and imprisoned in Copenhagen, and the reason is still not clear. [@ushmm-snow] In May 1942 she was sent home in an exchange of prisoners. [@wp-valaida-snow, ushmm-snow]
 
-For decades it was said that she had been in a Nazi concentration camp. [[checks/valaida-snow-camp|She had not]]. Her biographer, Mark Miller, calls that a myth. [@st-valaida-snow] She was held in two Danish prisons. [@wp-valaida-snow]
+For decades it was said that she had been in a Nazi concentration camp. [[checks/valaida-snow-camp|She had not]]. Her biographer, [[people/mark-miller|Mark Miller]], calls that a myth. [@st-valaida-snow] She was held in two Danish prisons. [@wp-valaida-snow]
 
 She was leading a band at the Apollo in Harlem in 1943, and worked for the rest of her life, but never again at the same height. [@wp-valaida-snow] She died in New York after collapsing at the Palace Theatre. [@wp-valaida-snow]

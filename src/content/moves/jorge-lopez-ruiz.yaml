@@ -1,0 +1,16 @@
+person: jorge-lopez-ruiz
+moves:
+  - from: buenos-aires
+    to: new-york
+    left: "1976"
+    until: "1990"
+    certainty: about
+    kind: long stay
+    what: "Leaves after the coup, and records in New York."
+    sources: [wp-jorge-lopez-ruiz]
+  - from: new-york
+    to: buenos-aires
+    left: "1990"
+    kind: home
+    what: "Comes back."
+    sources: [wp-jorge-lopez-ruiz]

@@ -1,0 +1,7 @@
+person: norman-symonds
+moves:
+  - to: toronto
+    left: "1945"
+    kind: home
+    what: "Leaves the navy, and studies at the conservatory."
+    sources: [cen-norman-symonds, wp-norman-symonds]

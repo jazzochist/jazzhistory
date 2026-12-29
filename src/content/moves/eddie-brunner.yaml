@@ -1,0 +1,15 @@
+person: eddie-brunner
+moves:
+  - to: paris
+    left: "1936"
+    until: "1939"
+    kind: long stay
+    what: "Works and records in Paris."
+    sources: [wp-eddie-brunner]
+  - from: paris
+    to: switzerland
+    left: "1939"
+    certainty: about
+    kind: home
+    what: "Goes home when the war begins."
+    sources: [wp-eddie-brunner, hls-brunner]

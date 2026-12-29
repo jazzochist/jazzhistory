@@ -1,0 +1,7 @@
+person: hernan-oliva
+moves:
+  - to: buenos-aires
+    left: "1935"
+    kind: home
+    what: "Moves from Chile to Argentina."
+    sources: [jo-oliva]

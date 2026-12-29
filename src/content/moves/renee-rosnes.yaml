@@ -1,0 +1,14 @@
+person: renee-rosnes
+moves:
+  - to: vancouver
+    left: "1982"
+    until: "1985"
+    kind: long stay
+    what: "Plays in the clubs, after her studies in Toronto."
+    sources: [cen-rosnes]
+  - from: vancouver
+    to: new-york
+    left: "1985"
+    kind: home
+    what: "Moves to New York with a grant from the Canada Council."
+    sources: [cen-rosnes, wp-renee-rosnes]

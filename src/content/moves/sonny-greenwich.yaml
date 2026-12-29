@@ -1,0 +1,9 @@
+person: sonny-greenwich
+moves:
+  - from: toronto
+    to: montreal
+    left: "1968"
+    certainty: about
+    kind: home
+    what: "Settles in Boucherville, near Montreal."
+    sources: [cen-greenwich]

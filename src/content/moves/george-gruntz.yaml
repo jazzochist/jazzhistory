@@ -1,0 +1,8 @@
+person: george-gruntz
+moves:
+  - from: basel
+    to: newport
+    left: "1958"
+    kind: tour
+    what: "Plays in the International Youth Band at the Newport festival."
+    sources: [hls-gruntz]
