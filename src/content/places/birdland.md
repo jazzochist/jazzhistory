@@ -4,7 +4,7 @@ kind: venue
 in: new-york
 country: United States
 continent: North America
-line: "It was named after Charlie Parker, and he was hardly ever allowed in."
+line: "It was named after Charlie Parker, though he played few nights in it."
 from: "1949"
 to: "1965"
 sources: [wp-birdland, syncopated-52]

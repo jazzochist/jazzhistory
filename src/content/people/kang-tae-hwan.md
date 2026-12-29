@@ -1,7 +1,7 @@
 ---
 name: Kang Tae-hwan
 sort: Kang Tae-hwan
-line: "He sat down cross-legged, put the alto between his knees, and played for an hour without a tune."
+line: "He had a free jazz trio in Seoul when the city had only just got its first jazz clubs."
 does: "Alto saxophonist"
 group: Reeds
 born: { date: "1944", place: "Seoul, Korea" }

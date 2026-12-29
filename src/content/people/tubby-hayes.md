@@ -1,7 +1,7 @@
 ---
 name: Tubby Hayes
 sort: Hayes, Tubby
-line: "The first British musician to go to a New York club as the star."
+line: "He went to New York for two weeks, and Miles Davis came to hear him."
 does: "Tenor saxophonist, flutist and vibraphonist"
 group: Reeds
 born: { date: "1935-01-30", place: "London" }

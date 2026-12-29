@@ -1,0 +1,9 @@
+person: chano-dominguez
+moves:
+  - from: spain
+    to: seattle
+    left: "2015"
+    certainty: about
+    kind: home
+    what: "Moves to Seattle."
+    sources: [knkx-dominguez]

@@ -1,0 +1,9 @@
+person: juan-claudio-cifuentes
+moves:
+  - from: paris
+    to: madrid
+    left: "1961"
+    certainty: about
+    kind: home
+    what: "Settles in the country his parents had fled."
+    sources: [montiel-cifu]

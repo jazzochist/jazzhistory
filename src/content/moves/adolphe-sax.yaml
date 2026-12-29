@@ -1,0 +1,14 @@
+person: adolphe-sax
+moves:
+  - from: dinant
+    to: brussels
+    left: "1815"
+    kind: home
+    what: "His family moves, and his father opens a workshop."
+    sources: [wp-adolphe-sax]
+  - from: brussels
+    to: paris
+    left: "1842"
+    kind: home
+    what: "Opens a workshop of his own."
+    sources: [wp-adolphe-sax, bt-sax, eb-sax]

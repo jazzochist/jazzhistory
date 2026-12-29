@@ -1,0 +1,8 @@
+person: rubem-dantas
+moves:
+  - from: salvador
+    to: madrid
+    left: "1976"
+    kind: home
+    what: "Comes to Madrid by way of Paris."
+    sources: [publico-dantas]

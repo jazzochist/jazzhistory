@@ -1,0 +1,41 @@
+person: don-byas
+moves:
+  - to: los-angeles
+    left: "1933"
+    certainty: about
+    kind: home
+    what: "Goes west, and changes to the tenor saxophone."
+    sources: [wp-don-byas]
+  - from: los-angeles
+    to: new-york
+    left: "1937"
+    kind: home
+    what: "Comes with Eddie Mallory’s band."
+    sources: [wp-don-byas]
+  - from: new-york
+    to: copenhagen
+    left: "1946-09"
+    kind: tour
+    what: "Comes to Europe with Don Redman’s band, and stays."
+    sources: [wp-don-byas]
+  - from: paris
+    to: barcelona
+    left: "1947"
+    until: "1948"
+    kind: long stay
+    what: "Lives there, and records with the local bands."
+    why: "It was cheap, and there was a lot going on."
+    sources: [wp-don-byas, freshsound-byas]
+  - from: barcelona
+    to: paris
+    left: "1948"
+    kind: home
+    what: "Settles in Paris."
+    sources: [wp-don-byas]
+  - from: paris
+    to: netherlands
+    left: "1952"
+    certainty: about
+    kind: home
+    what: "Moves to the Netherlands, where he later marries."
+    sources: [wp-don-byas]

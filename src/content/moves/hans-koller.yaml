@@ -1,0 +1,21 @@
+person: hans-koller
+moves:
+  - from: vienna
+    to: munich
+    left: "1950"
+    kind: home
+    what: "Goes to Germany, and plays with Freddie Brocksieper."
+    sources: [af-koller, wp-hans-koller]
+  - from: munich
+    to: hamburg
+    left: "1958"
+    until: "1965"
+    kind: home
+    what: "Runs the jazz workshops of the radio."
+    sources: [wp-hans-koller, af-koller]
+  - from: hamburg
+    to: vienna
+    left: "1970"
+    kind: home
+    what: "Comes home."
+    sources: [wp-hans-koller]

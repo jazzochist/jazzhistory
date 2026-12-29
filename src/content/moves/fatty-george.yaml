@@ -1,0 +1,18 @@
+person: fatty-george
+moves:
+  - from: vienna
+    to: germany
+    left: "1949"
+    until: "1955"
+    certainty: about
+    kind: long stay
+    what: "Works in Germany, and returns with the Two Sounds Band."
+    sources: [aeiou-fatty]
+  - from: vienna
+    to: berlin
+    left: "1963"
+    until: "1967"
+    certainty: about
+    kind: long stay
+    what: "Goes to Berlin when his club has closed."
+    sources: [aeiou-fatty]

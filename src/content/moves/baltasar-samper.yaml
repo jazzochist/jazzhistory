@@ -1,0 +1,10 @@
+person: baltasar-samper
+moves:
+  - from: barcelona
+    to: mexico
+    left: "1939-01"
+    certainty: about
+    kind: home
+    what: "Goes into exile at the end of the Civil War. He reaches Mexico in 1942."
+    why: "The side he was on had lost the war."
+    sources: [corbera-samper]

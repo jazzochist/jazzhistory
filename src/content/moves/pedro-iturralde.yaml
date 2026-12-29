@@ -1,0 +1,16 @@
+person: pedro-iturralde
+moves:
+  - from: madrid
+    to: berlin
+    left: "1967"
+    until: "1967"
+    kind: tour
+    what: "Plays at the Berlin jazz festival with a flamenco guitarist."
+    sources: [cultural-iturralde, zagalaz-corea]
+  - from: madrid
+    to: boston
+    left: "1972"
+    until: "1972"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-pedro-iturralde, cultural-iturralde]

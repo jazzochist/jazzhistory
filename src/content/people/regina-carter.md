@@ -1,7 +1,7 @@
 ---
 name: Regina Carter
 sort: Carter, Regina
-line: "She was the first jazz musician to be handed Paganini's violin."
+line: "She was the first jazz musician to play Paganini's violin."
 does: "Violinist and bandleader"
 group: Rhythm
 born: { date: "1962-08-06", place: "Detroit, Michigan", check: regina-carter-birth }

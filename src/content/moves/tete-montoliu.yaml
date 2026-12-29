@@ -1,0 +1,23 @@
+person: tete-montoliu
+moves:
+  - from: barcelona
+    to: paris
+    left: "1956"
+    kind: tour
+    what: "Tours Spain and France with Lionel Hampton."
+    sources: [wp-tete-montoliu, gem-montoliu]
+  - from: barcelona
+    to: copenhagen
+    left: "1963"
+    until: "1964"
+    certainty: about
+    kind: long stay
+    what: "Plays for Roland Kirk, and for Dexter Gordon the year after."
+    sources: [gem-montoliu, woj-montoliu]
+  - from: barcelona
+    to: new-york
+    left: "1967"
+    until: "1967"
+    kind: long stay
+    what: "Plays at the Village Gate, with Richard Davis and Elvin Jones."
+    sources: [woj-montoliu, wp-tete-montoliu, gem-montoliu]

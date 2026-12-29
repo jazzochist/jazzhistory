@@ -1,0 +1,9 @@
+person: gus-viseur
+moves:
+  - from: belgium
+    to: paris
+    left: "1920"
+    certainty: about
+    kind: home
+    what: "His family leaves the barge and settles in Paris."
+    sources: [wp-gus-viseur, ks-viseur]

@@ -13,6 +13,6 @@ sources: [bennink-bio, wp-han-bennink, wp-icp]
 ---
 Bennink’s father was a percussionist in an orchestra. [@bennink-bio, wp-han-bennink] In the 1960s the son was the drummer that American visitors asked for: [[people/dexter-gordon|Dexter Gordon]], [[people/sonny-rollins|Sonny Rollins]], [[people/wes-montgomery|Wes Montgomery]], [[people/johnny-griffin|Johnny Griffin]], [[people/ben-webster|Ben Webster]]. [@bennink-bio, wp-han-bennink] He is on [[people/eric-dolphy|Eric Dolphy]]’s *Last Date*. [@bennink-bio, wp-han-bennink]
 
-He went to art school, and drew the covers for the records of the Instant Composers Pool, which he founded with [[people/misha-mengelberg|Misha Mengelberg]] and [[people/willem-breuker|Willem Breuker]] in 1967. [@bennink-bio, wp-icp] From the end of the 1960s he had a loud trio with [[people/peter-brotzmann|Peter Brötzmann]] and the Belgian pianist Fred Van Hove. [@bennink-bio, wp-han-bennink]
+He went to art school, and drew the covers for the records of the Instant Composers Pool, which he founded with [[people/misha-mengelberg|Misha Mengelberg]] and [[people/willem-breuker|Willem Breuker]] in 1967. [@bennink-bio, wp-icp] From the end of the 1960s he had a loud trio with [[people/peter-brotzmann|Peter Brötzmann]] and the Belgian pianist [[people/fred-van-hove|Fred Van Hove]]. [@bennink-bio, wp-han-bennink]
 
 He has had many bands since, and has worked with a punk group, The Ex, in Ethiopia. [@wp-han-bennink]

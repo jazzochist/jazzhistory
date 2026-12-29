@@ -1,0 +1,22 @@
+person: francy-boland
+moves:
+  - from: paris
+    to: new-york
+    left: "1957"
+    certainty: about
+    kind: long stay
+    what: "Writes for American big bands."
+    sources: [wp-francy-boland, ie-boland]
+  - from: new-york
+    to: cologne
+    left: "1959"
+    certainty: about
+    kind: home
+    what: "Becomes the chief arranger for Kurt Edelhagen."
+    sources: [wp-francy-boland]
+  - from: cologne
+    to: switzerland
+    left: "1976"
+    kind: home
+    what: "Settles in Switzerland."
+    sources: [wp-francy-boland, jib-boland]

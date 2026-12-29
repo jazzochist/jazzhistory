@@ -1,0 +1,9 @@
+person: chas-remue
+moves:
+  - from: brussels
+    to: london
+    left: "1927-06"
+    until: "1927-06"
+    kind: tour
+    what: "Records fourteen sides for Edison Bell."
+    sources: [wp-chas-remue, heyman-music]

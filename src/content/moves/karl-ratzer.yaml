@@ -1,0 +1,23 @@
+person: karl-ratzer
+moves:
+  - from: vienna
+    to: atlanta
+    left: "1972"
+    certainty: about
+    kind: home
+    what: "Moves to the United States, and is in Atlanta from 1973."
+    sources: [wp-karl-ratzer]
+  - from: atlanta
+    to: new-york
+    left: "1977"
+    certainty: about
+    kind: home
+    what: "Moves to New York."
+    sources: [wp-karl-ratzer]
+  - from: new-york
+    to: vienna
+    left: "1981"
+    certainty: about
+    kind: home
+    what: "Goes home."
+    sources: [wp-karl-ratzer]

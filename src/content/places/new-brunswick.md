@@ -3,7 +3,7 @@ name: "New Brunswick, New Jersey"
 kind: city
 country: United States
 continent: North America
-line: "Terence Blanchard was at Rutgers when Art Blakey called."
+line: "Terence Blanchard left Rutgers for Art Blakey's band."
 column: 75
 sources: [wp-terence-blanchard, st-terence-blanchard]
 ---

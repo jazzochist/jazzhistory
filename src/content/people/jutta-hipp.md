@@ -17,7 +17,7 @@ sources: [wp-jutta-hipp, ej-hipp, maharam-hipp]
 ---
 Hipp studied art in [[places/leipzig|Leipzig]], and heard jazz at the secret meetings of a hot club. [@wp-jutta-hipp] During the bombing she sat at the radio and wrote down tunes. "For us, jazz is a kind of religion," she wrote after the war. "We really had to fight for it." [@wp-jutta-hipp]
 
-In 1946 she fled to the American zone, and played in American clubs in and near Munich. [@wp-jutta-hipp, ej-hipp] In 1952 she moved to [[places/frankfurt|Frankfurt]] with the saxophonist Hans Koller. [@wp-jutta-hipp] The next year she had her own quintet, with [[people/emil-mangelsdorff|Emil Mangelsdorff]]. [@wp-jutta-hipp] It played at the first German Jazz Festival. [@wp-jutta-hipp]
+In 1946 she fled to the American zone, and played in American clubs in and near Munich. [@wp-jutta-hipp, ej-hipp] In 1952 she moved to [[places/frankfurt|Frankfurt]] with the saxophonist [[people/hans-koller|Hans Koller]]. [@wp-jutta-hipp] The next year she had her own quintet, with [[people/emil-mangelsdorff|Emil Mangelsdorff]]. [@wp-jutta-hipp] It played at the first German Jazz Festival. [@wp-jutta-hipp]
 
 The critic [[people/leonard-feather|Leonard Feather]] had been sent a tape of her. In January 1954 he found her in a club in Duisburg, and found it hard to believe that he was hearing five Germans. [@wp-jutta-hipp]
 

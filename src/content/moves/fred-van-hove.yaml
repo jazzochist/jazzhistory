@@ -1,0 +1,9 @@
+person: fred-van-hove
+moves:
+  - from: antwerp
+    to: berlin
+    left: "1983"
+    until: "1983"
+    kind: long stay
+    what: "Spends six months as an artist in residence."
+    sources: [jib-van-hove]

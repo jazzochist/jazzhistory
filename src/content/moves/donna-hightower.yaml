@@ -1,0 +1,22 @@
+person: donna-hightower
+moves:
+  - from: new-york
+    to: belgium
+    left: "1959"
+    certainty: about
+    kind: home
+    what: "Goes to Europe. She lives first in France, and then in Belgium."
+    sources: [wp-donna-hightower, bopping-hightower]
+  - from: belgium
+    to: madrid
+    left: "1968"
+    certainty: about
+    kind: home
+    what: "Settles in Madrid."
+    sources: [wp-donna-hightower, bopping-hightower]
+  - from: madrid
+    to: austin
+    left: "1990"
+    kind: home
+    what: "Goes home."
+    sources: [wp-donna-hightower, bopping-hightower]

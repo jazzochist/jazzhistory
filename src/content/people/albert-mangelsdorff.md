@@ -16,7 +16,7 @@ sources: [it-mangelsdorff, wp-albert-mangelsdorff]
 ---
 He learned about jazz from his brother [[people/emil-mangelsdorff|Emil]], when it had to be done in secret. [@it-mangelsdorff] After the war he played guitar in a band for the American Army clubs. [@it-mangelsdorff, wp-albert-mangelsdorff] He bought his first trombone on the black market for some cartons of cigarettes, and took lessons from a man in the opera orchestra. [@wp-albert-mangelsdorff]
 
-In the 1950s he was in the bands of Joe Klimm and Hans Koller, and then he led the jazz group of the radio in [[places/frankfurt|Frankfurt]]. [@it-mangelsdorff, wp-albert-mangelsdorff] In 1958 he played at the Newport festival in a band of young players from many countries. [@it-mangelsdorff, wp-albert-mangelsdorff]
+In the 1950s he was in the bands of Joe Klimm and [[people/hans-koller|Hans Koller]], and then he led the jazz group of the radio in [[places/frankfurt|Frankfurt]]. [@it-mangelsdorff, wp-albert-mangelsdorff] In 1958 he played at the Newport festival in a band of young players from many countries. [@it-mangelsdorff, wp-albert-mangelsdorff]
 
 His quintet of 1961, with the saxophonist Heinz Sauer, made him one of the main voices of new jazz in West Germany. [@it-mangelsdorff, wp-albert-mangelsdorff] The Goethe Institute sent it to Asia, and its album *Now Jazz Ramwong*, of 1964, has Asian music in it. [@it-mangelsdorff] From there he went on to free jazz with [[people/peter-brotzmann|Peter Brötzmann]] and the Globe Unity Orchestra. [@it-mangelsdorff]
 

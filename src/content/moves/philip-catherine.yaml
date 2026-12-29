@@ -1,0 +1,9 @@
+person: philip-catherine
+moves:
+  - from: london
+    to: brussels
+    left: "1946"
+    certainty: about
+    kind: home
+    what: "Grows up in Brussels."
+    sources: [wp-philip-catherine]

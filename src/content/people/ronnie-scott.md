@@ -21,4 +21,4 @@ In December 1948 he and nine other young players opened [[places/club-eleven|Clu
 
 On 30 October 1959 he and Pete King opened [[places/ronnie-scotts|a club in a Soho basement]], with a thousand pounds borrowed from his stepfather. [@wp-ronnie-scott, telegraph-scotts] He was the host, and known for his jokes. [@wp-ronnie-scott]
 
-He could play. [[people/charles-mingus|Charles Mingus]] said in 1961 that of the white boys he "gets closer to the negro blues feeling, the way [[people/zoot-sims|Zoot Sims]] does". [@wp-ronnie-scott] From 1967 he was in the big band that [[people/kenny-clarke|Kenny Clarke]] led with Francy Boland. [@wp-ronnie-scott] He died in 1996. [@wp-ronnie-scott, eh-scott]
+He could play. [[people/charles-mingus|Charles Mingus]] said in 1961 that of the white boys he "gets closer to the negro blues feeling, the way [[people/zoot-sims|Zoot Sims]] does". [@wp-ronnie-scott] From 1967 he was in the big band that [[people/kenny-clarke|Kenny Clarke]] led with [[people/francy-boland|Francy Boland]]. [@wp-ronnie-scott] He died in 1996. [@wp-ronnie-scott, eh-scott]
