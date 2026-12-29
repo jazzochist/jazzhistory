@@ -1,0 +1,8 @@
+person: asha-puthli
+moves:
+  - from: mumbai
+    to: new-york
+    left: "1969"
+    kind: home
+    what: "Arrives by way of an airline job, and wins a dance scholarship."
+    sources: [wp-asha-puthli]

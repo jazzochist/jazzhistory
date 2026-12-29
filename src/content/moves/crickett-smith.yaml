@@ -1,0 +1,22 @@
+person: crickett-smith
+moves:
+  - from: new-york
+    to: paris
+    left: "1919-06"
+    kind: home
+    what: "Goes with Louis Mitchell’s Jazz Kings."
+    sources: [wp-crickett-smith]
+  - from: paris
+    to: mumbai
+    left: "1936"
+    certainty: about
+    kind: long stay
+    what: "Leads a band at the Taj Mahal Hotel. He also works in Batavia."
+    sources: [wp-crickett-smith, aiis-overview]
+  - from: mumbai
+    to: new-york
+    left: "1943"
+    certainty: about
+    kind: home
+    what: "Goes home after about nine years in Asia."
+    sources: [wp-crickett-smith]

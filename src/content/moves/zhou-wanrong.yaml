@@ -1,0 +1,8 @@
+person: zhou-wanrong
+moves:
+  - to: shanghai
+    left: "1937"
+    certainty: about
+    kind: home
+    what: "Leaves Wuhan after the city bans dancing and jazz."
+    sources: [shine-zhou]

@@ -1,0 +1,8 @@
+person: john-mayer
+moves:
+  - from: kolkata
+    to: london
+    left: "1952"
+    kind: home
+    what: "Wins a scholarship to the Royal Academy of Music."
+    sources: [wp-john-mayer]

@@ -1,0 +1,8 @@
+person: amancio-dsilva
+moves:
+  - from: mumbai
+    to: london
+    left: "1967"
+    kind: home
+    what: "Goes to London, first of all to find a doctor for his son."
+    sources: [wp-amancio-dsilva, scroll-dsilva]

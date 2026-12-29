@@ -1,0 +1,22 @@
+person: leon-abbey
+moves:
+  - from: new-york
+    to: buenos-aires
+    left: "1927"
+    kind: tour
+    what: "Tours Argentina, Brazil and Uruguay with the Savoy Bearcats."
+    sources: [wp-leon-abbey]
+  - from: paris
+    to: mumbai
+    left: "1935"
+    until: "1936"
+    kind: long stay
+    what: "Plays the winter season at the Taj Mahal Hotel with a band of eight."
+    sources: [aiis-overview, afropop-fernandes, qz-perry]
+  - from: paris
+    to: mumbai
+    left: "1936-11"
+    until: "1937-04"
+    kind: long stay
+    what: "Comes back to Bombay for a second season, with Bill Coleman."
+    sources: [wp-leon-abbey, wp-bill-coleman]

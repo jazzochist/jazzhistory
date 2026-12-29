@@ -1,0 +1,9 @@
+person: chic-chocolate
+moves:
+  - from: mumbai
+    to: rangoon
+    left: "1938"
+    until: "1939"
+    kind: long stay
+    what: "Plays in Rangoon."
+    sources: [aiis-chic]

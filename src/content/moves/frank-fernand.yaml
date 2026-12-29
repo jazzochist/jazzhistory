@@ -1,0 +1,7 @@
+person: frank-fernand
+moves:
+  - to: mumbai
+    left: "1936"
+    kind: home
+    what: "Comes from Goa to play in the dance bands."
+    sources: [wp-frank-fernand, aiis-fernand]

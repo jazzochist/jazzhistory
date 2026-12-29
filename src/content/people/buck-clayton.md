@@ -14,7 +14,7 @@ ties:
   - { to: sidney-bechet, year: 1958, how: "They played together at the Brussels World Fair.", source: wp-buck-clayton }
 sources: [wp-buck-clayton, bakers-buck-clayton]
 ---
-Clayton went to Los Angeles after high school and led a big band there. [@wp-buck-clayton] In 1934 or 1935, depending on the source, he went to China and led a band at the Canidrome ballroom in the French Concession of Shanghai. [@bakers-buck-clayton, wp-buck-clayton] In Shanghai he worked with the Chinese composer Li Jinhui, whose popular songs mixed Chinese tunes with American dance music. [@wp-buck-clayton]
+Clayton went to Los Angeles after high school and led a big band there. [@wp-buck-clayton] In 1934 or 1935, depending on the source, he went to China and led a band at the Canidrome ballroom in the French Concession of Shanghai. [@bakers-buck-clayton, wp-buck-clayton] In Shanghai he worked with the Chinese composer [[people/li-jinhui|Li Jinhui]], whose popular songs mixed Chinese tunes with American dance music. [@wp-buck-clayton]
 
 He was back in Los Angeles in 1936. [@bakers-buck-clayton] On his way to New York he stopped in Kansas City, where [[people/count-basie|Count Basie]] needed a trumpeter. [@bakers-buck-clayton] He stayed until the Army called him in 1943. [@bakers-buck-clayton] His muted trumpet is on many of [[people/billie-holiday|Billie Holiday]]'s records.
 

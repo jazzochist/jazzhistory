@@ -17,6 +17,6 @@ Harriott grew up in the Alpha school in Kingston, an orphanage, and was given a 
 
 At the end of the 1950s, ill with tuberculosis, he worked out a music in which key, tempo and meter could all change, and nobody had to take a solo. [@wp-joe-harriott] *Free Form* dates from 1960, and *Abstract* and *Movement* came after it. [@wp-joe-harriott, heining-harriott] People compared him with [[people/ornette-coleman|Ornette Coleman]]. [[checks/harriott-coleman|He had got there by another road]]. [@wp-joe-harriott]
 
-In 1965 he and the composer John Mayer put a jazz quintet together with an Indian one. [@heining-harriott]
+In 1965 he and the composer [[people/john-mayer|John Mayer]] put a jazz quintet together with an Indian one. [@heining-harriott]
 
 After *Movement* he hardly wrote. He was destitute, and often had nowhere to live. [@heining-harriott] He died in 1973, at forty-four. [@wp-joe-harriott, heining-harriott]
