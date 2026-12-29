@@ -1,0 +1,22 @@
+person: miroslav-vitous
+moves:
+  - from: prague
+    to: boston
+    left: "1966"
+    until: "1967"
+    kind: long stay
+    what: "Has won a scholarship to Berklee."
+    sources: [aaj-vitous, wp-miroslav-vitous]
+  - from: boston
+    to: chicago
+    left: "1967"
+    until: "1967"
+    kind: long stay
+    what: "Plays for a summer with Clark Terry and Bob Brookmeyer."
+    sources: [aaj-vitous, wp-miroslav-vitous]
+  - from: chicago
+    to: new-york
+    left: "1967"
+    kind: home
+    what: "Is hired by Miles Davis for a week, and stays."
+    sources: [aaj-vitous, wp-miroslav-vitous]

@@ -1,0 +1,22 @@
+person: george-mraz
+moves:
+  - from: prague
+    to: munich
+    left: "1966"
+    until: "1968"
+    kind: home
+    what: "Plays in clubs."
+    sources: [radio-mraz]
+  - from: munich
+    to: boston
+    left: "1968"
+    until: "1969"
+    kind: long stay
+    what: "Has a scholarship to Berklee."
+    sources: [radio-mraz]
+  - from: boston
+    to: new-york
+    left: "1969"
+    kind: home
+    what: "Is called by Dizzy Gillespie."
+    sources: [radio-mraz]

@@ -1,0 +1,22 @@
+person: andrzej-trzaskowski
+moves:
+  - from: krakow
+    to: warsaw
+    left: "1959"
+    kind: home
+    what: "Moves to the capital and forms the Wreckers."
+    sources: [wp-andrzej-trzaskowski]
+  - from: warsaw
+    to: newport
+    left: "1962-06"
+    until: "1962"
+    kind: tour
+    what: "Plays at Newport, in Washington, and at the Village Vanguard."
+    sources: [wp-andrzej-trzaskowski, brodacki-poland]
+  - from: warsaw
+    to: hamburg
+    left: "1965"
+    until: "1970"
+    kind: tour
+    what: "Comes for the radio workshops."
+    sources: [wp-andrzej-trzaskowski, brodacki-poland]

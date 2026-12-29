@@ -1,6 +1,19 @@
 person: coco-schumann
 moves:
   - from: berlin
+    to: terezin
+    left: "1943"
+    until: "1944-09"
+    kind: camp
+    what: "Is arrested in March, and sent to the ghetto. Then he is sent to Auschwitz."
+    sources: [jmb-schumann, jc-schumann]
+  - from: terezin
+    to: berlin
+    left: "1945"
+    kind: home
+    what: "Comes back, and finds his parents alive."
+    sources: [jmb-schumann, wp-coco-schumann]
+  - from: berlin
     to: australia
     left: "1950"
     until: "1954"

@@ -1,0 +1,15 @@
+person: adam-makowicz
+moves:
+  - from: krakow
+    to: new-york
+    left: "1977"
+    kind: home
+    what: "Comes for a tour of ten weeks, and stays."
+    sources: [wp-adam-makowicz, brodacki-poland]
+  - from: new-york
+    to: toronto
+    left: "2005"
+    certainty: about
+    kind: home
+    what: "Moves to Canada."
+    sources: [wp-adam-makowicz]

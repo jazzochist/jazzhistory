@@ -13,4 +13,4 @@ sources: [wp-gery-scott]
 ---
 Her name was Diana Geraldine Whitburn, and she was a child of the British Raj. [@wp-gery-scott] In 1942 she recorded "Stormy Weather" in [[places/kolkata|Calcutta]], with the band of [[people/teddy-weatherford|Teddy Weatherford]]. [@wp-gery-scott] During the war she sang for the American soldiers in Burma and India. [@wp-gery-scott]
 
-From 1957 to 1960 she made eighty titles in Czechoslovakia, for Supraphon. [@wp-gery-scott] In 1961 she toured the Soviet Union, and by one account she was the first Western jazz singer to do so. [@wp-gery-scott]
+From 1957 to 1960 she made eighty titles in [[places/czechia|Czechoslovakia]], for Supraphon. [@wp-gery-scott] In 1961 she toured the Soviet Union, and by one account she was the first Western jazz singer to do so. [@wp-gery-scott]

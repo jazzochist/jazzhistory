@@ -69,7 +69,7 @@ moves:
     left: "1922-07-08"
     until: "1924"              # only if it was temporary
     certainty: firm
-    kind: home                 # home, long stay, tour or service
+    kind: home                 # home, long stay, tour, service or camp (taken there by force)
     what: Arrives at the Illinois Central station at about eleven at night.
     why: King Oliver sent for a second cornet.
     with: []

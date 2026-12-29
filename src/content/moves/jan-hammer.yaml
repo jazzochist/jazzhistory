@@ -1,0 +1,23 @@
+person: jan-hammer
+moves:
+  - from: prague
+    to: munich
+    left: "1968-08"
+    until: "1968"
+    kind: long stay
+    what: "Records a trio album ten days after the invasion."
+    sources: [wp-jan-hammer]
+  - from: munich
+    to: boston
+    left: "1968"
+    until: "1970"
+    certainty: about
+    kind: long stay
+    what: "Has a scholarship to Berklee."
+    sources: [wp-jan-hammer, radio-hammer]
+  - from: boston
+    to: new-york
+    left: "1971"
+    kind: home
+    what: "Joins the Mahavishnu Orchestra."
+    sources: [wp-jan-hammer]

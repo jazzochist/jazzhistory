@@ -1,0 +1,23 @@
+person: elek-bacsik
+moves:
+  - from: budapest
+    to: vienna
+    left: "1949"
+    until: "1951"
+    certainty: about
+    kind: home
+    what: "Leaves the army and Hungary, and plays in Austria and Switzerland."
+    sources: [aaj-bacsik]
+  - from: vienna
+    to: paris
+    left: "1959"
+    until: "1966"
+    kind: home
+    what: "Arrives after years in Lebanon, Italy, Spain and Portugal, and begins to play jazz."
+    sources: [aaj-bacsik]
+  - from: paris
+    to: las-vegas
+    left: "1966"
+    kind: home
+    what: "Settles in America."
+    sources: [aaj-bacsik]

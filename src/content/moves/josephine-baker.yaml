@@ -15,6 +15,13 @@ moves:
     with: ["Sidney Bechet"]
     sources: [cite-mer-baker, wuppertal-baker]
   - from: paris
+    to: budapest
+    left: "1928-05"
+    until: "1928-05"
+    kind: tour
+    what: "Appears at the Royal Orpheum."
+    sources: [zipernovszky-jazz]
+  - from: paris
     to: new-york
     left: "1936"
     until: "1936"

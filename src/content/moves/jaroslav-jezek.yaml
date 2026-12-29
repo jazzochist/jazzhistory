@@ -1,0 +1,17 @@
+person: jaroslav-jezek
+moves:
+  - from: prague
+    to: paris
+    left: "1927-12"
+    until: "1928-06"
+    kind: long stay
+    what: "Spends six months there."
+    sources: [vondracek-jezek]
+  - from: prague
+    to: new-york
+    left: "1939-01"
+    until: "1942-01"
+    kind: home
+    what: "Flees with Voskovec and Werich."
+    why: "The Germans were about to occupy the country."
+    sources: [vondracek-jezek, wp-jaroslav-jezek]

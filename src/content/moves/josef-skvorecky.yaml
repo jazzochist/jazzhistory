@@ -1,0 +1,9 @@
+person: josef-skvorecky
+moves:
+  - from: prague
+    to: toronto
+    left: "1968"
+    certainty: about
+    kind: home
+    what: "Leaves after the Soviet invasion."
+    sources: [wp-josef-skvorecky]

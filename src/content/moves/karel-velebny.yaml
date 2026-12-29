@@ -1,0 +1,9 @@
+person: karel-velebny
+moves:
+  - from: prague
+    to: boston
+    left: "1978"
+    until: "1978"
+    kind: long stay
+    what: "Visits Berklee to see how jazz is taught."
+    sources: [wp-karel-velebny]

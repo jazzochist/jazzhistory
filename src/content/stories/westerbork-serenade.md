@@ -34,7 +34,7 @@ In August 1944 the commandant let the two men go to Amsterdam to make a record. 
 
 In the city they met another performer, who was amazed to see them walking about with no star on their coats. They explained. He told them not to go back, and to hide. [@ort-johnny-jones] They said no. If a prisoner ran, his family was put on the train. [@ort-johnny-jones] They went back.
 
-Early in September they were put on it all the same, with their wives. [@ort-johnny-jones, arolsen-johnny-jones, wp-johnny-jones] The train went to Theresienstadt. After that came Auschwitz, where Gerda died, and then one camp after another as the front came closer. [@ort-johnny-jones, arolsen-johnny-jones] The two men were together the whole way. In March 1945 they came to Bergen-Belsen. [@arolsen-johnny-jones, ort-johnny-jones]
+Early in September they were put on it all the same, with their wives. [@ort-johnny-jones, arolsen-johnny-jones, wp-johnny-jones] The train went to [[places/terezin|Theresienstadt]]. After that came Auschwitz, where Gerda died, and then one camp after another as the front came closer. [@ort-johnny-jones, arolsen-johnny-jones] The two men were together the whole way. In March 1945 they came to Bergen-Belsen. [@arolsen-johnny-jones, ort-johnny-jones]
 
 They died there of exhaustion, one in March and one on 15 April, the day that the camp was liberated. [@arolsen-johnny-jones, wp-johnny-jones, ort-johnny-jones] [[checks/johnny-or-jones|We think that Nol was the one who died that day.]] [@arolsen-johnny-jones, wp-johnny-jones] He was twenty-six.
 

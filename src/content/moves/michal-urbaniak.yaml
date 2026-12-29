@@ -1,0 +1,30 @@
+person: michal-urbaniak
+moves:
+  - from: warsaw
+    to: newport
+    left: "1962-06"
+    until: "1962"
+    kind: tour
+    what: "Plays the saxophone with the Wreckers."
+    sources: [wp-michal-urbaniak, brodacki-poland]
+  - from: warsaw
+    to: sweden
+    left: "1964"
+    until: "1969"
+    certainty: about
+    kind: home
+    what: "Stays on in Scandinavia, and starts a band."
+    sources: [wp-michal-urbaniak]
+  - from: sweden
+    to: warsaw
+    left: "1969"
+    until: "1973"
+    kind: home
+    what: "Goes home, and takes up the violin again."
+    sources: [wp-michal-urbaniak]
+  - from: warsaw
+    to: new-york
+    left: "1973"
+    kind: home
+    what: "Signs with Columbia."
+    sources: [brodacki-poland, polskie-urbaniak, wp-michal-urbaniak]

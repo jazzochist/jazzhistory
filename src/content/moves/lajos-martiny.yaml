@@ -1,0 +1,10 @@
+person: lajos-martiny
+moves:
+  - from: budapest
+    to: copenhagen
+    left: "1932"
+    until: "1934"
+    certainty: about
+    kind: tour
+    what: "Plays there, in Gdańsk and in Germany with a dance band."
+    sources: [bmc-martiny]

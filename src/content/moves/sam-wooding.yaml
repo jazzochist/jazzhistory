@@ -28,6 +28,13 @@ moves:
     kind: tour
     what: "Plays in the Circus Building."
     sources: [wp-chocolate-kiddies]
+  - from: copenhagen
+    to: budapest
+    left: "1925-11"
+    until: "1925-11"
+    kind: tour
+    what: "Plays at the Renaissance Theater for two weeks."
+    sources: [zipernovszky-jazz]
   - from: new-york
     to: berlin
     left: "1928"

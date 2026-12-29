@@ -1,7 +1,8 @@
 // Folds the built site into one page plus its fonts, for sharing as a private preview.
 // Usage: npm run build && node scripts/preview.mjs preview
-import { copyFileSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { gzipSync } from 'node:zlib';
 
 const out = process.argv[2] ?? 'preview';
 const read = (f) => readFileSync(join('dist', f), 'utf8');
@@ -17,11 +18,15 @@ const index = [];
 const pictures = new Set();
 let frame;
 
+// The site has each picture in several sizes. One in the middle is enough here.
+const sizes = Map.groupBy(readdirSync('dist/_astro').filter((f) => /\.(webp|jpe?g|png|avif)$/.test(f)), (f) => f.split('.')[0]);
+for (const list of sizes.values()) list.sort((a, b) => statSync(join('dist/_astro', a)).size - statSync(join('dist/_astro', b)).size);
+
 // Pictures are copied beside the page as they are met.
 const withPictures = (html) =>
-  html.replace(/\/_astro\/([\w.-]+\.(?:webp|jpe?g|png|avif))/g, (_, f) => {
-    pictures.add(f);
-    return `art/${f}`;
+  html.replace(/\/_astro\/([\w-]+)\.[\w.-]*?(webp|jpe?g|png|avif)\b/g, (_, name, type) => {
+    pictures.add(`${name}.${type}`);
+    return `art/${name}.${type}`;
   });
 
 const relink = (html) =>
@@ -44,7 +49,7 @@ for (const file of files) {
   const code = inner.match(/<script type="module">([\s\S]*?)<\/script>/)?.[1] ?? html.replace(whole, '').match(/<script type="module">([\s\S]*?)<\/script>/)?.[1];
   const main = relink(inner.replace(/<script type="module">[\s\S]*?<\/script>/g, ''));
   const title = html.match(/<title>([\s\S]*?)<\/title>/)[1];
-  views.push(`<template data-view="${name}" data-title="${title}" data-bar="${html.match(/<header class="top (\w+)"/)[1]}">${main}</template>`);
+  views.push([name, { title: title.replaceAll('&amp;', '&'), bar: html.match(/<header class="top (\w+)"/)[1], html: main }]);
   // Each page's script gets its own idea of the address, because the preview has only one.
   if (code) scripts.push(`${JSON.stringify(name)}(location, history) {${code.replace(/import\([^)]*\)/g, 'Promise.resolve(finder)')}\n}`);
   const kind = attributes.match(/data-pagefind-meta="kind:([^"]+)"/)?.[1];
@@ -55,7 +60,10 @@ for (const file of files) {
 rmSync(out, { recursive: true, force: true });
 mkdirSync(join(out, 'fonts'), { recursive: true });
 mkdirSync(join(out, 'art'), { recursive: true });
-for (const f of pictures) copyFileSync(join('dist/_astro', f), join(out, 'art', f));
+for (const f of pictures) {
+  const list = sizes.get(f.split('.')[0]);
+  copyFileSync(join('dist/_astro', list[Math.floor(list.length / 2)]), join(out, 'art', f));
+}
 const css = [...sheets].map(read).join('\n').replace(/url\(\/_astro\/([^)]+)\)/g, (_, f) => {
   copyFileSync(join('dist/_astro', f), join(out, 'fonts', f));
   return `url(fonts/${f})`;
@@ -63,6 +71,9 @@ const css = [...sheets].map(read).join('\n').replace(/url\(\/_astro\/([^)]+)\)/g
 
 const header = relink(frame.match(/<header[\s\S]*?<\/header>/)[0]);
 const footer = relink(frame.match(/<footer[\s\S]*?<\/footer>/)[0]);
+
+// An artifact may be 32 MB at most. The pages are packed, and the browser unpacks them.
+const packed = gzipSync(JSON.stringify({ views, index }), { level: 9 }).toString('base64');
 
 writeFileSync(join(out, 'index.html'), `<!DOCTYPE html>
 <html lang="en">
@@ -75,15 +86,16 @@ writeFileSync(join(out, 'index.html'), `<!DOCTYPE html>
 </head>
 <body>
 ${header}
-<main id="main" tabindex="-1" style="outline:0"></main>
+<main id="main" tabindex="-1" style="outline:0"><p class="wrap">Loading…</p></main>
 ${footer}
-${views.join('\n')}
-<script type="application/json" id="index">${JSON.stringify(index).replace(/</g, '\\u003c')}</script>
+<script type="application/octet-stream" id="packed">${packed}</script>
 <script type="module">
 const main = document.querySelector('main');
 const bar = document.querySelector('header.top');
-const views = new Map([...document.querySelectorAll('template[data-view]')].map((t) => [t.dataset.view, t]));
-const entries = JSON.parse(document.querySelector('#index').textContent);
+const bytes = Uint8Array.from(atob(document.querySelector('#packed').textContent), (c) => c.charCodeAt(0));
+const unpacked = await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+const views = new Map(unpacked.views);
+const entries = unpacked.index;
 const escape = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 // Stands in for the site's own search, which needs a web server.
@@ -124,9 +136,11 @@ function show() {
   const { query, anchor } = next;
   next = { query: '', anchor: '' };
   const view = views.get(name);
-  main.replaceChildren(view.content.cloneNode(true));
-  document.title = view.dataset.title;
-  bar.className = 'top ' + view.dataset.bar;
+  const page = document.createElement('template');
+  page.innerHTML = view.html;
+  main.replaceChildren(page.content);
+  document.title = view.title;
+  bar.className = 'top ' + view.bar;
   for (const a of bar.querySelectorAll('nav a')) {
     const section = a.hash.slice(1);
     if (name === section || name.startsWith(section + '-')) a.setAttribute('aria-current', 'page');

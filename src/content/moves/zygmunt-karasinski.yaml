@@ -1,0 +1,16 @@
+person: zygmunt-karasinski
+moves:
+  - to: berlin
+    left: "1921"
+    until: "1922"
+    certainty: about
+    kind: long stay
+    what: "Plays with the American Harry Spieller."
+    sources: [brodacki-poland]
+  - from: berlin
+    to: warsaw
+    left: "1922"
+    certainty: about
+    kind: home
+    what: "Forms what he calls the first jazz band in Poland."
+    sources: [brodacki-poland, culture-clubs]

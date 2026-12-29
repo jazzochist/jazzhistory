@@ -1,0 +1,8 @@
+person: urszula-dudziak
+moves:
+  - from: warsaw
+    to: new-york
+    left: "1973"
+    kind: home
+    what: "Moves with Michał Urbaniak."
+    sources: [brodacki-poland, wp-urszula-dudziak]

@@ -1,0 +1,17 @@
+person: henryk-wars
+moves:
+  - from: warsaw
+    to: italy
+    left: "1941"
+    until: "1947"
+    certainty: about
+    kind: service
+    what: "Leads an orchestra for General Anders’s army, from the Soviet Union through the Middle East to Italy."
+    sources: [brodacki-poland, lodz-wars]
+  - from: italy
+    to: los-angeles
+    left: "1947"
+    certainty: about
+    kind: home
+    what: "Moves to the United States after the war."
+    sources: [lodz-wars, brodacki-poland]

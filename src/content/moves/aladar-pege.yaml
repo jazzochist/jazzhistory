@@ -1,0 +1,16 @@
+person: aladar-pege
+moves:
+  - from: budapest
+    to: montreux
+    left: "1970"
+    until: "1970"
+    kind: tour
+    what: "Is named the best soloist."
+    sources: [bmc-pege, wp-aladar-pege]
+  - from: budapest
+    to: berlin
+    left: "1975"
+    until: "1978"
+    kind: long stay
+    what: "Studies the classical bass."
+    sources: [bmc-pege]

@@ -19,7 +19,7 @@ const who = [...new Map(moves.map((m) => [m.person.id, m.person])).values()].sor
 const countries = [...new Set(cities.map((c) => c.data.country))].sort();
 const continents = [...new Set(cities.map((c) => c.data.continent))].sort();
 const continentOf = (id: string) => get({ collection: 'places', id }).data.continent;
-const KINDS = { home: 'To live', 'long stay': 'Long stays', tour: 'Tours', service: 'War and military service' };
+const KINDS = { home: 'To live', 'long stay': 'Long stays', tour: 'Tours', service: 'War and military service', camp: 'Prison camps' };
 const countryOf = (id: string) => get({ collection: 'places', id }).data.country;
 
 const stations = cities.map((c) => ({

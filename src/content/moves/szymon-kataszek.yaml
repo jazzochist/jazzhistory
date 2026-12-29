@@ -1,0 +1,14 @@
+person: szymon-kataszek
+moves:
+  - to: berlin
+    left: "1921"
+    until: "1921"
+    kind: long stay
+    what: "Plays in dance bands there and in Gdańsk."
+    sources: [wp-szymon-kataszek]
+  - from: berlin
+    to: warsaw
+    left: "1921"
+    kind: home
+    what: "Starts a jazz quintet with Zygmunt Karasiński."
+    sources: [wp-szymon-kataszek, brodacki-poland]

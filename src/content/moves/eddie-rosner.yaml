@@ -1,0 +1,38 @@
+person: eddie-rosner
+moves:
+  - from: berlin
+    to: warsaw
+    left: "1935"
+    certainty: about
+    kind: home
+    what: "Comes by way of Zurich and Prague."
+    why: "A Jew could not play in Germany any more."
+    sources: [ort-rosner, brodacki-poland]
+  - from: warsaw
+    to: paris
+    left: "1938-03"
+    until: "1938-05"
+    kind: long stay
+    what: "Plays at the ABC theater, and records for Columbia."
+    sources: [brodacki-poland, ort-rosner]
+  - from: paris
+    to: warsaw
+    left: "1938"
+    certainty: about
+    kind: home
+    what: "Goes back."
+    sources: [ort-rosner]
+  - from: warsaw
+    to: russia
+    left: "1939-09"
+    until: "1973-01"
+    kind: home
+    what: "Flees to the Soviet side, and leads the state jazz orchestra of Belarus. From 1946 to 1954 he is a prisoner."
+    why: "The German army was coming."
+    sources: [ort-rosner]
+  - from: russia
+    to: berlin
+    left: "1973-01"
+    kind: home
+    what: "Is allowed to leave."
+    sources: [ort-rosner]

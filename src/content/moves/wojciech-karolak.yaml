@@ -1,0 +1,10 @@
+person: wojciech-karolak
+moves:
+  - from: warsaw
+    to: sweden
+    left: "1965"
+    until: "1972"
+    certainty: about
+    kind: home
+    what: "Plays in rock clubs to pay for a Hammond organ."
+    sources: [wp-wojciech-karolak, brodacki-poland]
