@@ -1,0 +1,9 @@
+person: hartmut-geerken
+moves:
+  - from: germany
+    to: cairo
+    left: "1966"
+    until: "1972"
+    kind: home
+    what: "Works at the Goethe Institute."
+    sources: [wp-hartmut-geerken]

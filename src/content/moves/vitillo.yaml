@@ -1,0 +1,10 @@
+person: vitillo
+moves:
+  - from: mexico
+    to: mexico-city
+    left: "1953"
+    certainty: about
+    kind: home
+    what: "Works in the dance orchestras of the capital."
+    why: "He was in Luis Arcaraz’s orchestra in 1953. We do not know when he came to the city."
+    sources: [jornada-vitillo]

@@ -1,0 +1,9 @@
+person: eugenio-toussaint
+moves:
+  - from: mexico-city
+    to: los-angeles
+    left: "1980"
+    until: "1986"
+    kind: home
+    what: "Studies, and works for Herb Alpert and Paul Anka."
+    sources: [et-bio]

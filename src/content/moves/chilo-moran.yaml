@@ -1,0 +1,9 @@
+person: chilo-moran
+moves:
+  - from: mexico
+    to: mexico-city
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Goes to the capital at eighteen."
+    sources: [za-moran]

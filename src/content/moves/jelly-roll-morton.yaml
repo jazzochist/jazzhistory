@@ -29,6 +29,13 @@ moves:
     what: Plays the Patricia for a couple of months. He is back in Vancouver in the spring of 1921.
     sources: [vancouver-origins]
   - from: los-angeles
+    to: tijuana
+    left: "1921-10"
+    until: "1921-11"
+    kind: long stay
+    what: "Leads the band at the Kansas City Bar, just over the border."
+    sources: [schott-morton]
+  - from: los-angeles
     to: chicago
     left: "1923-04"
     kind: home

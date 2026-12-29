@@ -1,0 +1,9 @@
+person: hassan-hakmoun
+moves:
+  - from: marrakesh
+    to: new-york
+    left: "1987"
+    certainty: about
+    kind: home
+    what: "Plays at Lincoln Center, and settles in the city."
+    sources: [wp-hassan-hakmoun]

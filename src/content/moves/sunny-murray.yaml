@@ -1,0 +1,29 @@
+person: sunny-murray
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1956"
+    kind: home
+    what: "Comes to the city, and washes cars."
+    sources: [wp-sunny-murray]
+  - from: new-york
+    to: copenhagen
+    left: "1962"
+    until: "1962"
+    kind: tour
+    what: "Plays in Sweden and Denmark with Cecil Taylor."
+    sources: [wp-sunny-murray]
+  - from: new-york
+    to: algiers
+    left: "1969-07"
+    until: "1969-08"
+    kind: tour
+    what: "Plays at the Pan-African Cultural Festival."
+    sources: [redbull-byg]
+  - from: algiers
+    to: paris
+    left: "1969-08"
+    certainty: about
+    kind: long stay
+    what: "Records for BYG Actuel."
+    sources: [redbull-byg, wp-sunny-murray]

@@ -1,0 +1,32 @@
+person: idrees-sulieman
+moves:
+  - from: new-york
+    to: tangier
+    left: "1959"
+    until: "1959"
+    certainty: disputed
+    kind: long stay
+    what: "Plays at the casino with a quartet."
+    sources: [aidi-tangier, aaj-dennard]
+  - from: tangier
+    to: cairo
+    left: "1959"
+    until: "1960"
+    certainty: about
+    kind: tour
+    what: "Goes on to Cairo."
+    sources: [aaj-dennard]
+  - from: cairo
+    to: stockholm
+    left: "1961"
+    until: "1964"
+    certainty: about
+    kind: home
+    what: "Settles in Sweden."
+    sources: [wp-idrees-sulieman]
+  - from: stockholm
+    to: copenhagen
+    left: "1964"
+    kind: home
+    what: "Moves to Copenhagen, and plays with the radio orchestras."
+    sources: [wp-idrees-sulieman]

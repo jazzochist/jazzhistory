@@ -1,0 +1,9 @@
+person: dhafer-youssef
+moves:
+  - from: tunisia
+    to: vienna
+    left: "1990"
+    certainty: about
+    kind: home
+    what: "Leaves for Europe to play jazz."
+    sources: [wp-dhafer-youssef]

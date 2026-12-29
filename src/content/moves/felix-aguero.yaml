@@ -1,0 +1,10 @@
+person: felix-aguero
+moves:
+  - from: mexico-city
+    to: new-york
+    left: "1969"
+    until: "1974"
+    certainty: about
+    kind: home
+    what: "Moves to New York for about five years."
+    sources: [jornada-aguero]

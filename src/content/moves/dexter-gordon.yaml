@@ -64,6 +64,13 @@ moves:
     what: "Goes back to Copenhagen, his home base for the next nine or ten years."
     sources: [downbeat-1977, downbeat-1972]
   - from: copenhagen
+    to: tangier
+    left: "1972-06"
+    until: "1972-06"
+    kind: tour
+    what: "Plays at Randy Weston’s festival."
+    sources: [aidi-tangier]
+  - from: copenhagen
     to: new-york
     left: "1976"
     kind: home

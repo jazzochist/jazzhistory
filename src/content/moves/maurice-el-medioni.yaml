@@ -1,0 +1,16 @@
+person: maurice-el-medioni
+moves:
+  - from: oran
+    to: paris
+    left: "1962"
+    certainty: about
+    kind: home
+    what: "Leaves Algeria, and works as a tailor."
+    why: "Most of the Jews of Algeria left at the end of the war of independence."
+    sources: [wp-maurice-el-medioni, jazzwise-medioni]
+  - from: paris
+    to: marseille
+    left: "1967"
+    kind: home
+    what: "Opens a clothing factory."
+    sources: [wp-maurice-el-medioni]

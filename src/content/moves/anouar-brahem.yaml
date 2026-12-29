@@ -1,0 +1,17 @@
+person: anouar-brahem
+moves:
+  - from: tunis
+    to: paris
+    left: "1981"
+    until: "1985"
+    certainty: about
+    kind: home
+    what: "Goes to Paris, and writes music for films and for the stage."
+    sources: [wp-anouar-brahem, brahem-bio]
+  - from: paris
+    to: tunis
+    left: "1985"
+    certainty: about
+    kind: home
+    what: "Goes home, and later directs the city’s music ensemble."
+    sources: [brahem-bio, wp-anouar-brahem]

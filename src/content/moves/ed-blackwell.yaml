@@ -1,0 +1,23 @@
+person: ed-blackwell
+moves:
+  - from: new-orleans
+    to: los-angeles
+    left: "1951"
+    until: "1956"
+    certainty: about
+    kind: home
+    what: "Goes west, and meets Ornette Coleman."
+    sources: [wp-ed-blackwell]
+  - from: new-orleans
+    to: new-york
+    left: "1960"
+    kind: home
+    what: "Joins Ornette Coleman."
+    sources: [wp-ed-blackwell]
+  - from: new-york
+    to: west-africa
+    left: "1967"
+    until: "1968"
+    kind: tour
+    what: "Tours West Africa, North Africa and the Middle East with Randy Weston."
+    sources: [wp-ed-blackwell]

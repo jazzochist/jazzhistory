@@ -22,7 +22,7 @@ moves:
     what: "Goes to write plays, and ends up playing."
     sources: [st-archie-shepp]
   - from: new-york
-    to: north-africa
+    to: algiers
     left: "1969"
     until: "1969"
     kind: tour

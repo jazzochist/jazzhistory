@@ -37,3 +37,10 @@ moves:
     kind: home
     what: Goes back, hoping for Broadway work.
     sources: [nps-armstrong]
+  - from: new-york
+    to: cairo
+    left: "1961-01"
+    until: "1961-01"
+    kind: tour
+    what: "Gives one concert, and visits the Sphinx."
+    sources: [lahm-sphinx, scenenoise-armstrong]

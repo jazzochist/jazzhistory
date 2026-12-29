@@ -1,0 +1,25 @@
+person: randy-weston
+moves:
+  - from: new-york
+    to: lenox
+    left: "1951"
+    certainty: about
+    kind: long stay
+    what: "Works at the Music Inn, and comes back in later summers."
+    why: "He wanted to get away from the drugs around jazz in New York."
+    sources: [wp-randy-weston, wbgo-weston]
+  - from: new-york
+    to: lagos
+    left: "1961"
+    until: "1961"
+    kind: tour
+    what: "Goes to Nigeria with a group of American artists."
+    sources: [wp-randy-weston, wbgo-weston]
+  - from: new-york
+    to: tangier
+    left: "1967"
+    until: "1972"
+    certainty: about
+    kind: home
+    what: "Stays on at the end of a tour of Africa, and opens a club."
+    sources: [wp-randy-weston, wbgo-weston, aidi-tangier]

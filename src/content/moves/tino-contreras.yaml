@@ -1,0 +1,17 @@
+person: tino-contreras
+moves:
+  - from: mexico
+    to: mexico-city
+    left: "1950"
+    certainty: disputed
+    kind: home
+    what: "Comes to the capital to work in radio and in the orchestras."
+    why: "Some say that he was about twenty, which would be 1944. Others say the 1950s."
+    sources: [razon-contreras, jornada-contreras, npr-contreras]
+  - from: mexico-city
+    to: athens
+    left: "1961-11"
+    until: "1962"
+    kind: tour
+    what: "Two months at a hotel in Athens, then Marseille and Paris."
+    sources: [jornada-contreras]

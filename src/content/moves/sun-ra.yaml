@@ -28,7 +28,7 @@ moves:
     what: "Tours Europe with the Arkestra for the first time."
     sources: [wp-sun-ra]
   - from: philadelphia
-    to: north-africa
+    to: cairo
     left: "1971"
     until: "1971"
     kind: tour

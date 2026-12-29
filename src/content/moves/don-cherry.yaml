@@ -36,6 +36,13 @@ moves:
     what: "Lives with his family in a schoolhouse at Tågarp."
     sources: [wp-don-cherry, st-don-cherry]
   - from: sweden
+    to: mexico-city
+    left: "1977-03"
+    until: "1977"
+    kind: long stay
+    what: "Stays for seven months, and plays with Atrás del Cosmos."
+    sources: [bandcamp-atras, ii-ruiz]
+  - from: sweden
     to: san-francisco
     left: "1991"
     certainty: about
