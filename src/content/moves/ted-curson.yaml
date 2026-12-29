@@ -1,0 +1,15 @@
+person: ted-curson
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1956"
+    kind: home
+    what: "Moves on the advice of Miles Davis."
+    sources: [wp-ted-curson]
+  - from: new-york
+    to: pori
+    left: "1966"
+    until: "1966"
+    kind: tour
+    what: "Plays at the first Pori Jazz, and comes back every year."
+    sources: [wp-ted-curson, wp-pori-jazz]

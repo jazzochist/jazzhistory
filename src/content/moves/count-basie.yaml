@@ -20,8 +20,22 @@ moves:
     what: "Opens at the Roseland Ballroom."
     sources: [bakers-count-basie]
   - from: new-york
+    to: lisbon
+    left: "1956-10-01"
+    until: "1956-10-01"
+    kind: tour
+    what: "Plays at the Império cinema."
+    sources: [cravinho-truth]
+  - from: new-york
     to: london
     left: "1957"
     kind: tour
     what: "First British tour."
     sources: [bakers-count-basie]
+  - from: new-york
+    to: dublin
+    left: "1957"
+    until: "1957"
+    kind: tour
+    what: "Plays at the Theatre Royal."
+    sources: [evans-ireland]

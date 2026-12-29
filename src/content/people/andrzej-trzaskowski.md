@@ -18,4 +18,4 @@ In 1959 he moved to [[places/warsaw|Warsaw]] and formed the Wreckers. [@wp-andrz
 
 In June 1962 he took the Wreckers to the United States. [@wp-andrzej-trzaskowski, brodacki-poland] They were the first Polish jazz group to play there. [@wp-andrzej-trzaskowski] They were at the festivals in [[places/newport|Newport]] and [[places/washington|Washington]], and at the [[places/village-vanguard|Village Vanguard]]. [@wp-andrzej-trzaskowski] [[people/zbigniew-namyslowski|Zbigniew Namysłowski]] and [[people/michal-urbaniak|Michał Urbaniak]] were in the band. [@wp-andrzej-trzaskowski]
 
-Later he wrote pieces with ideas from modern concert music in them, and tried them out at the radio workshops in [[places/hamburg|Hamburg]] from 1965 to 1970. [@wp-andrzej-trzaskowski, brodacki-poland] The American trumpeter Ted Curson was often with him. [@wp-andrzej-trzaskowski]
+Later he wrote pieces with ideas from modern concert music in them, and tried them out at the radio workshops in [[places/hamburg|Hamburg]] from 1965 to 1970. [@wp-andrzej-trzaskowski, brodacki-poland] The American trumpeter [[people/ted-curson|Ted Curson]] was often with him. [@wp-andrzej-trzaskowski]

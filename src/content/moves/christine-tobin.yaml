@@ -1,0 +1,8 @@
+person: christine-tobin
+moves:
+  - from: dublin
+    to: london
+    left: "1987"
+    kind: home
+    what: "Moves, and studies at the Guildhall."
+    sources: [wp-christine-tobin]

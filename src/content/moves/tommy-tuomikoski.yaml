@@ -1,0 +1,8 @@
+person: tommy-tuomikoski
+moves:
+  - from: new-york
+    to: helsinki
+    left: "1926-06-04"
+    kind: long stay
+    what: "Arrives with the ship’s band, and stays for several years."
+    sources: [stenger-finland, henriksson-finland]

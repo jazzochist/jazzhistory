@@ -1,0 +1,24 @@
+person: louis-stewart
+moves:
+  - from: dublin
+    to: montreux
+    left: "1968"
+    until: "1968"
+    kind: tour
+    what: "Plays with Jim Doherty’s quartet, which wins the press prize."
+    sources: [it-stewart, wp-jim-doherty]
+  - from: dublin
+    to: london
+    left: "1969"
+    until: "1979"
+    certainty: about
+    kind: long stay
+    what: "Turns down Berklee, and plays with Hayes, Goodman and Scott."
+    sources: [it-stewart]
+  - from: london
+    to: dublin
+    left: "1979"
+    certainty: about
+    kind: home
+    what: "Goes home at the end of the 1970s."
+    sources: [it-stewart]

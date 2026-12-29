@@ -45,6 +45,13 @@ moves:
     what: "Spends two days in the Gold Coast, his first in Africa, and plays for a huge crowd."
     sources: [atlas-ghana, meridian-armstrong]
   - from: new-york
+    to: dublin
+    left: "1956"
+    until: "1956"
+    kind: tour
+    what: "Plays in Ireland."
+    sources: [evans-ireland]
+  - from: new-york
     to: buenos-aires
     left: "1957-10"
     until: "1957-11"

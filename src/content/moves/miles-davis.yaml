@@ -49,6 +49,13 @@ moves:
     what: "Records the music for the film Ascenseur pour l'échafaud."
     sources: [wp-miles-davis]
   - from: new-york
+    to: cascais
+    left: "1971-11-20"
+    until: "1971-11-20"
+    kind: tour
+    what: "Plays at the first Cascais festival."
+    sources: [branco-cascais, wp-cascais]
+  - from: new-york
     to: baalbek
     left: "1973"
     until: "1973"

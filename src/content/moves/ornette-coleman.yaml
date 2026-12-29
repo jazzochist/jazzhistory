@@ -28,6 +28,13 @@ moves:
     what: "Records with his trio at the Golden Circle in Stockholm."
     sources: [wp-ornette-coleman, st-ornette-coleman]
   - from: new-york
+    to: cascais
+    left: "1971-11-20"
+    until: "1971-11-20"
+    kind: tour
+    what: "Plays at the first Cascais festival. His bassist is arrested the next morning."
+    sources: [branco-cascais]
+  - from: new-york
     to: london
     left: "1972"
     until: "1972"

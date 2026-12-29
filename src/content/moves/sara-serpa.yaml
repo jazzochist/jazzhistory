@@ -1,0 +1,17 @@
+person: sara-serpa
+moves:
+  - from: lisbon
+    to: boston
+    left: "2005"
+    until: "2008"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee and the New England Conservatory."
+    sources: [wp-sara-serpa]
+  - from: boston
+    to: new-york
+    left: "2008"
+    certainty: about
+    kind: home
+    what: "Sings with Greg Osby."
+    sources: [wp-sara-serpa]

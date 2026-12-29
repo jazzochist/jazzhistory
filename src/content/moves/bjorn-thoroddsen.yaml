@@ -1,0 +1,10 @@
+person: bjorn-thoroddsen
+moves:
+  - from: reykjavik
+    to: los-angeles
+    left: "1981"
+    until: "1982"
+    certainty: about
+    kind: long stay
+    what: "Studies at the Musicians Institute."
+    sources: [wp-bjorn-thoroddsen]

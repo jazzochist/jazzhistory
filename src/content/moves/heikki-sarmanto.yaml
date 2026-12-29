@@ -1,0 +1,15 @@
+person: heikki-sarmanto
+moves:
+  - from: helsinki
+    to: boston
+    left: "1968"
+    until: "1971"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-heikki-sarmanto, koskenheimo-finland]
+  - from: boston
+    to: helsinki
+    left: "1971"
+    kind: home
+    what: "Goes home, and wins at Montreux."
+    sources: [wp-heikki-sarmanto]
