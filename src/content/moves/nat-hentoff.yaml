@@ -1,0 +1,15 @@
+person: nat-hentoff
+moves:
+  - from: boston
+    to: paris
+    left: "1950"
+    certainty: disputed
+    kind: long stay
+    what: "Studies at the Sorbonne on a Fulbright grant."
+    sources: [wp-nat-hentoff, nea-nat-hentoff]
+  - from: boston
+    to: new-york
+    left: "1953"
+    kind: home
+    what: "Goes to work for DownBeat."
+    sources: [wp-nat-hentoff, nea-nat-hentoff]

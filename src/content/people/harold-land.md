@@ -18,4 +18,4 @@ Land grew up in San Diego and started on the saxophone at sixteen. [@wp-harold-l
 
 He was in it until January 1956, when [[people/sonny-rollins|Sonny Rollins]] took his place. [@univ-land]
 
-Back in Los Angeles he played with the bassist Curtis Counce. [@wp-harold-land, univ-land] In 1959 he made *The Fox*. [@univ-land] He led a band with Bobby Hutcherson, and was in [[people/gerald-wilson|Gerald Wilson]]'s. [@wp-harold-land] From 1996 he taught at UCLA. [@wp-harold-land, bruin-land]
+Back in Los Angeles he played with the bassist Curtis Counce. [@wp-harold-land, univ-land] In 1959 he made *The Fox*. [@univ-land] He led a band with [[people/bobby-hutcherson|Bobby Hutcherson]], and was in [[people/gerald-wilson|Gerald Wilson]]'s. [@wp-harold-land] From 1996 he taught at UCLA. [@wp-harold-land, bruin-land]

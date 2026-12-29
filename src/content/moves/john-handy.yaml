@@ -1,0 +1,23 @@
+person: john-handy
+moves:
+  - from: dallas
+    to: san-francisco
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Moves to Oakland with his family, at fifteen."
+    sources: [kqed-handy]
+  - from: san-francisco
+    to: new-york
+    left: "1958"
+    until: "1960"
+    certainty: about
+    kind: long stay
+    what: "Goes to New York, and is hired by Charles Mingus."
+    sources: [kqed-handy, wp-john-handy]
+  - from: new-york
+    to: san-francisco
+    left: "1960"
+    kind: home
+    what: "Goes back to college at home, and stays."
+    sources: [kqed-handy]

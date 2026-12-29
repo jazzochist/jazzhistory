@@ -1,0 +1,9 @@
+person: george-wein
+moves:
+  - from: boston
+    to: newport
+    left: "1954-07"
+    until: "1954-07"
+    kind: tour
+    what: "Puts on the first Newport festival."
+    sources: [wp-george-wein, wp-newport]

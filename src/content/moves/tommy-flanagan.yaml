@@ -1,0 +1,23 @@
+person: tommy-flanagan
+moves:
+  - from: detroit
+    to: korea
+    left: "1952"
+    until: "1953"
+    certainty: about
+    kind: service
+    what: "Drafted in 1951, and sent to Korea about a year later. He runs a film projector."
+    sources: [wp-tommy-flanagan]
+  - from: detroit
+    to: new-york
+    left: "1956"
+    kind: home
+    what: "Goes with Kenny Burrell, not sure how long he will stay."
+    sources: [wp-tommy-flanagan, nea-tommy-flanagan]
+  - from: new-york
+    to: japan
+    left: "1964"
+    until: "1964"
+    kind: tour
+    what: "Tours with Ella Fitzgerald."
+    sources: [wp-tommy-flanagan]

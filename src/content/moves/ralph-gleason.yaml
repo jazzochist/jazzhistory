@@ -1,0 +1,9 @@
+person: ralph-gleason
+moves:
+  - from: new-york
+    to: san-francisco
+    left: "1947"
+    certainty: about
+    kind: home
+    what: "Settles in Berkeley after the war. He thought the Bay a better place to hear jazz than New York."
+    sources: [wp-ralph-gleason, plaques-gleason]

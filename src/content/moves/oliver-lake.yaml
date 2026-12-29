@@ -1,0 +1,23 @@
+person: oliver-lake
+moves:
+  - to: st-louis
+    left: "1944"
+    certainty: about
+    kind: home
+    what: "Comes from Marianna, Arkansas, at two."
+    sources: [aaj-lake]
+  - from: st-louis
+    to: paris
+    left: "1972"
+    until: "1974"
+    certainty: about
+    kind: long stay
+    what: "Goes to Paris with others from the Black Artists Group."
+    sources: [looker-bag, wp-bag-paris]
+  - from: paris
+    to: new-york
+    left: "1974"
+    certainty: about
+    kind: home
+    what: "Moves to New York, and plays in the lofts."
+    sources: [washu-bag, aaj-lake]

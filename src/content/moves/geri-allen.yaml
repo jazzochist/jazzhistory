@@ -1,0 +1,29 @@
+person: geri-allen
+moves:
+  - from: detroit
+    to: washington
+    left: "1975"
+    until: "1979"
+    kind: long stay
+    what: "Studies at Howard University."
+    sources: [ency-geri-allen, wp-geri-allen]
+  - from: washington
+    to: pittsburgh
+    left: "1980"
+    until: "1982"
+    certainty: about
+    kind: long stay
+    what: "Takes a master’s degree at the University of Pittsburgh."
+    sources: [ency-geri-allen, wp-geri-allen]
+  - from: pittsburgh
+    to: new-york
+    left: "1982"
+    kind: home
+    what: "Moves to Brooklyn."
+    sources: [ency-geri-allen]
+  - from: new-york
+    to: pittsburgh
+    left: "2013"
+    kind: long stay
+    what: "Goes back to lead the jazz program at the university."
+    sources: [wp-geri-allen]

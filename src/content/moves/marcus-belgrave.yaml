@@ -1,0 +1,15 @@
+person: marcus-belgrave
+moves:
+  - from: chester
+    to: detroit
+    left: "1963"
+    certainty: about
+    kind: long stay
+    what: "Comes to work for Motown Records, and goes home again after a time."
+    sources: [ency-belgrave]
+  - from: chester
+    to: detroit
+    left: "1967"
+    kind: home
+    what: "Comes back to Detroit, and stays."
+    sources: [ency-belgrave]

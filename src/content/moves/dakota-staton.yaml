@@ -1,0 +1,31 @@
+person: dakota-staton
+moves:
+  - from: pittsburgh
+    to: detroit
+    left: "1952"
+    until: "1954"
+    certainty: about
+    kind: long stay
+    what: "Sings at the Flame Show Bar and in other clubs of the Midwest."
+    sources: [ency-staton, wp-dakota-staton]
+  - from: detroit
+    to: new-york
+    left: "1954"
+    kind: home
+    what: "Tries her luck in New York, and is signed by Capitol."
+    sources: [ency-staton, wp-dakota-staton]
+  - from: new-york
+    to: london
+    left: "1965"
+    until: "1971"
+    certainty: about
+    kind: long stay
+    what: "Moves to England."
+    sources: [ency-staton, wp-dakota-staton]
+  - from: london
+    to: new-york
+    left: "1971"
+    certainty: about
+    kind: home
+    what: "Comes home."
+    sources: [ency-staton, wp-dakota-staton]

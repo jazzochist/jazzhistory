@@ -1,0 +1,8 @@
+person: barry-harris
+moves:
+  - from: detroit
+    to: new-york
+    left: "1960"
+    kind: home
+    what: "Leaves with Cannonball Adderley’s quintet, and stays in New York."
+    sources: [wp-barry-harris, nea-barry-harris]

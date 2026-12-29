@@ -1,0 +1,8 @@
+person: harry-carney
+moves:
+  - from: boston
+    to: new-york
+    left: "1927"
+    kind: home
+    what: "Goes to New York for the summer, and joins Duke Ellington."
+    sources: [wbur-carney, wp-harry-carney]

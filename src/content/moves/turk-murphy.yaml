@@ -1,0 +1,9 @@
+person: turk-murphy
+moves:
+  - from: san-francisco
+    to: new-york
+    left: "1954"
+    certainty: about
+    kind: long stay
+    what: "Takes his band to New York for long jobs in the middle of the decade."
+    sources: [syncopated-murphy, wp-turk-murphy]

@@ -14,7 +14,7 @@ ties:
   - { to: jaco-pastorius, year: 1982, how: "He toured with Word of Mouth.", source: wp-randy-brecker }
 sources: [wp-randy-brecker, st-randy-brecker]
 ---
-Brecker studied at Indiana University from 1963 to 1966, and then moved to New York. [@wp-randy-brecker, st-randy-brecker] He played in the big bands of Clark Terry, Duke Pearson, and [[people/thad-jones|Thad Jones]] and Mel Lewis. [@wp-randy-brecker, st-randy-brecker]
+Brecker studied at Indiana University from 1963 to 1966, and then moved to New York. [@wp-randy-brecker, st-randy-brecker] He played in the big bands of [[people/clark-terry|Clark Terry]], Duke Pearson, and [[people/thad-jones|Thad Jones]] and Mel Lewis. [@wp-randy-brecker, st-randy-brecker]
 
 In 1967 he helped to make the first album by Blood, Sweat & Tears, and left for [[people/horace-silver|Horace Silver]]'s quintet. [@wp-randy-brecker, st-randy-brecker] He was also with [[people/art-blakey|Art Blakey]]. [@wp-randy-brecker, st-randy-brecker] Then he, his brother [[people/michael-brecker|Michael]] and [[people/billy-cobham|Billy Cobham]] formed Dreams. [@wp-randy-brecker, st-randy-brecker] His first record of his own, *Score*, has Michael on it at nineteen. [@wp-randy-brecker]
 

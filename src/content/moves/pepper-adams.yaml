@@ -1,0 +1,21 @@
+person: pepper-adams
+moves:
+  - from: rochester
+    to: detroit
+    left: "1947"
+    kind: home
+    what: "Moves to Detroit with his mother, at sixteen."
+    sources: [grove-adams, wp-pepper-adams]
+  - from: detroit
+    to: korea
+    left: "1952"
+    certainty: about
+    kind: service
+    what: "Plays in an Army band, with a short spell in Korea."
+    sources: [wp-pepper-adams]
+  - from: detroit
+    to: new-york
+    left: "1956-01"
+    kind: home
+    what: "Leaves Detroit in the same winter as many of his friends."
+    sources: [grove-adams]

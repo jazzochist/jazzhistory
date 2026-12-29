@@ -1,0 +1,16 @@
+person: julius-hemphill
+moves:
+  - from: fort-worth
+    to: st-louis
+    left: "1968"
+    certainty: about
+    kind: home
+    what: "Comes to St. Louis, and helps to found the Black Artists Group."
+    sources: [wp-julius-hemphill]
+  - from: st-louis
+    to: new-york
+    left: "1975"
+    certainty: about
+    kind: home
+    what: "Moves to New York with others from the group."
+    sources: [wp-julius-hemphill, aaj-lake]

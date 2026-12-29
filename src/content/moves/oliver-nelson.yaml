@@ -1,0 +1,22 @@
+person: oliver-nelson
+moves:
+  - from: st-louis
+    to: japan
+    left: "1952"
+    certainty: about
+    kind: service
+    what: "Plays in a Marine band in Japan and Korea."
+    sources: [wp-oliver-nelson, washu-nelson]
+  - from: st-louis
+    to: new-york
+    left: "1958"
+    certainty: about
+    kind: home
+    what: "Goes to New York after his degree."
+    sources: [wp-oliver-nelson, washu-nelson]
+  - from: new-york
+    to: los-angeles
+    left: "1967"
+    kind: home
+    what: "Moves west to write for film and television."
+    sources: [wp-oliver-nelson, washu-nelson]

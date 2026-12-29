@@ -1,0 +1,9 @@
+person: hasaan-ibn-ali
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1961"
+    until: "1962"
+    kind: tour
+    what: "Plays in New York in a trio with Henry Grimes. He had been there in 1959 too."
+    sources: [wp-hasaan-ibn-ali]

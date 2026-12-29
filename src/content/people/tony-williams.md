@@ -18,7 +18,7 @@ ties:
   - { to: eric-dolphy, year: 1964, how: "He played with Dolphy.", source: st-tony-williams }
 sources: [st-tony-williams, wp-tony-williams]
 ---
-Williams was two when his family moved to Boston. [@st-tony-williams, wp-tony-williams] His father was a saxophonist, and the boy first played in public, in a club, at nine. [@st-tony-williams] He had lessons from Alan Dawson, and at thirteen he was working with [[people/sam-rivers|Sam Rivers]]. [@wp-tony-williams, st-tony-williams]
+Williams was two when his family moved to Boston. [@st-tony-williams, wp-tony-williams] His father was a saxophonist, and the boy first played in public, in a club, at nine. [@st-tony-williams] He had lessons from [[people/alan-dawson|Alan Dawson]], and at thirteen he was working with [[people/sam-rivers|Sam Rivers]]. [@wp-tony-williams, st-tony-williams]
 
 When he was sixteen [[people/jackie-mclean|Jackie McLean]] offered to look after him in New York, and his mother agreed. [@st-tony-williams] He lived with McLean's family for the first months. [@st-tony-williams] In 1963 [[people/miles-davis|Miles Davis]] hired him. He was seventeen. [@st-tony-williams, wp-tony-williams] With [[people/ron-carter|Ron Carter]] and [[people/herbie-hancock|Herbie Hancock]], and later [[people/wayne-shorter|Wayne Shorter]], he was in that quintet until 1968 or 1969. [@wp-tony-williams, st-tony-williams] He was making records of his own by then, too, for Blue Note. [@wp-tony-williams]
 

@@ -59,16 +59,24 @@ events:
     what: "The two unions of Chicago become one."
     place: chicago
     sources: [allegro-race]
+  - date: "1968-04"
+    what: "Martin Luther King is killed. In Washington, U Street is wrecked in the riots."
+    place: washington
+    sources: [wp-u-street]
   - date: "1970-04-01"
     what: "The two unions of Kansas City become one."
     place: kansas-city
     sources: [umkc-merger]
+  - date: "1971"
+    what: "The Black musicians' union of Philadelphia will not merge with the white one, and loses its charter."
+    place: philadelphia
+    sources: [wp-clef-club, mccarthy-philadelphia]
   - date: "1976"
     what: "Dan Morgenstern takes over the Institute of Jazz Studies in Newark."
     people: [dan-morgenstern]
     place: newark
     sources: [wp-dan-morgenstern, npr-morgenstern]
-sources: [gushee-creole, wp-great-migration, pbs-defender, wp-kc-jazz, duersten-browne, wp-walter-dyett, wp-danny-barker, wp-ellis-marsalis, wp-dunbar-hotel, wp-cotton-club, allegro-race, isoardi-samuel, umkc-merger]
+sources: [gushee-creole, wp-great-migration, pbs-defender, wp-kc-jazz, duersten-browne, wp-walter-dyett, wp-danny-barker, wp-ellis-marsalis, wp-dunbar-hotel, wp-cotton-club, allegro-race, isoardi-samuel, umkc-merger, nea-barry-harris, wp-alan-dawson, wp-hill-district, dhs-paradise, kqed-fillmore, wp-u-street]
 ---
 Every other country in Storyville has one record. This one is a box, because the story of jazz in the United States is a story of cities, and of people on trains between them.
 
@@ -82,10 +90,14 @@ The large movement was the Great Migration. Black southerners left the South by 
 
 Each city did something with the music. In Chicago it became an art for soloists. In [[places/kansas-city|Kansas City]], where the clubs never closed, it got the blues back, and a beat you could dance to all night. [@wp-kc-jazz] In New York it was made into arrangements, then into bebop, and then into a business. Los Angeles had the film studios, and a high school with a remarkable music teacher. [@duersten-browne]
 
-And nearly every city had a teacher. [[people/walter-dyett|Walter Dyett]] in Chicago, [[people/samuel-browne|Samuel Browne]] in Los Angeles, [[people/danny-barker|Danny Barker]] and [[people/ellis-marsalis|Ellis Marsalis]] in New Orleans: read who was in their classes, and it is half of this site. [@wp-walter-dyett, duersten-browne, wp-danny-barker, wp-ellis-marsalis]
+And nearly every city had a teacher. [[people/walter-dyett|Walter Dyett]] in Chicago, [[people/samuel-browne|Samuel Browne]] in Los Angeles, [[people/danny-barker|Danny Barker]] and [[people/ellis-marsalis|Ellis Marsalis]] in New Orleans: read who was in their classes, and it is half of this site. [[people/barry-harris|Barry Harris]] did the same in his family's house in [[places/detroit|Detroit]], and [[people/alan-dawson|Alan Dawson]] in [[places/boston|Boston]]. [@nea-barry-harris, wp-alan-dawson] [@wp-walter-dyett, duersten-browne, wp-danny-barker, wp-ellis-marsalis]
 
 ## Two of everything
 
 There were two of everything, too. A traveling band stayed in one kind of hotel or the other. [@wp-dunbar-hotel] The best-known club in Harlem did not let people from Harlem in. [@wp-cotton-club] There were two musicians' unions in Chicago, Los Angeles and Kansas City, and they became one only in 1966, 1953 and 1970. [@allegro-race, isoardi-samuel, umkc-merger] That is one reason why so many of these people are on other records in Storyville, in [France](/countries/france/), [Denmark](/countries/denmark/) and [Sweden](/countries/sweden/).
 
-Five cities are written in full so far. The others have their journeys, and their notes will come.
+## Streets that are gone
+
+From the 1950s on, many of the streets where all this happened were torn down, or wrecked in riots. [@wp-hill-district, dhs-paradise, kqed-fillmore, wp-u-street] The story ["Streets that are gone"](/stories/streets-that-are-gone/) walks down six of them.
+
+Twelve cities are written in full. The others have their journeys, and their notes will come.

@@ -1,0 +1,22 @@
+person: jaki-byard
+moves:
+  - from: worcester
+    to: boston
+    left: "1946"
+    certainty: about
+    kind: home
+    what: "Comes to Boston after the Army."
+    sources: [wp-jaki-byard, ency-byard]
+  - from: boston
+    to: new-york
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Moves to New York, and joins Charles Mingus."
+    sources: [wp-jaki-byard, ency-byard]
+  - from: new-york
+    to: boston
+    left: "1969"
+    kind: long stay
+    what: "Teaches at the New England Conservatory."
+    sources: [wp-jaki-byard, ency-byard]

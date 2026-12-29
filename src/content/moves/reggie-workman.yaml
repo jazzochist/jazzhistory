@@ -1,0 +1,9 @@
+person: reggie-workman
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1958"
+    certainty: about
+    kind: home
+    what: "Goes to work with Gigi Gryce and others."
+    sources: [nea-reggie-workman]

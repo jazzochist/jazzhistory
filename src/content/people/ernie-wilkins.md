@@ -14,7 +14,7 @@ ties:
 checks: [wilkins-death]
 sources: [wp-ernie-wilkins, lex-wilkins]
 ---
-Wilkins played in a Navy band and then in [[people/earl-hines|Earl Hines]]'s last big band. [@wp-ernie-wilkins] In 1951 Clark Terry recommended him to [[people/count-basie|Count Basie]], who needed an alto player. Wilkins played tenor. Terry told him to bring an alto anyway. [@wp-ernie-wilkins]
+Wilkins played in a Navy band and then in [[people/earl-hines|Earl Hines]]'s last big band. [@wp-ernie-wilkins] In 1951 [[people/clark-terry|Clark Terry]] recommended him to [[people/count-basie|Count Basie]], who needed an alto player. Wilkins played tenor. Terry told him to bring an alto anyway. [@wp-ernie-wilkins]
 
 His real instrument was the band. In 1955 he arranged "Every Day I Have the Blues" for Basie and the singer [[people/joe-williams|Joe Williams]], and it was a great hit. [@wp-ernie-wilkins] He went on to write for [[people/dizzy-gillespie|Dizzy Gillespie]], [[people/tommy-dorsey|Tommy Dorsey]], [[people/harry-james|Harry James]] and [[people/sarah-vaughan|Sarah Vaughan]]. [@wp-ernie-wilkins]
 

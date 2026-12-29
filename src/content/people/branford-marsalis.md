@@ -12,7 +12,7 @@ ties:
 checks: [branford-birthplace]
 sources: [st-branford-marsalis, wp-branford-marsalis]
 ---
-Marsalis is Wynton's older brother, and grew up in New Orleans. [@st-branford-marsalis] He studied with the clarinetist Alvin Batiste at Southern University in Baton Rouge, and Batiste told him to go on to Berklee, in Boston. [@wp-branford-marsalis] He left Berklee to go on tour, with Clark Terry and with [[people/art-blakey|Art Blakey]]. [@st-branford-marsalis, wp-branford-marsalis]
+Marsalis is Wynton's older brother, and grew up in New Orleans. [@st-branford-marsalis] He studied with the clarinetist Alvin Batiste at Southern University in Baton Rouge, and Batiste told him to go on to Berklee, in Boston. [@wp-branford-marsalis] He left Berklee to go on tour, with [[people/clark-terry|Clark Terry]] and with [[people/art-blakey|Art Blakey]]. [@st-branford-marsalis, wp-branford-marsalis]
 
 By the end of 1981 he and his brother [[people/wynton-marsalis|Wynton]] were both in Blakey's Jazz Messengers. [@wp-branford-marsalis] From 1982 to 1985 he played the tenor and soprano saxophones in Wynton's own band. [@st-branford-marsalis, wp-branford-marsalis] Then he joined Sting, and for a while the two brothers did not get on. [@st-branford-marsalis] In 1986 he formed a quartet with Kenny Kirkland, Bob Hurst and Jeff "Tain" Watts. [@wp-branford-marsalis] *I Heard You Twice the First Time* won a Grammy. [@wp-branford-marsalis, st-branford-marsalis]
 

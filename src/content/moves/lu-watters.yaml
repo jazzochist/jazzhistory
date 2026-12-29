@@ -1,0 +1,7 @@
+person: lu-watters
+moves:
+  - to: san-francisco
+    left: "1925"
+    kind: home
+    what: "Comes to the city with his family, and starts a band."
+    sources: [wp-lu-watters]
