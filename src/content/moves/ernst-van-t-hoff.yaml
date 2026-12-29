@@ -1,0 +1,14 @@
+person: ernst-van-t-hoff
+moves:
+  - to: berlin
+    left: "1941"
+    certainty: about
+    kind: long stay
+    what: "Plays at the Delphi with a Dutch big band."
+    sources: [wp-ernst-van-t-hoff, vintage-hoff]
+  - from: berlin
+    to: belgium
+    left: "1944"
+    kind: home
+    what: "Moves to Brussels."
+    sources: [wp-ernst-van-t-hoff, vintage-hoff]

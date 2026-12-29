@@ -1,0 +1,8 @@
+person: tord-gustavsen
+moves:
+  - to: trondheim
+    left: "1993"
+    until: "1996"
+    kind: long stay
+    what: "Studies jazz at the conservatory."
+    sources: [wp-tord-gustavsen]

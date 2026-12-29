@@ -1,0 +1,8 @@
+person: jan-garbarek
+moves:
+  - to: oslo
+    left: "1950"
+    certainty: about
+    kind: home
+    what: "Grows up in the city."
+    sources: [wp-jan-garbarek]

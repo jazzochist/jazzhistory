@@ -1,0 +1,8 @@
+person: pippo-barzizza
+moves:
+  - from: genoa
+    to: turin
+    left: "1936"
+    kind: home
+    what: "The radio asks him to lead the Orchestra Cetra."
+    sources: [wp-pippo-barzizza]

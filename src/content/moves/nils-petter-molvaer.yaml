@@ -1,0 +1,8 @@
+person: nils-petter-molvaer
+moves:
+  - to: trondheim
+    left: "1980"
+    until: "1982"
+    kind: long stay
+    what: "Studies on the jazz course."
+    sources: [wp-nils-petter-molvaer]

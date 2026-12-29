@@ -1,0 +1,15 @@
+person: gianni-basso
+moves:
+  - from: italy
+    to: belgium
+    left: "1948"
+    certainty: about
+    kind: long stay
+    what: "Plays with Raoul Faisant’s band."
+    sources: [fs-basso, wp-gianni-basso]
+  - to: milan
+    left: "1951"
+    certainty: about
+    kind: home
+    what: "Works in the studios."
+    sources: [fs-basso]

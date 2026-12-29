@@ -1,0 +1,15 @@
+person: ann-burton
+moves:
+  - from: amsterdam
+    to: tokyo
+    left: "1973"
+    kind: tour
+    what: "Sings in Japan for the first time."
+    sources: [boppinbob-burton]
+  - from: amsterdam
+    to: new-york
+    left: "1978"
+    certainty: about
+    kind: tour
+    what: "Makes records with American musicians."
+    sources: [boppinbob-burton]

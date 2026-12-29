@@ -1,0 +1,14 @@
+person: gato-barbieri
+moves:
+  - from: buenos-aires
+    to: rome
+    left: "1962"
+    kind: long stay
+    what: "Moves with his wife, and starts a band with Italians."
+    sources: [ency-barbieri]
+  - from: rome
+    to: new-york
+    left: "1965"
+    kind: home
+    what: "Goes on to make a name for himself."
+    sources: [ency-barbieri]

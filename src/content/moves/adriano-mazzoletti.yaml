@@ -1,0 +1,16 @@
+person: adriano-mazzoletti
+moves:
+  - from: genoa
+    to: perugia
+    left: "1955"
+    certainty: about
+    kind: home
+    what: "Founds a jazz club."
+    sources: [wp-adriano-mazzoletti]
+  - from: perugia
+    to: rome
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Goes to work for the national radio."
+    sources: [wp-adriano-mazzoletti]

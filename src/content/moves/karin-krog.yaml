@@ -1,0 +1,16 @@
+person: karin-krog
+moves:
+  - from: oslo
+    to: los-angeles
+    left: "1967"
+    until: "1967"
+    kind: tour
+    what: "Sings with Don Ellis and Clare Fischer."
+    sources: [krog-bio]
+  - from: oslo
+    to: japan
+    left: "1970"
+    until: "1970"
+    kind: tour
+    what: "Tours with the winners of the Down Beat poll."
+    sources: [krog-bio]

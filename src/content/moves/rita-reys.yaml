@@ -1,0 +1,16 @@
+person: rita-reys
+moves:
+  - from: netherlands
+    to: new-york
+    left: "1956"
+    until: "1956"
+    kind: tour
+    what: "Records with the Jazz Messengers in May and June."
+    sources: [myers-reys]
+  - from: netherlands
+    to: new-york
+    left: "1957"
+    until: "1957"
+    kind: tour
+    what: "Sings with Chico Hamilton’s band."
+    sources: [myers-reys]

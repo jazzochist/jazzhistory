@@ -1,0 +1,8 @@
+person: misha-mengelberg
+moves:
+  - to: netherlands
+    left: "1938"
+    certainty: about
+    kind: home
+    what: "The family leaves Kiev."
+    sources: [wp-misha-mengelberg, wbgo-mengelberg]

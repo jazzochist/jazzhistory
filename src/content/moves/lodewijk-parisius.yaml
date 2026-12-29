@@ -1,0 +1,8 @@
+person: lodewijk-parisius
+moves:
+  - to: amsterdam
+    left: "1930"
+    certainty: about
+    kind: home
+    what: "Comes from Suriname and plays in the clubs."
+    sources: [suri-jazz]

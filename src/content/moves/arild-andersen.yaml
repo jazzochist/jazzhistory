@@ -1,0 +1,10 @@
+person: arild-andersen
+moves:
+  - from: oslo
+    to: new-york
+    left: "1973"
+    until: "1974"
+    certainty: about
+    kind: long stay
+    what: "Spends a winter in the United States."
+    sources: [wp-arild-andersen]

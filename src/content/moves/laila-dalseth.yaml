@@ -1,0 +1,8 @@
+person: laila-dalseth
+moves:
+  - to: oslo
+    left: "1962"
+    certainty: about
+    kind: home
+    what: "Leaves Bergen for the clubs of the capital."
+    sources: [wp-laila-dalseth]
