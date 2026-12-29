@@ -15,6 +15,10 @@ npm run fold       # after a build: folds the site into preview/, one page that 
 
 `npm run build` stops if an entry points at something that does not exist, if dates are out of order, or if a link in the finished site leads nowhere.
 
+## Publishing
+
+Every merge into `main` is built and published at https://storyville.briantervo.com by `.github/workflows/publish.yml`. If a test or the build fails, nothing is published and the last good version stays up. The address is set in the repository's Pages settings, not in a file.
+
 ## Add an entry
 
 Every entry is one text file in `src/content/`. The file name becomes the address: `people/king-oliver.md` is `/people/king-oliver/`. The easiest way to start is to copy a file of the same kind.
