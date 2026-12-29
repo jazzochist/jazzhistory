@@ -1,0 +1,9 @@
+person: juancho-vargas
+moves:
+  - from: barranquilla
+    to: medellin
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Comes to play with Lucho Bermúdez. It was in the 1960s."
+    sources: [isaza-medellin]

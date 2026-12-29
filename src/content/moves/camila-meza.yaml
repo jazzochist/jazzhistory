@@ -1,0 +1,8 @@
+person: camila-meza
+moves:
+  - from: santiago
+    to: new-york
+    left: "2009"
+    kind: home
+    what: "Goes to study at the New School."
+    sources: [wp-camila-meza, kunzmann-meza]

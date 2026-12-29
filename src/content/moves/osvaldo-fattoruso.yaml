@@ -1,0 +1,16 @@
+person: osvaldo-fattoruso
+moves:
+  - from: montevideo
+    to: new-york
+    left: "1970"
+    certainty: about
+    kind: long stay
+    what: "Goes with his brother, and is the drummer of Opa."
+    sources: [poore-fattoruso]
+  - from: new-york
+    to: montevideo
+    left: "1981"
+    certainty: about
+    kind: home
+    what: "Goes home. We do not know the year."
+    sources: [poore-fattoruso]

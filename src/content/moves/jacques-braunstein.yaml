@@ -1,0 +1,8 @@
+person: jacques-braunstein
+moves:
+  - to: caracas
+    left: "1952"
+    certainty: about
+    kind: home
+    what: "Settles in Venezuela, after some years in Brazil."
+    sources: [wp-jacques-braunstein]

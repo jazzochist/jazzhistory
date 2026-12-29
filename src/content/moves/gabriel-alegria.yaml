@@ -1,0 +1,9 @@
+person: gabriel-alegria
+moves:
+  - from: lima
+    to: new-york
+    left: "2007"
+    certainty: about
+    kind: home
+    what: "Settles in Coney Island."
+    sources: [coney-alegria]

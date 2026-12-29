@@ -1,0 +1,30 @@
+person: matias-pizarro
+moves:
+  - from: santiago
+    to: boston
+    left: "1967"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee as a teenager. We do not know the years."
+    sources: [moore-pizarro]
+  - from: boston
+    to: santiago
+    left: "1970"
+    certainty: about
+    kind: home
+    what: "Goes home to Chile. We do not know the year."
+    sources: [moore-pizarro]
+  - from: santiago
+    to: buenos-aires
+    left: "1973-09"
+    kind: home
+    what: "Leaves after the army takes power."
+    why: "The coup of 11 September 1973."
+    sources: [moore-pizarro]
+  - from: buenos-aires
+    to: paris
+    left: "1976"
+    kind: home
+    what: "Leaves again after the coup in Argentina."
+    why: "The coup of March 1976."
+    sources: [moore-pizarro]

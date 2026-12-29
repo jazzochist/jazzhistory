@@ -1,0 +1,27 @@
+person: aldemaro-romero
+moves:
+  - from: caracas
+    to: new-york
+    left: "1949"
+    certainty: about
+    kind: long stay
+    what: "Works in New York, and from 1951 arranges for Victor."
+    sources: [wp-aldemaro-romero, riascos-onda]
+  - from: new-york
+    to: caracas
+    left: "1952"
+    kind: home
+    what: "Goes home and starts an orchestra."
+    sources: [wp-aldemaro-romero]
+  - from: caracas
+    to: spain
+    left: "1974"
+    kind: long stay
+    what: "Records in Spain."
+    sources: [uricare-onda]
+  - from: spain
+    to: italy
+    left: "1976"
+    kind: long stay
+    what: "Records in Italy."
+    sources: [uricare-onda]

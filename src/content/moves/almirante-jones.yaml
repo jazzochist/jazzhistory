@@ -1,0 +1,15 @@
+person: almirante-jones
+moves:
+  - to: guayaquil
+    left: "1925"
+    certainty: about
+    kind: home
+    what: "Comes from Brazil, and founds the Tropical Boys."
+    sources: [mullo-ecuador]
+  - from: guayaquil
+    to: quito
+    left: "1928"
+    certainty: about
+    kind: home
+    what: "Moves to the capital and starts another band. We do not know the year."
+    sources: [mullo-ecuador]

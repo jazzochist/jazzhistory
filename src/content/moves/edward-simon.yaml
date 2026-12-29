@@ -1,0 +1,20 @@
+person: edward-simon
+moves:
+  - to: philadelphia
+    left: "1984"
+    certainty: about
+    kind: home
+    what: "Goes alone to a school for the arts."
+    sources: [gilbert-simon]
+  - from: philadelphia
+    to: new-york
+    left: "1988"
+    kind: home
+    what: "Plays with Bobby Watson and Terence Blanchard."
+    sources: [gilbert-simon]
+  - from: new-york
+    to: san-francisco
+    left: "2014"
+    kind: home
+    what: "Settles in the Bay Area, after about ten years in Florida."
+    sources: [gilbert-simon]

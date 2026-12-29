@@ -1,0 +1,28 @@
+person: lucho-bermudez
+moves:
+  - from: cartagena
+    to: bogota
+    left: "1943"
+    kind: long stay
+    what: "Plays at the Metropolitan Club with a big band."
+    sources: [florez-colombia]
+  - from: bogota
+    to: buenos-aires
+    left: "1946"
+    until: "1946"
+    kind: long stay
+    what: "Records for Victor for ten months."
+    sources: [florez-colombia]
+  - from: buenos-aires
+    to: bogota
+    left: "1947"
+    certainty: about
+    kind: long stay
+    what: "Plays at the Hotel Granada."
+    sources: [florez-colombia]
+  - from: bogota
+    to: medellin
+    left: "1948"
+    kind: home
+    what: "Works for the radio station La Voz de Antioquia, and leads the band at the Hotel Nutibara."
+    sources: [florez-colombia]

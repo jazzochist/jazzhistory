@@ -1,0 +1,15 @@
+person: gerry-weil
+moves:
+  - from: vienna
+    to: venezuela
+    left: "1957"
+    kind: home
+    what: "Sails from Genoa to La Guaira at seventeen."
+    sources: [siverio-weil]
+  - from: venezuela
+    to: caracas
+    left: "1959"
+    certainty: about
+    kind: home
+    what: "Moves from the coast to the capital."
+    sources: [siverio-weil]

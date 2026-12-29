@@ -1,0 +1,8 @@
+person: luis-perdomo
+moves:
+  - from: caracas
+    to: new-york
+    left: "1993"
+    kind: home
+    what: "Moves to New York with a scholarship."
+    sources: [wp-luis-perdomo]

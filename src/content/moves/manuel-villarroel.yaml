@@ -1,0 +1,16 @@
+person: manuel-villarroel
+moves:
+  - from: santiago
+    to: berlin
+    left: "1970-09"
+    until: "1970"
+    kind: long stay
+    what: "Goes to a workshop for new music at Wannsee."
+    sources: [breznikar-villarroel]
+  - from: berlin
+    to: paris
+    left: "1971"
+    certainty: about
+    kind: home
+    what: "Settles in France and forms Matchi-Oul."
+    sources: [breznikar-villarroel]

@@ -45,6 +45,21 @@ moves:
     what: "Spends two days in the Gold Coast, his first in Africa, and plays for a huge crowd."
     sources: [atlas-ghana, meridian-armstrong]
   - from: new-york
+    to: buenos-aires
+    left: "1957-10"
+    until: "1957-11"
+    certainty: about
+    kind: tour
+    what: "Begins a tour of five countries of South America."
+    sources: [armstrong-goodwill]
+  - from: buenos-aires
+    to: santiago
+    left: "1957-11-14"
+    until: "1957-11-17"
+    kind: tour
+    what: "Gives six concerts at the Teatro Astor, and goes on to Brazil."
+    sources: [peralta-armstrong]
+  - from: new-york
     to: beirut
     left: "1959-04-06"
     until: "1959-04-09"

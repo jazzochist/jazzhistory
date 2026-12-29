@@ -22,7 +22,7 @@ listen:
   - { to: west-end-blues, why: "The unaccompanied opening." }
   - { to: weather-bird, why: "Two equals, and no rhythm section at all." }
 checks: [armstrong-birthday, armstrong-chicago, heebie-jeebies-scat]
-sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth, 64p-ory, wp-armstrong, ebsco-hardin, wp-hardin, wp-hawkins, dahr-heebie, dahr-potato, dahr-west-end, atlas-ghana, meridian-armstrong, lahm-leopoldville, frem-armstrong]
+sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth, 64p-ory, wp-armstrong, ebsco-hardin, wp-hardin, wp-hawkins, dahr-heebie, dahr-potato, dahr-west-end, atlas-ghana, meridian-armstrong, lahm-leopoldville, frem-armstrong, armstrong-goodwill, peralta-armstrong]
 ---
 ## A New Orleans childhood
 
@@ -53,6 +53,10 @@ On 12 November 1925, back in Chicago, he recorded for the first time under his o
 The change is audible from one record to the next. In 1926 ["Heebie Jeebies"](/recordings/heebie-jeebies/) put his voice up front. In 1927 ["Potato Head Blues"](/recordings/potato-head-blues/) gave him a whole chorus over [[ideas/stop-time|stop-time]]. In June 1928 ["West End Blues"](/recordings/west-end-blues/) opened with the horn completely alone. [@dahr-heebie, dahr-potato, dahr-west-end]
 
 In 1929 he went back to New York. [@nps-armstrong] The rest of his career, more than forty years of it, belongs to a later section of Storyville.
+
+## South America
+
+In 1957 he toured [[places/argentina|Argentina]], [[places/uruguay|Uruguay]], [[places/brazil|Brazil]], [[places/chile|Chile]] and [[places/venezuela|Venezuela]]. [@armstrong-goodwill] In [[places/santiago|Santiago]] he played six concerts, and went to the amateurs’ [[places/club-de-jazz-de-santiago|jazz club]] at three in the morning. [@peralta-armstrong]
 
 ## Africa
 

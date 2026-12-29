@@ -1,0 +1,22 @@
+person: edy-martinez
+moves:
+  - from: bogota
+    to: miami
+    left: "1960"
+    kind: long stay
+    what: "Goes to the United States as a pianist, at eighteen."
+    sources: [vega-martinez]
+  - from: miami
+    to: new-york
+    left: "1964"
+    certainty: about
+    kind: home
+    what: "Goes to New York, and joins Ray Barretto."
+    sources: [vega-martinez]
+  - from: new-york
+    to: bogota
+    left: "1998"
+    certainty: about
+    kind: home
+    what: "Goes home for good at the end of the 1990s."
+    sources: [vega-martinez]

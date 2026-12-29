@@ -1,0 +1,21 @@
+person: palito-miranda
+moves:
+  - to: asuncion
+    left: "1957"
+    kind: home
+    what: "Comes from Carapeguá and joins the Habana Jazz."
+    sources: [velazquez-paraguay, abc-miranda]
+  - from: asuncion
+    to: brazil
+    left: "1965"
+    certainty: about
+    kind: home
+    what: "Joins the Biriba Boys. It was some time in the 1960s."
+    sources: [abc-miranda]
+  - from: brazil
+    to: asuncion
+    left: "1991"
+    certainty: about
+    kind: home
+    what: "Comes home in the early 1990s."
+    sources: [abc-miranda]

@@ -1,0 +1,15 @@
+person: federico-britos
+moves:
+  - from: montevideo
+    to: havana
+    left: "1960"
+    kind: home
+    what: "Joins the orchestras of the opera and the ballet."
+    sources: [npr-britos]
+  - from: havana
+    to: miami
+    left: "1995"
+    certainty: about
+    kind: home
+    what: "Settles in Miami."
+    sources: [npr-britos]
