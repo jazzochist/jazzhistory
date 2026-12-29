@@ -1,0 +1,8 @@
+person: otmaro-ruiz
+moves:
+  - from: caracas
+    to: los-angeles
+    left: "1989"
+    kind: home
+    what: "Moves to California."
+    sources: [wp-otmaro-ruiz]

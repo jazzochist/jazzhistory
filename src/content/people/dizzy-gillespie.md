@@ -11,7 +11,7 @@ ties:
   - { to: kenny-clarke, year: 1939, how: "They worked out new rhythms together in Teddy Hill's band and at Minton's.", source: wp-kenny-clarke }
   - { to: thelonious-monk, year: 1941, how: "They met at the Minton's sessions.", source: wp-thelonious-monk }
   - { to: earl-hines, year: 1943, how: "He played in Hines's band.", source: wp-dizzy-gillespie }
-sources: [wp-dizzy-gillespie, bakers-dizzy-gillespie, wp-thelonious-monk, wp-kenny-clarke]
+sources: [wp-dizzy-gillespie, bakers-dizzy-gillespie, wp-thelonious-monk, wp-kenny-clarke, mueller-dizzy, khoshbakht-iran, catalano-dizzy]
 ---
 Gillespie heard [[people/roy-eldridge|Roy Eldridge]] on the radio and wanted to be him. [@wp-dizzy-gillespie] He moved to Philadelphia with his family in 1935 and to New York in 1937, where he joined Teddy Hill and went to Europe. [@bakers-dizzy-gillespie, wp-dizzy-gillespie]
 
@@ -21,4 +21,4 @@ He was with [[people/cab-calloway|Cab Calloway]] from 1939 until 1941, when Call
 
 He and [[people/charlie-parker|Charlie Parker]] were together with [[people/earl-hines|Earl Hines]] in 1943 and [[people/billy-eckstine|Billy Eckstine]] in 1944. [@wp-dizzy-gillespie] Their records of 1945 are where bebop begins for most listeners. Parker was the greater soloist. Gillespie wrote it down, explained it and gave it a big band.
 
-In 1947 he brought in the Cuban drummer [[people/chano-pozo|Chano Pozo]]. "Manteca" came from them, and helped to start Afro-Cuban jazz. [@bakers-dizzy-gillespie, wp-dizzy-gillespie] In January 1953 someone fell on his trumpet at a party and bent the bell upward. He liked the sound and had the next ones made that way. [@wp-dizzy-gillespie] In 1956 the State Department sent him to the Middle East and beyond with a big band. [@wp-dizzy-gillespie, bakers-dizzy-gillespie]
+In 1947 he brought in the Cuban drummer [[people/chano-pozo|Chano Pozo]]. "Manteca" came from them, and helped to start Afro-Cuban jazz. [@bakers-dizzy-gillespie, wp-dizzy-gillespie] In January 1953 someone fell on his trumpet at a party and bent the bell upward. He liked the sound and had the next ones made that way. [@wp-dizzy-gillespie] In 1956 the State Department sent him to the Middle East and beyond with a big band. [@wp-dizzy-gillespie, bakers-dizzy-gillespie] He was the first jazz musician it sent. [@mueller-dizzy] They played in [[places/abadan|Abadan]], in Syria, in [[places/ankara|Ankara]] and [[places/istanbul|Istanbul]]. In [[places/athens|Athens]] there had been a riot against America, and after the concert the students carried him. [@khoshbakht-iran, mueller-dizzy, catalano-dizzy] The record *Dizzy in Greece* was [[checks/dizzy-in-greece|made in New York]]. [@mueller-dizzy]

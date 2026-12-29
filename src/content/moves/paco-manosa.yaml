@@ -1,0 +1,8 @@
+person: paco-manosa
+moves:
+  - from: barcelona
+    to: montevideo
+    left: "1949"
+    kind: home
+    what: "Emigrates with his brother, and brings bebop records."
+    sources: [efe-hotclub]

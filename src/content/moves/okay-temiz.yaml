@@ -1,0 +1,15 @@
+person: okay-temiz
+moves:
+  - from: istanbul
+    to: stockholm
+    left: "1967"
+    until: "1990"
+    kind: home
+    what: "Comes with a band, and stays."
+    sources: [iksv-temiz, wp-okay-temiz]
+  - from: stockholm
+    to: istanbul
+    left: "1998"
+    kind: home
+    what: "Comes back, after some years of teaching in Finland."
+    sources: [iksv-temiz]

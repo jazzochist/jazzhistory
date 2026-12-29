@@ -1,0 +1,8 @@
+person: pablo-garrido
+moves:
+  - from: valparaiso
+    to: santiago
+    left: "1933"
+    kind: long stay
+    what: "Leads a jazz quintet at the Lido."
+    sources: [mc-jazz, mc-garrido]

@@ -1,0 +1,16 @@
+person: daniel-zamir
+moves:
+  - from: israel
+    to: new-york
+    left: "1999"
+    certainty: about
+    kind: long stay
+    what: "Studies at the New School until 2002."
+    sources: [wp-daniel-zamir]
+  - from: new-york
+    to: israel
+    left: "2005"
+    certainty: about
+    kind: home
+    what: "Goes back to live in Israel."
+    sources: [wp-daniel-zamir]

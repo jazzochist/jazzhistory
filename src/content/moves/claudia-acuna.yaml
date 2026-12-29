@@ -1,0 +1,9 @@
+person: claudia-acuna
+moves:
+  - from: santiago
+    to: new-york
+    left: "1995"
+    certainty: about
+    kind: home
+    what: "Moves to New York."
+    sources: [wbgo-acuna, wp-claudia-acuna]

@@ -1,0 +1,15 @@
+person: omer-avital
+moves:
+  - from: tel-aviv
+    to: new-york
+    left: "1992"
+    kind: home
+    what: "Moves to New York."
+    sources: [wp-omer-avital, tower-israel]
+  - from: new-york
+    to: israel
+    left: "2003"
+    until: "2006"
+    kind: long stay
+    what: "Studies composing, Arab music and the oud."
+    sources: [wp-omer-avital]

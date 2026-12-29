@@ -1,0 +1,9 @@
+person: aydin-esen
+moves:
+  - from: turkey
+    to: boston
+    left: "1982"
+    certainty: about
+    kind: long stay
+    what: "Studies at the Berklee school. We do not know the year."
+    sources: [wp-aydin-esen]

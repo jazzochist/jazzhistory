@@ -1,0 +1,29 @@
+person: jean-pierre-magnet
+moves:
+  - from: lima
+    to: buenos-aires
+    left: "1972"
+    kind: long stay
+    what: "Studies at the conservatory."
+    sources: [wp-jean-pierre-magnet, garcia-perujazz]
+  - from: buenos-aires
+    to: san-francisco
+    left: "1975"
+    certainty: about
+    kind: long stay
+    what: "Plays on the street, and saves for Berklee. We do not know the year."
+    sources: [wp-jean-pierre-magnet]
+  - from: san-francisco
+    to: boston
+    left: "1977"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee. We do not know the year."
+    sources: [wp-jean-pierre-magnet]
+  - from: boston
+    to: lima
+    left: "1980"
+    certainty: about
+    kind: home
+    what: "Goes home. We do not know the year."
+    sources: [wp-jean-pierre-magnet, garcia-perujazz]

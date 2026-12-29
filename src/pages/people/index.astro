@@ -51,18 +51,20 @@ const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id
 </style>
 
 <script>
+  import { plain } from '../../lib/plain';
+
   const form = document.querySelector<HTMLFormElement>('#find')!;
   const count = document.querySelector<HTMLElement>('#count')!;
   const name = form.elements.namedItem('name') as HTMLInputElement;
   const era = form.elements.namedItem('era') as HTMLSelectElement;
-  const plain = (s: string) => s.normalize('NFD').replace(/[^a-z ]/gi, '').toLowerCase();
+  const letters = (s: string) => plain(s).replace(/[^a-z ]/g, '');
 
   function apply() {
     let shown = 0;
     for (const group of document.querySelectorAll<HTMLElement>('.group')) {
       let here = 0;
       for (const row of group.querySelectorAll<HTMLElement>('li')) {
-        const match = plain(row.dataset.name!).includes(plain(name.value).trim()) && (!era.value || row.dataset.eras!.split(' ').includes(era.value));
+        const match = letters(row.dataset.name!).includes(letters(name.value).trim()) && (!era.value || row.dataset.eras!.split(' ').includes(era.value));
         row.hidden = !match;
         if (match) here++;
       }

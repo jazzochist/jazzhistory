@@ -1,0 +1,10 @@
+person: luis-cordova
+moves:
+  - from: santiago
+    to: paris
+    left: "1959"
+    until: "1959"
+    certainty: about
+    kind: tour
+    what: "Tours Europe with the Huambaly orchestra. The source does not name the cities."
+    sources: [mc-cordova]

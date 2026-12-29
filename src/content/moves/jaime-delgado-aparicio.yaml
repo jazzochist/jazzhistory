@@ -1,0 +1,16 @@
+person: jaime-delgado-aparicio
+moves:
+  - from: lima
+    to: boston
+    left: "1961"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee. We do not know the years."
+    sources: [wp-jaime-delgado-aparicio]
+  - from: boston
+    to: lima
+    left: "1964"
+    certainty: about
+    kind: home
+    what: "Goes home, and makes the record *Jazz*."
+    sources: [wp-jaime-delgado-aparicio]

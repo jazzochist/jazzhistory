@@ -1,0 +1,9 @@
+person: savina-yannatou
+moves:
+  - from: athens
+    to: london
+    left: "1981"
+    certainty: about
+    kind: long stay
+    what: "Studies at the Guildhall School. We do not know the year."
+    sources: [wp-savina-yannatou]

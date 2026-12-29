@@ -7,6 +7,13 @@ moves:
     what: "Arrives in Ben Pollack's band."
     sources: [bakers-bud-freeman]
   - from: new-york
+    to: santiago
+    left: "1953"
+    until: "1953"
+    kind: long stay
+    what: "Stays for some months and plays at the Hotel Carrera."
+    sources: [mc-jazz]
+  - from: new-york
     to: london
     left: "1974"
     kind: long stay

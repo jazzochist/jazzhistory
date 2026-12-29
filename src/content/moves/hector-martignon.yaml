@@ -1,0 +1,14 @@
+person: hector-martignon
+moves:
+  - to: germany
+    left: "1978"
+    certainty: about
+    kind: long stay
+    what: "Leaves Colombia to study in Freiburg. We do not know the year."
+    sources: [wp-hector-martignon]
+  - from: germany
+    to: new-york
+    left: "1989"
+    kind: home
+    what: "Moves to New York, and joins Ray Barretto the next year."
+    sources: [wp-hector-martignon]

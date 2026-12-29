@@ -98,14 +98,16 @@ const views = new Map(unpacked.views);
 const entries = unpacked.index;
 const escape = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
+const plain = (s) => s.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').toLowerCase().replace(/ı/g, 'i').replace(/ł/g, 'l').replace(/ø/g, 'o');
+
 // Stands in for the site's own search, which needs a web server.
 const finder = {
   async search(q) {
-    const words = q.toLowerCase().split(/\\s+/).filter(Boolean);
+    const words = plain(q).split(/\\s+/).filter(Boolean);
     const found = entries
       .map((e) => {
-        const title = e.title.toLowerCase();
-        const text = e.text.toLowerCase();
+        const title = plain(e.title);
+        const text = plain(e.text);
         if (!words.every((w) => text.includes(w) || title.includes(w))) return null;
         return { e, score: words.reduce((n, w) => n + (title.includes(w) ? 50 : 0) + (text.split(w).length - 1) / Math.sqrt(text.length / 400), 0) };
       })
@@ -114,7 +116,7 @@ const finder = {
     return {
       results: found.map(({ e }) => ({
         async data() {
-          const at = Math.max(0, e.text.toLowerCase().indexOf(words[0], e.title.length) - 60);
+          const at = Math.max(0, plain(e.text).indexOf(words[0], e.title.length) - 60);
           const from = at ? e.text.indexOf(' ', at) + 1 : 0;
           const part = escape(e.text.slice(from, from + 190).replace(/\\s\\S*$/, ''));
           const mark = new RegExp(words.map((w) => w.replace(/[^\\p{L}\\p{N}]/gu, '\\\\$&')).join('|'), 'giu');

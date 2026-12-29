@@ -1,0 +1,8 @@
+person: mahan-mirarab
+moves:
+  - from: tehran
+    to: vienna
+    left: "2009"
+    kind: home
+    what: "Moves to Vienna."
+    sources: [wp-mahan-mirarab]

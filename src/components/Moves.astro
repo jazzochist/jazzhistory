@@ -2,7 +2,7 @@
 /** A short list of journeys, for the side of a page. */
 import { knowledge, type Move } from '../lib/content';
 import { withDoubt, endOf, year } from '../lib/dates';
-import type { References } from '../lib/markup';
+import { italics, type References } from '../lib/markup';
 interface Props { moves: Move[]; references: References; showPerson?: boolean }
 const { moves, references, showPerson = false } = Astro.props;
 const { get } = await knowledge();
@@ -14,7 +14,7 @@ const name = (r?: { collection: 'places'; id: string }) => (r ? get(r).data.name
       <b>{m.certainty === 'about' && 'about '}{year(m.left)}</b>
       <span>
         {showPerson && <><a href={`/people/${m.person.id}/`}>{m.person.data.name}</a>, </>}
-        {m.from && <><a href={`/places/${m.from.id}/`}>{name(m.from)}</a> to </>}<a href={`/places/${m.to.id}/`}>{name(m.to)}</a>. {m.what}<Fragment set:html={references.marks(m.sources.map((s) => s.id))} />
+        {m.from && <><a href={`/places/${m.from.id}/`}>{name(m.from)}</a> to </>}<a href={`/places/${m.to.id}/`}>{name(m.to)}</a>. <Fragment set:html={italics(m.what)} /><Fragment set:html={references.marks(m.sources.map((s) => s.id))} />
         <small>
           {m.why && <>{m.why} </>}
           {(m.left.length > 4 || m.certainty === 'disputed') && <>Date: {withDoubt(m.left, m.certainty)}. </>}

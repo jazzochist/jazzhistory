@@ -1,0 +1,15 @@
+person: viguen
+moves:
+  - to: tehran
+    left: "1951"
+    certainty: about
+    kind: home
+    what: "Sings at the Café Shemiran."
+    sources: [wp-viguen]
+  - from: tehran
+    to: los-angeles
+    left: "1971"
+    kind: home
+    what: "Settles in California. After 1979 he cannot go back."
+    why: "Pop music was no longer allowed in Iran."
+    sources: [wp-viguen]

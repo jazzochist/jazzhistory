@@ -1,0 +1,10 @@
+person: faraj-suleiman
+moves:
+  - from: jerusalem
+    to: paris
+    left: "2017"
+    until: "2020"
+    certainty: about
+    kind: long stay
+    what: "Is artist in residence, and plays at festivals. We do not know the exact years."
+    sources: [wp-faraj-suleiman]

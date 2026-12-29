@@ -1,0 +1,8 @@
+person: oscar-stagnaro
+moves:
+  - from: lima
+    to: boston
+    left: "1979"
+    kind: home
+    what: "Moves to the United States and goes on studying."
+    sources: [aaj-stagnaro]

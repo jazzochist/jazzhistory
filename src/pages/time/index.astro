@@ -20,7 +20,7 @@ const details = Object.fromEntries(
     name: p.data.name,
     facts: [p.data.does, lifespan(p.data.born.date, p.data.died?.date)].filter(Boolean).join('. '),
     line: p.data.line,
-    ties: tiesOf(p.id).map((t) => ({ id: t.other.id, year: t.year, name: t.other.data.name, how: t.how })),
+    ties: tiesOf(p.id).map((t) => ({ id: t.other.id, year: t.year, name: t.other.data.name, how: t.how.replaceAll('*', '') })),
   }]),
 );
 const data = JSON.stringify(details).replace(/</g, '\\u003c');

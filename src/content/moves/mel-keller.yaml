@@ -1,0 +1,8 @@
+person: mel-keller
+moves:
+  - from: new-york
+    to: tel-aviv
+    left: "1951"
+    kind: home
+    what: "Moves to Israel."
+    sources: [paice-israel]

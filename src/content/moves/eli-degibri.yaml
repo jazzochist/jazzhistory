@@ -1,0 +1,14 @@
+person: eli-degibri
+moves:
+  - from: tel-aviv
+    to: boston
+    left: "1997"
+    kind: long stay
+    what: "Studies at the Berklee school."
+    sources: [wp-eli-degibri]
+  - from: boston
+    to: new-york
+    left: "2002"
+    kind: home
+    what: "Moves to New York."
+    sources: [wp-eli-degibri]

@@ -1,7 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { References, citedIn, linkedIn, renderBody, smarten, uncitedParagraphs } from '../src/lib/markup.ts';
+import { References, citedIn, italics, linkedIn, renderBody, smarten, uncitedParagraphs } from '../src/lib/markup.ts';
 import { isAfter, lifespan, readable, withDoubt, year } from '../src/lib/dates.ts';
+import { plain } from '../src/lib/plain.ts';
 
 test('sources are numbered in the order they first appear, and reused', () => {
   const refs = new References();
@@ -47,4 +48,14 @@ test('a living musician has a birth year and no end', () => {
 test('a year and a month in that year are not out of order', () => {
   assert.equal(isAfter('1922', '1922-07'), false);
   assert.equal(isAfter('1923', '1922-07'), true);
+});
+
+test('a name can be typed without its special letters', () => {
+  assert.equal(plain('İsmet Sıral'), 'ismet siral');
+  assert.equal(plain('Zbigniew Namysłowski'), 'zbigniew namyslowski');
+  assert.equal(plain('Sevinç Tevs'), 'sevinc tevs');
+});
+
+test('titles in one-line texts are set in italics', () => {
+  assert.equal(italics('He made *Cumbia & Jazz* and *Travesía*.'), 'He made <em>Cumbia &amp; Jazz</em> and <em>Travesía</em>.');
 });

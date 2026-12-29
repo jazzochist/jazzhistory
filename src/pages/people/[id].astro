@@ -6,7 +6,8 @@ import PersonArt from '../../components/PersonArt.astro';
 import Sources from '../../components/Sources.astro';
 import { knowledge } from '../../lib/content';
 import { withDoubt, year } from '../../lib/dates';
-import { References, renderBody } from '../../lib/markup';
+import { References, italics, renderBody } from '../../lib/markup';
+import { plain } from '../../lib/plain';
 
 export async function getStaticPaths() {
   return (await knowledge()).people.map((person) => ({ params: { id: person.id }, props: { person } }));
@@ -27,7 +28,7 @@ const life = (l: typeof data.born) => [l.date && withDoubt(l.date, l.certainty),
 <Base title={data.name} description={data.line} kind="Person">
   <div class="split sky">
     <div class="hero">
-      <h1 data-pagefind-weight="10">{data.name}</h1>
+      <h1 data-pagefind-weight="10" data-plain={/[ıłøđðþßæœ]/i.test(data.name) ? plain(data.name) : undefined} data-pagefind-index-attrs="data-plain">{data.name}</h1>
       <p>{data.line}</p>
       <p class="facts">{data.does}.<br />Born {!data.born.date && data.born.place && 'in '}{life(data.born)}.{data.died && <><br />{data.died.date ? `Died ${life(data.died)}.` : 'We have found no date of death.'}</>}</p>
     </div>
@@ -57,7 +58,7 @@ const life = (l: typeof data.born) => [l.date && withDoubt(l.date, l.certainty),
       <h2>Who they knew</h2>
       <ul class="ties">
         {ties.map((t) => (
-          <li><b>{t.year}</b><span><a href={`/people/${t.other.id}/`}>{t.other.data.name}</a>. {t.how}<Fragment set:html={references.marks([t.source.id])} /></span></li>
+          <li><b>{t.year}</b><span><a href={`/people/${t.other.id}/`}>{t.other.data.name}</a>. <Fragment set:html={italics(t.how)} /><Fragment set:html={references.marks([t.source.id])} /></span></li>
         ))}
       </ul>
       <p class="all"><a href={`/time/?who=${person.id}`}>See these lives side by side</a></p>

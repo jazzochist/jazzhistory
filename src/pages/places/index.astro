@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { knowledge } from '../../lib/content';
 import { withDoubt, readable, year } from '../../lib/dates';
+import { italics } from '../../lib/markup';
 const { moves, places, get } = await knowledge();
 
 const short = (id: string) => get({ collection: 'places', id }).data.name.split(',')[0];
@@ -73,7 +74,7 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
               <div class="who">
                 <a href={`/people/${m.person.id}/`}>{m.person.data.name}</a>
                 <span class="route">{m.from && `${short(m.from.id)} to `}{short(m.to.id)}</span>
-                <span class="what">{m.what}</span>
+                <span class="what" set:html={italics(m.what)} />
                 <details>
                   <summary>Dates and sources<span class="hidden"> for {m.person.data.name}, {year(m.left)}</span></summary>
                   <p>Left {withDoubt(m.left, m.certainty)}{m.until && `, until ${readable(m.until)}`}.{m.why && ` ${m.why}`}{m.with.length > 0 && ` With ${m.with.join(', ')}.`}</p>

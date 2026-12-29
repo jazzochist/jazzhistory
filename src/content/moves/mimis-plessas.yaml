@@ -1,0 +1,16 @@
+person: mimis-plessas
+moves:
+  - from: athens
+    to: new-york
+    left: "1949"
+    until: "1952"
+    certainty: about
+    kind: long stay
+    what: "Studies chemistry at Cornell University, and plays with visiting bands."
+    sources: [paice-greece, wp-mimis-plessas]
+  - from: new-york
+    to: athens
+    left: "1952"
+    kind: home
+    what: "Comes home."
+    sources: [paice-greece]

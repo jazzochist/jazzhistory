@@ -1,0 +1,9 @@
+person: markos-alexiou
+moves:
+  - from: egypt
+    to: athens
+    left: "1965"
+    certainty: about
+    kind: home
+    what: "Moves to Greece in the 1960s."
+    sources: [skai-alexiou]

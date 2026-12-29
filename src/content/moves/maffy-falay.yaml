@@ -1,0 +1,22 @@
+person: maffy-falay
+moves:
+  - from: ankara
+    to: cologne
+    left: "1956"
+    kind: long stay
+    what: "Goes to Germany, and joins the radio orchestra in Cologne in 1960."
+    sources: [itg-falay, wp-maffy-falay]
+  - from: cologne
+    to: stockholm
+    left: "1965"
+    certainty: about
+    kind: home
+    what: "Settles in Sweden. Some say it was in 1960."
+    sources: [wp-maffy-falay, itg-falay]
+  - from: stockholm
+    to: istanbul
+    left: "2005"
+    until: "2005"
+    kind: tour
+    what: "Is honored at the Istanbul Jazz Festival."
+    sources: [wp-maffy-falay, itg-falay]

@@ -1,0 +1,23 @@
+person: joe-madrid
+moves:
+  - from: cartagena
+    to: bogota
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Moves to Bogotá as a boy or a young man. We do not know the year."
+    sources: [rnc-madrid]
+  - from: bogota
+    to: new-york
+    left: "1965"
+    certainty: about
+    kind: long stay
+    what: "Goes on tour with the Orquesta Cumbia Colombia and stays."
+    sources: [rnc-madrid]
+  - from: new-york
+    to: bogota
+    left: "1975"
+    certainty: about
+    kind: home
+    what: "Goes home after almost ten years."
+    sources: [rnc-madrid]

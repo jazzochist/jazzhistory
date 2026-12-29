@@ -1,0 +1,22 @@
+person: justo-almario
+moves:
+  - from: medellin
+    to: boston
+    left: "1968"
+    certainty: about
+    kind: long stay
+    what: "Goes to study at Berklee. We do not know the year."
+    sources: [wp-justo-almario]
+  - from: boston
+    to: new-york
+    left: "1971"
+    kind: long stay
+    what: "Joins Mongo Santamaría."
+    sources: [wp-justo-almario]
+  - from: new-york
+    to: los-angeles
+    left: "1977"
+    certainty: about
+    kind: home
+    what: "Goes west with Roy Ayers and settles. We do not know the year."
+    sources: [wp-justo-almario]

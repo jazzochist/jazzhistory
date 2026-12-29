@@ -1,0 +1,16 @@
+person: antonio-arnedo
+moves:
+  - from: bogota
+    to: boston
+    left: "1990"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee on a scholarship. We do not know the years."
+    sources: [rnc-arnedo]
+  - from: boston
+    to: bogota
+    left: "1995"
+    certainty: about
+    kind: home
+    what: "Goes home. He makes *Travesía* in 1996."
+    sources: [rnc-arnedo]

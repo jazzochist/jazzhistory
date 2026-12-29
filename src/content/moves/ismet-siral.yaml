@@ -1,0 +1,16 @@
+person: ismet-siral
+moves:
+  - from: istanbul
+    to: stockholm
+    left: "1962-05"
+    until: "1966"
+    kind: long stay
+    what: "Takes his orchestra to Sweden."
+    sources: [eminoglu-siral]
+  - from: istanbul
+    to: hudson-valley
+    left: "1978"
+    until: "1980"
+    kind: long stay
+    what: "Teaches at the Creative Music Studio in Woodstock."
+    sources: [eminoglu-siral]

@@ -1,0 +1,10 @@
+person: toufic-farroukh
+moves:
+  - from: beirut
+    to: paris
+    left: "1984"
+    certainty: about
+    kind: home
+    what: "Leaves Lebanon and studies in Paris."
+    why: "There was war in Beirut."
+    sources: [aljadid-farroukh, wp-toufic-farroukh]

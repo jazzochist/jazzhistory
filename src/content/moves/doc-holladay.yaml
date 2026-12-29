@@ -1,0 +1,9 @@
+person: doc-holladay
+moves:
+  - from: detroit
+    to: quito
+    left: "2000"
+    certainty: about
+    kind: home
+    what: "Retires to Ecuador and teaches young musicians. We do not know the year."
+    sources: [bebco-holladay, paice-ecuador]

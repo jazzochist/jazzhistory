@@ -7,3 +7,10 @@ moves:
     kind: home
     what: "Leaves Oklahoma for California."
     sources: [ohs-kessel, wp-barney-kessel]
+  - from: los-angeles
+    to: asuncion
+    left: "1980"
+    until: "1980"
+    kind: tour
+    what: "Plays at the festival at the German club."
+    sources: [velazquez-paraguay]

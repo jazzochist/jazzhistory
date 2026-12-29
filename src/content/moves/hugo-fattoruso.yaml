@@ -1,0 +1,30 @@
+person: hugo-fattoruso
+moves:
+  - from: montevideo
+    to: new-york
+    left: "1970"
+    certainty: about
+    kind: long stay
+    what: "Follows Ringo Thielmann, and forms Opa."
+    sources: [wp-opa, poore-fattoruso]
+  - from: new-york
+    to: argentina
+    left: "1981"
+    certainty: about
+    kind: long stay
+    what: "Lives in Argentina after eleven years in the United States."
+    sources: [poore-fattoruso]
+  - from: argentina
+    to: brazil
+    left: "1985"
+    certainty: about
+    kind: long stay
+    what: "Plays with the great Brazilian singers. We do not know the year."
+    sources: [poore-fattoruso]
+  - from: brazil
+    to: montevideo
+    left: "1990"
+    certainty: about
+    kind: home
+    what: "Goes home when he is about forty-seven."
+    sources: [poore-fattoruso]

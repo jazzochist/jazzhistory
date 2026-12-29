@@ -1,0 +1,41 @@
+person: alex-acuna
+moves:
+  - to: lima
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Follows his brothers to Lima at fifteen."
+    sources: [ouellette-acuna, wp-alex-acuna]
+  - from: lima
+    to: las-vegas
+    left: "1964"
+    until: "1964"
+    certainty: about
+    kind: tour
+    what: "Tours the United States with Pérez Prado. The source names no city."
+    sources: [ouellette-acuna]
+  - from: lima
+    to: san-juan
+    left: "1965"
+    kind: long stay
+    what: "Settles in Puerto Rico and studies at the conservatory."
+    sources: [wp-alex-acuna, ouellette-acuna]
+  - from: san-juan
+    to: las-vegas
+    left: "1974"
+    kind: long stay
+    what: "Plays in the house band of the Hilton."
+    sources: [wp-alex-acuna, ouellette-acuna]
+  - from: las-vegas
+    to: new-york
+    left: "1975"
+    kind: long stay
+    what: "Joins Weather Report."
+    sources: [wp-alex-acuna, ouellette-acuna]
+  - from: new-york
+    to: los-angeles
+    left: "1978"
+    certainty: about
+    kind: home
+    what: "Leaves Weather Report and works in the studios of California."
+    sources: [wp-alex-acuna]

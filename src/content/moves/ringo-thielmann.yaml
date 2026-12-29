@@ -1,0 +1,9 @@
+person: ringo-thielmann
+moves:
+  - from: montevideo
+    to: new-york
+    left: "1969"
+    certainty: about
+    kind: home
+    what: "Settles in the United States. We do not know the year."
+    sources: [wp-opa]

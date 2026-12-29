@@ -1,0 +1,30 @@
+person: adolfo-mejia
+moves:
+  - from: cartagena
+    to: new-york
+    left: "1930"
+    until: "1933"
+    kind: long stay
+    what: "Plays and records with the Trío Albéniz."
+    sources: [wp-adolfo-mejia]
+  - from: new-york
+    to: bogota
+    left: "1933"
+    kind: long stay
+    what: "Goes to work for the national orchestra and the radio."
+    sources: [wp-adolfo-mejia]
+  - from: bogota
+    to: paris
+    left: "1939"
+    until: "1940"
+    kind: long stay
+    what: "Studies composition on the money from a prize."
+    sources: [wp-adolfo-mejia]
+  - from: paris
+    to: cartagena
+    left: "1940"
+    certainty: about
+    kind: home
+    what: "Leaves because of the occupation, and gets home by way of Brazil, New York and Argentina."
+    why: "The Germans had taken Paris."
+    sources: [wp-adolfo-mejia]

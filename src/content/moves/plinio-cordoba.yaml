@@ -1,0 +1,8 @@
+person: plinio-cordoba
+moves:
+  - to: bogota
+    left: "1955"
+    certainty: about
+    kind: home
+    what: "Flies in from the Chocó on a seaplane. We do not know the year."
+    sources: [vega-cordoba]

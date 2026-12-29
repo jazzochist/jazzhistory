@@ -1,0 +1,23 @@
+person: frederick-bruce-thomas
+moves:
+  - to: london
+    left: "1894"
+    certainty: about
+    kind: long stay
+    what: "Leaves America to work as a waiter. We do not know the year."
+    why: "His father had been murdered."
+    sources: [wp-frederick-bruce-thomas]
+  - from: london
+    to: moscow
+    left: "1899"
+    certainty: about
+    kind: home
+    what: "Goes to Russia, and in time owns theaters and restaurants in Moscow."
+    sources: [wp-frederick-bruce-thomas]
+  - from: moscow
+    to: istanbul
+    left: "1919"
+    kind: home
+    what: "Flees from the revolution, and opens the garden Stella."
+    why: "The revolution had taken all he had."
+    sources: [tan-istanbul, wp-frederick-bruce-thomas]

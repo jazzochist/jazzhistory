@@ -1,0 +1,20 @@
+person: avishai-cohen-bassist
+moves:
+  - to: st-louis
+    left: "1984"
+    certainty: about
+    kind: long stay
+    what: "Lives there with his family as a teenager."
+    sources: [wp-avishai-cohen-bassist]
+  - from: israel
+    to: new-york
+    left: "1992"
+    kind: home
+    what: "Works in construction, studies and plays."
+    sources: [wp-avishai-cohen-bassist, tower-israel]
+  - from: new-york
+    to: israel
+    left: "2005"
+    kind: home
+    what: "Goes back."
+    sources: [paice-israel]

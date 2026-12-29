@@ -22,7 +22,7 @@ listen:
   - { to: west-end-blues, why: "The unaccompanied opening." }
   - { to: weather-bird, why: "Two equals, and no rhythm section at all." }
 checks: [armstrong-birthday, armstrong-chicago, heebie-jeebies-scat]
-sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth, 64p-ory, wp-armstrong, ebsco-hardin, wp-hardin, wp-hawkins, dahr-heebie, dahr-potato, dahr-west-end, atlas-ghana, meridian-armstrong, lahm-leopoldville]
+sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth, 64p-ory, wp-armstrong, ebsco-hardin, wp-hardin, wp-hawkins, dahr-heebie, dahr-potato, dahr-west-end, atlas-ghana, meridian-armstrong, lahm-leopoldville, frem-armstrong, armstrong-goodwill, peralta-armstrong]
 ---
 ## A New Orleans childhood
 
@@ -54,6 +54,10 @@ The change is audible from one record to the next. In 1926 ["Heebie Jeebies"](/r
 
 In 1929 he went back to New York. [@nps-armstrong] The rest of his career, more than forty years of it, belongs to a later section of Storyville.
 
+## South America
+
+In 1957 he toured [[places/argentina|Argentina]], [[places/uruguay|Uruguay]], [[places/brazil|Brazil]], [[places/chile|Chile]] and [[places/venezuela|Venezuela]]. [@armstrong-goodwill] In [[places/santiago|Santiago]] he played six concerts, and went to the amateurs’ [[places/club-de-jazz-de-santiago|jazz club]] at three in the morning. [@peralta-armstrong]
+
 ## Africa
 
-One part of it is told here already. In 1956 he played in [[places/accra|Accra]] for a crowd that was put at 100,000. [@atlas-ghana, meridian-armstrong] In October 1960 he came back for a long tour, partly for Pepsi-Cola and partly for the State Department. [@lahm-leopoldville, meridian-armstrong] [He said that a war stopped for him](/stories/armstrong-in-africa/).
+One part of it is told here already. In 1956 he played in [[places/accra|Accra]] for a crowd that was put at 100,000. [@atlas-ghana, meridian-armstrong] In April 1959 he played for four days in [[places/beirut|Beirut]]. [@frem-armstrong] In October 1960 he came back for a long tour, partly for Pepsi-Cola and partly for the State Department. [@lahm-leopoldville, meridian-armstrong] [He said that a war stopped for him](/stories/armstrong-in-africa/).

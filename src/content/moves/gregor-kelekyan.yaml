@@ -1,0 +1,22 @@
+person: gregor-kelekyan
+moves:
+  - to: paris
+    left: "1928"
+    certainty: about
+    kind: home
+    what: "Starts the Gregorians. We do not know when he came to France."
+    sources: [wp-gregor-kelekyan]
+  - from: paris
+    to: buenos-aires
+    left: "1930"
+    until: "1930"
+    kind: tour
+    what: "Tours South America, with six weeks in Rio de Janeiro."
+    sources: [wp-gregor-kelekyan]
+  - from: paris
+    to: istanbul
+    left: "1935"
+    certainty: about
+    kind: long stay
+    what: "Leads a band in Istanbul."
+    sources: [uyar-turkey]

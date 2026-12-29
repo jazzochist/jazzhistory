@@ -1,0 +1,9 @@
+person: ruben-rada
+moves:
+  - from: montevideo
+    to: new-york
+    left: "1977"
+    certainty: about
+    kind: long stay
+    what: "Joins Opa in the United States."
+    sources: [wp-ruben-rada, wp-opa]
