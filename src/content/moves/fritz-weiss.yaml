@@ -1,0 +1,10 @@
+person: fritz-weiss
+moves:
+  - from: prague
+    to: terezin
+    left: "1941-12-04"
+    until: "1944-09"
+    kind: camp
+    what: "Is sent to the ghetto on one of the first transports."
+    why: "He was a Jew."
+    sources: [wp-fritz-weiss]

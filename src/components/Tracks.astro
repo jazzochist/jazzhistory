@@ -46,7 +46,7 @@ const tracks: Track[] = [
   })),
 ].sort((a, b) => a.date.localeCompare(b.date));
 
-const KINDS = { stay: 'Came to stay', visit: 'Tours and war service', left: 'Left', event: `Events in ${name}` } as const;
+const KINDS = { stay: 'Came to stay', visit: 'Tours, war service and camps', left: 'Left', event: `Events in ${name}` } as const;
 const kinds = (Object.keys(KINDS) as (keyof typeof KINDS)[]).filter((k) => tracks.some((t) => t.kind === k));
 const years = tracks.map((t) => year(t.date));
 const span = years.length ? Array.from({ length: years.at(-1)! - years[0] + 1 }, (_, i) => years[0] + i) : [];

@@ -1,0 +1,17 @@
+person: zbigniew-namyslowski
+moves:
+  - from: warsaw
+    to: newport
+    left: "1962-06"
+    until: "1962"
+    kind: tour
+    what: "Plays with the Wreckers."
+    sources: [polskie-namyslowski]
+  - from: warsaw
+    to: london
+    left: "1964"
+    until: "1964"
+    certainty: about
+    kind: tour
+    what: "Records “Lola” for Decca."
+    sources: [polskie-namyslowski, brodacki-poland]

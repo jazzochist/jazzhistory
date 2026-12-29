@@ -1,0 +1,25 @@
+person: martin-roman
+moves:
+  - from: berlin
+    to: netherlands
+    left: "1933"
+    kind: home
+    what: "Leaves after the SS stop him at the door of his job."
+    why: "He was a Jew."
+    sources: [wp-martin-roman]
+  - from: netherlands
+    to: westerbork
+    left: "1943"
+    until: "1944-01"
+    certainty: about
+    kind: camp
+    what: "Is held in the transit camp."
+    sources: [wp-ghetto-swingers]
+  - from: westerbork
+    to: terezin
+    left: "1944-01"
+    until: "1944"
+    certainty: about
+    kind: camp
+    what: "Is sent to the ghetto, and leads the Ghetto Swingers."
+    sources: [wp-martin-roman, wp-ghetto-swingers]

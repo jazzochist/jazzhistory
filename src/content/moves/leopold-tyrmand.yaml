@@ -1,0 +1,30 @@
+person: leopold-tyrmand
+moves:
+  - from: warsaw
+    to: paris
+    left: "1938"
+    until: "1939"
+    kind: long stay
+    what: "Studies architecture, and hears American jazz."
+    sources: [wp-leopold-tyrmand]
+  - from: paris
+    to: norway
+    left: "1944"
+    until: "1946"
+    certainty: about
+    kind: camp
+    what: "Is caught trying to reach Sweden, and held in the camp at Grini."
+    sources: [wp-leopold-tyrmand]
+  - from: norway
+    to: warsaw
+    left: "1946"
+    kind: home
+    what: "Comes home, and writes about jazz."
+    sources: [wp-leopold-tyrmand, brodacki-poland]
+  - from: warsaw
+    to: new-york
+    left: "1966"
+    certainty: about
+    kind: home
+    what: "Leaves Poland for good."
+    sources: [wp-leopold-tyrmand, brodacki-poland]

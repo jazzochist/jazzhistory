@@ -1,0 +1,15 @@
+person: zbigniew-seifert
+moves:
+  - from: krakow
+    to: germany
+    left: "1973"
+    kind: home
+    what: "Plays with Hans Koller’s Free Sound."
+    sources: [wp-zbigniew-seifert]
+  - from: germany
+    to: buffalo
+    left: "1979"
+    until: "1979-02"
+    kind: long stay
+    what: "Goes into hospital there, and dies after an operation."
+    sources: [culture-seifert, brodacki-poland]

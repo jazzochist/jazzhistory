@@ -56,6 +56,13 @@ moves:
     what: "Records two concerts on 1 February, the year he stops playing."
     sources: [wp-miles-davis]
   - from: new-york
+    to: warsaw
+    left: "1983"
+    until: "1983"
+    kind: tour
+    what: "Plays at the Jazz Jamboree."
+    sources: [brodacki-poland]
+  - from: new-york
     to: los-angeles
     left: "1988"
     certainty: about

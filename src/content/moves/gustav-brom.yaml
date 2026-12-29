@@ -1,0 +1,16 @@
+person: gustav-brom
+moves:
+  - from: brno
+    to: bratislava
+    left: "1946"
+    until: "1948-02"
+    kind: home
+    what: "Has a contract with the radio."
+    sources: [brno-brom]
+  - from: bratislava
+    to: brno
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Loses the job for speaking against the communists."
+    sources: [brno-brom]

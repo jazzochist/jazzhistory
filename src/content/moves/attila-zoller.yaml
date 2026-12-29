@@ -1,6 +1,7 @@
 person: attila-zoller
 moves:
-  - to: vienna
+  - from: budapest
+    to: vienna
     left: "1948-10"
     until: "1954"
     certainty: about

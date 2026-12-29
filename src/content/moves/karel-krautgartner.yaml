@@ -1,0 +1,23 @@
+person: karel-krautgartner
+moves:
+  - from: brno
+    to: prague
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Joins Karel Vlach’s orchestra."
+    sources: [wp-karel-krautgartner]
+  - from: prague
+    to: vienna
+    left: "1968"
+    until: "1970"
+    kind: home
+    what: "Leads the radio big band."
+    why: "The Soviet Union had invaded."
+    sources: [wp-karel-krautgartner, expats-prague]
+  - from: vienna
+    to: cologne
+    left: "1970"
+    kind: home
+    what: "Teaches at the music school."
+    sources: [wp-karel-krautgartner]

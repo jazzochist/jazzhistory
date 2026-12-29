@@ -56,7 +56,7 @@ const moves = defineCollection({
           left: when,
           until: when.optional(),
           certainty,
-          kind: z.enum(['home', 'long stay', 'tour', 'service']),
+          kind: z.enum(['home', 'long stay', 'tour', 'service', 'camp']),
           what: z.string(),
           why: z.string().optional(),
           with: z.array(z.string()).default([]),

@@ -15,7 +15,7 @@ His first paid work was at a Berlin bar on New Year's Eve of 1939. [@jmb-schuman
 
 ## The camps
 
-In March 1943 somebody turned him in. [@jmb-schumann] His father talked the SS into sending him to Theresienstadt and not to Auschwitz. [@jc-schumann] Theresienstadt was in the occupied Czech lands, and the Nazis dressed it up to show to visitors. It had a jazz band, the Ghetto Swingers. [@wp-ghetto-swingers, jc-schumann] Schumann played the drums and the guitar in it. "But nothing was normal, nothing," he said. "Yes, we played forbidden music. Then came the transports to Auschwitz." [@jc-schumann]
+In March 1943 somebody turned him in. [@jmb-schumann] His father talked the SS into sending him to [[places/terezin|Theresienstadt]] and not to Auschwitz. [@jc-schumann] Theresienstadt was in the occupied Czech lands, and the Nazis dressed it up to show to visitors. It had a jazz band, the Ghetto Swingers. [@wp-ghetto-swingers, jc-schumann] Schumann played the drums and the guitar in it. "But nothing was normal, nothing," he said. "Yes, we played forbidden music. Then came the transports to Auschwitz." [@jc-schumann]
 
 His own was in September 1944. [@jmb-schumann] In Auschwitz he was made to play for the SS. [@jmb-schumann, jc-schumann] He was moved to a camp of Dachau, and sent on a march in April 1945. American soldiers found him, very ill. [@jmb-schumann] In Berlin he found his parents alive. [@wp-coco-schumann, jc-schumann]
 

@@ -36,7 +36,7 @@ In [[places/leipzig|Leipzig]] a teenager named [[people/jutta-hipp|Jutta Hipp]] 
 
 [[people/coco-schumann|Coco Schumann]] was eighteen, and in the eyes of the state he was a Jew. He had been playing swing in Berlin clubs all the same. In March 1943 he was arrested. [@jmb-schumann, jc-schumann]
 
-He was sent to Theresienstadt, where the Nazis kept a jazz band for show. A Czech engineer who played the trumpet, Eric Vogel, had asked for leave to start it. [@wp-ghetto-swingers] The Red Cross came to look in June 1944, and then the band was put into a film. [@wp-ghetto-swingers] When the film was done, the people in it were sent to Auschwitz. The clarinetist, Fritz Weiss, was murdered there. [@wp-ghetto-swingers] Schumann, and the pianist Martin Roman, lived. In Auschwitz they had to play for the SS. [@jmb-schumann, wp-german-jazz]
+He was sent to [[places/terezin|Theresienstadt]], where the Nazis kept a jazz band for show. A Czech engineer who played the trumpet, [[people/eric-vogel|Eric Vogel]], had asked for leave to start it. [@wp-ghetto-swingers] The Red Cross came to look in June 1944, and then the band was put into a film. [@wp-ghetto-swingers] When the film was done, the people in it were sent to Auschwitz. The clarinetist, [[people/fritz-weiss|Fritz Weiss]], was murdered there. [@wp-ghetto-swingers] Schumann, and the pianist [[people/martin-roman|Martin Roman]], lived. In Auschwitz they had to play for the SS. [@jmb-schumann, wp-german-jazz]
 
 ## The ones in New York
 

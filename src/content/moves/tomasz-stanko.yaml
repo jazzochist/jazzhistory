@@ -1,0 +1,16 @@
+person: tomasz-stanko
+moves:
+  - from: krakow
+    to: india
+    left: "1980-02"
+    until: "1980-03"
+    kind: long stay
+    what: "Records alone in the Taj Mahal and the caves at Karla."
+    sources: [brodacki-poland, wp-tomasz-stanko]
+  - from: warsaw
+    to: new-york
+    left: "2008"
+    certainty: about
+    kind: long stay
+    what: "Has an apartment in Manhattan, and a band there."
+    sources: [wp-tomasz-stanko]

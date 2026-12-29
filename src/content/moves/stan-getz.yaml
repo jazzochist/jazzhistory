@@ -23,6 +23,13 @@ moves:
     why: "Partly to escape the drugs around him in America."
     sources: [wp-stan-getz]
   - from: copenhagen
+    to: warsaw
+    left: "1960-10"
+    until: "1960-10"
+    kind: tour
+    what: "Plays at the Jazz Jamboree with a Polish trio."
+    sources: [brodacki-poland, wp-andrzej-trzaskowski]
+  - from: copenhagen
     to: new-york
     left: "1961-01"
     kind: home

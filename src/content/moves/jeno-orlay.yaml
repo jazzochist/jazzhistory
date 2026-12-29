@@ -1,0 +1,17 @@
+person: jeno-orlay
+moves:
+  - from: budapest
+    to: istanbul
+    left: "1926"
+    until: "1926"
+    kind: long stay
+    what: "Goes with Arthur Briggs’s band."
+    sources: [zipernovszky-jazz]
+  - from: istanbul
+    to: paris
+    left: "1927"
+    until: "1929-02"
+    certainty: about
+    kind: long stay
+    what: "Loses his job when he cannot get a French work permit."
+    sources: [zipernovszky-jazz]

@@ -1,0 +1,9 @@
+person: tony-lakatos
+moves:
+  - from: budapest
+    to: frankfurt
+    left: "1980"
+    certainty: about
+    kind: home
+    what: "Moves to Germany when he has finished his studies."
+    sources: [wp-tony-lakatos]

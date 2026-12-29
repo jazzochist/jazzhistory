@@ -1,0 +1,30 @@
+person: krzysztof-komeda
+moves:
+  - from: poznan
+    to: warsaw
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Gives up medicine for music."
+    sources: [lindstedt-komeda]
+  - from: warsaw
+    to: copenhagen
+    left: "1960"
+    until: "1967"
+    certainty: about
+    kind: tour
+    what: "Comes every year to play at the Montmartre, and at the Golden Circle in Stockholm."
+    sources: [wp-krzysztof-komeda, lindstedt-komeda]
+  - from: warsaw
+    to: los-angeles
+    left: "1968"
+    until: "1969-04"
+    kind: long stay
+    what: "Writes the music for “Rosemary’s Baby”."
+    sources: [wp-krzysztof-komeda, lindstedt-komeda]
+  - from: los-angeles
+    to: warsaw
+    left: "1969-04"
+    kind: home
+    what: "Is flown home in a coma."
+    sources: [lindstedt-komeda, wp-krzysztof-komeda]

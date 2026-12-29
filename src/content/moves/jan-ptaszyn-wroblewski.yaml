@@ -1,0 +1,9 @@
+person: jan-ptaszyn-wroblewski
+moves:
+  - from: warsaw
+    to: newport
+    left: "1958-07"
+    until: "1958"
+    kind: tour
+    what: "Plays in the International Youth Band."
+    sources: [brodacki-poland, wp-jan-ptaszyn-wroblewski]

@@ -1,0 +1,15 @@
+person: emil-viklicky
+moves:
+  - from: prague
+    to: boston
+    left: "1977"
+    until: "1978-08"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-emil-viklicky, radio-viklicky]
+  - from: boston
+    to: prague
+    left: "1978-08"
+    kind: home
+    what: "Goes home, and loses his passport."
+    sources: [radio-viklicky]

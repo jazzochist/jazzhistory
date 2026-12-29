@@ -14,3 +14,10 @@ moves:
     what: "Tours Poland, Turkey, India, Pakistan, Iran and Iraq for the State Department."
     with: ["Paul Desmond", "Joe Morello", "Eugene Wright"]
     sources: [wp-dave-brubeck]
+  - from: san-francisco
+    to: poland
+    left: "1958-03"
+    until: "1958-03"
+    kind: tour
+    what: "Gives twelve concerts in seven cities."
+    sources: [lawes-brubeck, brodacki-poland]

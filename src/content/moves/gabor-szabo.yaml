@@ -1,0 +1,32 @@
+person: gabor-szabo
+moves:
+  - from: budapest
+    to: los-angeles
+    left: "1956-11"
+    until: "1958"
+    certainty: about
+    kind: home
+    what: "Escapes through a refugee camp in Austria, and settles in California."
+    why: "The Soviet army had put down the rising."
+    sources: [wp-gabor-szabo, aaj-szabo]
+  - from: los-angeles
+    to: boston
+    left: "1958"
+    until: "1960"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-gabor-szabo, aaj-szabo]
+  - from: boston
+    to: los-angeles
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Goes back to California."
+    sources: [aaj-szabo]
+  - from: los-angeles
+    to: budapest
+    left: "1981"
+    until: "1982-02"
+    kind: long stay
+    what: "Goes home, falls ill, and dies."
+    sources: [aaj-szabo, wp-gabor-szabo]

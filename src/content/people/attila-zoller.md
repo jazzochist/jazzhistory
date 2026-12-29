@@ -14,7 +14,7 @@ ties:
   - { to: albert-mangelsdorff, year: 1968, how: "They shared a group with Lee Konitz.", source: bmc-zoller }
 sources: [wp-attila-zoller, bmc-zoller, vjc-zoller]
 ---
-Zoller's father taught him the violin. [@wp-attila-zoller, bmc-zoller] He played the guitar in the clubs of Budapest after the war. [@wp-attila-zoller, bmc-zoller] In October 1948, days before the border was closed, he crossed the mountains to Austria on foot. [@vjc-zoller, wp-attila-zoller] He became an Austrian, and had a band in [[places/vienna|Vienna]] with [[people/vera-auer|Vera Auer]]. [@wp-attila-zoller, bmc-zoller, vjc-zoller]
+Zoller's father taught him the violin. [@wp-attila-zoller, bmc-zoller] He played the guitar in the clubs of [[places/budapest|Budapest]] after the war. [@wp-attila-zoller, bmc-zoller] In October 1948, days before the border was closed, he crossed the mountains to Austria on foot. [@vjc-zoller, wp-attila-zoller] He became an Austrian, and had a band in [[places/vienna|Vienna]] with [[people/vera-auer|Vera Auer]]. [@wp-attila-zoller, bmc-zoller, vjc-zoller]
 
 In the middle of the 1950s he moved to Germany, and played with [[people/jutta-hipp|Jutta Hipp]] and [[people/hans-koller|Hans Koller]]. [@wp-attila-zoller, bmc-zoller] He won the German guitar polls for years. [@vjc-zoller] [[people/oscar-pettiford|Oscar Pettiford]] and [[people/lee-konitz|Lee Konitz]] came through, and told him to go to America. [@wp-attila-zoller, bmc-zoller]
 

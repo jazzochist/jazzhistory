@@ -1,0 +1,10 @@
+person: eric-vogel
+moves:
+  - from: brno
+    to: terezin
+    left: "1942"
+    until: "1944"
+    certainty: about
+    kind: camp
+    what: "Is sent to the ghetto, and starts the Ghetto Swingers."
+    sources: [wp-eric-vogel, wp-ghetto-swingers]

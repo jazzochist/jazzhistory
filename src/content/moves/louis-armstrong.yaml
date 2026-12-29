@@ -44,3 +44,17 @@ moves:
     kind: tour
     what: "Gives one concert, and visits the Sphinx."
     sources: [lahm-sphinx, scenenoise-armstrong]
+  - from: new-york
+    to: prague
+    left: "1965-03"
+    until: "1965-03"
+    kind: tour
+    what: "Gives nine concerts at the Lucerna."
+    sources: [radio-armstrong-prague, lahm-prague]
+  - from: new-york
+    to: budapest
+    left: "1965-06"
+    until: "1965-06"
+    kind: tour
+    what: "Plays for 80,000 people in a stadium."
+    sources: [wlb-armstrong, ignacz-jazz]

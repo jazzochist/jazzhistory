@@ -1,0 +1,14 @@
+person: laco-deczi
+moves:
+  - from: bratislava
+    to: prague
+    left: "1962"
+    kind: home
+    what: "Joins the radio dance orchestra."
+    sources: [memory-deczi]
+  - from: prague
+    to: new-york
+    left: "1985"
+    kind: home
+    what: "Emigrates with his family by way of Germany."
+    sources: [memory-deczi]
