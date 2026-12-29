@@ -1,0 +1,9 @@
+person: danilo-perez
+moves:
+  - from: panama-city
+    to: boston
+    left: "1985"
+    certainty: about
+    kind: home
+    what: "Goes to the United States on a scholarship, and moves on to Berklee."
+    sources: [wp-danilo-perez]

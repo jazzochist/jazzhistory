@@ -1,0 +1,17 @@
+person: harold-mcnair
+moves:
+  - from: kingston
+    to: nassau
+    left: "1950"
+    until: "1960"
+    certainty: about
+    kind: long stay
+    what: "Sings and plays in the Bahamas under the name Little G."
+    sources: [wp-harold-mcnair, alpha-rollcall]
+  - from: nassau
+    to: london
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Comes to Europe, tours with Quincy Jones, and settles in London."
+    sources: [wp-harold-mcnair]

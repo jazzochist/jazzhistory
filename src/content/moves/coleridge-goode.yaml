@@ -1,0 +1,14 @@
+person: coleridge-goode
+moves:
+  - from: kingston
+    to: glasgow
+    left: "1934"
+    kind: home
+    what: "Comes to Glasgow to study engineering."
+    sources: [wp-coleridge-goode]
+  - from: glasgow
+    to: london
+    left: "1942"
+    kind: home
+    what: "Moves to London and works as a bass player."
+    sources: [wp-coleridge-goode]

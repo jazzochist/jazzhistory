@@ -1,0 +1,16 @@
+person: roland-alphonso
+moves:
+  - from: havana
+    to: kingston
+    left: "1933"
+    certainty: about
+    kind: home
+    what: "Comes to Jamaica at two, with his mother."
+    sources: [wp-roland-alphonso]
+  - from: kingston
+    to: new-york
+    left: "1972"
+    certainty: about
+    kind: home
+    what: "Moves to the United States."
+    sources: [wp-roland-alphonso]

@@ -1,0 +1,8 @@
+person: harry-beckett
+moves:
+  - from: bridgetown
+    to: london
+    left: "1954"
+    kind: home
+    what: "Comes to London at nineteen."
+    sources: [wp-harry-beckett, largeup-ten]

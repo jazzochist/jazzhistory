@@ -1,0 +1,14 @@
+person: carl-barriteau
+moves:
+  - from: port-of-spain
+    to: london
+    left: "1937"
+    kind: home
+    what: "Comes to join Ken Johnson’s orchestra."
+    sources: [bhm-swing, wp-carl-barriteau]
+  - from: london
+    to: australia
+    left: "1970"
+    kind: home
+    what: "Emigrates to Australia."
+    sources: [wp-carl-barriteau]

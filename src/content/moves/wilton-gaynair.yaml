@@ -1,0 +1,8 @@
+person: wilton-gaynair
+moves:
+  - from: kingston
+    to: germany
+    left: "1955"
+    kind: home
+    what: "Comes to Europe, and settles in Germany for the work."
+    sources: [wp-wilton-gaynair, alpha-rollcall]

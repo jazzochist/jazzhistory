@@ -1,0 +1,16 @@
+person: robert-mavounzy
+moves:
+  - from: colon
+    to: guadeloupe
+    left: "1928"
+    certainty: about
+    kind: home
+    what: "Moves with his family, at eleven."
+    sources: [wp-robert-mavounzy]
+  - from: guadeloupe
+    to: paris
+    left: "1930"
+    certainty: about
+    kind: home
+    what: "Goes to France at about thirteen."
+    sources: [wp-robert-mavounzy]

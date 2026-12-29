@@ -1,0 +1,14 @@
+person: carlos-garnett
+moves:
+  - from: panama
+    to: new-york
+    left: "1962"
+    kind: long stay
+    what: "Moves to New York."
+    sources: [wp-carlos-garnett]
+  - from: new-york
+    to: panama
+    left: "2000"
+    kind: home
+    what: "Moves back."
+    sources: [wp-carlos-garnett]

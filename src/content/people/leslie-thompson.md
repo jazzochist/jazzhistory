@@ -12,11 +12,11 @@ ties:
   - { to: ken-snakehips-johnson, year: 1936, how: "They started the band together, and Johnson took it over.", source: wp-leslie-thompson }
   - { to: benny-carter, year: 1936, how: "He played with Carter in England.", source: wp-leslie-thompson }
 checks: [thompson-kneller]
-sources: [wp-leslie-thompson, green-thompson, bhm-swing]
+sources: [wp-leslie-thompson, green-thompson, bhm-swing, blum-jamaica]
 ---
-Thompson learned music at the Alpha school in Kingston, and joined the band of the West India Regiment. [@wp-leslie-thompson, green-thompson] The Army sent him to its music school near London, Kneller Hall, [[checks/thompson-kneller|most likely in 1919]]. [@green-thompson] He could not become a bandmaster, because a Black soldier could not be an officer. [@wp-leslie-thompson]
+Thompson learned music at the [[places/alpha-school|Alpha school]] in [[places/kingston|Kingston]], and joined the band of the West India Regiment. [@wp-leslie-thompson, green-thompson] The Army sent him to its music school near London, Kneller Hall, [[checks/thompson-kneller|most likely in 1919]]. [@green-thompson] He could not become a bandmaster, because a Black soldier could not be an officer. [@wp-leslie-thompson]
 
-He went to England to stay in 1929, and worked in dance bands and theaters. [@wp-leslie-thompson, green-thompson] He played with Spike Hughes, and toured Europe with [[people/louis-armstrong|Louis Armstrong]] in 1934 and 1935. [@wp-leslie-thompson, bhm-swing]
+In 1924 he was one of four Jamaicans who won a contest at home and played at the Empire Exhibition in London. [@blum-jamaica] He went to England to stay in 1929, and worked in dance bands and theaters. [@wp-leslie-thompson, green-thompson] He played with Spike Hughes, and toured Europe with [[people/louis-armstrong|Louis Armstrong]] in 1934 and 1935. [@wp-leslie-thompson, bhm-swing]
 
 In 1936 he formed a band that was meant to be all Black, and put a young dancer in front of it, [[people/ken-snakehips-johnson|Ken Johnson]]. [@wp-leslie-thompson, green-thompson, bhm-swing] Within a year Johnson and his manager had made themselves the owners, and Thompson was out. [@bhm-swing]
 

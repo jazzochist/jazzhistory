@@ -1,0 +1,20 @@
+person: juan-tizol
+moves:
+  - from: san-juan
+    to: washington
+    left: "1920"
+    kind: home
+    what: "Arrives as a stowaway with a band that is hired for the Howard Theatre."
+    sources: [wp-juan-tizol, pena-tizol, enc-tizol]
+  - from: washington
+    to: new-york
+    left: "1929"
+    kind: home
+    what: "Joins Duke Ellington."
+    sources: [wp-juan-tizol, enc-tizol]
+  - from: new-york
+    to: los-angeles
+    left: "1944"
+    kind: home
+    what: "Joins Harry James, and lives in the same city as his wife."
+    sources: [wp-juan-tizol, enc-tizol]

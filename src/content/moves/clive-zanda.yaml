@@ -1,0 +1,16 @@
+person: clive-zanda
+moves:
+  - from: trinidad
+    to: london
+    left: "1959"
+    until: "1970"
+    kind: long stay
+    what: "Studies architecture, and hears jazz in the clubs."
+    sources: [campbell-zanda, wp-clive-zanda]
+  - from: london
+    to: port-of-spain
+    left: "1969"
+    certainty: disputed
+    kind: home
+    what: "Comes home with a degree, and starts a workshop for kaisojazz."
+    sources: [campbell-zanda, wp-clive-zanda]

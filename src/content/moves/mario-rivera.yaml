@@ -1,0 +1,9 @@
+person: mario-rivera
+moves:
+  - from: dominican-republic
+    to: new-york
+    left: "1961"
+    certainty: about
+    kind: home
+    what: "Moves to New York at twenty-two."
+    sources: [wp-mario-rivera]

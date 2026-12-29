@@ -1,0 +1,22 @@
+person: tommy-mccook
+moves:
+  - from: havana
+    to: kingston
+    left: "1933"
+    certainty: disputed
+    kind: home
+    what: "Comes to Jamaica as a child, if he was born in Cuba."
+    sources: [wp-tommy-mccook, observer-jive]
+  - from: kingston
+    to: nassau
+    left: "1954"
+    until: "1962"
+    kind: long stay
+    what: "Works in Nassau and then in Miami, where he hears John Coltrane."
+    sources: [wp-tommy-mccook]
+  - from: nassau
+    to: kingston
+    left: "1962"
+    kind: home
+    what: "Comes home, records a jazz album, and helps to found the Skatalites."
+    sources: [wp-tommy-mccook]

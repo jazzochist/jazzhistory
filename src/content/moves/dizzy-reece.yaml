@@ -1,0 +1,22 @@
+person: dizzy-reece
+moves:
+  - from: kingston
+    to: london
+    left: "1948-06"
+    kind: home
+    what: "Arrives on the Empire Windrush, at seventeen."
+    sources: [wilmer-reece, wp-dizzy-reece]
+  - from: london
+    to: paris
+    left: "1950"
+    until: "1954"
+    certainty: about
+    kind: long stay
+    what: "Works in Paris and other cities with American musicians."
+    sources: [wp-dizzy-reece, observer-jive]
+  - from: london
+    to: new-york
+    left: "1959-10"
+    kind: home
+    what: "Crosses on a liner, with a contract from Blue Note."
+    sources: [wilmer-reece, miller-syncopating]

@@ -1,0 +1,10 @@
+person: ray-barretto
+moves:
+  - from: new-york
+    to: germany
+    left: "1946"
+    until: "1949"
+    certainty: about
+    kind: service
+    what: "Serves in the Army, and starts to play in a club for Black soldiers."
+    sources: [wp-ray-barretto]
