@@ -1,0 +1,8 @@
+person: frisner-augustin
+moves:
+  - from: port-au-prince
+    to: new-york
+    left: "1972"
+    kind: home
+    what: "Comes with the Jazz des Jeunes orchestra, and stays."
+    sources: [wp-frisner-augustin, wilcken-makandal]

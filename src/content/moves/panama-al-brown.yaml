@@ -1,0 +1,23 @@
+person: panama-al-brown
+moves:
+  - from: colon
+    to: new-york
+    left: "1923"
+    certainty: about
+    kind: long stay
+    what: "Leaves to box in New York."
+    sources: [putnam-sheiks, wp-panama-al-brown]
+  - from: new-york
+    to: paris
+    left: "1926"
+    certainty: about
+    kind: long stay
+    what: "Fights in Paris, likes it, and stays."
+    sources: [wp-panama-al-brown, entree-brown]
+  - from: paris
+    to: new-york
+    left: "1939"
+    certainty: about
+    kind: home
+    what: "Goes back to Harlem when the war comes."
+    sources: [wp-panama-al-brown]

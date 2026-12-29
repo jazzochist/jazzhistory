@@ -1,0 +1,10 @@
+person: issa-el-saieh
+moves:
+  - from: port-au-prince
+    to: new-york
+    left: "1947"
+    until: "1950"
+    certainty: about
+    kind: long stay
+    what: "Studies with Budd Johnson and others from Cab Calloway’s band."
+    sources: [wp-issa-el-saieh]

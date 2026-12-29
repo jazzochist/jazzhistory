@@ -19,7 +19,7 @@ sources: [wp-cal-tjader, st-cal-tjader, st-gene-wright]
 ---
 Tjader's parents were in vaudeville. [@wp-cal-tjader, st-cal-tjader] When he was two they settled in San Mateo, near San Francisco, and opened a dance studio. [@wp-cal-tjader, st-cal-tjader] The boy was a tap dancer, and had a small part in a film with Bill "Bojangles" Robinson. [@wp-cal-tjader] On 7 December 1941 he won a drum contest by playing [[people/gene-krupa|Gene Krupa]]'s "Drum Boogie". The news that day was Pearl Harbor. [@wp-cal-tjader] He served in the Navy in the Pacific as a medical orderly, and was in five landings. [@wp-cal-tjader]
 
-At college in San Francisco he met [[people/dave-brubeck|Dave Brubeck]]. He was the drummer in Brubeck's octet and trio, and taught himself the vibraphone. [@wp-cal-tjader, st-cal-tjader] In 1953 he joined [[people/george-shearing|George Shearing]]. The bassist, Al McKibbon, took him to hear the bands of [[people/machito|Machito]] and Tito Puente in New York. [@wp-cal-tjader, st-cal-tjader]
+At college in San Francisco he met [[people/dave-brubeck|Dave Brubeck]]. He was the drummer in Brubeck's octet and trio, and taught himself the vibraphone. [@wp-cal-tjader, st-cal-tjader] In 1953 he joined [[people/george-shearing|George Shearing]]. The bassist, Al McKibbon, took him to hear the bands of [[people/machito|Machito]] and [[people/tito-puente|Tito Puente]] in New York. [@wp-cal-tjader, st-cal-tjader]
 
 ## Mambo
 

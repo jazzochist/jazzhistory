@@ -1,0 +1,43 @@
+person: rafael-hernandez
+moves:
+  - from: san-juan
+    to: new-york
+    left: "1917"
+    certainty: about
+    kind: home
+    what: "Leaves with other musicians to join James Reese Europe’s Army band."
+    sources: [martinez-hellfighters]
+  - from: new-york
+    to: nantes
+    left: "1917-12"
+    until: "1919-02"
+    kind: service
+    what: "Serves in the band of the 369th Infantry."
+    sources: [martinez-hellfighters, wp-rafael-hernandez]
+  - from: new-york
+    to: havana
+    left: "1921"
+    until: "1925"
+    certainty: about
+    kind: long stay
+    what: "Leads the orchestra of the Fausto theater."
+    sources: [martinez-hellfighters, wp-rafael-hernandez]
+  - from: havana
+    to: new-york
+    left: "1925"
+    kind: long stay
+    what: "Comes back and starts a trio."
+    sources: [martinez-hellfighters, wp-rafael-hernandez]
+  - from: new-york
+    to: mexico
+    left: "1932"
+    until: "1947"
+    kind: long stay
+    what: "Leads an orchestra, and writes for films."
+    sources: [wp-rafael-hernandez]
+  - from: mexico
+    to: san-juan
+    left: "1947"
+    kind: home
+    what: "Comes home to lead the radio orchestra."
+    sources: [wp-rafael-hernandez, martinez-hellfighters]

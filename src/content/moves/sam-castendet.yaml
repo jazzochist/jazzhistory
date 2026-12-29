@@ -1,0 +1,9 @@
+person: sam-castendet
+moves:
+  - from: martinique
+    to: paris
+    left: "1931"
+    certainty: about
+    kind: home
+    what: "Is in Paris by the year of the colonial exhibition."
+    sources: [ausha-castendet]

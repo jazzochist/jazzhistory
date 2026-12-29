@@ -1,0 +1,10 @@
+person: ernest-ranglin
+moves:
+  - from: kingston
+    to: london
+    left: "1964"
+    until: "1964"
+    certainty: about
+    kind: long stay
+    what: "Comes with Chris Blackwell, sits in at Ronnie Scott’s, and is hired."
+    sources: [wp-ernest-ranglin]

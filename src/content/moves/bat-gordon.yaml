@@ -1,0 +1,8 @@
+person: bat-gordon
+moves:
+  - from: colon
+    to: new-york
+    left: "1985"
+    kind: home
+    what: "Moves to the United States, and lives on Long Island."
+    sources: [suite-gordon]

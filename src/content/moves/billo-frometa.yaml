@@ -1,0 +1,15 @@
+person: billo-frometa
+moves:
+  - from: santo-domingo
+    to: caracas
+    left: "1937-12"
+    kind: home
+    what: "Sails with the Santo Domingo Jazz Band, and stays."
+    sources: [diariolibre-acosta, wp-billo-frometa]
+  - from: caracas
+    to: havana
+    left: "1958"
+    until: "1960"
+    kind: long stay
+    what: "Is banned from working in Venezuela, and goes to Cuba."
+    sources: [wp-billo-frometa]

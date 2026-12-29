@@ -1,0 +1,15 @@
+person: alain-jean-marie
+moves:
+  - from: guadeloupe
+    to: montreal
+    left: "1967"
+    until: "1970"
+    kind: long stay
+    what: "Works in Canada, and plays at the world’s fair."
+    sources: [wp-alain-jean-marie, boutant-biguine]
+  - from: guadeloupe
+    to: paris
+    left: "1973"
+    kind: home
+    what: "Moves to Paris."
+    sources: [wp-alain-jean-marie]

@@ -17,9 +17,9 @@ ties:
   - { to: babs-gonzales, year: 1949, how: "His first recorded solos were with Gonzales.", source: wp-wynton-kelly }
   - { to: joe-henderson, year: 1965, how: "Henderson played with his trio.", source: wp-wynton-kelly }
 checks: [kelly-birth]
-sources: [wp-wynton-kelly, st-wynton-kelly]
+sources: [wp-wynton-kelly, st-wynton-kelly, miller-syncopating]
 ---
-Kelly's parents were from Jamaica. [[checks/kelly-birth|One reference book says he was born there too.]] [@wp-wynton-kelly, st-wynton-kelly] He grew up in Brooklyn. [@wp-wynton-kelly] He was working at eleven or twelve, toured the Caribbean at fifteen, and at sixteen was on a rhythm-and-blues hit, "Cornbread". [@wp-wynton-kelly]
+Kelly's father was from [[places/kingston|Kingston]] and his mother from [[places/trinidad|Trinidad]]. [@miller-syncopating] [[checks/kelly-birth|One reference book says he was born there too.]] [@wp-wynton-kelly, st-wynton-kelly] He grew up in Brooklyn. [@wp-wynton-kelly] He was working at eleven or twelve, toured the Caribbean in his teens, and at sixteen was on a rhythm-and-blues hit, "Cornbread". [@wp-wynton-kelly]
 
 He played for the singer Dinah Washington, for [[people/lester-young|Lester Young]] and for [[people/dizzy-gillespie|Dizzy Gillespie]]. [@wp-wynton-kelly, st-wynton-kelly] In September 1952 he was drafted. He was two years in the Army and ran the music for a touring show. [@wp-wynton-kelly]
 

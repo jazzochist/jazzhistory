@@ -1,0 +1,8 @@
+person: michel-camilo
+moves:
+  - from: santo-domingo
+    to: new-york
+    left: "1979"
+    kind: home
+    what: "Moves to New York to study at Mannes and Juilliard."
+    sources: [wp-michel-camilo]

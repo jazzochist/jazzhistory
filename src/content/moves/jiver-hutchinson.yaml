@@ -1,0 +1,23 @@
+person: jiver-hutchinson
+moves:
+  - from: kingston
+    to: london
+    left: "1924"
+    until: "1924"
+    kind: tour
+    what: "Plays for six weeks at the British Empire Exhibition, the prize in a contest at home."
+    sources: [blum-jamaica]
+  - from: kingston
+    to: london
+    left: "1936"
+    certainty: about
+    kind: home
+    what: "Comes back to stay, and joins Leslie Thompson’s band."
+    sources: [wp-jiver-hutchinson, bhm-swing]
+  - from: london
+    to: india
+    left: "1945"
+    until: "1945"
+    kind: tour
+    what: "Gives concerts with his own band."
+    sources: [wp-jiver-hutchinson]

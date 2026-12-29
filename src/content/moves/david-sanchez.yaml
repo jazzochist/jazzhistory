@@ -1,0 +1,9 @@
+person: david-sanchez
+moves:
+  - from: san-juan
+    to: new-york
+    left: "1988"
+    certainty: about
+    kind: home
+    what: "Comes north on a scholarship to Rutgers, and works in New York."
+    sources: [enc-sanchez]

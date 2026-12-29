@@ -1,0 +1,8 @@
+person: ernest-leardee
+moves:
+  - from: fort-de-france
+    to: paris
+    left: "1929"
+    kind: home
+    what: "Comes with Stellio, and stays."
+    sources: [boutant-biguine, spottswood-antillais]

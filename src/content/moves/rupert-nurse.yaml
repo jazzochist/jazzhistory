@@ -1,0 +1,8 @@
+person: rupert-nurse
+moves:
+  - from: port-of-spain
+    to: london
+    left: "1945"
+    kind: home
+    what: "Settles in London, and arranges calypso for jazz musicians."
+    sources: [wp-rupert-nurse]

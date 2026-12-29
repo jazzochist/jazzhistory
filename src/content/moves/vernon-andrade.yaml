@@ -1,0 +1,9 @@
+person: vernon-andrade
+moves:
+  - from: panama
+    to: new-york
+    left: "1920"
+    certainty: about
+    kind: home
+    what: "Comes to New York on a banana boat."
+    sources: [putnam-sheiks, wp-vernon-andrade]

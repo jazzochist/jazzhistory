@@ -1,0 +1,8 @@
+person: alexandre-stellio
+moves:
+  - from: fort-de-france
+    to: paris
+    left: "1929"
+    kind: home
+    what: "Lands with a band of four, and opens at the Bal Nègre."
+    sources: [boutant-biguine, spottswood-antillais]

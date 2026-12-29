@@ -1,0 +1,14 @@
+person: vitin-paz
+moves:
+  - from: panama-city
+    to: new-york
+    left: "1963"
+    kind: long stay
+    what: "Comes from Caracas to join Tito Rodríguez."
+    sources: [wbgo-paz]
+  - from: new-york
+    to: panama-city
+    left: "1999"
+    kind: home
+    what: "Goes home."
+    sources: [wbgo-paz]

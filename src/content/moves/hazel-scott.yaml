@@ -1,0 +1,16 @@
+person: hazel-scott
+moves:
+  - from: port-of-spain
+    to: new-york
+    left: "1924"
+    kind: home
+    what: "Comes to Harlem with her mother, at four."
+    sources: [pbs-hazel, wp-hazel-scott]
+  - from: new-york
+    to: paris
+    left: "1957"
+    until: "1965"
+    certainty: about
+    kind: long stay
+    what: "Moves to Paris after her career at home has been cut off."
+    sources: [pbs-hazel, wp-hazel-scott]

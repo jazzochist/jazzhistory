@@ -1,0 +1,16 @@
+person: winifred-atwell
+moves:
+  - from: trinidad
+    to: new-york
+    left: "1943"
+    until: "1945"
+    certainty: about
+    kind: long stay
+    what: "Studies the piano in New York."
+    sources: [wp-winifred-atwell]
+  - from: new-york
+    to: london
+    left: "1945-10"
+    kind: home
+    what: "Comes to England to broadcast and to study."
+    sources: [wp-winifred-atwell]

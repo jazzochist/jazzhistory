@@ -2,11 +2,13 @@ person: luis-russell
 moves:
   - from: bocas-del-toro
     to: new-orleans
-    left: "1919"
+    left: "1921-10-12"
+    certainty: disputed
+    check: russell-leaves-panama
     kind: long stay
     what: "Moves to New Orleans with his mother and sister."
     why: "He had won $3,000 in a lottery."
-    sources: [st-luis-russell, wp-luis-russell]
+    sources: [putnam-sheiks, st-luis-russell, wp-luis-russell]
   - from: new-orleans
     to: chicago
     left: "1925"

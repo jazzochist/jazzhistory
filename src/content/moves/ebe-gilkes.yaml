@@ -1,0 +1,9 @@
+person: ebe-gilkes
+moves:
+  - from: trinidad
+    to: barbados
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Comes for six weeks on the way to Britain, and stays."
+    sources: [nation-gilkes]

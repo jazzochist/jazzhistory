@@ -1,0 +1,14 @@
+person: monty-alexander
+moves:
+  - from: kingston
+    to: miami
+    left: "1961"
+    kind: home
+    what: "His family moves to Florida."
+    sources: [wp-monty-alexander, observer-jive]
+  - from: miami
+    to: new-york
+    left: "1962"
+    kind: home
+    what: "Becomes the pianist at Jilly’s."
+    sources: [wp-monty-alexander]

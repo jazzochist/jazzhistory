@@ -1,0 +1,23 @@
+person: bertie-king
+moves:
+  - from: kingston
+    to: london
+    left: "1935"
+    until: "1951"
+    certainty: disputed
+    kind: long stay
+    what: "Leaves for England, and joins the first Black swing band there."
+    sources: [wp-bertie-king, blum-jamaica, bhm-swing]
+  - from: london
+    to: kingston
+    left: "1951"
+    kind: home
+    what: "Goes home to lead a mento band."
+    sources: [wp-bertie-king, blum-jamaica]
+  - from: kingston
+    to: new-york
+    left: "1965"
+    certainty: about
+    kind: home
+    what: "Moves to the United States."
+    sources: [wp-bertie-king]

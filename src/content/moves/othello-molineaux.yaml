@@ -1,0 +1,8 @@
+person: othello-molineaux
+moves:
+  - from: trinidad
+    to: miami
+    left: "1971"
+    kind: home
+    what: "Brings a band with a steel pan to Miami, and meets Jaco Pastorius."
+    sources: [wp-othello-molineaux]
