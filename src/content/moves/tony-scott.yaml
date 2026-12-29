@@ -1,0 +1,24 @@
+person: tony-scott
+moves:
+  - from: new-york
+    to: tokyo
+    left: "1959"
+    certainty: about
+    kind: long stay
+    what: "Leaves New York, and travels in Asia for years. Japan is one of the places where he lives."
+    sources: [wp-tony-scott]
+  - from: new-york
+    to: villingen
+    left: "1967-10"
+    until: "1967-10"
+    certainty: about
+    kind: service
+    what: "Records Djanger Bali."
+    sources: [paice-chen, irfani-chen]
+  - from: new-york
+    to: rome
+    left: "1970"
+    certainty: about
+    kind: home
+    what: "Settles in Italy in the 1970s."
+    sources: [wp-tony-scott]

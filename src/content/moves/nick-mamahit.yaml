@@ -1,0 +1,14 @@
+person: nick-mamahit
+moves:
+  - to: amsterdam
+    left: "1944"
+    kind: long stay
+    what: "Studies at the conservatory."
+    sources: [halakrispen-mamahit]
+  - from: amsterdam
+    to: jakarta
+    left: "1950"
+    certainty: about
+    kind: home
+    what: "Goes home in the 1950s and forms a trio."
+    sources: [halakrispen-mamahit]

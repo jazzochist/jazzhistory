@@ -1,0 +1,28 @@
+person: stuart-de-silva
+moves:
+  - from: colombo
+    to: boston
+    left: "1958"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [desilva-colombo, wp-stuart-de-silva]
+  - from: boston
+    to: london
+    left: "1962"
+    certainty: about
+    kind: long stay
+    what: "Plays at the Flamingo and other clubs. We do not know the year."
+    sources: [wp-stuart-de-silva]
+  - from: london
+    to: paris
+    left: "1967"
+    certainty: about
+    kind: long stay
+    what: "Takes part in the tape for Billy Strayhorn in March."
+    sources: [wp-stuart-de-silva]
+  - from: paris
+    to: sydney
+    left: "1986"
+    kind: home
+    what: "Moves to Australia and retires."
+    sources: [wp-stuart-de-silva]

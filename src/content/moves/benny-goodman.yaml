@@ -22,6 +22,27 @@ moves:
     what: "A cross-country tour that ends in triumph at the Palomar on 21 August."
     sources: [pj-benny-goodman, wp-benny-goodman]
   - from: new-york
+    to: bangkok
+    left: "1956-12"
+    until: "1956-12"
+    kind: tour
+    what: "Plays for the State Department, and with the king."
+    sources: [yale-preaching, meridian-goodman]
+  - from: bangkok
+    to: phnom-penh
+    left: "1956-12-28"
+    until: "1956-12-28"
+    kind: tour
+    what: "Plays at an American festival."
+    sources: [yale-preaching]
+  - from: phnom-penh
+    to: rangoon
+    left: "1956-12-30"
+    until: "1957-01-03"
+    kind: tour
+    what: "Plays for five days, and goes on to Tokyo."
+    sources: [yale-preaching, meridian-goodman]
+  - from: new-york
     to: moscow
     left: "1962-05"
     until: "1962-07"

@@ -1,0 +1,9 @@
+person: jeremy-monteiro
+moves:
+  - from: singapore
+    to: montreux
+    left: "1988"
+    until: "1988"
+    kind: tour
+    what: "Plays at the festival with Eldee Young and Redd Holt."
+    sources: [foong-monteiro, ang-callown]

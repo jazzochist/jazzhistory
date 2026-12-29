@@ -1,0 +1,9 @@
+person: quyen-van-minh
+moves:
+  - from: hanoi
+    to: berlin
+    left: "1987"
+    until: "1987"
+    kind: tour
+    what: "Goes with a state troupe, hears jazz everywhere, and decides to make it his work."
+    sources: [patterson-minh]

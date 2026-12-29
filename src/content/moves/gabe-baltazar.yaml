@@ -1,0 +1,23 @@
+person: gabe-baltazar
+moves:
+  - from: hawaii
+    to: baltimore
+    left: "1948"
+    certainty: about
+    kind: long stay
+    what: "Studies at the Peabody Conservatory for two years."
+    sources: [wp-gabe-baltazar]
+  - from: hawaii
+    to: los-angeles
+    left: "1956"
+    certainty: about
+    kind: home
+    what: "Studies, records, and in 1960 joins Stan Kenton."
+    sources: [wp-gabe-baltazar]
+  - from: los-angeles
+    to: hawaii
+    left: "1969"
+    certainty: about
+    kind: home
+    what: "Goes home."
+    sources: [wp-gabe-baltazar]

@@ -1,0 +1,21 @@
+person: katy-de-la-cruz
+moves:
+  - to: manila
+    left: "1914"
+    certainty: about
+    kind: home
+    what: "Sings in a cinema at seven, or at nine."
+    sources: [wp-katy-de-la-cruz, tiongson-cruz]
+  - from: manila
+    to: san-francisco
+    left: "1948"
+    certainty: about
+    kind: long stay
+    what: "Sings at the Forbidden City in the late 1940s and early 1950s."
+    sources: [wp-katy-de-la-cruz]
+  - from: manila
+    to: san-francisco
+    left: "1966"
+    kind: home
+    what: "Retires, and joins her children."
+    sources: [tiongson-cruz, wp-katy-de-la-cruz]

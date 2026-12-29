@@ -1,0 +1,20 @@
+person: luis-borromeo
+moves:
+  - from: cebu
+    to: san-francisco
+    left: "1915"
+    kind: long stay
+    what: "Goes to see the world’s fair, and is taken on by the vaudeville theaters."
+    sources: [keppy-jazzage, marvin-borromeo, wp-luis-borromeo]
+  - from: san-francisco
+    to: cebu
+    left: "1921-07"
+    kind: home
+    what: "Comes home with a jazz show."
+    sources: [keppy-jazzage]
+  - from: cebu
+    to: manila
+    left: "1921"
+    kind: home
+    what: "Plays at the Grand Opera House, and from 1922 has the Olympic Stadium."
+    sources: [keppy-jazzage, wp-luis-borromeo]

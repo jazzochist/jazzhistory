@@ -1,0 +1,14 @@
+person: annie-brazil
+moves:
+  - to: okinawa
+    left: "1951"
+    kind: long stay
+    what: "Sings in the clubs, and finds her jazz voice."
+    sources: [cayabyab-filipina]
+  - from: manila
+    to: bangkok
+    left: "1965"
+    certainty: about
+    kind: long stay
+    what: "Lives there with her husband, who brings in the American stars. We do not know the years."
+    sources: [cayabyab-filipina]

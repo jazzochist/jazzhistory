@@ -1,0 +1,22 @@
+person: joey-alexander
+moves:
+  - from: bali
+    to: jakarta
+    left: "2011"
+    certainty: about
+    kind: home
+    what: "The family moves so that he can play with jazz musicians."
+    sources: [wp-joey-alexander]
+  - from: jakarta
+    to: odesa
+    left: "2013"
+    until: "2013"
+    kind: tour
+    what: "Wins a competition for all ages."
+    sources: [wp-joey-alexander]
+  - from: jakarta
+    to: new-york
+    left: "2014"
+    kind: home
+    what: "Plays for Wynton Marsalis, and stays."
+    sources: [wp-joey-alexander]

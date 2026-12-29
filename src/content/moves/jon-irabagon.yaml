@@ -1,0 +1,8 @@
+person: jon-irabagon
+moves:
+  - from: chicago
+    to: new-york
+    left: "2001"
+    kind: home
+    what: "Studies at the Manhattan School of Music, and stays."
+    sources: [wp-jon-irabagon]

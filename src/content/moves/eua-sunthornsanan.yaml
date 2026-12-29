@@ -1,0 +1,8 @@
+person: eua-sunthornsanan
+moves:
+  - to: bangkok
+    left: "1919"
+    certainty: about
+    kind: home
+    what: "Comes to live with his brother, and learns music."
+    sources: [wp-eua-sunthornsanan]

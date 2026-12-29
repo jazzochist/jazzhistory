@@ -1,0 +1,21 @@
+person: jack-lesmana
+moves:
+  - to: jakarta
+    left: "1960"
+    kind: home
+    what: "Works for the record company Irama."
+    sources: [irfani-lesmana]
+  - from: jakarta
+    to: villingen
+    left: "1967-10"
+    until: "1967-11"
+    kind: tour
+    what: "Records Djanger Bali and plays in Berlin."
+    sources: [irfani-lesmana, irfani-chen, paice-chen]
+  - from: jakarta
+    to: sydney
+    left: "1979"
+    certainty: about
+    kind: long stay
+    what: "Lives there with his son, who studies at the conservatorium."
+    sources: [irfani-lesmana, wp-indra-lesmana]

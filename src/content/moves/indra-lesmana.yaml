@@ -1,0 +1,22 @@
+person: indra-lesmana
+moves:
+  - from: jakarta
+    to: sydney
+    left: "1979"
+    certainty: about
+    kind: long stay
+    what: "Studies at the conservatorium."
+    sources: [wp-indra-lesmana]
+  - from: sydney
+    to: los-angeles
+    left: "1985"
+    kind: long stay
+    what: "Records For Earth and Heaven."
+    sources: [wp-indra-lesmana]
+  - from: los-angeles
+    to: jakarta
+    left: "1987"
+    certainty: about
+    kind: home
+    what: "Goes home. The year is our guess from his records."
+    sources: [wp-indra-lesmana]

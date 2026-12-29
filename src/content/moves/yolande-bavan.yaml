@@ -1,0 +1,21 @@
+person: yolande-bavan
+moves:
+  - from: colombo
+    to: sydney
+    left: "1956"
+    certainty: about
+    kind: tour
+    what: "Sings with Graeme Bell’s band, and goes with it to Korea and Japan."
+    sources: [st-bavan, myers-bavan]
+  - from: colombo
+    to: london
+    left: "1957"
+    kind: long stay
+    what: "Sails to England, sings and acts."
+    sources: [myers-bavan]
+  - from: london
+    to: new-york
+    left: "1962-05"
+    kind: home
+    what: "Joins Dave Lambert and Jon Hendricks."
+    sources: [st-bavan, wp-yolande-bavan]
