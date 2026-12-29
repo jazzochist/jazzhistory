@@ -1,0 +1,9 @@
+person: datevik-hovanesian
+moves:
+  - from: yerevan
+    to: new-york
+    left: "1990"
+    certainty: about
+    kind: home
+    what: "Moves to the United States, to learn."
+    sources: [hetq-datevik, agbu-jam]

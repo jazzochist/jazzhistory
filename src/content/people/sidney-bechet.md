@@ -11,7 +11,7 @@ bands: [southern-syncopated-orchestra]
 ties:
   - { to: louis-armstrong, year: 1924, how: "They recorded together in Clarence Williams's Blue Five.", source: 64p-bechet }
 checks: [bechet-deported]
-sources: [anderson-genesis, green-bechet, rye-sso, cite-mer-baker, wp-bechet, 64p-bechet, wp-sso]
+sources: [anderson-genesis, green-bechet, rye-sso, cite-mer-baker, wp-bechet, 64p-bechet, wp-sso, aaj-russia]
 ---
 ## Leaving early
 
@@ -29,7 +29,7 @@ He stayed three years, first with the orchestra and then with the Jazz Kings, wh
 
 ## Paris, and prison
 
-On 15 September 1925 he sailed again, [@wp-bechet] on the *Berengaria*, with [[people/josephine-baker|Josephine Baker]] and the Revue Nègre. They landed at Cherbourg on 22 September and opened in Paris on 2 October. [@cite-mer-baker] He toured Europe with different bands and got as far as Russia in 1926. [@wp-bechet]
+On 15 September 1925 he sailed again, [@wp-bechet] on the *Berengaria*, with [[people/josephine-baker|Josephine Baker]] and the Revue Nègre. They landed at Cherbourg on 22 September and opened in Paris on 2 October. [@cite-mer-baker] He toured Europe with different bands and got as far as Russia in 1926, with the drummer [[people/benny-peyton|Benny Peyton]]. [@wp-bechet, aaj-russia]
 
 In Paris he was jailed after a gunfight in which a woman was hit. He had been aiming at a musician who insulted him. On his release [[checks/bechet-deported|he was deported]]. [@wp-bechet, 64p-bechet] It was the second European country to put him out.
 

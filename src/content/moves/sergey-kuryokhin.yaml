@@ -1,0 +1,7 @@
+person: sergey-kuryokhin
+moves:
+  - to: st-petersburg
+    left: "1971"
+    kind: home
+    what: "Moves there with his family after school."
+    sources: [wp-sergey-kuryokhin]

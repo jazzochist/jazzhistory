@@ -1,0 +1,21 @@
+person: benny-peyton
+moves:
+  - to: london
+    left: "1919"
+    until: "1939"
+    certainty: about
+    kind: long stay
+    what: "Comes with the Southern Syncopated Orchestra, and works in Europe for twenty years."
+    sources: [wp-benny-peyton]
+  - from: london
+    to: moscow
+    left: "1926-02"
+    until: "1926"
+    kind: tour
+    what: "Takes a band with Sidney Bechet to Moscow, Kharkiv, Odesa and Kyiv."
+    sources: [aaj-russia, wp-benny-peyton]
+  - to: new-york
+    left: "1939"
+    kind: home
+    what: "Goes home, and works for the musicians’ union."
+    sources: [wp-benny-peyton]

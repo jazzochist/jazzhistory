@@ -1,0 +1,22 @@
+person: valery-ponomarev
+moves:
+  - from: moscow
+    to: rome
+    left: "1971"
+    until: "1973"
+    kind: long stay
+    what: "Defects, and works there for two years."
+    sources: [enc-ponomarev]
+  - from: rome
+    to: new-york
+    left: "1973"
+    kind: home
+    what: "Comes to find Art Blakey."
+    sources: [enc-ponomarev, wp-valery-ponomarev]
+  - from: new-york
+    to: moscow
+    left: "1992"
+    until: "1992"
+    kind: tour
+    what: "Plays at the first Moscow International Jazz Festival."
+    sources: [enc-ponomarev]

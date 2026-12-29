@@ -7,6 +7,13 @@ moves:
     what: "Moves to New York and joins Charles Lloyd."
     sources: [wp-jack-dejohnette, st-jack-dejohnette]
   - from: new-york
+    to: tallinn
+    left: "1967-05"
+    until: "1967-05"
+    kind: tour
+    what: "Plays at the festival with Charles Lloyd."
+    sources: [porter-mcclure, reimann-tallinn]
+  - from: new-york
     to: london
     left: "1968"
     until: "1968"

@@ -1,0 +1,15 @@
+person: george-avakian
+moves:
+  - from: russia
+    to: new-york
+    left: "1923-07"
+    kind: home
+    what: "Emigrates with his family at four."
+    sources: [wp-george-avakian, agbu-jam]
+  - from: new-york
+    to: tallinn
+    left: "1967-05"
+    until: "1967-05"
+    kind: tour
+    what: "Brings the Charles Lloyd Quartet to the festival."
+    sources: [reimann-tallinn, porter-mcclure]

@@ -1,0 +1,29 @@
+person: charles-lloyd
+moves:
+  - to: los-angeles
+    left: "1956"
+    until: "1960"
+    kind: long stay
+    what: "Studies at the University of Southern California."
+    sources: [wp-charles-lloyd]
+  - from: los-angeles
+    to: new-york
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Joins Chico Hamilton, and later forms his own quartet."
+    sources: [wp-charles-lloyd]
+  - from: new-york
+    to: tallinn
+    left: "1967-05"
+    until: "1967-05"
+    kind: tour
+    what: "Travels by way of Helsinki, and plays at the festival on 14 May."
+    sources: [porter-mcclure, reimann-tallinn]
+  - from: tallinn
+    to: st-petersburg
+    left: "1967-05"
+    until: "1967-05"
+    kind: tour
+    what: "Plays in Leningrad and Moscow with the help of the local jazz clubs."
+    sources: [wp-charles-lloyd]

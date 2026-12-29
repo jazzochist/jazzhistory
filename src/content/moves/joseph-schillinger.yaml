@@ -1,0 +1,9 @@
+person: joseph-schillinger
+moves:
+  - from: russia
+    to: new-york
+    left: "1928"
+    certainty: about
+    kind: home
+    what: "Goes to the United States within a year of his concert, and teaches musicians there."
+    sources: [wpr-schillinger]

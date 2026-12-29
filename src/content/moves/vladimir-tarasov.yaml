@@ -1,0 +1,16 @@
+person: vladimir-tarasov
+moves:
+  - to: st-petersburg
+    left: "1966"
+    until: "1967"
+    certainty: about
+    kind: long stay
+    what: "Studies at the conservatory, and is expelled in the first year."
+    sources: [wp-vladimir-tarasov]
+  - from: st-petersburg
+    to: vilnius
+    left: "1967"
+    certainty: about
+    kind: home
+    what: "Plays in a restaurant, and meets Vyacheslav Ganelin."
+    sources: [wp-vladimir-tarasov, ljh-ganelin]

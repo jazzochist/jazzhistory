@@ -1,0 +1,15 @@
+person: tofig-guliyev
+moves:
+  - from: baku
+    to: moscow
+    left: "1936"
+    until: "1939"
+    kind: long stay
+    what: "Studies at the conservatory."
+    sources: [wp-tofig-guliyev]
+  - from: moscow
+    to: baku
+    left: "1939"
+    kind: home
+    what: "Comes home, and starts an orchestra."
+    sources: [wp-tofig-guliyev, obct-baku]

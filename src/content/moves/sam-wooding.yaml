@@ -35,6 +35,14 @@ moves:
     kind: tour
     what: "Plays at the Renaissance Theater for two weeks."
     sources: [zipernovszky-jazz]
+  - from: copenhagen
+    to: moscow
+    left: "1926-02"
+    until: "1926-05"
+    certainty: about
+    kind: tour
+    what: "Plays at the State Circus, and then in Leningrad."
+    sources: [wp-chocolate-tour, ginzburg-foxtrot]
   - from: new-york
     to: berlin
     left: "1928"

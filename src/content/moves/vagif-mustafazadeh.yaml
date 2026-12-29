@@ -1,0 +1,32 @@
+person: vagif-mustafazadeh
+moves:
+  - from: baku
+    to: tbilisi
+    left: "1965"
+    until: "1968"
+    certainty: about
+    kind: long stay
+    what: "Leads the band Orero, and a trio of his own."
+    sources: [wp-vagif-mustafazadeh, mamedov-vagif]
+  - from: tbilisi
+    to: tallinn
+    left: "1966"
+    until: "1966"
+    certainty: disputed
+    kind: tour
+    what: "Wins a prize at the festival."
+    sources: [azer-vagif, mamedov-vagif, wp-vagif-mustafazadeh]
+  - from: tbilisi
+    to: baku
+    left: "1968"
+    certainty: about
+    kind: home
+    what: "Comes home, and starts one group after another."
+    sources: [mamedov-vagif]
+  - from: baku
+    to: tbilisi
+    left: "1978"
+    until: "1978"
+    kind: tour
+    what: "Is named best pianist at the festival."
+    sources: [wp-vagif-mustafazadeh, mamedov-vagif]

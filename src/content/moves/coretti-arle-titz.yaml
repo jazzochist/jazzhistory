@@ -1,0 +1,31 @@
+person: coretti-arle-titz
+moves:
+  - from: new-york
+    to: germany
+    left: "1902"
+    until: "1904"
+    certainty: about
+    kind: tour
+    what: "Tours with a troupe of Black American women singers and dancers."
+    sources: [wp-coretti-arle-titz]
+  - from: germany
+    to: st-petersburg
+    left: "1904"
+    until: "1917"
+    certainty: about
+    kind: home
+    what: "Tours the Russian cities, and marries there."
+    sources: [wp-coretti-arle-titz]
+  - from: st-petersburg
+    to: kharkiv
+    left: "1917"
+    until: "1921"
+    kind: long stay
+    what: "Sings in the cabarets, and marries Boris Titz."
+    sources: [wp-coretti-arle-titz]
+  - from: kharkiv
+    to: moscow
+    left: "1921"
+    kind: home
+    what: "Moves to the capital in a year of famine, and makes it her base."
+    sources: [wp-coretti-arle-titz]

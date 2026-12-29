@@ -13,7 +13,7 @@ ties:
   - { to: gene-krupa, year: 1935, how: "Krupa was the drummer in the big band and the quartet.", source: wp-benny-goodman }
   - { to: teddy-wilson, year: 1936, how: "Wilson was the pianist in Goodman's trio and quartet.", source: pj-benny-goodman }
   - { to: bunny-berigan, year: 1935, how: "Berigan was the trumpet soloist on the trip to the Palomar.", source: wp-benny-goodman }
-sources: [wp-benny-goodman, pj-benny-goodman]
+sources: [wp-benny-goodman, pj-benny-goodman, meridian-goodman, wp-chocolate-tour]
 ---
 Goodman was the ninth of twelve children of poor Jewish immigrants in Chicago. [@wp-benny-goodman] He first played for pay in 1921. [@wp-benny-goodman] At sixteen he went to Los Angeles to join [[people/ben-pollack|Ben Pollack]]. [@pj-benny-goodman, wp-benny-goodman] He left the band in 1929 and lived on studio and radio work in New York. [@pj-benny-goodman]
 
@@ -25,4 +25,4 @@ In 1934 the radio show *Let's Dance* hired his new big band. [@wp-benny-goodman]
 
 In 1936 he took [[people/teddy-wilson|Teddy Wilson]] and then [[people/lionel-hampton|Lionel Hampton]] on stage with him and [[people/gene-krupa|Gene Krupa]]. [@wp-benny-goodman, pj-benny-goodman] It was one of the first groups of Black and white musicians to appear together in public. [@wp-benny-goodman] On 16 January 1938 the band played Carnegie Hall. [@wp-benny-goodman, pj-benny-goodman] [[people/charlie-christian|Charlie Christian]] and his electric guitar arrived in 1939. [@wp-benny-goodman]
 
-He broke up the big band more than once in the 1940s. [@pj-benny-goodman] He toured the Far East in the winter of 1956 and the Soviet Union in 1962. [@pj-benny-goodman] He also played classical music all his life. [@wp-benny-goodman]
+He broke up the big band more than once in the 1940s. [@pj-benny-goodman] He toured the Far East in the winter of 1956 and the Soviet Union in 1962. [@pj-benny-goodman] The band gave about thirty concerts in six cities, from [[places/moscow|Moscow]] to [[places/tbilisi|Tbilisi]], and Nikita Khrushchev came to [[checks/goodman-moscow|the first]]. [@meridian-goodman, wp-chocolate-tour] He also played classical music all his life. [@wp-benny-goodman]

@@ -36,6 +36,13 @@ moves:
     with: [Josephine Baker]
     sources: [cite-mer-baker, wp-bechet]
   - from: paris
+    to: moscow
+    left: "1926-02"
+    until: "1926"
+    kind: tour
+    what: "Tours Moscow, Kharkiv, Odesa and Kyiv with Benny Peyton’s band."
+    sources: [aaj-russia, wp-coretti-arle-titz]
+  - from: paris
     to: new-york
     left: "1929"
     certainty: about

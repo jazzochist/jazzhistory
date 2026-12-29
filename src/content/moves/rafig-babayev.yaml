@@ -1,0 +1,9 @@
+person: rafig-babayev
+moves:
+  - from: baku
+    to: los-angeles
+    left: "1993"
+    until: "1993"
+    kind: tour
+    what: "Plays in Los Angeles and San Francisco with Jangi."
+    sources: [wp-rafig-babayev]
