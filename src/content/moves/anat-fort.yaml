@@ -1,0 +1,7 @@
+person: anat-fort
+moves:
+  - to: new-york
+    left: "1996"
+    kind: home
+    what: "Comes from her studies in New Jersey."
+    sources: [wp-anat-fort]

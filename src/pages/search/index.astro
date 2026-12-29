@@ -29,6 +29,8 @@ import Base from '../../layouts/Base.astro';
 <script>
   type Page = { url: string; excerpt: string; meta: { title: string; kind?: string } };
   type Index = { search(q: string): Promise<{ results: { data(): Promise<Page> }[] }> };
+  // Written here and not imported: the packed preview needs each page's script in one piece.
+  const plain = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ı/g, 'i').replace(/ł/g, 'l');
   const input = document.querySelector<HTMLInputElement>('#q')!;
   const status = document.querySelector<HTMLElement>('#status')!;
   const list = document.querySelector<HTMLElement>('#results')!;
@@ -39,7 +41,7 @@ import Base from '../../layouts/Base.astro';
   let latest = 0;
 
   /** A search for "oliver" should open with King Oliver, ahead of the questions about him. */
-  const isAbout = (page: Page) => page.meta.kind !== 'Checked fact' && page.meta.kind !== 'Band' && page.meta.title.toLowerCase().includes(input.value.trim().toLowerCase());
+  const isAbout = (page: Page) => page.meta.kind !== 'Checked fact' && page.meta.kind !== 'Band' && plain(page.meta.title).includes(plain(input.value.trim()));
 
   async function show(turn: number) {
     const from = list.childElementCount;

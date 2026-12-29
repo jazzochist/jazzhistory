@@ -1,0 +1,14 @@
+person: ilhan-ersahin
+moves:
+  - from: stockholm
+    to: boston
+    left: "1986"
+    kind: long stay
+    what: "Studies at the Berklee school for a short time."
+    sources: [wp-ilhan-ersahin]
+  - from: boston
+    to: new-york
+    left: "1990"
+    kind: home
+    what: "Moves to New York."
+    sources: [wp-ilhan-ersahin]

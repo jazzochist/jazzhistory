@@ -1,0 +1,9 @@
+person: rabih-abou-khalil
+moves:
+  - from: beirut
+    to: munich
+    left: "1978"
+    kind: home
+    what: "Moves to Germany."
+    why: "There was civil war in Lebanon."
+    sources: [wp-rabih-abou-khalil]

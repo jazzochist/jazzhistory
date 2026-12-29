@@ -1,0 +1,15 @@
+person: petros-klampanis
+moves:
+  - from: athens
+    to: amsterdam
+    left: "2005"
+    kind: long stay
+    what: "Studies the jazz bass."
+    sources: [wp-petros-klampanis]
+  - from: amsterdam
+    to: new-york
+    left: "2008"
+    certainty: about
+    kind: home
+    what: "Finishes his studies at Queens College, and stays."
+    sources: [wp-petros-klampanis]

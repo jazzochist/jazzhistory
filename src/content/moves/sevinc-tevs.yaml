@@ -1,0 +1,26 @@
+person: sevinc-tevs
+moves:
+  - from: ankara
+    to: athens
+    left: "1948"
+    kind: tour
+    what: "Sings in the clubs."
+    sources: [aksoy-tevs]
+  - from: athens
+    to: istanbul
+    left: "1949"
+    kind: home
+    what: "Comes back, and sings on the new Istanbul Radio."
+    sources: [aksoy-tevs]
+  - from: istanbul
+    to: london
+    left: "1951"
+    kind: long stay
+    what: "Sings in Britain, and for the BBC."
+    sources: [aksoy-tevs]
+  - from: istanbul
+    to: new-york
+    left: "1954"
+    kind: tour
+    what: "Comes by ship, and is on television."
+    sources: [aksoy-tevs]

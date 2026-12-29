@@ -28,6 +28,13 @@ moves:
     what: "Teaches part time at the state university."
     sources: [st-charles-mingus, wp-charles-mingus]
   - from: new-york
+    to: baalbek
+    left: "1974"
+    until: "1974"
+    kind: tour
+    what: "Plays at the last festival before the war."
+    sources: [wp-baalbeck-festival]
+  - from: new-york
     to: mexico
     left: "1978"
     until: "1979"

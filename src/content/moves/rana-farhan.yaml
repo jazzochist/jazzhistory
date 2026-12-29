@@ -1,0 +1,8 @@
+person: rana-farhan
+moves:
+  - from: tehran
+    to: new-york
+    left: "1989"
+    kind: home
+    what: "Leaves Iran."
+    sources: [wp-rana-farhan]

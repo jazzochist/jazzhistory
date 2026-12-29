@@ -1,0 +1,21 @@
+person: nesuhi-ertegun
+moves:
+  - from: istanbul
+    to: washington
+    left: "1935"
+    kind: home
+    what: "Comes with the family of the new ambassador. They had lived in Europe before."
+    sources: [wp-nesuhi-ertegun, lefrak-embassy]
+  - from: washington
+    to: los-angeles
+    left: "1944"
+    certainty: about
+    kind: home
+    what: "Goes west after his father’s death."
+    sources: [wp-nesuhi-ertegun]
+  - from: los-angeles
+    to: new-york
+    left: "1955"
+    kind: home
+    what: "Joins Atlantic Records."
+    sources: [wp-nesuhi-ertegun]

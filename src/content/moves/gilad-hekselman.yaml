@@ -1,0 +1,8 @@
+person: gilad-hekselman
+moves:
+  - from: israel
+    to: new-york
+    left: "2004"
+    kind: home
+    what: "Studies at the New School, and stays."
+    sources: [wp-gilad-hekselman]

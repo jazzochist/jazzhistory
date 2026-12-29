@@ -1,0 +1,15 @@
+person: anat-cohen
+moves:
+  - from: tel-aviv
+    to: boston
+    left: "1996"
+    until: "1999"
+    kind: long stay
+    what: "Studies at the Berklee school."
+    sources: [wp-anat-cohen]
+  - from: boston
+    to: new-york
+    left: "1999"
+    kind: home
+    what: "Moves to New York."
+    sources: [wp-anat-cohen]

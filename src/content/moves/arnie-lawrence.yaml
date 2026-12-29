@@ -1,0 +1,8 @@
+person: arnie-lawrence
+moves:
+  - from: new-york
+    to: jerusalem
+    left: "1997"
+    kind: home
+    what: "Moves to Israel to teach."
+    sources: [wp-arnie-lawrence, tower-israel]

@@ -1,0 +1,14 @@
+person: cuneyt-sermet
+moves:
+  - from: istanbul
+    to: ankara
+    left: "1965"
+    kind: long stay
+    what: "Runs the western music at Ankara Radio."
+    sources: [iksv-sermet]
+  - from: ankara
+    to: paris
+    left: "1968"
+    kind: home
+    what: "Moves to Paris, and sends his radio programs from there."
+    sources: [iksv-sermet]

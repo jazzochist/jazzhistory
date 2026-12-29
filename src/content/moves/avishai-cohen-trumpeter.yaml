@@ -1,0 +1,16 @@
+person: avishai-cohen-trumpeter
+moves:
+  - from: tel-aviv
+    to: boston
+    left: "1996"
+    certainty: about
+    kind: long stay
+    what: "Studies at the Berklee school. We do not know the year."
+    sources: [wp-avishai-cohen-trumpeter]
+  - from: boston
+    to: new-york
+    left: "1998"
+    certainty: about
+    kind: home
+    what: "Moves to New York."
+    sources: [wp-avishai-cohen-trumpeter]

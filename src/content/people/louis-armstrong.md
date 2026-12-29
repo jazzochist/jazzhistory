@@ -22,7 +22,7 @@ listen:
   - { to: west-end-blues, why: "The unaccompanied opening." }
   - { to: weather-bird, why: "Two equals, and no rhythm section at all." }
 checks: [armstrong-birthday, armstrong-chicago, heebie-jeebies-scat]
-sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth, 64p-ory, wp-armstrong, ebsco-hardin, wp-hardin, wp-hawkins, dahr-heebie, dahr-potato, dahr-west-end, atlas-ghana, meridian-armstrong, lahm-leopoldville]
+sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth, 64p-ory, wp-armstrong, ebsco-hardin, wp-hardin, wp-hawkins, dahr-heebie, dahr-potato, dahr-west-end, atlas-ghana, meridian-armstrong, lahm-leopoldville, frem-armstrong]
 ---
 ## A New Orleans childhood
 
@@ -56,4 +56,4 @@ In 1929 he went back to New York. [@nps-armstrong] The rest of his career, more 
 
 ## Africa
 
-One part of it is told here already. In 1956 he played in [[places/accra|Accra]] for a crowd that was put at 100,000. [@atlas-ghana, meridian-armstrong] In October 1960 he came back for a long tour, partly for Pepsi-Cola and partly for the State Department. [@lahm-leopoldville, meridian-armstrong] [He said that a war stopped for him](/stories/armstrong-in-africa/).
+One part of it is told here already. In 1956 he played in [[places/accra|Accra]] for a crowd that was put at 100,000. [@atlas-ghana, meridian-armstrong] In April 1959 he played for four days in [[places/beirut|Beirut]]. [@frem-armstrong] In October 1960 he came back for a long tour, partly for Pepsi-Cola and partly for the State Department. [@lahm-leopoldville, meridian-armstrong] [He said that a war stopped for him](/stories/armstrong-in-africa/).

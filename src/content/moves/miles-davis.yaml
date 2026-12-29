@@ -49,6 +49,13 @@ moves:
     what: "Records the music for the film Ascenseur pour l'échafaud."
     sources: [wp-miles-davis]
   - from: new-york
+    to: baalbek
+    left: "1973"
+    until: "1973"
+    kind: tour
+    what: "Plays at the festival."
+    sources: [wp-baalbeck-festival, mardirian-rahbani]
+  - from: new-york
     to: osaka
     left: "1975-02"
     until: "1975-02"

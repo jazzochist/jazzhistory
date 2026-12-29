@@ -70,7 +70,7 @@ record:
       what: "A mural of Buck Hill in his mail carrier’s uniform goes up."
       people: [buck-hill]
       sources: [wp-buck-hill]
-sources: [wp-duke-ellington, st-duke-ellington, wp-billy-taylor, wp-benny-golson, st-benny-golson, wp-donald-byrd, wp-u-street, wp-howard-theatre, wp-bohemian-caverns, bdn-hill, wp-buck-hill, wp-shirley-horn, nea-billy-hart, nyt-conover, wp-willis-conover]
+sources: [wp-duke-ellington, st-duke-ellington, wp-billy-taylor, wp-benny-golson, st-benny-golson, wp-donald-byrd, wp-u-street, wp-howard-theatre, wp-bohemian-caverns, bdn-hill, wp-buck-hill, wp-shirley-horn, nea-billy-hart, nyt-conover, wp-willis-conover, lefrak-embassy]
 ---
 [[people/duke-ellington|Duke Ellington]] was born here and learned from the city's ragtime pianists. [@wp-duke-ellington] The first band he led in New York was called the Washingtonians. [@st-duke-ellington]
 
@@ -81,6 +81,8 @@ Before Harlem, the largest Black neighborhood in any American city was here, aro
 ## The ones who stayed
 
 [[people/buck-hill|Buck Hill]] sat in with every famous visitor, and carried the mail for more than forty years. [@bdn-hill, wp-buck-hill] [[people/shirley-horn|Shirley Horn]] had her chance in New York in 1960, came home to bring up a child, and was found again at the end of the 1970s. [@wp-shirley-horn] The drummer [[people/billy-hart|Billy Hart]] learned from both of them before he left. [@nea-billy-hart]
+
+From 1935 two sons of the Turkish ambassador, [[people/ahmet-ertegun|Ahmet]] and [[people/nesuhi-ertegun|Nesuhi Ertegun]], went out to hear music here. In 1942 they gave [the city’s first integrated concert](/stories/the-embassy-on-sheridan-circle/). [@lefrak-embassy]
 
 In April 1968 U Street was wrecked in four days of riots. [@wp-u-street] The Caverns closed that fall, and the Howard two years later. [@wp-bohemian-caverns, wp-howard-theatre]
 

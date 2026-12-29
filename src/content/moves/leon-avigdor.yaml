@@ -1,0 +1,16 @@
+person: leon-avigdor
+moves:
+  - from: istanbul
+    to: paris
+    left: "1922"
+    certainty: about
+    kind: tour
+    what: "Goes to hear jazz. We do not know the year."
+    sources: [woodall-istanbul]
+  - from: paris
+    to: istanbul
+    left: "1925"
+    certainty: about
+    kind: home
+    what: "Comes home, learns the saxophone and starts a quartet."
+    sources: [woodall-istanbul, uyar-turkey, tan-istanbul]

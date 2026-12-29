@@ -13,7 +13,7 @@ ties:
   - { to: barney-bigard, year: 1927, how: "Bigard was the featured clarinet for about fifteen years.", source: wp-barney-bigard }
   - { to: wellman-braud, year: 1927, how: "Braud's bass held up the band until 1935.", source: bakers-wellman-braud }
   - { to: fred-guy, year: 1925, how: "Guy played banjo and then guitar in the band until 1949.", source: bakers-fred-guy }
-sources: [wp-duke-ellington, st-duke-ellington, wp-bubber-miley, st-bubber-miley, st-oliver, wp-barney-bigard, bakers-bubber-miley, bakers-cootie-williams, bakers-wellman-braud, bakers-fred-guy, mt-ellington, cohen-ellington, pastdaily-dakar, led-ellington, bradley-ellington, story-horn, mwansa-zambia]
+sources: [wp-duke-ellington, st-duke-ellington, wp-bubber-miley, st-bubber-miley, st-oliver, wp-barney-bigard, bakers-bubber-miley, bakers-cootie-williams, bakers-wellman-braud, bakers-fred-guy, mt-ellington, cohen-ellington, pastdaily-dakar, led-ellington, bradley-ellington, story-horn, mwansa-zambia, wp-far-east-suite, khoshbakht-duke]
 ---
 ## Washington
 
@@ -31,4 +31,4 @@ The band was hired for the Cotton Club late in 1927, [@st-duke-ellington] a job 
 
 ## Later
 
-He wrote or co-wrote more than a thousand pieces. [@wp-duke-ellington] In 1971 the State Department sent him to [[places/russia|the Soviet Union]], for twenty concerts in five cities. [@mt-ellington, cohen-ellington] It had sent him to [[places/dakar|Dakar]] in April 1966, for the festival of Black arts. [@pastdaily-dakar, led-ellington] In November 1973, six months before he died, he played in [[places/addis-ababa|Addis Ababa]] and in Zambia. [@bradley-ellington, story-horn, mwansa-zambia] His work after 1930 belongs to a later part of this site.
+He wrote or co-wrote more than a thousand pieces. [@wp-duke-ellington] In 1971 the State Department sent him to [[places/russia|the Soviet Union]], for twenty concerts in five cities. [@mt-ellington, cohen-ellington] It had sent him to the Middle East and India in the fall of 1963. *Far East Suite* came out of that. [@wp-far-east-suite, khoshbakht-duke] [The story is here.](/stories/an-elf-in-isfahan/) It sent him to [[places/dakar|Dakar]] in April 1966, for the festival of Black arts. [@pastdaily-dakar, led-ellington] In November 1973, six months before he died, he played in [[places/addis-ababa|Addis Ababa]] and in Zambia. [@bradley-ellington, story-horn, mwansa-zambia] His work after 1930 belongs to a later part of this site.

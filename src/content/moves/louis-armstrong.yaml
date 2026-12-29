@@ -45,6 +45,13 @@ moves:
     what: "Spends two days in the Gold Coast, his first in Africa, and plays for a huge crowd."
     sources: [atlas-ghana, meridian-armstrong]
   - from: new-york
+    to: beirut
+    left: "1959-04-06"
+    until: "1959-04-09"
+    kind: tour
+    what: "Plays for four days at the Unesco theater."
+    sources: [frem-armstrong, dhuga-beirut]
+  - from: new-york
     to: accra
     left: "1960-10"
     until: "1960-10"

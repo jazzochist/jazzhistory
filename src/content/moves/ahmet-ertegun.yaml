@@ -1,0 +1,14 @@
+person: ahmet-ertegun
+moves:
+  - from: istanbul
+    to: washington
+    left: "1935"
+    kind: home
+    what: "Comes with the family of the new ambassador. They had lived in Europe before."
+    sources: [wp-ahmet-ertegun, lefrak-embassy]
+  - from: washington
+    to: new-york
+    left: "1947"
+    kind: home
+    what: "Starts Atlantic Records."
+    sources: [wp-ahmet-ertegun, lefrak-embassy]

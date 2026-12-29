@@ -1,0 +1,9 @@
+person: harold-rubin
+moves:
+  - from: johannesburg
+    to: tel-aviv
+    left: "1963"
+    kind: home
+    what: "Leaves South Africa after he is acquitted of blasphemy."
+    why: "He could not work freely under apartheid."
+    sources: [wp-harold-rubin]

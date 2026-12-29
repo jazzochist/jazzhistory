@@ -19,3 +19,25 @@ moves:
     kind: tour
     what: "Takes bebop to California, at Billy Berg's club."
     sources: [wp-charlie-parker]
+  - from: new-york
+    to: abadan
+    left: "1956-03"
+    until: "1956-04"
+    certainty: about
+    kind: tour
+    what: "Takes a big band to the Middle East for the State Department."
+    sources: [khoshbakht-iran, mueller-dizzy]
+  - from: abadan
+    to: ankara
+    left: "1956-04-22"
+    until: "1956-04"
+    kind: tour
+    what: "Plays in Ankara and Istanbul. Maffy Falay and Arif Mardin hear him."
+    sources: [bianet-falay, mueller-dizzy, woodall-istanbul]
+  - from: istanbul
+    to: athens
+    left: "1956-05"
+    until: "1956-05"
+    kind: tour
+    what: "Plays in the days of a riot, and is carried through the streets."
+    sources: [catalano-dizzy, mueller-dizzy]

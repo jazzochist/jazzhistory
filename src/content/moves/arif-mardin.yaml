@@ -1,0 +1,16 @@
+person: arif-mardin
+moves:
+  - from: istanbul
+    to: boston
+    left: "1958"
+    kind: home
+    what: "Goes to the Berklee school on a scholarship."
+    why: "Quincy Jones had heard his tunes."
+    sources: [wp-arif-mardin]
+  - from: boston
+    to: new-york
+    left: "1962"
+    certainty: about
+    kind: home
+    what: "Tries his luck in New York, and in 1963 joins Atlantic."
+    sources: [wp-arif-mardin]

@@ -12,6 +12,44 @@ moves:
     kind: long stay
     what: "Comes back to join the Washingtonians, and stays for good."
     sources: [st-duke-ellington]
+  - from: abadan
+    to: beirut
+    left: "1963-11"
+    until: "1963-11"
+    certainty: about
+    kind: tour
+    what: "Plays at the Casino du Liban."
+    sources: [dhuga-beirut, wp-far-east-suite]
+  - from: new-york
+    to: tehran
+    left: "1963-11-05"
+    until: "1963-11"
+    kind: tour
+    what: "Comes from Karachi on the tour for the State Department."
+    sources: [khoshbakht-duke, wp-far-east-suite]
+  - from: tehran
+    to: isfahan
+    left: "1963-11-06"
+    until: "1963-11"
+    certainty: about
+    kind: tour
+    what: "Plays between Tehran and Abadan."
+    sources: [khoshbakht-duke, nooshin-iran]
+  - from: isfahan
+    to: abadan
+    left: "1963-11-08"
+    until: "1963-11-08"
+    kind: tour
+    what: "Plays in the stadium in the afternoon."
+    sources: [khoshbakht-duke, ajam-iran]
+  - from: beirut
+    to: ankara
+    left: "1963-11-21"
+    until: "1963-11"
+    certainty: about
+    kind: tour
+    what: "Arrives for a concert. President Kennedy is killed the day before it, and the tour is called off."
+    sources: [wp-far-east-suite]
   - from: new-york
     to: dakar
     left: "1966-04"

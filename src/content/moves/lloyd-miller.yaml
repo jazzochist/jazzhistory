@@ -1,0 +1,21 @@
+person: lloyd-miller
+moves:
+  - to: tehran
+    left: "1957"
+    kind: long stay
+    what: "Has a jazz band at the American school."
+    sources: [khoshbakht-iran, nooshin-iran]
+  - from: tehran
+    to: paris
+    left: "1960"
+    certainty: about
+    kind: long stay
+    what: "Plays with Jef Gilson. We do not know the exact years."
+    sources: [wp-lloyd-miller]
+  - to: tehran
+    left: "1970"
+    until: "1977"
+    certainty: about
+    kind: long stay
+    what: "Studies Persian music, and has a jazz show on television."
+    sources: [nooshin-iran, khoshbakht-iran, wp-lloyd-miller]

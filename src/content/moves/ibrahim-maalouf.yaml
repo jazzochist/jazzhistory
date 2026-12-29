@@ -1,0 +1,10 @@
+person: ibrahim-maalouf
+moves:
+  - from: beirut
+    to: paris
+    left: "1985"
+    certainty: about
+    kind: home
+    what: "Is brought to France as a child. We do not know the year."
+    why: "There was civil war in Lebanon."
+    sources: [wp-ibrahim-maalouf]

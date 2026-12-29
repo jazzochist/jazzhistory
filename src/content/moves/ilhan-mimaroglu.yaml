@@ -1,0 +1,9 @@
+person: ilhan-mimaroglu
+moves:
+  - from: istanbul
+    to: new-york
+    left: "1955"
+    certainty: about
+    kind: home
+    what: "Comes to study at Columbia University on a scholarship. We do not know the year."
+    sources: [wp-ilhan-mimaroglu]
