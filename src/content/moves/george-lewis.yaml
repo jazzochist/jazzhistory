@@ -1,0 +1,24 @@
+person: george-lewis
+moves:
+  - from: new-orleans
+    to: new-york
+    left: "1945"
+    until: "1946"
+    certainty: about
+    kind: long stay
+    what: "Plays for dancers at the Stuyvesant Casino with Bunk Johnson’s band."
+    sources: [wp-george-lewis]
+  - from: new-orleans
+    to: london
+    left: "1957"
+    until: "1957"
+    kind: tour
+    what: "Tours England with Ken Colyer’s Jazzmen."
+    sources: [wp-george-lewis]
+  - from: new-orleans
+    to: copenhagen
+    left: "1959"
+    until: "1959"
+    kind: tour
+    what: "Plays at the Jazzhus Montmartre."
+    sources: [wp-george-lewis]

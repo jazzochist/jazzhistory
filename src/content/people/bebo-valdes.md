@@ -16,7 +16,7 @@ sources: [wp-bebo-valdes, univ-bebo, npr-bebo, jwa-valdes, nea-chucho]
 ---
 Valdés was born in a village near Havana, trained at the city conservatory, and discovered jazz there. [@wp-bebo-valdes, univ-bebo] In the late 1940s he became the pianist and arranger at the [[places/tropicana|Tropicana]], the big nightclub in Havana, and stayed for about ten years. [@npr-bebo, univ-bebo, wp-bebo-valdes]
 
-In 1952 the American producer Norman Granz wanted a jazz record from Havana. [@wp-bebo-valdes] Valdés took part in the session. Out of it came "Con Poco Coco", which is called the first descarga, or jam, recorded in Cuba. [@npr-bebo, wp-bebo-valdes] He invented a rhythm, the batanga, but the cha-cha-chá beat it. [@wp-bebo-valdes] He was on [[people/nat-king-cole|Nat King Cole]]'s Spanish album in 1958. [@wp-bebo-valdes, univ-bebo]
+In 1952 the American producer [[people/norman-granz|Norman Granz]] wanted a jazz record from Havana. [@wp-bebo-valdes] Valdés took part in the session. Out of it came "Con Poco Coco", which is called the first descarga, or jam, recorded in Cuba. [@npr-bebo, wp-bebo-valdes] He invented a rhythm, the batanga, but the cha-cha-chá beat it. [@wp-bebo-valdes] He was on [[people/nat-king-cole|Nat King Cole]]'s Spanish album in 1958. [@wp-bebo-valdes, univ-bebo]
 
 ## A gig in Mexico
 

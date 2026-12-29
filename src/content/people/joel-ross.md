@@ -11,7 +11,7 @@ ties:
   - { to: milt-jackson, year: 2005, how: "Jackson's records were his first model.", source: st-joel-ross }
 sources: [wp-joel-ross, st-joel-ross]
 ---
-Ross and his twin brother, Josh, are the sons of two Chicago police officers. [@wp-joel-ross, st-joel-ross] They both played the drums in church. In the school band Josh got the drums and Joel got the xylophone. [@wp-joel-ross, st-joel-ross] [[people/milt-jackson|Milt Jackson]]'s records did the rest. [@wp-joel-ross, st-joel-ross] At the Chicago High School for the Arts he was taught by the flutist Nicole Mitchell. [@wp-joel-ross] [[people/gerald-clayton|Gerald Clayton]] came to visit the school. [@wp-joel-ross]
+Ross and his twin brother, Josh, are the sons of two Chicago police officers. [@wp-joel-ross, st-joel-ross] They both played the drums in church. In the school band Josh got the drums and Joel got the xylophone. [@wp-joel-ross, st-joel-ross] [[people/milt-jackson|Milt Jackson]]'s records did the rest. [@wp-joel-ross, st-joel-ross] At the Chicago High School for the Arts he was taught by the flutist [[people/nicole-mitchell|Nicole Mitchell]]. [@wp-joel-ross] [[people/gerald-clayton|Gerald Clayton]] came to visit the school. [@wp-joel-ross]
 
 The vibraphonist Stefon Harris told him to try for the Brubeck Institute at the University of the Pacific in California. He was there for two years with Harris as his teacher. [@wp-joel-ross, st-joel-ross] He went to see Bobby Hutcherson at home, and Hutcherson told him to write some music every day. [@st-joel-ross]
 

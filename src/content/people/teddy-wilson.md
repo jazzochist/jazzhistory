@@ -17,6 +17,6 @@ sources: [tsha-wilson, wp-teddy-wilson]
 ---
 Wilson's parents taught at Tuskegee in Alabama, and he grew up there. [@tsha-wilson, wp-teddy-wilson] He went to Detroit in 1929, then to Chicago, where he worked with [[people/louis-armstrong|Louis Armstrong]] and stood in for [[people/earl-hines|Earl Hines]]. [@wp-teddy-wilson, tsha-wilson] [[people/benny-carter|Benny Carter]] brought him to New York in 1933. [@tsha-wilson, wp-teddy-wilson]
 
-In 1935 he and [[people/benny-goodman|Benny Goodman]] played together at a party in [[people/mildred-bailey|Mildred Bailey]]'s house. John Hammond heard them and set up recording sessions. [@wp-teddy-wilson] From 1936 he appeared with Goodman in public. [@tsha-wilson]
+In 1935 he and [[people/benny-goodman|Benny Goodman]] played together at a party in [[people/mildred-bailey|Mildred Bailey]]'s house. [[people/john-hammond|John Hammond]] heard them and set up recording sessions. [@wp-teddy-wilson] From 1936 he appeared with Goodman in public. [@tsha-wilson]
 
 In the same years he led small bands on records. [[people/billie-holiday|Billie Holiday]] was the singer, and the best players in town came along. [@tsha-wilson] He led a big band for a year from 1939. [@wp-teddy-wilson, tsha-wilson] Later he taught at the Juilliard School. [@tsha-wilson]

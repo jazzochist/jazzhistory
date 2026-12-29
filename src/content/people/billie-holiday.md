@@ -15,7 +15,7 @@ ties:
 checks: [holiday-birthplace]
 sources: [wp-billie-holiday, msa-holiday, wwh-holiday]
 ---
-Eleanora Fagan grew up in Baltimore, passed between relatives and before a juvenile court at nine. [@wp-billie-holiday, msa-holiday] She followed her mother to Harlem around 1929 and began to sing in small clubs there. [@wp-billie-holiday] The producer John Hammond heard her in one of them.
+Eleanora Fagan grew up in Baltimore, passed between relatives and before a juvenile court at nine. [@wp-billie-holiday, msa-holiday] She followed her mother to Harlem around 1929 and began to sing in small clubs there. [@wp-billie-holiday] The producer [[people/john-hammond|John Hammond]] heard her in one of them.
 
 She first recorded in November 1933, with [[people/benny-goodman|Benny Goodman]]. [@wp-billie-holiday, wwh-holiday] From 1935 she made records with [[people/teddy-wilson|Teddy Wilson]] and small groups of the best players in New York. [@wp-billie-holiday] [[people/lester-young|Lester Young]] and [[people/buck-clayton|Buck Clayton]] were often there. She sang behind the beat and bent the tune, as a horn player would. [@wp-billie-holiday]
 

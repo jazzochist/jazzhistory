@@ -1,0 +1,8 @@
+person: horace-tapscott
+moves:
+  - from: houston
+    to: los-angeles
+    left: "1943"
+    kind: home
+    what: "Comes with his family at nine."
+    sources: [wp-horace-tapscott, bp-tapscott]

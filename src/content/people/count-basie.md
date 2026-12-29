@@ -19,7 +19,7 @@ William Basie learned the piano from his mother. [@wp-count-basie] In New York [
 
 ## Kansas City
 
-He joined the Blue Devils in 1928 and [[people/bennie-moten|Bennie Moten]] the year after. [@bakers-count-basie, wp-count-basie] After Moten died in 1935 he built a band of his own at the Reno Club. [@wp-count-basie, bakers-count-basie] The producer John Hammond heard it on the radio and came to see. [@wp-count-basie]
+He joined the Blue Devils in 1928 and [[people/bennie-moten|Bennie Moten]] the year after. [@bakers-count-basie, wp-count-basie] After Moten died in 1935 he built a band of his own at the Reno Club. [@wp-count-basie, bakers-count-basie] The producer [[people/john-hammond|John Hammond]] heard it on the radio and came to see. [@wp-count-basie]
 
 The band left Kansas City at the end of 1936, for the Grand Terrace in Chicago and then New York. [@bakers-count-basie, wp-count-basie] It had [[people/lester-young|Lester Young]] and [[people/herschel-evans|Herschel Evans]] on tenor saxophone, [[people/jimmy-rushing|Jimmy Rushing]] to sing, and the lightest rhythm section in the country: Basie, [[people/freddie-green|Freddie Green]], [[people/walter-page|Walter Page]] and [[people/jo-jones|Jo Jones]]. [@wp-count-basie] "One O'Clock Jump" and "Jumpin' at the Woodside" came from this band. [@wp-count-basie]
 

@@ -17,7 +17,7 @@ ties:
 checks: [liston-jamaica]
 sources: [wp-melba-liston, wwh-liston, amnews-liston, st-melba-liston]
 ---
-Liston was seven when her mother bought her a trombone. [@wp-melba-liston] The family moved to Los Angeles when she was ten or eleven. [@wp-melba-liston, wwh-liston, amnews-liston] At sixteen she joined the union to play in a theater band, and in 1943 she joined Gerald Wilson. [@wp-melba-liston] She recorded with her friend [[people/dexter-gordon|Dexter Gordon]] in 1947. [@wp-melba-liston]
+Liston was seven when her mother bought her a trombone. [@wp-melba-liston] The family moved to Los Angeles when she was ten or eleven. [@wp-melba-liston, wwh-liston, amnews-liston] At sixteen she joined the union to play in a theater band, and in 1943 she joined [[people/gerald-wilson|Gerald Wilson]]. [@wp-melba-liston] She recorded with her friend [[people/dexter-gordon|Dexter Gordon]] in 1947. [@wp-melba-liston]
 
 In 1948 [[people/dizzy-gillespie|Dizzy Gillespie]] sent for her to come to New York. [@wp-melba-liston, wwh-liston] The next year she went on tour with [[people/billie-holiday|Billie Holiday]]. The audiences did not care and the traveling was so hard that she gave up playing. She worked in an office, taught, and had small parts in films, among them *The Ten Commandments*. [@wp-melba-liston, wwh-liston]
 

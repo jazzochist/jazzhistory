@@ -92,6 +92,19 @@ events:                        # in order of date
     sources: [wp-steeplechase]
 ```
 
+When cities in a country have a `record` of their own, as in the United States, the page becomes a box set with a sleeve for each city. A city's record goes in its file in `places/`:
+
+```yaml
+record:
+  years: 1902 to today
+  color: blue                  # red, blue, sky, ink or white
+  people: [walter-dyett]       # its own musicians
+  keepers: []                  # its record keepers
+  events: []                   # written as for a country
+```
+
+A club, a street or a neighborhood is a place too, with `in: chicago`. It has no `column`.
+
 Journeys do not go here. They are read from `moves`, and the page puts them between the events.
 
 ### Sources

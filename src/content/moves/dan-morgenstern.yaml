@@ -1,0 +1,24 @@
+person: dan-morgenstern
+moves:
+  - from: vienna
+    to: copenhagen
+    left: "1938"
+    until: "1943"
+    kind: long stay
+    what: "Escapes with his Danish mother."
+    why: "The Nazis had taken Austria."
+    sources: [wp-dan-morgenstern, npr-morgenstern]
+  - from: copenhagen
+    to: stockholm
+    left: "1943"
+    until: "1947"
+    kind: long stay
+    what: "Crosses to Sweden in a fishing boat, and goes to boarding school."
+    why: "The Germans had occupied Denmark."
+    sources: [wp-dan-morgenstern, npr-morgenstern]
+  - from: stockholm
+    to: new-york
+    left: "1947"
+    kind: home
+    what: "Joins his father."
+    sources: [wp-dan-morgenstern]

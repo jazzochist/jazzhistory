@@ -1,0 +1,10 @@
+person: john-hammond
+moves:
+  - from: new-york
+    to: kansas-city
+    left: "1936"
+    until: "1936"
+    kind: tour
+    what: "Goes to the Reno Club to hear Count Basie."
+    why: "He had heard the band on the radio."
+    sources: [clio-reno]

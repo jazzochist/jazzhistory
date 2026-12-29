@@ -4,7 +4,7 @@ order: 5
 line: One horn steps out of five
 years: 1922 to 1928
 motif: chicago
-people: [louis-armstrong, king-oliver, earl-hines, lil-hardin, zutty-singleton, bix-beiderbecke, frankie-trumbauer, paul-mares, leon-roppolo, george-brunies, jimmy-mcpartland, coleman-hawkins, fletcher-henderson, bud-freeman, frank-teschemacher, eddie-condon, gene-krupa, ben-pollack, vic-berton, erskine-tate, omer-simeon, buster-bailey, barney-bigard, lovie-austin, steve-brown, jabbo-smith, benny-goodman, tiny-parham, jess-stacy]
+people: [louis-armstrong, king-oliver, earl-hines, lil-hardin, zutty-singleton, bix-beiderbecke, frankie-trumbauer, paul-mares, leon-roppolo, george-brunies, jimmy-mcpartland, coleman-hawkins, fletcher-henderson, bud-freeman, frank-teschemacher, eddie-condon, gene-krupa, ben-pollack, vic-berton, erskine-tate, omer-simeon, buster-bailey, barney-bigard, lovie-austin, steve-brown, jabbo-smith, benny-goodman, tiny-parham, jess-stacy, walter-dyett]
 recordings: [heebie-jeebies, singin-the-blues, potato-head-blues, west-end-blues, weather-bird]
 sources: [wp-hot-five, chi-austin, wp-lincoln-gardens, loc-singin]
 ---

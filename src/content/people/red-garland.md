@@ -15,7 +15,7 @@ ties:
 checks: [garland-dallas]
 sources: [wp-red-garland, aaj-garland, st-red-garland, wp-wynton-kelly, wp-sonny-rollins]
 ---
-Garland played clarinet and alto saxophone as a boy in Dallas. One of his teachers was Buster Smith, who also taught [[people/charlie-parker|Charlie Parker]]. [@wp-red-garland] He learned the piano in the Army, at Fort Huachuca in Arizona. [@wp-red-garland, aaj-garland] He was a boxer too, and once lost to Sugar Ray Robinson. [@aaj-garland] His birthday is given as 12 or 13 May. [@st-red-garland, wp-red-garland]
+Garland played clarinet and alto saxophone as a boy in Dallas. One of his teachers was [[people/buster-smith|Buster Smith]], who also taught [[people/charlie-parker|Charlie Parker]]. [@wp-red-garland] He learned the piano in the Army, at Fort Huachuca in Arizona. [@wp-red-garland, aaj-garland] He was a boxer too, and once lost to Sugar Ray Robinson. [@aaj-garland] His birthday is given as 12 or 13 May. [@st-red-garland, wp-red-garland]
 
 Hot Lips Page took him on tour, and in March 1946 he got off in New York. [@wp-red-garland] He played at a club in Philadelphia for some years. [@aaj-garland] In 1955 he joined [[people/miles-davis|Miles Davis]], with [[people/john-coltrane|John Coltrane]], [[people/paul-chambers|Paul Chambers]] and [[people/philly-joe-jones|Philly Joe Jones]]. [@wp-red-garland, st-red-garland, aaj-garland] They made the records called *Workin'*, *Steamin'*, *Cookin'* and *Relaxin'*. [@wp-red-garland] By 1958 he was often late or missing, and early in 1959 [[people/wynton-kelly|Wynton Kelly]] had his job. [@wp-red-garland, wp-wynton-kelly]
 

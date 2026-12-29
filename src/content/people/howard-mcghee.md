@@ -13,9 +13,9 @@ ties:
   - { to: fats-navarro, year: 1944, how: "Navarro learned from him.", source: wp-howard-mcghee }
 sources: [bakers-howard-mcghee, jso-central, wp-howard-mcghee]
 ---
-McGhee was a baby when his family moved to Detroit. [@bakers-howard-mcghee] He made his name with Andy Kirk's band in 1942, on a feature called "McGhee Special". [@bakers-howard-mcghee]
+McGhee was a baby when his family moved to Detroit. [@bakers-howard-mcghee] He made his name with [[people/andy-kirk|Andy Kirk]]'s band in 1942, on a feature called "McGhee Special". [@bakers-howard-mcghee]
 
-[[people/coleman-hawkins|Coleman Hawkins]] took him to California early in 1945. [@bakers-howard-mcghee, jso-central] When Hawkins went home, McGhee stayed and formed his own band with the saxophonist Teddy Edwards. [@jso-central] So there was already a bebop band in Los Angeles when [[people/dizzy-gillespie|Gillespie]] and [[people/charlie-parker|Parker]] arrived in December. [@jso-central]
+[[people/coleman-hawkins|Coleman Hawkins]] took him to California early in 1945. [@bakers-howard-mcghee, jso-central] When Hawkins went home, McGhee stayed and formed his own band with the saxophonist [[people/teddy-edwards|Teddy Edwards]]. [@jso-central] So there was already a bebop band in Los Angeles when [[people/dizzy-gillespie|Gillespie]] and [[people/charlie-parker|Parker]] arrived in December. [@jso-central]
 
 On 29 July 1946 he led the group for Parker's "Lover Man" record date, on which Parker was close to collapse. [@wp-howard-mcghee] The next July his band played the concert at the Elks Auditorium where [[people/dexter-gordon|Dexter Gordon]] and [[people/wardell-gray|Wardell Gray]] fought out *The Hunt*. [@jso-central]
 

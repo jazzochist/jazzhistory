@@ -1,0 +1,19 @@
+person: nicole-mitchell
+moves:
+  - to: oberlin
+    left: "1987"
+    kind: long stay
+    what: "Transfers to Oberlin College from San Diego."
+    sources: [wp-nicole-mitchell, ency-mitchell]
+  - from: oberlin
+    to: chicago
+    left: "1990"
+    kind: home
+    what: "Plays on the street, and finds the AACM."
+    sources: [wp-nicole-mitchell, ency-mitchell]
+  - to: pittsburgh
+    left: "2019"
+    until: "2022"
+    kind: long stay
+    what: "Comes from teaching in California to lead the jazz program at the University of Pittsburgh."
+    sources: [wp-nicole-mitchell]

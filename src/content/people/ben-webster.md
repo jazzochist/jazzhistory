@@ -17,7 +17,7 @@ ties:
   - { to: coleman-hawkins, year: 1934, how: "His first model on the tenor saxophone.", source: wp-ben-webster }
 sources: [wp-ben-webster, bakers-ben-webster]
 ---
-Webster began as a pianist. He learned the saxophone from Budd Johnson and played beside [[people/lester-young|Lester Young]] in the Young family band. [@wp-ben-webster] He was with [[people/bennie-moten|Bennie Moten]] and Andy Kirk in Kansas City, and joined [[people/fletcher-henderson|Fletcher Henderson]] in New York in 1934. [@bakers-ben-webster]
+Webster began as a pianist. He learned the saxophone from Budd Johnson and played beside [[people/lester-young|Lester Young]] in the Young family band. [@wp-ben-webster] He was with [[people/bennie-moten|Bennie Moten]] and [[people/andy-kirk|Andy Kirk]] in Kansas City, and joined [[people/fletcher-henderson|Fletcher Henderson]] in New York in 1934. [@bakers-ben-webster]
 
 From 1940 to 1943 he was with [[people/duke-ellington|Duke Ellington]], the band's first star on tenor. "Cotton Tail" is his. [@wp-ben-webster, bakers-ben-webster] Sitting beside [[people/johnny-hodges|Johnny Hodges]] taught him how to play a ballad. [@wp-ben-webster] He and Ellington did not get on. [@wp-ben-webster]
 

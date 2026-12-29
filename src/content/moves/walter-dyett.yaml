@@ -1,0 +1,7 @@
+person: walter-dyett
+moves:
+  - to: chicago
+    left: "1921"
+    kind: home
+    what: "Comes from college in California with a scholarship to study medicine, and plays in theater orchestras instead."
+    sources: [dyett-papers, wp-walter-dyett]

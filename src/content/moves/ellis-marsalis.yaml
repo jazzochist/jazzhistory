@@ -1,0 +1,15 @@
+person: ellis-marsalis
+moves:
+  - from: new-orleans
+    to: richmond-virginia
+    left: "1986"
+    until: "1989"
+    kind: long stay
+    what: "Teaches at Virginia Commonwealth University."
+    sources: [64p-marsalis]
+  - from: richmond-virginia
+    to: new-orleans
+    left: "1989"
+    kind: home
+    what: "Comes home to lead the jazz program at the University of New Orleans."
+    sources: [64p-marsalis]

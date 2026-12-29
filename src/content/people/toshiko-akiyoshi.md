@@ -22,7 +22,7 @@ A record collector, a Mr. Fukui, played her [[people/teddy-wilson|Teddy Wilson]]
 
 She went to Tokyo in the summer of 1948. [@si-akiyoshi] There were no books on how to play bebop, and records cost too much. So she went to [[places/chigusa|Chigusa]] in Yokohama, and to a shop called Combo in Tokyo. The owner of Chigusa, [[people/mamoru-yoshida|Mamoru Yoshida]], would play the same side for her again and again while she wrote down what [[people/bud-powell|Bud Powell]] did. [@timeout-akiyoshi, si-akiyoshi] "Those were very important places to learn," she said. [@jij-akiyoshi]
 
-[[people/hampton-hawes|Hampton Hawes]], an American soldier, showed her things when she asked. [@timeout-akiyoshi] In 1953 [[people/oscar-peterson|Oscar Peterson]] heard her in Tokyo and told the producer Norman Granz to record her. [@wp-toshiko-akiyoshi, nippon-akiyoshi] She wrote to the Berklee school in Boston, which gave her a full scholarship. She landed in January 1956, early on a Sunday morning. [@si-akiyoshi] She was the school's first Japanese student. [@wp-toshiko-akiyoshi]
+[[people/hampton-hawes|Hampton Hawes]], an American soldier, showed her things when she asked. [@timeout-akiyoshi] In 1953 [[people/oscar-peterson|Oscar Peterson]] heard her in Tokyo and told the producer [[people/norman-granz|Norman Granz]] to record her. [@wp-toshiko-akiyoshi, nippon-akiyoshi] She wrote to the Berklee school in Boston, which gave her a full scholarship. She landed in January 1956, early on a Sunday morning. [@si-akiyoshi] She was the school's first Japanese student. [@wp-toshiko-akiyoshi]
 
 The newspapers loved her, and she knew why. It was "because I was strange," she said later. [@wp-toshiko-akiyoshi]
 

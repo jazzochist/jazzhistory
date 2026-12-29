@@ -16,7 +16,7 @@ ties:
 checks: [griffin-netherlands]
 sources: [wp-johnny-griffin, st-johnny-griffin]
 ---
-Griffin was a pupil of Walter Dyett at DuSable High School, and joined [[people/lionel-hampton|Lionel Hampton]] three days after he graduated. [@wp-johnny-griffin] He was small, he played with enormous force, and they called him the Little Giant. [@wp-johnny-griffin]
+Griffin was a pupil of [[people/walter-dyett|Walter Dyett]] at DuSable High School, and joined [[people/lionel-hampton|Lionel Hampton]] three days after he graduated. [@wp-johnny-griffin] He was small, he played with enormous force, and they called him the Little Giant. [@wp-johnny-griffin]
 
 [[people/thelonious-monk|Thelonious Monk]] heard him in Chicago and tried to get him a contract. [@wp-johnny-griffin] He joined [[people/art-blakey|Art Blakey]] in 1957. In 1958 he took [[people/john-coltrane|John Coltrane]]'s place with Monk at the Five Spot. [@wp-johnny-griffin]
 

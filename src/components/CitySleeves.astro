@@ -1,0 +1,12 @@
+---
+import { pictureFor } from '../lib/art';
+import type { City } from '../lib/countries';
+import Sleeves from './Sleeves.astro';
+interface Props { cities: City[] }
+const { cities } = Astro.props;
+---
+<Sleeves
+  sleeves={cities.map((c) => ({
+    href: `/places/${c.id}/`, color: c.color, title: c.name, line: c.place.data.line, dots: c.dots, picture: pictureFor(`places/${c.id}`),
+  }))}
+/>

@@ -1,0 +1,15 @@
+person: billy-higgins
+moves:
+  - from: los-angeles
+    to: new-york
+    left: "1959"
+    until: "1978"
+    kind: home
+    what: "Opens at the Five Spot with Ornette Coleman, and stays."
+    sources: [wp-billy-higgins, nea-higgins]
+  - from: new-york
+    to: los-angeles
+    left: "1978"
+    kind: home
+    what: "Comes home, and later opens the World Stage."
+    sources: [wp-billy-higgins, ency-higgins]

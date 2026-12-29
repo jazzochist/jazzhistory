@@ -5,7 +5,7 @@ line: "Born in Canada, raised in Kansas City, he made some of the strangest and 
 does: "Pianist, organist and bandleader"
 group: Piano
 born: { date: "1900-02-25", place: "Winnipeg, Canada" }
-died: { date: "1943-04-04", place: "Milwaukee" }
+died: { date: "1943-04-04", place: "Milwaukee, Wisconsin" }
 active: [1920, 1943]
 ties:
   - { to: james-scott, year: 1918, how: "Scott taught him at a Kansas City theater.", source: wp-tiny-parham }

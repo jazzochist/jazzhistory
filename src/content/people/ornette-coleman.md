@@ -17,7 +17,7 @@ sources: [st-ornette-coleman, wp-ornette-coleman, st-don-cherry, wp-jamaaladeen-
 ---
 Coleman taught himself the alto saxophone at fourteen and began in rhythm and blues bands around Fort Worth. [@st-ornette-coleman] He went west with the band of the guitarist Pee Wee Crayton, and settled in Los Angeles in the early 1950s. [@wp-ornette-coleman, st-ornette-coleman] He ran an elevator for a living and read books on harmony. [@st-ornette-coleman]
 
-He found a few younger players there who understood him: [[people/don-cherry|Don Cherry]], [[people/charlie-haden|Charlie Haden]] and the drummer Billy Higgins. [@st-ornette-coleman, wp-ornette-coleman] His first record, *Something Else!!!!*, came out in 1958. [@wp-ornette-coleman] In the summer of 1959 the quartet went to the School of Jazz at Lenox, Massachusetts. [@st-ornette-coleman, st-don-cherry] In November they opened at the Five Spot in New York. [@wp-ornette-coleman] 
+He found a few younger players there who understood him: [[people/don-cherry|Don Cherry]], [[people/charlie-haden|Charlie Haden]] and the drummer [[people/billy-higgins|Billy Higgins]]. [@st-ornette-coleman, wp-ornette-coleman] His first record, *Something Else!!!!*, came out in 1958. [@wp-ornette-coleman] In the summer of 1959 the quartet went to the School of Jazz at Lenox, Massachusetts. [@st-ornette-coleman, st-don-cherry] In November they opened at the Five Spot in New York. [@wp-ornette-coleman] 
 
 ## Free jazz
 

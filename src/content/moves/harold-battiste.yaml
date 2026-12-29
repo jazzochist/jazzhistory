@@ -1,0 +1,23 @@
+person: harold-battiste
+moves:
+  - from: new-orleans
+    to: los-angeles
+    left: "1956"
+    until: "1956"
+    kind: long stay
+    what: "Goes west with other young modernists."
+    why: "Ornette Coleman had encouraged them to come."
+    sources: [tulane-battiste]
+  - from: new-orleans
+    to: los-angeles
+    left: "1963"
+    until: "1989"
+    kind: home
+    what: "Moves with others from the AFO company, and arranges for Sonny and Cher."
+    sources: [wp-afo, wp-harold-battiste]
+  - from: los-angeles
+    to: new-orleans
+    left: "1989"
+    kind: home
+    what: "Comes home to teach at the University of New Orleans."
+    sources: [wp-harold-battiste, tulane-battiste]

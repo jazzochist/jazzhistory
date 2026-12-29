@@ -1,0 +1,17 @@
+person: von-freeman
+moves:
+  - from: chicago
+    to: hawaii
+    left: "1942"
+    until: "1945"
+    certainty: about
+    kind: service
+    what: "Plays in a Navy band, the Hellcats."
+    sources: [wp-von-freeman]
+  - from: hawaii
+    to: chicago
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Comes home after the war, and stays for good."
+    sources: [wp-von-freeman, npr-freeman]

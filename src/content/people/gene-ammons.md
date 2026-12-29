@@ -15,7 +15,7 @@ ties:
   - { to: miles-davis, year: 1948, how: "Davis was in his band at a Chicago club.", source: wp-gene-ammons }
 sources: [st-gene-ammons, wp-gene-ammons]
 ---
-Ammons was the son of the pianist Albert Ammons, and learned from Captain Walter Dyett at DuSable High School. [@st-gene-ammons, wp-gene-ammons] He was on the road at eighteen. [@wp-gene-ammons] From 1944 to 1947 he was in [[people/billy-eckstine|Billy Eckstine]]'s band. Eckstine called him Jug, because no straw hat would fit his head. [@wp-gene-ammons, st-gene-ammons] [[people/dexter-gordon|Dexter Gordon]] was in it too. [@wp-gene-ammons]
+Ammons was the son of the pianist Albert Ammons, and learned from Captain [[people/walter-dyett|Walter Dyett]] at DuSable High School. [@st-gene-ammons, wp-gene-ammons] He was on the road at eighteen. [@wp-gene-ammons] From 1944 to 1947 he was in [[people/billy-eckstine|Billy Eckstine]]'s band. Eckstine called him Jug, because no straw hat would fit his head. [@wp-gene-ammons, st-gene-ammons] [[people/dexter-gordon|Dexter Gordon]] was in it too. [@wp-gene-ammons]
 
 He took [[people/stan-getz|Stan Getz]]'s place with [[people/woody-herman|Woody Herman]] in 1949. [@wp-gene-ammons, st-gene-ammons] The next year he and [[people/sonny-stitt|Sonny Stitt]] began a band with two tenors. [@wp-gene-ammons, st-gene-ammons] "My Foolish Heart" was one of the first two records Chess put out, on the same day as one by Muddy Waters. [@wp-gene-ammons] He made *The Happy Blues* in 1956. [@wp-gene-ammons]
 

@@ -1,0 +1,14 @@
+person: clora-bryant
+moves:
+  - to: los-angeles
+    left: "1945"
+    kind: home
+    what: "Comes from Texas with her father, who had found a job, and studies at UCLA."
+    sources: [wp-clora-bryant, jj-bryant]
+  - from: los-angeles
+    to: russia
+    left: "1989"
+    until: "1989"
+    kind: tour
+    what: "Tours the Soviet Union, after a letter to Mikhail Gorbachev."
+    sources: [wp-clora-bryant, jj-bryant]

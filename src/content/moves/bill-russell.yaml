@@ -1,0 +1,14 @@
+person: bill-russell
+moves:
+  - to: new-orleans
+    left: "1937"
+    until: "1937"
+    kind: tour
+    what: "Sees the city for the first time, on his birthday."
+    sources: [64p-russell]
+  - to: new-orleans
+    left: "1956"
+    certainty: disputed
+    kind: home
+    what: "Settles in the French Quarter."
+    sources: [wp-bill-russell]

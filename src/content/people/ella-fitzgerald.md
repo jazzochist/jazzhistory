@@ -20,4 +20,4 @@ On 21 November 1934 she won an amateur night at the Apollo Theater. [@wp-ella-fi
 
 With [[people/dizzy-gillespie|Dizzy Gillespie]]'s big band she learned the new music. She said she just tried to do with her voice what she heard the horns doing. [@wp-ella-fitzgerald] Her wordless singing comes from there.
 
-The manager Norman Granz took over her career in the 1950s and started a record company, Verve, around her. [@wp-ella-fitzgerald, wwh-fitzgerald] The Song Book albums, each given to one songwriter or team, began with Cole Porter in 1956. [@wp-ella-fitzgerald] She had a house near Copenhagen in the early 1960s. [@wp-ella-fitzgerald]
+The manager [[people/norman-granz|Norman Granz]] took over her career in the 1950s and started a record company, Verve, around her. [@wp-ella-fitzgerald, wwh-fitzgerald] The Song Book albums, each given to one songwriter or team, began with Cole Porter in 1956. [@wp-ella-fitzgerald] She had a house near Copenhagen in the early 1960s. [@wp-ella-fitzgerald]

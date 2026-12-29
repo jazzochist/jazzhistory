@@ -1,0 +1,23 @@
+person: donald-harrison
+moves:
+  - from: new-orleans
+    to: boston
+    left: "1979"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-donald-harrison, nea-harrison]
+  - from: boston
+    to: new-york
+    left: "1982"
+    until: "1999"
+    certainty: about
+    kind: home
+    what: "Joins Art Blakey with Terence Blanchard, and stays."
+    sources: [wp-donald-harrison, nea-harrison]
+  - from: new-york
+    to: new-orleans
+    left: "1999"
+    kind: home
+    what: "Moves home."
+    sources: [nea-harrison]

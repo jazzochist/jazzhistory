@@ -1,0 +1,14 @@
+person: teddy-edwards
+moves:
+  - to: detroit
+    left: "1940"
+    certainty: about
+    kind: home
+    what: "Goes to live with an uncle."
+    sources: [wp-teddy-edwards, ency-edwards]
+  - to: los-angeles
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Comes with a touring band, plays at the Club Alabam, and stays."
+    sources: [wp-teddy-edwards, ency-edwards]
