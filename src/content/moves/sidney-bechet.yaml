@@ -56,3 +56,10 @@ moves:
     kind: home
     what: Settles in France, and becomes a celebrity there.
     sources: [wp-bechet]
+  - from: paris
+    to: lisbon
+    left: "1955-11-28"
+    until: "1955-11-29"
+    kind: tour
+    what: "Plays two nights at the Monumental theater."
+    sources: [cravinho-truth]

@@ -1,0 +1,15 @@
+person: hilmar-jensson
+moves:
+  - from: reykjavik
+    to: boston
+    left: "1991"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-hilmar-jensson]
+  - from: reykjavik
+    to: new-york
+    left: "1993"
+    until: "1994"
+    kind: long stay
+    what: "Studies with Joe Lovano."
+    sources: [wp-hilmar-jensson]

@@ -11,7 +11,7 @@ bands: [southern-syncopated-orchestra]
 ties:
   - { to: louis-armstrong, year: 1924, how: "They recorded together in Clarence Williams's Blue Five.", source: 64p-bechet }
 checks: [bechet-deported]
-sources: [anderson-genesis, green-bechet, rye-sso, cite-mer-baker, wp-bechet, 64p-bechet, wp-sso, aaj-russia]
+sources: [anderson-genesis, green-bechet, rye-sso, cite-mer-baker, wp-bechet, 64p-bechet, wp-sso, aaj-russia, cravinho-truth]
 ---
 ## Leaving early
 
@@ -35,4 +35,4 @@ In Paris he was jailed after a gunfight in which a woman was hit. He had been ai
 
 ## The return
 
-He came back to France for good in 1951 and was a celebrity there. He died near Paris on his birthday in 1959. [@wp-bechet]
+He came back to France for good in 1951 and was a celebrity there. In November 1955 he played two nights in [[places/lisbon|Lisbon]]. [@cravinho-truth] He died near Paris on his birthday in 1959. [@wp-bechet]

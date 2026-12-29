@@ -1,0 +1,25 @@
+person: zandra-mitchell
+moves:
+  - from: dublin
+    to: london
+    left: "1920"
+    until: "1925"
+    certainty: about
+    kind: tour
+    what: "Plays in shows with her brother."
+    sources: [ryan-zandra, wp-zandra-mitchell]
+  - from: london
+    to: berlin
+    left: "1925"
+    until: "1945"
+    certainty: about
+    kind: long stay
+    what: "Settles, and leads the Queens of Jazz."
+    sources: [ryan-zandra, mcnally-zandra]
+  - from: berlin
+    to: ireland
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Gets out as the Russians come near, by marrying a Belgian."
+    sources: [mcnally-zandra, ryan-zandra]

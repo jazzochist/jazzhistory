@@ -1,0 +1,9 @@
+person: sunna-gunnlaugs
+moves:
+  - from: reykjavik
+    to: new-york
+    left: "1993"
+    certainty: about
+    kind: long stay
+    what: "Studies in New Jersey, and then lives in Brooklyn."
+    sources: [sumner-sunna]

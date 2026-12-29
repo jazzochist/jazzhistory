@@ -13,7 +13,7 @@ ties:
   - { to: bennie-moten, year: 1929, how: "Basie played piano in Moten's band and took over many of its players.", source: wp-count-basie }
   - { to: jimmy-rushing, year: 1936, how: "Rushing had sung with him in Moten's band and stayed for years.", source: wp-count-basie }
   - { to: benny-goodman, year: 1938, how: "Basie's men sat in at Goodman's Carnegie Hall concert.", source: wp-freddie-green }
-sources: [wp-count-basie, bakers-count-basie, wp-freddie-green]
+sources: [wp-count-basie, bakers-count-basie, wp-freddie-green, cravinho-truth, evans-ireland]
 ---
 William Basie learned the piano from his mother. [@wp-count-basie] In New York [[people/fats-waller|Fats Waller]], who played for silent films at the Lincoln Theater, showed him the organ. [@wp-count-basie] He toured in vaudeville until 1927, when the show he was with broke up and left him in Kansas City. [@bakers-count-basie]
 
@@ -25,4 +25,4 @@ The band left Kansas City at the end of 1936, for the Grand Terrace in Chicago a
 
 ## The second band
 
-He broke it up in 1950, led a small group, and started again. [@bakers-count-basie] The new band toured Europe in 1954 and Britain in 1957. [@bakers-count-basie] [[people/joe-williams|Joe Williams]] was its singer. [@wp-count-basie] Basie led it until he died.
+He broke it up in 1950, led a small group, and started again. [@bakers-count-basie] The new band toured Europe in 1954 and Britain in 1957. [@bakers-count-basie] On 1 October 1956 it was in [[places/lisbon|Lisbon]], and in 1957 at the Theatre Royal in [[places/dublin|Dublin]]. [@cravinho-truth, evans-ireland] [[people/joe-williams|Joe Williams]] was its singer. [@wp-count-basie] Basie led it until he died.

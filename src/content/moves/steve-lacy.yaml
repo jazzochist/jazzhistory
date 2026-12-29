@@ -44,6 +44,13 @@ moves:
     what: "Settles in Paris."
     sources: [wp-steve-lacy, amoeba-lacy]
   - from: paris
+    to: lisbon
+    left: "1972-02-29"
+    until: "1972-02-29"
+    kind: tour
+    what: "Records *Estilhaços*."
+    sources: [duarte-portugal, antena-duarte]
+  - from: paris
     to: boston
     left: "2002"
     kind: home

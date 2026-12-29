@@ -1,0 +1,9 @@
+person: gunnar-ormslev
+moves:
+  - from: reykjavik
+    to: moscow
+    left: "1957-07"
+    until: "1957-07"
+    kind: tour
+    what: "Plays with his quartet at the World Festival of Youth."
+    sources: [reimann-moscow]
