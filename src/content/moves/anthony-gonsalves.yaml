@@ -1,0 +1,14 @@
+person: anthony-gonsalves
+moves:
+  - to: mumbai
+    left: "1943"
+    certainty: about
+    kind: home
+    what: "Comes from Goa, and plays the violin for the films."
+    sources: [wp-anthony-gonsalves]
+  - from: mumbai
+    to: new-york
+    left: "1965"
+    kind: long stay
+    what: "Goes to Syracuse University, in New York State."
+    sources: [wp-anthony-gonsalves]

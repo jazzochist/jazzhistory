@@ -30,7 +30,7 @@ moves:
     what: "Plays a season at Ronnie Scott's club."
     sources: [wp-sonny-rollins]
   - from: new-york
-    to: india
+    to: mumbai
     left: "1969"
     until: "1971"
     certainty: about

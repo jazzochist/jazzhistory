@@ -1,0 +1,19 @@
+person: oleg-lundstrem
+moves:
+  - to: harbin
+    left: "1921"
+    kind: home
+    what: "Moves from Chita with his family."
+    sources: [wp-oleg-lundstrem]
+  - from: harbin
+    to: shanghai
+    left: "1936"
+    kind: home
+    what: "Goes with his whole band."
+    sources: [wp-oleg-lundstrem, russh-lundstrem]
+  - from: shanghai
+    to: russia
+    left: "1947"
+    kind: home
+    what: "Moves to the Soviet Union with the band, and settles in Kazan. In 1956 they go to Moscow."
+    sources: [wp-oleg-lundstrem, woj-lundstrem]

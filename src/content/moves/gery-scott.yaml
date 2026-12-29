@@ -1,0 +1,9 @@
+person: gery-scott
+moves:
+  - from: kolkata
+    to: london
+    left: "1944"
+    certainty: about
+    kind: home
+    what: "Sings with bands in Britain."
+    sources: [wp-gery-scott]

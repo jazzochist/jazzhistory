@@ -13,8 +13,15 @@ moves:
     what: "Sails from San Francisco with Jack Carter’s group. From 1929 he plays at the Canidrome."
     sources: [aaj-slowboat]
   - from: shanghai
-    to: india
+    to: mumbai
     left: "1937"
+    certainty: disputed
     kind: home
-    what: "Takes over the band at the Taj Mahal Hotel in Bombay, after stays in Singapore and Indonesia. From 1941 he is in Calcutta."
+    what: "Takes over the band at the Taj Mahal Hotel, after stays in Singapore and Indonesia."
     sources: [aaj-slowboat, wp-teddy-weatherford]
+  - from: mumbai
+    to: kolkata
+    left: "1941"
+    kind: home
+    what: "Leads the band at the Grand Hotel, and stays until he dies."
+    sources: [aaj-slowboat, aiis-weatherford]

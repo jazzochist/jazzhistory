@@ -1,0 +1,7 @@
+person: micky-correa
+moves:
+  - to: mumbai
+    left: "1937"
+    kind: home
+    what: "Moves from Karachi with his family."
+    sources: [aiis-correa]

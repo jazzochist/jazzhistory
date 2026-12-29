@@ -1,0 +1,9 @@
+person: ren-yuqing
+moves:
+  - from: beijing
+    to: shanghai
+    left: "2001"
+    certainty: about
+    kind: home
+    what: "Moves to Shanghai, and opens the JZ Club there."
+    sources: [cd-ren, ss-ren]

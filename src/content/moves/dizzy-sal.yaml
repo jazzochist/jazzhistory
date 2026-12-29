@@ -1,0 +1,8 @@
+person: dizzy-sal
+moves:
+  - from: mumbai
+    to: boston
+    left: "1959"
+    kind: long stay
+    what: "Goes to Berklee on a scholarship, and to the summer school in Lenox."
+    sources: [aiis-overview, rc-dizzy-sal]

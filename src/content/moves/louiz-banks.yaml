@@ -1,0 +1,14 @@
+person: louiz-banks
+moves:
+  - to: kolkata
+    left: "1971"
+    certainty: disputed
+    kind: home
+    what: "Comes down from Kathmandu to play in the hotels and on Park Street."
+    sources: [wp-louiz-banks]
+  - from: kolkata
+    to: mumbai
+    left: "1979"
+    kind: home
+    what: "Moves to work in the film studios."
+    sources: [rsi-banks, wp-louiz-banks]

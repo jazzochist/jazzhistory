@@ -1,0 +1,7 @@
+person: carlton-kitto
+moves:
+  - to: kolkata
+    left: "1973"
+    kind: home
+    what: "Moves from Madras to play on Park Street."
+    sources: [wp-carlton-kitto, dna-kitto]

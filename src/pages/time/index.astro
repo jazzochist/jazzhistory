@@ -38,7 +38,7 @@ const data = JSON.stringify(details).replace(/</g, '\\u003c');
             <button type="button" data-id={id} data-eras={erasOf(id)} aria-pressed="false">
               <span class="name">{data.name}</span>
               <span class="track">
-                <i class="life" style={`left:${x(startOf(data))};width:${w((data.died ? year(data.died.date) : END) - startOf(data))}`} />
+                <i class="life" style={`left:${x(startOf(data))};width:${w((data.died ? (data.died.date ? year(data.died.date) : data.active[1]) : END) - startOf(data))}`} />
                 <i class="work" style={`left:${x(data.active[0])};width:${w(Math.max(data.active[1] - data.active[0], 0.6))}`} />
               </span>
             </button>

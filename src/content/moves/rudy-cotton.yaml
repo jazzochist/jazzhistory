@@ -1,0 +1,8 @@
+person: rudy-cotton
+moves:
+  - from: mumbai
+    to: rangoon
+    left: "1938"
+    kind: long stay
+    what: "Plays in Rangoon, with Chic Chocolate and Frank Fernand."
+    sources: [aiis-cotton]

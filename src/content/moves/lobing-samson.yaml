@@ -1,0 +1,16 @@
+person: lobing-samson
+moves:
+  - from: manila
+    to: shanghai
+    left: "1938"
+    certainty: about
+    kind: home
+    what: "Comes from the Philippines, and leads a band in the dance halls."
+    sources: [six-samson]
+  - from: shanghai
+    to: hong-kong
+    left: "1950"
+    certainty: about
+    kind: home
+    what: "Moves when the nightclubs of Shanghai are closed."
+    sources: [six-samson]

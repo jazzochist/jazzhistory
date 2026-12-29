@@ -1,0 +1,9 @@
+person: li-jinhui
+moves:
+  - from: beijing
+    to: shanghai
+    left: "1922"
+    certainty: about
+    kind: home
+    what: "Goes to run a language school, and stays for the music business."
+    sources: [wp-li-jinhui]

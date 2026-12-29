@@ -1,0 +1,15 @@
+person: whitey-smith
+moves:
+  - from: san-francisco
+    to: shanghai
+    left: "1922"
+    kind: home
+    what: "Comes to play in Louis Ladow’s Carlton Café."
+    sources: [woj-china, galasi-china, earnshaw-smith]
+  - from: shanghai
+    to: manila
+    left: "1937"
+    certainty: about
+    kind: home
+    what: "Leaves Shanghai in the year of the Japanese invasion. Later he owns a nightclub in Manila."
+    sources: [galasi-china, earnshaw-smith]

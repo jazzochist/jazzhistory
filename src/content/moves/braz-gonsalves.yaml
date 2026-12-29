@@ -1,0 +1,9 @@
+person: braz-gonsalves
+moves:
+  - from: mumbai
+    to: kolkata
+    left: "1971"
+    certainty: about
+    kind: long stay
+    what: "Plays in Louiz Banks’s band at the Blue Fox."
+    sources: [wp-louiz-banks, rc-braz]

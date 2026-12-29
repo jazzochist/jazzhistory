@@ -40,7 +40,7 @@ The fields each kind needs are in `src/content.config.ts`.
 - `[[people/king-oliver|King Oliver]]` links to another entry.
 - Dates go in quotes and only as exactly as they are known: `"1922"`, `"1922-07"` or `"1922-07-08"`.
 - Leave out the date in `born` when nobody has published one. The page then says so.
-- Leave out `died` for a living musician, and let `active` end with the last year they are known to have worked.
+- Leave out `died` for a living musician. Write `died: {}` when nobody seems to have published a date of death. Let `active` end with the last year they are known to have worked.
 - `certainty` is `firm` (the default), `about` or `disputed`. A disputed date should have an entry in `checks`.
 
 ### Pictures
