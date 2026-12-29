@@ -4,7 +4,7 @@ import type { CollectionEntry } from 'astro:content';
 import { knowledge, type Move } from '../lib/content';
 import { isStay } from '../lib/countries';
 import { endOf, withDoubt, year, type Certainty } from '../lib/dates';
-import type { References } from '../lib/markup';
+import { italics, type References } from '../lib/markup';
 interface Props {
   name: string;
   into: Move[];
@@ -70,7 +70,7 @@ const short = (ref: { collection: 'places'; id: string }) => get(ref).data.name.
               {t.move && (
                 <p class="who"><a href={`/people/${t.move.person.id}/`}>{t.move.person.data.name}</a> <span>{t.move.from && <><a href={`/places/${t.move.from.id}/`}>{short(t.move.from)}</a> to </>}<a href={`/places/${t.move.to.id}/`}>{short(t.move.to)}</a></span></p>
               )}
-              <p>{t.what}<Fragment set:html={references.marks(t.sources)} /></p>
+              <p><Fragment set:html={italics(t.what)} /><Fragment set:html={references.marks(t.sources)} /></p>
               <p class="more">
                 {t.why && <>{t.why} </>}
                 {t.date.length > 4 && <>{withDoubt(t.date, t.certainty)}. </>}

@@ -1,7 +1,7 @@
 ---
 name: Avishai Cohen (trumpeter)
 sort: Cohen, Avishai (trumpeter)
-line: "At ten he stood on a box to play in the big band. He called his first record *The Trumpet Player*, so that people would know which one he was."
+line: "At ten he stood on a box to play in the big band. He called his first record The Trumpet Player, so that people would know which one he was."
 does: "Trumpeter"
 group: Brass
 born: { date: "1978-05-23", place: "Tel Aviv, Israel" }

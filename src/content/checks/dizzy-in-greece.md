@@ -1,5 +1,5 @@
 ---
-question: "Was *Dizzy in Greece* recorded in Greece?"
+question: "Was Dizzy in Greece recorded in Greece?"
 order: 472
 answer: "No. It was made in a studio in New York"
 status: settled

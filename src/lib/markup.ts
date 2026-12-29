@@ -51,6 +51,10 @@ export const uncitedParagraphs = (body: string): string[] =>
     .map((p) => p.trim())
     .filter((p) => p && !p.startsWith('#') && !/\[@/.test(p));
 
+/** One line of plain text to HTML, with `*titles*` in italics. */
+export const italics = (line: string): string =>
+  line.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+
 /** Entry text to HTML: `[@source-id]` becomes a numbered note, `[[people/king-oliver|Oliver]]` a link. */
 export function renderBody(body: string, references: References): string {
   const text = smarten(body)

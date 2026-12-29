@@ -1,7 +1,7 @@
 ---
 name: Tuna Ötenel
 sort: Ötenel, Tuna
-line: "He played the piano and the saxophone on *Jazz Semai*, the first jazz LP made in Turkey."
+line: "He played the piano and the saxophone on Jazz Semai, the first jazz LP made in Turkey."
 does: "Pianist, saxophonist and composer"
 group: Piano
 born: {}

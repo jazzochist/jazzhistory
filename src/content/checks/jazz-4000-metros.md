@@ -1,5 +1,5 @@
 ---
-question: "When was *Jazz a 4.000 metros* recorded?"
+question: "When was Jazz a 4.000 metros recorded?"
 order: 480
 answer: "After the festival of May 1968. The date is not certain"
 status: open
