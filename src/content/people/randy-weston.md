@@ -23,7 +23,7 @@ In 1951 he took a summer job as a cook at the Music Inn in [[places/lenox|Lenox]
 
 ## Africa
 
-With the arranger [[people/melba-liston|Melba Liston]] he made *Uhuru Afrika* in 1960. The words were by Langston Hughes. [@wp-randy-weston] The next year he saw Africa for the first time, when he was sent to Lagos with a group of American artists. [@wp-randy-weston, wbgo-weston] In 1967 he went through one country after another with a band, and [[people/ed-blackwell|Ed Blackwell]] was the drummer. [@npr-weston, wp-ed-blackwell] The tour ended in Morocco, and he decided to stay. [@wp-randy-weston, wbgo-weston, npr-weston]
+With the arranger [[people/melba-liston|Melba Liston]] he made *Uhuru Afrika* in 1960. The words were by Langston Hughes. [@wp-randy-weston] In December of the next year he saw Africa for the first time, when he was sent to [[places/lagos|Lagos]] with a group of American artists. [@wp-randy-weston, wbgo-weston] In 1967 he went through one country after another with a band, and [[people/ed-blackwell|Ed Blackwell]] was the drummer. [@npr-weston, wp-ed-blackwell] The tour ended in Morocco, and he decided to stay. [@wp-randy-weston, wbgo-weston, npr-weston]
 
 ## Tangier
 

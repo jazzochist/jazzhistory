@@ -1,0 +1,22 @@
+person: fela-kuti
+moves:
+  - from: lagos
+    to: london
+    left: "1958"
+    until: "1963"
+    kind: long stay
+    what: "Studies trumpet at Trinity College of Music."
+    sources: [wp-fela-kuti]
+  - from: london
+    to: lagos
+    left: "1963"
+    kind: home
+    what: "Comes home and leads a modern jazz quintet."
+    sources: [wp-fela-kuti, idonije-nigeria]
+  - from: lagos
+    to: los-angeles
+    left: "1969"
+    until: "1970"
+    kind: long stay
+    what: "Spends ten months there with his band, without work permits."
+    sources: [wp-fela-kuti]

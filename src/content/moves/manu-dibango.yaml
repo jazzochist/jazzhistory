@@ -1,0 +1,38 @@
+person: manu-dibango
+moves:
+  - to: paris
+    left: "1949"
+    until: "1956"
+    certainty: about
+    kind: long stay
+    what: "Goes to school in Saint-Calais and Chartres, and plays in jazz clubs."
+    sources: [wp-manu-dibango, ham-dibango]
+  - from: paris
+    to: brussels
+    left: "1956"
+    until: "1961"
+    kind: long stay
+    what: "Plays in the clubs, and meets the Congolese musicians."
+    sources: [ham-dibango, pam-dibango]
+  - from: brussels
+    to: kinshasa
+    left: "1961"
+    until: "1963"
+    certainty: about
+    kind: long stay
+    what: "Follows African Jazz to the Congo."
+    sources: [pam-dibango, wp-joseph-kabasele]
+  - from: kinshasa
+    to: douala
+    left: "1963"
+    until: "1963"
+    kind: home
+    what: "Opens a club at home, and leaves again."
+    sources: [pam-dibango]
+  - from: douala
+    to: paris
+    left: "1963"
+    certainty: about
+    kind: home
+    what: "Settles in Paris."
+    sources: [pam-dibango]

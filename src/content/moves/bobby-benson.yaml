@@ -1,0 +1,14 @@
+person: bobby-benson
+moves:
+  - to: london
+    left: "1944"
+    until: "1947"
+    kind: long stay
+    what: "Leaves his ship, and tours Europe with a ballet company."
+    sources: [wp-bobby-benson]
+  - from: london
+    to: lagos
+    left: "1947"
+    kind: home
+    what: "Comes home with a stage show."
+    sources: [wp-bobby-benson]

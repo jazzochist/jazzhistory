@@ -1,0 +1,21 @@
+person: richard-bona
+moves:
+  - to: germany
+    left: "1989"
+    certainty: about
+    kind: long stay
+    what: "Leaves Cameroon to study in Düsseldorf."
+    sources: [wp-richard-bona]
+  - from: germany
+    to: paris
+    left: "1990"
+    certainty: about
+    kind: long stay
+    what: "Plays in the jazz clubs."
+    sources: [wp-richard-bona]
+  - from: paris
+    to: new-york
+    left: "1995"
+    kind: home
+    what: "Settles in New York."
+    sources: [wp-richard-bona]

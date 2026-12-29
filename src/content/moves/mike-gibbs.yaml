@@ -1,0 +1,22 @@
+person: mike-gibbs
+moves:
+  - from: harare
+    to: boston
+    left: "1959"
+    until: "1965"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-mike-gibbs, berklee-gibbs]
+  - from: harare
+    to: london
+    left: "1965"
+    kind: home
+    what: "Settles in England, after a time back in Rhodesia."
+    sources: [wp-mike-gibbs]
+  - from: london
+    to: boston
+    left: "1974"
+    kind: long stay
+    what: "Is composer-in-residence at Berklee."
+    sources: [berklee-gibbs]

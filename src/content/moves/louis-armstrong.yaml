@@ -38,6 +38,36 @@ moves:
     what: Goes back, hoping for Broadway work.
     sources: [nps-armstrong]
   - from: new-york
+    to: accra
+    left: "1956"
+    until: "1956"
+    kind: tour
+    what: "Spends two days in the Gold Coast, his first in Africa, and plays for a huge crowd."
+    sources: [atlas-ghana, meridian-armstrong]
+  - from: new-york
+    to: accra
+    left: "1960-10"
+    until: "1960-10"
+    certainty: about
+    kind: tour
+    what: "Opens a tour of Ghana and Nigeria that Pepsi-Cola asked for."
+    sources: [lahm-leopoldville, collins-ghana]
+  - from: brazzaville
+    to: kinshasa
+    left: "1960-10-28"
+    until: "1960-10"
+    kind: tour
+    what: "Crosses the river by boat, and plays in the stadium."
+    sources: [cfr-leopoldville, lahm-leopoldville]
+  - from: kinshasa
+    to: nairobi
+    left: "1960-11"
+    until: "1960-11"
+    certainty: about
+    kind: tour
+    what: "Plays in Kenya, and hears a guitarist of nine."
+    sources: [nation-ashantis, okay-kenya]
+  - from: new-york
     to: cairo
     left: "1961-01"
     until: "1961-01"

@@ -1,0 +1,15 @@
+person: ray-lema
+moves:
+  - from: kinshasa
+    to: washington
+    left: "1979"
+    until: "1982"
+    kind: long stay
+    what: "Goes to the United States on a Rockefeller grant."
+    sources: [wp-ray-lema]
+  - from: washington
+    to: paris
+    left: "1982"
+    kind: home
+    what: "Settles in France."
+    sources: [wp-ray-lema]

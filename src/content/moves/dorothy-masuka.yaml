@@ -1,0 +1,30 @@
+person: dorothy-masuka
+moves:
+  - from: bulawayo
+    to: johannesburg
+    left: "1947"
+    until: "1961"
+    kind: home
+    what: "Is sent to a convent school, and becomes a recording star."
+    sources: [ansell-masuka, saho-masuka]
+  - from: johannesburg
+    to: london
+    left: "1961"
+    certainty: about
+    kind: tour
+    what: "Is shut out of South Africa while she is on the road."
+    sources: [saho-masuka]
+  - from: bulawayo
+    to: lusaka
+    left: "1965"
+    until: "1981"
+    certainty: about
+    kind: home
+    what: "Flees to Zambia, and works as an air hostess."
+    sources: [saho-masuka, ansell-masuka, zindi-tribute]
+  - from: harare
+    to: johannesburg
+    left: "1992"
+    kind: home
+    what: "Goes back to South Africa after thirty-one years."
+    sources: [saho-masuka, ansell-masuka]

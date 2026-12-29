@@ -13,6 +13,13 @@ moves:
     what: "Comes back to join the Washingtonians, and stays for good."
     sources: [st-duke-ellington]
   - from: new-york
+    to: dakar
+    left: "1966-04"
+    until: "1966-04"
+    kind: tour
+    what: "Plays at the World Festival of Negro Arts."
+    sources: [pastdaily-dakar, led-ellington]
+  - from: new-york
     to: mexico-city
     left: "1968-09"
     until: "1968-10"
@@ -26,3 +33,17 @@ moves:
     kind: tour
     what: "Gives twenty concerts in five Soviet cities."
     sources: [mt-ellington, cohen-ellington]
+  - from: new-york
+    to: addis-ababa
+    left: "1973-11"
+    until: "1973-11"
+    kind: tour
+    what: "Plays in Ethiopia, and gets a medal from the emperor."
+    sources: [bradley-ellington, story-horn]
+  - from: addis-ababa
+    to: lusaka
+    left: "1973-11"
+    until: "1973-11"
+    kind: tour
+    what: "Goes on to Zambia."
+    sources: [mwansa-zambia, bradley-ellington]

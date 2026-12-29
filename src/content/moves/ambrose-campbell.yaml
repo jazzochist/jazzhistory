@@ -1,0 +1,15 @@
+person: ambrose-campbell
+moves:
+  - from: lagos
+    to: london
+    left: "1940"
+    certainty: about
+    kind: home
+    what: "Jumps ship in Liverpool, and moves to London."
+    sources: [wp-ambrose-campbell, may-campbell]
+  - from: london
+    to: los-angeles
+    left: "1972"
+    kind: home
+    what: "Goes to work with Leon Russell."
+    sources: [wp-ambrose-campbell, may-campbell]

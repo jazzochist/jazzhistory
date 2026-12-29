@@ -1,0 +1,15 @@
+person: joseph-kabasele
+moves:
+  - from: kinshasa
+    to: brussels
+    left: "1960-01-30"
+    until: "1960"
+    kind: tour
+    what: "Plays for the delegates at the talks on independence."
+    sources: [zagorski-kalle, wp-joseph-kabasele]
+  - from: kinshasa
+    to: paris
+    left: "1963"
+    kind: home
+    what: "Goes to live in Paris."
+    sources: [wp-joseph-kabasele]

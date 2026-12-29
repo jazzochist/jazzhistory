@@ -1,0 +1,7 @@
+person: nerses-nalbandian
+moves:
+  - to: addis-ababa
+    left: "1938"
+    kind: home
+    what: "Is invited to teach and conduct."
+    sources: [story-horn]

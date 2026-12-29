@@ -1,0 +1,8 @@
+person: ebo-taylor
+moves:
+  - from: accra
+    to: london
+    left: "1962"
+    kind: long stay
+    what: "Comes with a highlife band, and studies music."
+    sources: [wp-ebo-taylor, collins-ghana]

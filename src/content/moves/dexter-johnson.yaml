@@ -1,0 +1,8 @@
+person: dexter-johnson
+moves:
+  - to: dakar
+    left: "1957"
+    until: "1969"
+    kind: home
+    what: "Is brought from Bamako by the owner of a bar."
+    sources: [splinters-johnson]

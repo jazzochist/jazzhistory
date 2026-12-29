@@ -1,0 +1,29 @@
+person: lionel-loueke
+moves:
+  - from: cotonou
+    to: paris
+    left: "1994"
+    until: "1999"
+    kind: long stay
+    what: "Studies at the American School of Modern Music."
+    sources: [small-loueke, wp-lionel-loueke]
+  - from: paris
+    to: boston
+    left: "1999"
+    until: "2001"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [small-loueke, wp-lionel-loueke]
+  - from: boston
+    to: los-angeles
+    left: "2001"
+    until: "2003"
+    kind: long stay
+    what: "Is chosen for the Monk Institute."
+    sources: [small-loueke, wp-lionel-loueke]
+  - from: los-angeles
+    to: new-york
+    left: "2003"
+    kind: home
+    what: "Settles in New York."
+    sources: [small-loueke]

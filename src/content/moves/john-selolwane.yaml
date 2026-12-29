@@ -1,0 +1,10 @@
+person: john-selolwane
+moves:
+  - from: gaborone
+    to: london
+    left: "1985"
+    until: "1993"
+    certainty: about
+    kind: long stay
+    what: "Goes with Masekela’s band after the raid."
+    sources: [paice-botswana, mmegi-masekela]

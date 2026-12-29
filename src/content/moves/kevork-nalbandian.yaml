@@ -1,0 +1,8 @@
+person: kevork-nalbandian
+moves:
+  - from: jerusalem
+    to: addis-ababa
+    left: "1924"
+    kind: home
+    what: "Comes as the director of a band of forty orphans."
+    sources: [costache-orphans]
