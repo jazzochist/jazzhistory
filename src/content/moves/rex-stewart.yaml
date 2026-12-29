@@ -13,6 +13,21 @@ moves:
     kind: home
     what: "Comes to New York as a teenager with a touring band."
     sources: [bakers-rex-stewart]
+  - from: paris
+    to: melbourne
+    left: "1949"
+    until: "1950-02"
+    certainty: about
+    kind: tour
+    what: "Plays at the Jazz Convention and tours with Graeme Bell’s band."
+    sources: [listener-stewart, wp-graeme-bell]
+  - from: melbourne
+    to: auckland
+    left: "1950-02"
+    until: "1950-02"
+    kind: tour
+    what: "Stops on his way and plays with local musicians."
+    sources: [listener-stewart]
   - from: new-york
     to: los-angeles
     left: "1959"

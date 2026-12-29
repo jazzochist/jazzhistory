@@ -1,0 +1,14 @@
+person: mavis-rivers
+moves:
+  - to: auckland
+    left: "1947"
+    kind: home
+    what: "Her family moves from American Samoa."
+    sources: [bourke-rivers, wp-mavis-rivers]
+  - from: auckland
+    to: los-angeles
+    left: "1955-01"
+    certainty: about
+    kind: home
+    what: "Has studied in Utah first."
+    sources: [bourke-rivers]

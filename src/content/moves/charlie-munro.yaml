@@ -1,0 +1,9 @@
+person: charlie-munro
+moves:
+  - from: christchurch
+    to: sydney
+    left: "1938"
+    certainty: about
+    kind: home
+    what: "Comes to Sydney at twenty-one."
+    sources: [wp-charlie-munro]

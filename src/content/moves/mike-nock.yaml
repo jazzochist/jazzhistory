@@ -1,0 +1,53 @@
+person: mike-nock
+moves:
+  - to: auckland
+    left: "1957"
+    kind: home
+    what: "Works as a pianist, after a time in Wellington."
+    sources: [meehan-nock]
+  - from: auckland
+    to: sydney
+    left: "1958"
+    kind: home
+    what: "Hides on a ship to get there."
+    sources: [meehan-nock]
+  - from: sydney
+    to: london
+    left: "1961-06"
+    until: "1961"
+    kind: tour
+    what: "Plays in England with the Three Out."
+    sources: [wp-the-three-out, wp-mike-nock]
+  - from: london
+    to: boston
+    left: "1961"
+    kind: long stay
+    what: "Takes up a scholarship at Berklee."
+    sources: [wp-the-three-out, wp-mike-nock]
+  - from: boston
+    to: new-york
+    left: "1963"
+    certainty: about
+    kind: long stay
+    what: "Plays with Yusef Lateef."
+    sources: [wp-mike-nock, meehan-nock]
+  - from: new-york
+    to: san-francisco
+    left: "1968"
+    certainty: about
+    kind: long stay
+    what: "Forms the Fourth Way."
+    sources: [meehan-nock, wp-mike-nock]
+  - from: san-francisco
+    to: new-york
+    left: "1975"
+    certainty: about
+    kind: long stay
+    what: "Works in the studios."
+    sources: [wp-mike-nock, meehan-nock]
+  - from: new-york
+    to: sydney
+    left: "1985"
+    kind: home
+    what: "Goes back to Australia, and teaches."
+    sources: [wp-mike-nock, meehan-nock]

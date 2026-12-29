@@ -1,0 +1,38 @@
+person: bernie-mcgann
+moves:
+  - from: sydney
+    to: auckland
+    left: "1963"
+    until: "1963"
+    certainty: about
+    kind: long stay
+    what: "Plays in New Zealand with Dave MacRae."
+    sources: [shand-mcgann]
+  - from: auckland
+    to: melbourne
+    left: "1964"
+    until: "1965"
+    kind: long stay
+    what: "Plays with the Heads at the Fat Black Pussycat."
+    sources: [johnson-melbourne, shand-mcgann, myers-pochee]
+  - from: melbourne
+    to: sydney
+    left: "1965"
+    certainty: about
+    kind: home
+    what: "Comes back to Sydney."
+    sources: [shand-mcgann]
+  - from: sydney
+    to: new-york
+    left: "1983"
+    until: "1983"
+    kind: long stay
+    what: "Studies on a grant."
+    sources: [wp-bernie-mcgann]
+  - from: sydney
+    to: chicago
+    left: "1997"
+    until: "1997"
+    kind: tour
+    what: "Plays at the Chicago Jazz Festival with his trio."
+    sources: [shand-mcgann, wp-john-pochee]

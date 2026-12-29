@@ -1,0 +1,16 @@
+person: don-burrows
+moves:
+  - from: sydney
+    to: montreal
+    left: "1967"
+    until: "1967"
+    kind: tour
+    what: "Plays at the world’s fair."
+    sources: [wp-john-sangster]
+  - from: sydney
+    to: montreux
+    left: "1972"
+    until: "1972"
+    kind: tour
+    what: "Plays at the festival, and then at Newport."
+    sources: [wp-don-burrows, shand-burrows, wp-george-golla]

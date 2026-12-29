@@ -1,0 +1,15 @@
+person: george-golla
+moves:
+  - to: sydney
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Begins to work as a musician in Sydney, after leaving Poland."
+    sources: [wp-george-golla]
+  - from: sydney
+    to: montreux
+    left: "1972"
+    until: "1972"
+    kind: tour
+    what: "Plays at the festival with Don Burrows, and then at Newport."
+    sources: [wp-george-golla, wp-don-burrows]

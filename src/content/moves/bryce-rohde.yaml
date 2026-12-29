@@ -1,0 +1,26 @@
+person: bryce-rohde
+moves:
+  - to: adelaide
+    left: "1925"
+    certainty: about
+    kind: home
+    what: "His family moves from Tasmania when he is two."
+    sources: [mcleod-rohde]
+  - from: adelaide
+    to: windsor-ontario
+    left: "1953"
+    kind: home
+    what: "Goes to Canada with Jack Brokensha."
+    sources: [wp-bryce-rohde, wp-jack-brokensha]
+  - from: windsor-ontario
+    to: sydney
+    left: "1958"
+    kind: home
+    what: "Comes back with the quartet and leads groups of his own."
+    sources: [wp-bryce-rohde, mcleod-rohde]
+  - from: sydney
+    to: san-francisco
+    left: "1965"
+    kind: home
+    what: "Moves to California."
+    sources: [wp-bryce-rohde]

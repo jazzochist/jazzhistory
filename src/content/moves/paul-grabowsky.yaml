@@ -1,0 +1,21 @@
+person: paul-grabowsky
+moves:
+  - from: melbourne
+    to: new-york
+    left: "1978"
+    kind: long stay
+    what: "Studies at the Juilliard School."
+    sources: [wp-paul-grabowsky]
+  - from: new-york
+    to: munich
+    left: "1980"
+    until: "1985"
+    kind: long stay
+    what: "Lives in Munich and plays all over Europe."
+    sources: [wp-paul-grabowsky]
+  - from: munich
+    to: melbourne
+    left: "1986"
+    kind: home
+    what: "Goes back to Australia."
+    sources: [wp-paul-grabowsky]

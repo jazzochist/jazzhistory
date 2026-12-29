@@ -1,0 +1,8 @@
+person: brian-brown
+moves:
+  - to: melbourne
+    left: "1956"
+    certainty: about
+    kind: home
+    what: "Comes back from Europe and forms a hard bop quintet."
+    sources: [wp-brian-brown]

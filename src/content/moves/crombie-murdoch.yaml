@@ -1,0 +1,16 @@
+person: crombie-murdoch
+moves:
+  - to: auckland
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Comes as a teacher, and turns to music."
+    sources: [shiels-murdoch]
+  - from: auckland
+    to: sydney
+    left: "1965"
+    until: "1966"
+    certainty: about
+    kind: long stay
+    what: "Plays for a year in the Blue Mountains, near Sydney."
+    sources: [shiels-murdoch]

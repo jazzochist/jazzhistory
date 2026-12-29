@@ -1,0 +1,35 @@
+person: rick-laird
+moves:
+  - to: auckland
+    left: "1957"
+    certainty: about
+    kind: home
+    what: "Comes from Ireland with his father at sixteen, and works on a farm first."
+    sources: [wp-rick-laird]
+  - from: auckland
+    to: sydney
+    left: "1960"
+    until: "1962"
+    certainty: about
+    kind: long stay
+    what: "Plays with the leading musicians of the city."
+    sources: [wp-rick-laird]
+  - from: sydney
+    to: london
+    left: "1962"
+    kind: long stay
+    what: "Is house bassist at Ronnie Scott’s."
+    sources: [wp-rick-laird]
+  - from: london
+    to: boston
+    left: "1966"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-rick-laird]
+  - from: boston
+    to: new-york
+    left: "1974"
+    certainty: about
+    kind: home
+    what: "Moves to New York after the Mahavishnu Orchestra."
+    sources: [wp-rick-laird]

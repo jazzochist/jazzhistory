@@ -1,0 +1,20 @@
+person: horst-liepolt
+moves:
+  - from: berlin
+    to: melbourne
+    left: "1951"
+    kind: home
+    what: "Emigrates to Australia."
+    sources: [blum-liepolt]
+  - from: melbourne
+    to: sydney
+    left: "1960"
+    kind: home
+    what: "Runs clubs and concerts."
+    sources: [blum-liepolt, wp-horst-liepolt]
+  - from: sydney
+    to: new-york
+    left: "1981"
+    kind: home
+    what: "Runs two jazz clubs in New York."
+    sources: [blum-liepolt, wp-horst-liepolt]

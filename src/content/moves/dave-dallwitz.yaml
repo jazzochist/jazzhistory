@@ -1,0 +1,7 @@
+person: dave-dallwitz
+moves:
+  - to: adelaide
+    left: "1930"
+    kind: home
+    what: "His family moves to the city."
+    sources: [wp-dave-dallwitz]

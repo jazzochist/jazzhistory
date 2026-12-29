@@ -1,0 +1,31 @@
+person: graeme-bell
+moves:
+  - from: melbourne
+    to: prague
+    left: "1947"
+    until: "1947"
+    certainty: about
+    kind: tour
+    what: "Plays at the World Youth Festival, and stays for more than four months."
+    sources: [wp-graeme-bell, anu-bell]
+  - from: prague
+    to: london
+    left: "1948"
+    until: "1948"
+    certainty: about
+    kind: long stay
+    what: "Starts a jazz club for dancers, after a stop in Paris."
+    sources: [wp-graeme-bell, mitchell-bell]
+  - from: melbourne
+    to: london
+    left: "1950-10"
+    until: "1952-04"
+    kind: tour
+    what: "A second long tour, with concerts in Germany."
+    sources: [wp-graeme-bell, johnson-sangster]
+  - from: melbourne
+    to: sydney
+    left: "1957"
+    kind: home
+    what: "Settles in Sydney."
+    sources: [anu-bell, wp-graeme-bell]

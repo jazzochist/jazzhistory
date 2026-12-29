@@ -1,0 +1,27 @@
+person: wilma-reading
+moves:
+  - from: cairns
+    to: brisbane
+    left: "1959"
+    kind: home
+    what: "Sings with a big band."
+    sources: [wp-wilma-reading, slq-reading]
+  - from: brisbane
+    to: sydney
+    left: "1960"
+    kind: home
+    what: "Sings on television."
+    sources: [wp-wilma-reading]
+  - from: tokyo
+    to: las-vegas
+    left: "1964"
+    kind: home
+    what: "An agent has seen her show in Tokyo."
+    sources: [wp-wilma-reading]
+  - from: las-vegas
+    to: london
+    left: "1973"
+    certainty: about
+    kind: home
+    what: "Moves to Britain."
+    sources: [wp-wilma-reading]

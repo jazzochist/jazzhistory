@@ -1,0 +1,18 @@
+person: ade-monsbourgh
+moves:
+  - from: melbourne
+    to: prague
+    left: "1947"
+    until: "1947"
+    certainty: about
+    kind: tour
+    what: "Goes to the World Youth Festival with Graeme Bell."
+    sources: [wp-graeme-bell]
+  - from: prague
+    to: london
+    left: "1948"
+    until: "1948"
+    certainty: about
+    kind: long stay
+    what: "Plays for dancers with the Bell band."
+    sources: [wp-graeme-bell, mitchell-bell]

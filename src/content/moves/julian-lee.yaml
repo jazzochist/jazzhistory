@@ -1,0 +1,32 @@
+person: julian-lee
+moves:
+  - to: auckland
+    left: "1928"
+    certainty: about
+    kind: home
+    what: "Travels alone to a school for the blind."
+    sources: [shand-lee]
+  - from: auckland
+    to: sydney
+    left: "1958"
+    kind: home
+    what: "Arranges for radio and television."
+    sources: [shand-lee]
+  - from: sydney
+    to: los-angeles
+    left: "1963"
+    kind: home
+    what: "Works for Peggy Lee, Chet Baker, George Shearing and others."
+    sources: [shand-lee]
+  - from: los-angeles
+    to: auckland
+    left: "1974"
+    kind: home
+    what: "Returns to New Zealand."
+    sources: [shand-lee]
+  - from: auckland
+    to: sydney
+    left: "1978"
+    kind: home
+    what: "Moves to Sydney for good."
+    sources: [shand-lee]

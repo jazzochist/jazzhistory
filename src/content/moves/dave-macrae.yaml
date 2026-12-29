@@ -1,0 +1,27 @@
+person: dave-macrae
+moves:
+  - from: auckland
+    to: sydney
+    left: "1960"
+    kind: home
+    what: "Studies at the conservatorium."
+    sources: [newman-macrae, wp-dave-macrae]
+  - from: sydney
+    to: los-angeles
+    left: "1969"
+    kind: long stay
+    what: "Goes to America."
+    sources: [newman-macrae, wp-dave-macrae]
+  - from: los-angeles
+    to: london
+    left: "1971"
+    kind: home
+    what: "Is the house pianist at Ronnie Scott’s."
+    sources: [newman-macrae, wp-dave-macrae]
+  - from: london
+    to: sydney
+    left: "1984"
+    certainty: about
+    kind: home
+    what: "Returns to Australia after some fifteen years."
+    sources: [wp-dave-macrae, newman-macrae]

@@ -1,0 +1,37 @@
+person: sonny-clay
+moves:
+  - to: phoenix
+    left: "1907"
+    certainty: about
+    kind: home
+    what: "His family moves when he is eight."
+    sources: [wp-sonny-clay]
+  - from: phoenix
+    to: los-angeles
+    left: "1921"
+    certainty: about
+    kind: home
+    what: "Drums for Reb Spikes in California."
+    sources: [wp-sonny-clay]
+  - from: los-angeles
+    to: sydney
+    left: "1928-01"
+    until: "1928-02"
+    kind: tour
+    what: "Four weeks at the Tivoli, twice a day."
+    sources: [myrtle-harlem, wsws-harlem]
+  - from: sydney
+    to: melbourne
+    left: "1928-02"
+    until: "1928-03"
+    certainty: about
+    kind: tour
+    what: "The Tivoli again, and the Green Mill dance hall."
+    sources: [myrtle-harlem, wsws-harlem]
+  - from: sydney
+    to: san-francisco
+    left: "1928-03-31"
+    kind: tour
+    what: "Is ordered out of the country with his band."
+    why: "The minister took away the permits to perform."
+    sources: [myrtle-harlem, wsws-harlem]

@@ -1,0 +1,17 @@
+person: john-pochee
+moves:
+  - from: sydney
+    to: melbourne
+    left: "1964"
+    until: "1965"
+    kind: long stay
+    what: "Plays with the Heads at the Fat Black Pussycat."
+    sources: [myers-pochee, johnson-melbourne]
+  - from: sydney
+    to: moscow
+    left: "1989"
+    until: "1989"
+    certainty: about
+    kind: tour
+    what: "Tours the Soviet Union with the Engine Room."
+    sources: [myers-pochee, wp-john-pochee]

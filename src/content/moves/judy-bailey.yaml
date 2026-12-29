@@ -1,0 +1,8 @@
+person: judy-bailey
+moves:
+  - from: auckland
+    to: sydney
+    left: "1960"
+    kind: home
+    what: "Means to stay for six months on the way to London."
+    sources: [shand-bailey, wp-judy-bailey]
