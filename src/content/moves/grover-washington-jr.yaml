@@ -1,0 +1,14 @@
+person: grover-washington-jr
+moves:
+  - from: buffalo
+    to: columbus
+    left: "1960"
+    certainty: about
+    kind: long stay
+    what: "Leaves home at sixteen with the Four Clefs, a band from Columbus."
+    sources: [ency-washington]
+  - to: philadelphia
+    left: "1967"
+    kind: home
+    what: "Out of the Army, he makes his home in Philadelphia."
+    sources: [wp-grover-washington-jr, ency-washington]

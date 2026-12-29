@@ -1,0 +1,7 @@
+person: ann-montgomery
+moves:
+  - to: buffalo
+    left: "1910"
+    kind: home
+    what: "Comes to Buffalo and opens an ice cream parlor."
+    sources: [ucb-montgomery, bpl-little-harlem]

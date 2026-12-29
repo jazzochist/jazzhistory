@@ -20,6 +20,6 @@ Asmussen had violin lessons from the age of seven. At sixteen he heard a record 
 
 He was one of the stars of the 1930s and 1940s, the golden age of Danish jazz. [@lex-danmark-jazz] Under the German occupation the music went on, and Danes filled the places that visiting foreigners had left. [@lex-danmark-jazz, wp-danish-jazz]
 
-From 1958 to 1961 he was one of the Swe-Danes, with the Swedish singer [[people/alice-babs|Alice Babs]] and the guitarist Ulrik Neumann. [@lex-asmussen] They toured the United States. [@wp-svend-asmussen] In 1963 [[people/duke-ellington|Duke Ellington]] recorded him beside [[people/stephane-grappelli|Stephane Grappelli]] and Ray Nance, three violins together. [@wp-svend-asmussen] In 1966 he met Grappelli, Stuff Smith and [[people/jean-luc-ponty|Jean-Luc Ponty]] on a stage in Switzerland. [@wp-svend-asmussen]
+From 1958 to 1961 he was one of the Swe-Danes, with the Swedish singer [[people/alice-babs|Alice Babs]] and the guitarist Ulrik Neumann. [@lex-asmussen] They toured the United States. [@wp-svend-asmussen] In 1963 [[people/duke-ellington|Duke Ellington]] recorded him beside [[people/stephane-grappelli|Stephane Grappelli]] and Ray Nance, three violins together. [@wp-svend-asmussen] In 1966 he met Grappelli, [[people/stuff-smith|Stuff Smith]] and [[people/jean-luc-ponty|Jean-Luc Ponty]] on a stage in Switzerland. [@wp-svend-asmussen]
 
 He was still playing at ninety-four. [@wp-svend-asmussen] He died three weeks before his hundred and first birthday. [@wp-svend-asmussen]

@@ -1,0 +1,9 @@
+person: jay-beckenstein
+moves:
+  - from: long-island
+    to: buffalo
+    left: "1969"
+    certainty: about
+    kind: long stay
+    what: "Comes to study at the university. The family had just spent a year in Germany."
+    sources: [wp-jay-beckenstein, spyro-history]

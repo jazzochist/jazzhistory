@@ -1,0 +1,9 @@
+person: al-tinney
+moves:
+  - from: new-york
+    to: buffalo
+    left: "1968"
+    certainty: disputed
+    kind: home
+    what: "Settles in Buffalo for good."
+    sources: [wp-al-tinney, ucb-tinney, bmhof-tinney]

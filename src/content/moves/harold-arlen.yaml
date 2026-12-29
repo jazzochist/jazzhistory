@@ -1,0 +1,9 @@
+person: harold-arlen
+moves:
+  - from: buffalo
+    to: new-york
+    left: "1925"
+    certainty: about
+    kind: home
+    what: "Goes to New York in his early twenties. His father has given him a year to make good."
+    sources: [btpm-arlen, wp-harold-arlen]

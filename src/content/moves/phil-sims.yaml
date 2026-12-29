@@ -1,0 +1,9 @@
+person: phil-sims
+moves:
+  - from: buffalo
+    to: boston
+    left: "2016"
+    certainty: about
+    kind: home
+    what: "Has moved by June 2016. The year is not given."
+    sources: [jazzbuffalo-brass]

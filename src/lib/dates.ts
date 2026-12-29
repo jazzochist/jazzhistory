@@ -12,8 +12,11 @@ export function readable(date: string): string {
 
 export const year = (date: string): number => Number(date.slice(0, 4));
 
-/** '1926 to 2024', or 'born 1937' for someone living. */
-export const lifespan = (born: string, died?: string): string => (died ? `${year(born)} to ${year(died)}` : `born ${year(born)}`);
+/** '1926 to 2024', or 'born 1937' for someone living. Empty when neither date is known. */
+export function lifespan(born?: string, died?: string): string {
+  if (!born) return died ? `died ${year(died)}` : '';
+  return died ? `${year(born)} to ${year(died)}` : `born ${year(born)}`;
+}
 
 export function withDoubt(date: string, certainty: Certainty): string {
   if (certainty === 'about') return `about ${readable(date)}`;

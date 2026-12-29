@@ -1,0 +1,14 @@
+person: joe-ford
+moves:
+  - to: buffalo
+    left: "1968"
+    kind: home
+    what: "Comes home with a degree, and teaches in the public schools."
+    sources: [wp-joe-ford, capitalbop-ford]
+  - from: buffalo
+    to: new-york
+    left: "1976"
+    certainty: about
+    kind: home
+    what: "Joins McCoy Tyner."
+    sources: [wp-joe-ford]

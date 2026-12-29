@@ -1,0 +1,24 @@
+person: phil-dire
+moves:
+  - from: washington
+    to: buffalo
+    left: "1970"
+    certainty: about
+    kind: home
+    what: "Leaves the Marine Band and goes to the university."
+    sources: [bmhof-dire]
+  - from: buffalo
+    to: los-angeles
+    left: "1978"
+    until: "1982"
+    certainty: about
+    kind: long stay
+    what: "Works in the studios, and leads Keely Smith’s band."
+    sources: [nysmusic-dire, bmhof-dire]
+  - from: los-angeles
+    to: buffalo
+    left: "1982"
+    certainty: about
+    kind: home
+    what: "Comes home."
+    sources: [bmhof-dire, nysmusic-dire]

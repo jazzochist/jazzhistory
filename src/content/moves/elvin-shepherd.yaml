@@ -1,0 +1,20 @@
+person: elvin-shepherd
+moves:
+  - to: buffalo
+    left: "1926"
+    certainty: about
+    kind: home
+    what: "The family brings him to Buffalo when he is three."
+    sources: [wnymmp-shepherd]
+  - from: buffalo
+    to: st-louis
+    left: "1943"
+    until: "1943"
+    kind: service
+    what: "An Army train stops on the way to Texas, and he meets the young Miles Davis."
+    sources: [ucb-shepherd, wnymmp-shepherd]
+  - to: buffalo
+    left: "1947"
+    kind: home
+    what: "Leaves Lucky Millinder’s band and comes home."
+    sources: [wnymmp-shepherd]

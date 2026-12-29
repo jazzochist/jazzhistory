@@ -16,7 +16,7 @@ ties:
 checks: [cole-birth]
 sources: [wp-cozy-cole, bakers-cozy-cole]
 ---
-In 1930 Cole recorded with [[people/jelly-roll-morton|Jelly Roll Morton]], and one tune was a pun on his name, "Load of Coal". [@wp-cozy-cole, bakers-cozy-cole] He worked for Blanche Calloway and [[people/benny-carter|Benny Carter]], and in the violinist Stuff Smith's small band on 52nd Street. [@wp-cozy-cole, bakers-cozy-cole]
+In 1930 Cole recorded with [[people/jelly-roll-morton|Jelly Roll Morton]], and one tune was a pun on his name, "Load of Coal". [@wp-cozy-cole, bakers-cozy-cole] He worked for Blanche Calloway and [[people/benny-carter|Benny Carter]], and in the violinist [[people/stuff-smith|Stuff Smith]]'s small band on 52nd Street. [@wp-cozy-cole, bakers-cozy-cole]
 
 He was with [[people/cab-calloway|Cab Calloway]] from 1938 to 1942, and his solos were a feature of several of the band's records. [@wp-cozy-cole, bakers-cozy-cole] In 1942 he joined the orchestra at CBS, one of the first on network radio to have Black and white players. [@wp-cozy-cole] He was in [[people/louis-armstrong|Louis Armstrong]]'s All Stars from 1949 to 1953. [@bakers-cozy-cole]
 

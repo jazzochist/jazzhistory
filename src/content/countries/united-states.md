@@ -76,7 +76,7 @@ events:
     people: [dan-morgenstern]
     place: newark
     sources: [wp-dan-morgenstern, npr-morgenstern]
-sources: [gushee-creole, wp-great-migration, pbs-defender, wp-kc-jazz, duersten-browne, wp-walter-dyett, wp-danny-barker, wp-ellis-marsalis, wp-dunbar-hotel, wp-cotton-club, allegro-race, isoardi-samuel, umkc-merger, nea-barry-harris, wp-alan-dawson, wp-hill-district, dhs-paradise, kqed-fillmore, wp-u-street]
+sources: [gushee-creole, wp-great-migration, pbs-defender, wp-kc-jazz, duersten-browne, wp-walter-dyett, wp-danny-barker, wp-ellis-marsalis, wp-dunbar-hotel, wp-cotton-club, allegro-race, isoardi-samuel, umkc-merger, nea-barry-harris, wp-alan-dawson, wp-hill-district, dhs-paradise, kqed-fillmore, wp-u-street, wp-cmc, nps-cmc]
 ---
 Every other country in Storyville has one record. This one is a box, because the story of jazz in the United States is a story of cities, and of people on trains between them.
 
@@ -94,10 +94,10 @@ And nearly every city had a teacher. [[people/walter-dyett|Walter Dyett]] in Chi
 
 ## Two of everything
 
-There were two of everything, too. A traveling band stayed in one kind of hotel or the other. [@wp-dunbar-hotel] The best-known club in Harlem did not let people from Harlem in. [@wp-cotton-club] There were two musicians' unions in Chicago, Los Angeles and Kansas City, and they became one only in 1966, 1953 and 1970. [@allegro-race, isoardi-samuel, umkc-merger] That is one reason why so many of these people are on other records in Storyville, in [France](/countries/france/), [Denmark](/countries/denmark/) and [Sweden](/countries/sweden/).
+There were two of everything, too. A traveling band stayed in one kind of hotel or the other. [@wp-dunbar-hotel] The best-known club in Harlem did not let people from Harlem in. [@wp-cotton-club] There were two musicians' unions in Chicago, Los Angeles and Kansas City, and they became one only in 1966, 1953 and 1970. [@allegro-race, isoardi-samuel, umkc-merger] In [[places/buffalo|Buffalo]] it was 1969, and the Black musicians kept their club. [@wp-cmc, nps-cmc] That is one reason why so many of these people are on other records in Storyville, in [France](/countries/france/), [Denmark](/countries/denmark/) and [Sweden](/countries/sweden/).
 
 ## Streets that are gone
 
 From the 1950s on, many of the streets where all this happened were torn down, or wrecked in riots. [@wp-hill-district, dhs-paradise, kqed-fillmore, wp-u-street] The story ["Streets that are gone"](/stories/streets-that-are-gone/) walks down six of them.
 
-Twelve cities are written in full. The others have their journeys, and their notes will come.
+Thirteen cities are written in full. The others have their journeys, and their notes will come.

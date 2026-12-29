@@ -1,0 +1,16 @@
+person: james-brandon-lewis
+moves:
+  - from: buffalo
+    to: washington
+    left: "2002"
+    until: "2006"
+    certainty: about
+    kind: long stay
+    what: "Studies at Howard University."
+    sources: [wp-james-brandon-lewis]
+  - from: los-angeles
+    to: new-york
+    left: "2012"
+    kind: home
+    what: "Moves to New York."
+    sources: [wp-james-brandon-lewis]

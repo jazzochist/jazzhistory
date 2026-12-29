@@ -1,0 +1,22 @@
+person: stuff-smith
+moves:
+  - from: dallas
+    to: buffalo
+    left: "1930"
+    until: "1935"
+    kind: long stay
+    what: "Leaves Alphonso Trent, and leads his own band."
+    sources: [ency-stuff-smith, syncopated-stuff-smith]
+  - from: buffalo
+    to: new-york
+    left: "1935"
+    certainty: about
+    kind: home
+    what: "Goes to New York with a hit song, and gets the Onyx Club."
+    sources: [ency-stuff-smith, syncopated-stuff-smith]
+  - from: new-york
+    to: copenhagen
+    left: "1965"
+    kind: home
+    what: "Moves to Denmark, and plays all over Europe."
+    sources: [wp-stuff-smith, ency-stuff-smith, syncopated-stuff-smith]

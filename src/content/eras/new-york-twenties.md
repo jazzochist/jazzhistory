@@ -4,7 +4,7 @@ order: 6
 line: "Harlem piano, studio bands and the Cotton Club"
 years: "1919 to 1931"
 motif: newyork
-people: [duke-ellington, james-p-johnson, willie-the-lion-smith, fats-waller, luckey-roberts, eubie-blake, noble-sissle, bubber-miley, cootie-williams, barney-bigard, wellman-braud, fred-guy, fletcher-henderson, don-redman, benny-carter, buster-bailey, luis-russell, pops-foster, clarence-williams, jabbo-smith, art-tatum, paul-whiteman, red-nichols, miff-mole, phil-napoleon, frank-signorelli, joe-venuti, eddie-lang, adrian-rollini, jean-goldkette, bing-crosby, al-rinker, harry-barris, mildred-bailey, rube-bloom, bunny-berigan, red-norvo, mike-pingitore, irving-aaronson, annette-hanshaw]
+people: [duke-ellington, james-p-johnson, willie-the-lion-smith, fats-waller, luckey-roberts, eubie-blake, noble-sissle, bubber-miley, cootie-williams, barney-bigard, wellman-braud, fred-guy, fletcher-henderson, don-redman, benny-carter, buster-bailey, luis-russell, pops-foster, clarence-williams, jabbo-smith, art-tatum, paul-whiteman, red-nichols, miff-mole, phil-napoleon, frank-signorelli, joe-venuti, eddie-lang, adrian-rollini, jean-goldkette, bing-crosby, al-rinker, harry-barris, mildred-bailey, rube-bloom, bunny-berigan, red-norvo, mike-pingitore, irving-aaronson, annette-hanshaw, harold-arlen]
 recordings: [crazy-blues, singin-the-blues]
 sources: [wp-james-p-johnson, st-don-redman, st-duke-ellington, wp-red-nichols, wp-joe-venuti, wp-steve-brown, wp-lonnie-johnson]
 ---

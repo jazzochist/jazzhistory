@@ -40,6 +40,8 @@ test('dates are read only as exactly as they are written', () => {
 test('a living musician has a birth year and no end', () => {
   assert.equal(lifespan('1926-11-01', '2024-11-09'), '1926 to 2024');
   assert.equal(lifespan('1937-05-04'), 'born 1937');
+  assert.equal(lifespan(undefined, '1995-06-02'), 'died 1995');
+  assert.equal(lifespan(), '');
 });
 
 test('a year and a month in that year are not out of order', () => {

@@ -15,7 +15,7 @@ listen:
   - { to: dippermouth-blues, why: "Steady four-beat piano holding seven players together." }
   - { to: heebie-jeebies, why: "She opens the record." }
 checks: [hardin-wedding]
-sources: [anderson-genesis, lahm-1924, ebsco-hardin, wp-hardin, dahr-dippermouth, dahr-heebie]
+sources: [anderson-genesis, lahm-1924, ebsco-hardin, wp-hardin, dahr-dippermouth, dahr-heebie, bpl-little-harlem, aaj-groove-town]
 ---
 ## Memphis to Chicago
 
@@ -31,6 +31,6 @@ She was the pianist and one of the composers in the first [[bands/hot-five|Hot F
 
 ## Her own career
 
-She earned a music degree in 1928 and went to New York to study further in 1929. In 1931 and 1932 she led an all-woman orchestra in Chicago, and from 1935 she was house pianist for Decca Records. [@ebsco-hardin] Ray Charles and Peggy Lee recorded her song "Just for a Thrill". [@ebsco-hardin]
+She earned a music degree in 1928 and went to New York to study further in 1929. In 1931 and 1932 she led an all-woman orchestra in Chicago. Around 1933 she took over [[people/stuff-smith|Stuff Smith]]’s band at the [[places/little-harlem|Little Harlem]] in Buffalo. [@bpl-little-harlem, aaj-groove-town] From 1935 she was house pianist for Decca Records. [@ebsco-hardin] Ray Charles and Peggy Lee recorded her song "Just for a Thrill". [@ebsco-hardin]
 
 She died of a heart attack on stage on 27 August 1971, playing at a memorial for Louis, who had died seven weeks earlier. [@ebsco-hardin]

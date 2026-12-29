@@ -1,0 +1,8 @@
+person: boyd-lee-dunlop
+moves:
+  - to: buffalo
+    left: "1928"
+    certainty: about
+    kind: home
+    what: "The family comes north from Winston-Salem, after an aunt who plays the violin."
+    sources: [siegel-dunlop, wp-boyd-lee-dunlop, bmhof-dunlop]

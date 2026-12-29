@@ -50,7 +50,7 @@ const span = data.from && (data.to ? `${readable(data.from)} to ${readable(data.
   <div class="two">
     <article class="prose" set:html={html} />
     <aside>
-      {people.length > 0 && <div><h2>Its own musicians</h2><ul class="rows wide">{people.map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b><span>{p.data.does}, {lifespan(p.data.born.date, p.data.died?.date)}</span></li>)}</ul></div>}
+      {people.length > 0 && <div><h2>Its own musicians</h2><ul class="rows wide">{people.map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b><span>{[p.data.does, lifespan(p.data.born.date, p.data.died?.date)].filter(Boolean).join(', ')}</span></li>)}</ul></div>}
       {keepers.length > 0 && <div><h2>Its record keepers</h2><ul class="rows wide">{keepers.map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b><span>{p.data.line}</span></li>)}</ul></div>}
       {inside.length > 0 && <div><h2>Inside {data.name}</h2><ul class="rows wide">{inside.map((p) => <li><b><a href={`/places/${p.id}/`}>{p.data.name}</a></b><span>{p.data.line}</span></li>)}</ul></div>}
       {made.length > 0 && <div><h2>Recorded here</h2><ul class="rows">{made.map((r) => <li><b>{year(r.data.date)}</b><span><a href={`/recordings/${r.id}/`}>{r.data.title}</a>, {r.data.credit}</span></li>)}</ul></div>}

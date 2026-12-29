@@ -29,7 +29,7 @@ const erasOf = (id: string) => eras.filter((e) => e.data.people.some((p) => p.id
         <h2>{title}</h2>
         <ul class="names">
           {members.map(({ id, data }) => (
-            <li data-name={data.name} data-eras={erasOf(id)}><a href={`/people/${id}/`}><b>{data.name}</b><span>{upperFirst(lifespan(data.born.date, data.died?.date))}. {data.does}.</span></a></li>
+            <li data-name={data.name} data-eras={erasOf(id)}><a href={`/people/${id}/`}><b>{data.name}</b><span>{[lifespan(data.born.date, data.died?.date), data.does].filter(Boolean).map(upperFirst).join('. ')}.</span></a></li>
           ))}
         </ul>
       </section>

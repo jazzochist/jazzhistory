@@ -10,7 +10,7 @@ ties:
   - { to: bheki-mseleku, year: 1991, how: "He played on Mseleku’s first album.", source: wp-bheki-mseleku }
 sources: [wp-courtney-pine, jazzwise-pine, wp-jazz-warriors, wp-bheki-mseleku, wp-tomorrows-warriors, mckay-crosby, rs-british-jazz]
 ---
-Pine's parents came from Jamaica. [@wp-courtney-pine, jazzwise-pine] At fourteen he saw Grover Washington Jr. on television and taught himself the saxophone. [@jazzwise-pine, wp-courtney-pine] He worked in reggae bands first. [@wp-courtney-pine, jazzwise-pine]
+Pine's parents came from Jamaica. [@wp-courtney-pine, jazzwise-pine] At fourteen he saw [[people/grover-washington-jr|Grover Washington Jr.]] on television and taught himself the saxophone. [@jazzwise-pine, wp-courtney-pine] He worked in reggae bands first. [@wp-courtney-pine, jazzwise-pine]
 
 In the middle of the 1980s he was the main founder of the Jazz Warriors, a big band of young Black musicians. [@wp-courtney-pine, jazzwise-pine] The bassist Gary Crosby remembered its energy as "raucous, raw". [@wp-jazz-warriors] Its one album of those years was called *Out of Many, One People*. [@wp-jazz-warriors]
 

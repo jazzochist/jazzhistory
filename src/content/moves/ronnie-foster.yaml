@@ -1,0 +1,16 @@
+person: ronnie-foster
+moves:
+  - from: buffalo
+    to: new-york
+    left: "1970"
+    certainty: about
+    kind: home
+    what: "Goes to New York with a band of his own."
+    sources: [wp-ronnie-foster]
+  - from: new-york
+    to: los-angeles
+    left: "1980"
+    certainty: about
+    kind: home
+    what: "Works as a producer."
+    sources: [hovan-foster]
