@@ -1,0 +1,11 @@
+person: osman-kareem
+moves:
+  - from: kansas-city
+    to: cairo
+    left: "1962"
+    until: "1967"
+    certainty: about
+    kind: long stay
+    what: "Studies at Al-Azhar, and plays with Salah Ragab."
+    why: "The year when he came is our guess."
+    sources: [bandcamp-ragab, wp-salah-ragab]

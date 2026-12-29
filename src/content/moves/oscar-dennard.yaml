@@ -1,0 +1,25 @@
+person: oscar-dennard
+moves:
+  - from: memphis
+    to: new-york
+    left: "1956"
+    certainty: about
+    kind: home
+    what: "Begins to record in New York, and joins Lionel Hampton."
+    sources: [aaj-dennard]
+  - from: new-york
+    to: tangier
+    left: "1959"
+    until: "1959"
+    certainty: disputed
+    kind: long stay
+    what: "Plays at the casino with Idrees Sulieman’s quartet."
+    sources: [aidi-tangier, aaj-dennard]
+  - from: tangier
+    to: cairo
+    left: "1959"
+    until: "1960"
+    certainty: about
+    kind: tour
+    what: "Goes on to Cairo with the quartet, and dies there."
+    sources: [aaj-dennard]

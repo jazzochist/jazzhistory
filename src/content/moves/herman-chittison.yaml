@@ -1,0 +1,32 @@
+person: herman-chittison
+moves:
+  - from: new-york
+    to: paris
+    left: "1934"
+    certainty: about
+    kind: home
+    what: "Sails to Europe with Willie Lewis’s band, late in 1933 or in the spring of 1934."
+    sources: [wp-herman-chittison, ency-chittison]
+  - from: paris
+    to: egypt
+    left: "1935"
+    until: "1935"
+    certainty: about
+    kind: tour
+    what: "Takes a band of his own to Egypt early in the year."
+    sources: [ency-chittison]
+  - from: paris
+    to: cairo
+    left: "1938-12"
+    until: "1940"
+    certainty: about
+    kind: home
+    what: "Leads the Harlem Rhythmakers with Bill Coleman."
+    sources: [ency-chittison, wp-herman-chittison]
+  - from: cairo
+    to: new-york
+    left: "1940"
+    kind: home
+    what: "Goes home in the spring."
+    why: "The war was coming closer."
+    sources: [ency-chittison, wp-herman-chittison]

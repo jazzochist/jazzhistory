@@ -1,0 +1,24 @@
+person: perez-prado
+moves:
+  - from: havana
+    to: mexico-city
+    left: "1949"
+    until: "1953"
+    kind: home
+    what: "Forms a band, and signs with RCA Victor."
+    sources: [wp-perez-prado]
+  - from: mexico-city
+    to: los-angeles
+    left: "1953"
+    certainty: about
+    kind: home
+    what: "Is deported from Mexico, and works in the United States."
+    why: "Nobody has given a clear reason. He was let back in from 1964."
+    sources: [wp-perez-prado]
+  - from: los-angeles
+    to: mexico-city
+    left: "1970"
+    certainty: about
+    kind: home
+    what: "Comes back to Mexico to live."
+    sources: [wp-perez-prado]

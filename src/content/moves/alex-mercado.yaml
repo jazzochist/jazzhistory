@@ -1,0 +1,9 @@
+person: alex-mercado
+moves:
+  - from: mexico-city
+    to: boston
+    left: "1994"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee on a scholarship."
+    sources: [wp-alex-mercado]

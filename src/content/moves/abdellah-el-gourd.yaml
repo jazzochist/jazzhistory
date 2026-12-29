@@ -1,0 +1,9 @@
+person: abdellah-el-gourd
+moves:
+  - from: tangier
+    to: berlin
+    left: "1991"
+    until: "1991"
+    kind: tour
+    what: "Plays with Randy Weston."
+    sources: [afropop-elgourd]

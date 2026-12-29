@@ -1,0 +1,11 @@
+person: fathy-salama
+moves:
+  - from: cairo
+    to: new-york
+    left: "1980"
+    until: "1980"
+    certainty: about
+    kind: long stay
+    what: "Goes to learn jazz."
+    why: "The year is our guess."
+    sources: [wp-fathy-salama]

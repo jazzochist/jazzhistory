@@ -34,3 +34,10 @@ moves:
     kind: tour
     what: "Records Skies of America with a London orchestra."
     sources: [wp-ornette-coleman]
+  - from: new-york
+    to: morocco
+    left: "1973"
+    until: "1973"
+    kind: tour
+    what: "Records with the musicians of Jajouka."
+    sources: [wp-dancing-in-your-head, aaj-jajouka]

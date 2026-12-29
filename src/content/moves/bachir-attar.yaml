@@ -1,0 +1,9 @@
+person: bachir-attar
+moves:
+  - from: morocco
+    to: london
+    left: "2009"
+    until: "2009"
+    kind: tour
+    what: "Plays at the Meltdown festival, with Ornette Coleman."
+    sources: [aaj-jajouka]

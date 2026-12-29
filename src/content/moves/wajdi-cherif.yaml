@@ -1,0 +1,10 @@
+person: wajdi-cherif
+moves:
+  - from: tunisia
+    to: paris
+    left: "2000"
+    certainty: about
+    kind: home
+    what: "Moves to France to study."
+    why: "The year is our guess."
+    sources: [aaj-cherif]

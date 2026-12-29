@@ -1,0 +1,10 @@
+person: safy-boutella
+moves:
+  - from: algeria
+    to: boston
+    left: "1977"
+    until: "1981"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [zoom-boutella, wp-safy-boutella]

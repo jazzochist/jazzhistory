@@ -1,0 +1,15 @@
+person: lorenzo-tio
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1916"
+    until: "1917"
+    kind: long stay
+    what: "Plays in Manuel Perez’s band."
+    sources: [wp-lorenzo-tio, ency-tio]
+  - from: new-orleans
+    to: new-york
+    left: "1930"
+    kind: home
+    what: "Moves north after Piron’s orchestra breaks up."
+    sources: [wp-lorenzo-tio]

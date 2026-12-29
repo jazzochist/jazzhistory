@@ -1,0 +1,9 @@
+person: conlon-nancarrow
+moves:
+  - from: new-york
+    to: mexico-city
+    left: "1940"
+    kind: home
+    what: "Moves to Mexico, and stays for the rest of his life."
+    why: "He had fought in Spain as a Communist, and people like him were being refused passports."
+    sources: [wp-conlon-nancarrow]

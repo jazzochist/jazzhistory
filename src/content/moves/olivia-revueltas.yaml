@@ -1,0 +1,17 @@
+person: olivia-revueltas
+moves:
+  - from: mexico-city
+    to: san-antonio
+    left: "1987"
+    certainty: about
+    kind: home
+    what: "Leaves Mexico after a hunger strike."
+    why: "Her concerts had been canceled."
+    sources: [ef-revueltas]
+  - from: san-antonio
+    to: mexico-city
+    left: "2013"
+    certainty: about
+    kind: home
+    what: "Goes home."
+    sources: [ef-revueltas]

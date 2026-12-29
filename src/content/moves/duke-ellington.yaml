@@ -12,3 +12,10 @@ moves:
     kind: long stay
     what: "Comes back to join the Washingtonians, and stays for good."
     sources: [st-duke-ellington]
+  - from: new-york
+    to: mexico-city
+    left: "1968-09"
+    until: "1968-10"
+    kind: tour
+    what: "Plays at the Palacio de Bellas Artes for nine days."
+    sources: [garcia-ellington]

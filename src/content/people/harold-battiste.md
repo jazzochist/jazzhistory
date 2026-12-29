@@ -12,7 +12,7 @@ ties:
 checks: [battiste-los-angeles]
 sources: [wp-harold-battiste, tulane-battiste, wp-afo]
 ---
-Battiste finished at Dillard University in 1953. [@wp-harold-battiste, tulane-battiste] His first group had Alvin Batiste on clarinet and Ed Blackwell on drums. [@wp-harold-battiste] In 1956 the young modernists drove to Los Angeles, because [[people/ornette-coleman|Ornette Coleman]] had told them to come. [@tulane-battiste]
+Battiste finished at Dillard University in 1953. [@wp-harold-battiste, tulane-battiste] His first group had Alvin Batiste on clarinet and [[people/ed-blackwell|Ed Blackwell]] on drums. [@wp-harold-battiste] In 1956 the young modernists drove to Los Angeles, because [[people/ornette-coleman|Ornette Coleman]] had told them to come. [@tulane-battiste]
 
 He made his living as an arranger. In 1961 he and some friends started a record company that belonged to its musicians, All for One, or AFO. [@wp-harold-battiste, tulane-battiste, wp-afo] New Orleans musicians had made hits for companies from out of town for years, and he wanted the money to stay. [@wp-afo] "I Know", by Barbara George, was a hit the next year. [@tulane-battiste] AFO also made the first album of [[people/ellis-marsalis|Ellis Marsalis]]. [@wp-harold-battiste]
 

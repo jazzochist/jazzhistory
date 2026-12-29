@@ -1,0 +1,10 @@
+person: karim-ziad
+moves:
+  - from: algiers
+    to: paris
+    left: "1988"
+    certainty: about
+    kind: home
+    what: "Goes to study biology, and becomes a drummer."
+    why: "The year is our guess."
+    sources: [wp-karim-ziad]

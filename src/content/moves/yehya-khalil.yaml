@@ -1,0 +1,16 @@
+person: yehya-khalil
+moves:
+  - from: cairo
+    to: chicago
+    left: "1965"
+    until: "1979"
+    certainty: about
+    kind: home
+    what: "Goes to America to study the drums."
+    sources: [dne-khalil, et-khalil]
+  - from: chicago
+    to: cairo
+    left: "1979"
+    kind: home
+    what: "Comes home and forms a band."
+    sources: [dne-khalil, et-khalil]

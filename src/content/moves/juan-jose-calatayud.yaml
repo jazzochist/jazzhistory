@@ -1,0 +1,10 @@
+person: juan-jose-calatayud
+moves:
+  - from: mexico
+    to: mexico-city
+    left: "1964"
+    certainty: about
+    kind: home
+    what: "Works in the capital, and starts his trio there."
+    why: "1964 is the year of the trio. We do not know when he came to the city."
+    sources: [jornada-calatayud, razon-mexico-three]

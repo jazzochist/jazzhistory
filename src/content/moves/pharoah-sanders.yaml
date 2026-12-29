@@ -21,7 +21,7 @@ moves:
     what: "Moves back to California, and lives between the Bay Area and Los Angeles."
     sources: [st-pharoah-sanders]
   - from: san-francisco
-    to: north-africa
+    to: morocco
     left: "1994"
     until: "1994"
     kind: tour

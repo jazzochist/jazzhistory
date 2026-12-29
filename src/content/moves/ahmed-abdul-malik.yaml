@@ -1,0 +1,10 @@
+person: ahmed-abdul-malik
+moves:
+  - from: new-york
+    to: lagos
+    left: "1961"
+    until: "1961"
+    certainty: about
+    kind: tour
+    what: "Goes to Nigeria at the end of the year, and learns about its music."
+    sources: [wp-ahmed-abdul-malik]

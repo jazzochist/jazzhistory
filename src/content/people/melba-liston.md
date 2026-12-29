@@ -21,7 +21,7 @@ Liston was seven when her mother bought her a trombone. [@wp-melba-liston] The f
 
 In 1948 [[people/dizzy-gillespie|Dizzy Gillespie]] sent for her to come to New York. [@wp-melba-liston, wwh-liston] The next year she went on tour with [[people/billie-holiday|Billie Holiday]]. The audiences did not care and the traveling was so hard that she gave up playing. She worked in an office, taught, and had small parts in films, among them *The Ten Commandments*. [@wp-melba-liston, wwh-liston]
 
-Gillespie got her back for his State Department tours in 1956 and 1957. [@wp-melba-liston, st-melba-liston] In 1959 she went to Europe in a show called *Free and Easy*. [@wp-melba-liston, st-melba-liston] She had by then begun to write for the pianist Randy Weston. She was his arranger, on and off, for forty years. [@wp-melba-liston, st-melba-liston]
+Gillespie got her back for his State Department tours in 1956 and 1957. [@wp-melba-liston, st-melba-liston] In 1959 she went to Europe in a show called *Free and Easy*. [@wp-melba-liston, st-melba-liston] She had by then begun to write for the pianist [[people/randy-weston|Randy Weston]]. She was his arranger, on and off, for forty years. [@wp-melba-liston, st-melba-liston]
 
 ## Jamaica
 

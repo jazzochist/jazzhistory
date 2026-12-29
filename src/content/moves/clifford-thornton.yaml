@@ -1,0 +1,24 @@
+person: clifford-thornton
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1961"
+    certainty: about
+    kind: home
+    what: "Lives in Brooklyn after his time in the army."
+    sources: [wp-clifford-thornton]
+  - from: new-york
+    to: algiers
+    left: "1969-07"
+    until: "1969-08"
+    kind: tour
+    what: "Plays at the Pan-African Cultural Festival with Archie Shepp."
+    sources: [wp-clifford-thornton]
+  - from: algiers
+    to: paris
+    left: "1969-08"
+    until: "1970"
+    certainty: about
+    kind: long stay
+    what: "Makes records for BYG Actuel, and stays on to work."
+    sources: [wp-clifford-thornton]

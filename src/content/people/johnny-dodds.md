@@ -17,7 +17,7 @@ listen:
 checks: [dodds-birthplace]
 sources: [anderson-genesis, st-dodds, wp-johnny-dodds, wp-baby-dodds, dahr-dippermouth, dahr-heebie]
 ---
-Dodds took up the clarinet in New Orleans and studied with Lorenzo Tio Jr., who taught many of the city's reed players. He worked for [[people/kid-ory|Kid Ory]] and [[people/king-oliver|King Oliver]]. [@wp-johnny-dodds]
+Dodds took up the clarinet in New Orleans and studied with [[people/lorenzo-tio|Lorenzo Tio Jr.]], who taught many of the city's reed players. He worked for [[people/kid-ory|Kid Ory]] and [[people/king-oliver|King Oliver]]. [@wp-johnny-dodds]
 
 Oliver sent for him from Chicago, and he could not leave at once. On 10 January 1921 he walked into the Dreamland and took his place in the band. That May he went with it to California, and in 1922 he came back with it to [[places/lincoln-gardens|Lincoln Gardens]]. He later gave the year as 1920, but a census taker found him in New Orleans that summer. [@anderson-genesis]
 
