@@ -1,0 +1,28 @@
+person: mulatu-astatke
+moves:
+  - to: london
+    left: "1959"
+    certainty: about
+    kind: long stay
+    what: "Comes to Britain for school, and goes on to Trinity College of Music."
+    sources: [wp-mulatu-astatke, rbma-mulatu]
+  - from: london
+    to: boston
+    left: "1963"
+    certainty: disputed
+    kind: long stay
+    what: "Studies at Berklee, as its first African student."
+    sources: [wp-mulatu-astatke, rbma-mulatu]
+  - from: boston
+    to: new-york
+    left: "1966"
+    certainty: about
+    kind: long stay
+    what: "Leads the Ethiopian Quintet, and makes his first records."
+    sources: [wp-mulatu-astatke, rbma-mulatu]
+  - from: new-york
+    to: addis-ababa
+    left: "1969"
+    kind: home
+    what: "Brings Ethio-jazz home."
+    sources: [wp-mulatu-astatke]

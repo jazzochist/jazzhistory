@@ -1,0 +1,9 @@
+person: august-musarurwa
+moves:
+  - from: harare
+    to: bulawayo
+    left: "1947"
+    certainty: about
+    kind: home
+    what: "Leaves the police, and leads the band of the Cold Storage Commission."
+    sources: [wp-august-musarurwa, wp-skokiaan]

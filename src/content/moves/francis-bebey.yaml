@@ -1,0 +1,14 @@
+person: francis-bebey
+moves:
+  - to: accra
+    left: "1957"
+    kind: long stay
+    what: "Works for the radio of newly independent Ghana."
+    sources: [wp-francis-bebey]
+  - from: accra
+    to: paris
+    left: "1961"
+    certainty: about
+    kind: home
+    what: "Goes to work for UNESCO."
+    sources: [wp-francis-bebey]

@@ -22,7 +22,7 @@ listen:
   - { to: west-end-blues, why: "The unaccompanied opening." }
   - { to: weather-bird, why: "Two equals, and no rhythm section at all." }
 checks: [armstrong-birthday, armstrong-chicago, heebie-jeebies-scat]
-sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth]
+sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth, 64p-ory, wp-armstrong, ebsco-hardin, wp-hardin, wp-hawkins, dahr-heebie, dahr-potato, dahr-west-end, atlas-ghana, meridian-armstrong, lahm-leopoldville]
 ---
 ## A New Orleans childhood
 
@@ -53,3 +53,7 @@ On 12 November 1925, back in Chicago, he recorded for the first time under his o
 The change is audible from one record to the next. In 1926 ["Heebie Jeebies"](/recordings/heebie-jeebies/) put his voice up front. In 1927 ["Potato Head Blues"](/recordings/potato-head-blues/) gave him a whole chorus over [[ideas/stop-time|stop-time]]. In June 1928 ["West End Blues"](/recordings/west-end-blues/) opened with the horn completely alone. [@dahr-heebie, dahr-potato, dahr-west-end]
 
 In 1929 he went back to New York. [@nps-armstrong] The rest of his career, more than forty years of it, belongs to a later section of Storyville.
+
+## Africa
+
+One part of it is told here already. In 1956 he played in [[places/accra|Accra]] for a crowd that was put at 100,000. [@atlas-ghana, meridian-armstrong] In October 1960 he came back for a long tour, partly for Pepsi-Cola and partly for the State Department. [@lahm-leopoldville, meridian-armstrong] [He said that a war stopped for him](/stories/armstrong-in-africa/).

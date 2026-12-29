@@ -1,0 +1,23 @@
+person: guy-warren
+moves:
+  - from: accra
+    to: london
+    left: "1950"
+    until: "1950"
+    kind: tour
+    what: "Plays bongos with Kenny Graham’s Afro-Cubists."
+    sources: [collins-ghana]
+  - from: accra
+    to: chicago
+    left: "1955"
+    certainty: disputed
+    kind: long stay
+    what: "Goes to put African drums into American jazz."
+    sources: [wp-guy-warren, collins-ghana, monaghan-kelley]
+  - from: new-york
+    to: accra
+    left: "1974"
+    certainty: about
+    kind: home
+    what: "Is home again by this year, and changes his name to Ghanaba."
+    sources: [wp-guy-warren]

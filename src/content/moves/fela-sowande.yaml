@@ -1,0 +1,20 @@
+person: fela-sowande
+moves:
+  - from: lagos
+    to: london
+    left: "1934"
+    kind: long stay
+    what: "Studies the organ, and plays jazz for a living."
+    sources: [wp-fela-sowande]
+  - from: london
+    to: lagos
+    left: "1952"
+    kind: home
+    what: "Becomes musical director of the broadcasting service."
+    sources: [wp-fela-sowande]
+  - from: lagos
+    to: washington
+    left: "1968"
+    kind: home
+    what: "Teaches at Howard University."
+    sources: [wp-fela-sowande]

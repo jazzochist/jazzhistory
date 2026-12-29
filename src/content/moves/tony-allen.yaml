@@ -1,0 +1,15 @@
+person: tony-allen
+moves:
+  - from: lagos
+    to: london
+    left: "1984"
+    kind: home
+    what: "Leaves Nigeria for good."
+    sources: [wp-tony-allen]
+  - from: london
+    to: paris
+    left: "1985"
+    certainty: about
+    kind: home
+    what: "Moves on to Paris."
+    sources: [wp-tony-allen]

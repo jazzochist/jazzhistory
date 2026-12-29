@@ -1,0 +1,9 @@
+person: gito-baloi
+moves:
+  - from: maputo
+    to: johannesburg
+    left: "1980"
+    certainty: about
+    kind: home
+    what: "Leaves as a teenager, to get away from the civil war."
+    sources: [wp-gito-baloi]

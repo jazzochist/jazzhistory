@@ -1,0 +1,27 @@
+person: peter-king-lagos
+moves:
+  - from: lagos
+    to: london
+    left: "1961"
+    kind: long stay
+    what: "Studies at Trinity College of Music, and forms the African Messengers."
+    sources: [wp-peter-king-lagos, dawn-king]
+  - from: london
+    to: lagos
+    left: "1969"
+    until: "1971"
+    kind: home
+    what: "Plays for the soldiers in the civil war."
+    sources: [wp-peter-king-lagos]
+  - from: lagos
+    to: london
+    left: "1971"
+    kind: long stay
+    what: "Tours the world with Shango."
+    sources: [wp-peter-king-lagos]
+  - from: london
+    to: lagos
+    left: "1979"
+    kind: home
+    what: "Comes home, and later opens a school."
+    sources: [wp-peter-king-lagos, dawn-king]

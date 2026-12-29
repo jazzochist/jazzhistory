@@ -1,0 +1,9 @@
+person: e-t-mensah
+moves:
+  - from: accra
+    to: london
+    left: "1953"
+    until: "1953"
+    kind: tour
+    what: "Tours Britain with the Tempos."
+    sources: [wp-e-t-mensah]

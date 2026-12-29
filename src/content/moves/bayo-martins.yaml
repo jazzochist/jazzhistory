@@ -1,0 +1,15 @@
+person: bayo-martins
+moves:
+  - from: lagos
+    to: london
+    left: "1959"
+    until: "1962"
+    kind: long stay
+    what: "Plays with other Nigerians in London."
+    sources: [wp-bayo-martins]
+  - from: london
+    to: lagos
+    left: "1962"
+    kind: home
+    what: "Comes home and forms an Afro-Jazz group."
+    sources: [wp-bayo-martins]

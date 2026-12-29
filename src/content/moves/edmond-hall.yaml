@@ -1,0 +1,27 @@
+person: edmond-hall
+moves:
+  - to: new-orleans
+    left: "1919"
+    kind: home
+    what: "Leaves the farm for the bands of the city."
+    sources: [wp-edmond-hall, yanow-hall]
+  - from: new-orleans
+    to: new-york
+    left: "1928"
+    kind: home
+    what: "Arrives with Alonzo Ross’s band, by way of Florida."
+    sources: [wp-edmond-hall, yanow-hall]
+  - from: new-york
+    to: accra
+    left: "1956"
+    until: "1956"
+    kind: tour
+    what: "Plays for the crowds with Louis Armstrong."
+    sources: [wp-edmond-hall, yanow-hall]
+  - from: new-york
+    to: accra
+    left: "1959"
+    certainty: disputed
+    kind: long stay
+    what: "Moves to Ghana to start a music school, and does not stay."
+    sources: [wp-edmond-hall, yanow-hall, collins-ghana]

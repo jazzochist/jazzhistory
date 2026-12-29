@@ -27,6 +27,6 @@ In 1954 he and the trumpeter Clifford Brown formed a quintet that set the patter
 
 ## Freedom now
 
-*We Insist!*, the Freedom Now Suite, came out in 1960, with the singer Abbey Lincoln. [@wp-max-roach, ncpedia-roach] They married in 1962. [@ncpedia-roach] The same year as the suite, he and Mingus ran a festival of their own in protest at the one in Newport. [@wp-max-roach]
+*We Insist!*, the Freedom Now Suite, came out in 1960, with the singer Abbey Lincoln and the Nigerian drummer [[people/babatunde-olatunji|Babatunde Olatunji]]. [@wp-max-roach, ncpedia-roach] They married in 1962. [@ncpedia-roach] The same year as the suite, he and Mingus ran a festival of their own in protest at the one in Newport. [@wp-max-roach]
 
 He founded the percussion group M'Boom in 1970 and taught at the University of Massachusetts in Amherst from 1971 or 1972. [@ncpedia-roach, wp-max-roach] He won a MacArthur fellowship in 1988. [@ncpedia-roach]

@@ -1,0 +1,8 @@
+person: honore-coppet
+moves:
+  - from: martinique
+    to: conakry
+    left: "1954"
+    kind: home
+    what: "Comes at the invitation of a drummer, and stays to teach."
+    sources: [counsel-syliphone]

@@ -1,0 +1,22 @@
+person: babatunde-olatunji
+moves:
+  - to: atlanta
+    left: "1950"
+    until: "1954"
+    kind: long stay
+    what: "Studies at Morehouse College on a scholarship."
+    sources: [pas-olatunji, wp-babatunde-olatunji]
+  - from: atlanta
+    to: new-york
+    left: "1954"
+    certainty: about
+    kind: home
+    what: "Goes to New York University, and starts a drum group."
+    sources: [pas-olatunji, wp-babatunde-olatunji]
+  - from: new-york
+    to: lagos
+    left: "1961-12"
+    until: "1961-12"
+    kind: tour
+    what: "Comes home with a planeload of American artists."
+    sources: [princess-noire]

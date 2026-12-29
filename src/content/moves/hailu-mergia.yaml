@@ -1,0 +1,9 @@
+person: hailu-mergia
+moves:
+  - from: addis-ababa
+    to: washington
+    left: "1981"
+    certainty: about
+    kind: home
+    what: "Stays in the United States when the Walias Band’s tour is over."
+    sources: [wp-hailu-mergia]

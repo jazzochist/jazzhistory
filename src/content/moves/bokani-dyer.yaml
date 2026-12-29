@@ -1,0 +1,8 @@
+person: bokani-dyer
+moves:
+  - from: gaborone
+    to: south-africa
+    left: "1990"
+    kind: home
+    what: "Is taken to his father’s country at four."
+    sources: [wp-bokani-dyer, paice-botswana]
