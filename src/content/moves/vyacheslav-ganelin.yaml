@@ -1,0 +1,44 @@
+person: vyacheslav-ganelin
+moves:
+  - to: vilnius
+    left: "1948"
+    until: "1987"
+    certainty: disputed
+    kind: home
+    what: "Comes as a child with his family, in 1948 or 1951."
+    sources: [wp-vyacheslav-ganelin, ljh-ganelin]
+  - from: vilnius
+    to: warsaw
+    left: "1976-10"
+    until: "1976-10"
+    certainty: about
+    kind: tour
+    what: "Plays at the Jazz Jamboree with the trio."
+    sources: [wp-vyacheslav-ganelin, ljh-ganelin]
+  - from: vilnius
+    to: berlin
+    left: "1980"
+    until: "1980"
+    kind: tour
+    what: "Plays at the Berlin festival with the trio."
+    sources: [wp-vyacheslav-ganelin]
+  - from: vilnius
+    to: london
+    left: "1984"
+    until: "1984"
+    kind: tour
+    what: "Tours Britain with the trio."
+    sources: [wp-vyacheslav-ganelin, heining-ganelin]
+  - from: vilnius
+    to: new-york
+    left: "1986"
+    until: "1986"
+    kind: tour
+    what: "Tours the United States, the first professional Soviet jazz group to do it. We have put New York because our source names no city."
+    sources: [ljh-ganelin, wp-vyacheslav-ganelin]
+  - from: vilnius
+    to: jerusalem
+    left: "1987"
+    kind: home
+    what: "Emigrates, and teaches in Jerusalem."
+    sources: [wp-vyacheslav-ganelin, ljh-ganelin, heining-ganelin]

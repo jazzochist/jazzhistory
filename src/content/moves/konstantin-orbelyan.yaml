@@ -1,0 +1,9 @@
+person: konstantin-orbelyan
+moves:
+  - from: yerevan
+    to: new-york
+    left: "1975"
+    until: "1975"
+    kind: tour
+    what: "Gives twenty-five concerts in the United States with the state orchestra. We have put New York because our source names no city."
+    sources: [armenpress-orbelian, asbarez-orbelian]

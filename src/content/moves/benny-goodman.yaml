@@ -21,3 +21,11 @@ moves:
     kind: tour
     what: "A cross-country tour that ends in triumph at the Palomar on 21 August."
     sources: [pj-benny-goodman, wp-benny-goodman]
+  - from: new-york
+    to: moscow
+    left: "1962-05"
+    until: "1962-07"
+    certainty: about
+    kind: tour
+    what: "Gives about thirty concerts in six Soviet cities."
+    sources: [meridian-goodman, feather-feldman]

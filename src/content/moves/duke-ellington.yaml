@@ -19,3 +19,10 @@ moves:
     kind: tour
     what: "Plays at the Palacio de Bellas Artes for nine days."
     sources: [garcia-ellington]
+  - from: new-york
+    to: moscow
+    left: "1971"
+    until: "1971"
+    kind: tour
+    what: "Gives twenty concerts in five Soviet cities."
+    sources: [mt-ellington, cohen-ellington]

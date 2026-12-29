@@ -1,0 +1,24 @@
+person: igor-butman
+moves:
+  - from: st-petersburg
+    to: boston
+    left: "1987"
+    until: "1989"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-igor-butman]
+  - from: boston
+    to: new-york
+    left: "1989"
+    until: "1998"
+    certainty: about
+    kind: long stay
+    what: "Works with Lionel Hampton’s orchestra."
+    sources: [wp-igor-butman]
+  - from: new-york
+    to: moscow
+    left: "1998"
+    certainty: about
+    kind: home
+    what: "Runs a club, and starts a big band the next year."
+    sources: [wp-igor-butman]

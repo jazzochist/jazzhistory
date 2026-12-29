@@ -9,3 +9,11 @@ moves:
     why: Eubie Blake told him he would get nowhere if he stayed.
     check: hines-chicago
     sources: [psu-hines, ebsco-hines, wp-hines]
+  - from: chicago
+    to: kyiv
+    left: "1966-07"
+    until: "1966-08"
+    certainty: about
+    kind: tour
+    what: "Tours the Soviet Union for six weeks, but is kept out of Moscow and Leningrad."
+    sources: [time-hines]

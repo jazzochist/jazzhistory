@@ -1,0 +1,17 @@
+person: artemi-ayvazyan
+moves:
+  - from: tbilisi
+    to: moscow
+    left: "1924"
+    until: "1935"
+    certainty: about
+    kind: long stay
+    what: "Studies at the conservatory."
+    sources: [wp-artemi-ayvazyan]
+  - from: moscow
+    to: yerevan
+    left: "1935"
+    certainty: about
+    kind: home
+    what: "Goes to Armenia, and founds the state jazz orchestra in 1938."
+    sources: [wp-artemi-ayvazyan, evn-jazz]

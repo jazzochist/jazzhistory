@@ -36,6 +36,8 @@ async function build() {
   /** Works from the birthplace as written: "Copenhagen", "Nice, France". "Paris, Kentucky" is not France. */
   const bornIn = (person: Person, country: string) => {
     const [town, ...rest] = (person.data.born.place ?? '').split(',').map((s) => s.trim());
+    // "Savannah, Georgia" is the state. "Tbilisi, Georgia" is the country, because Tbilisi is a place in it here.
+    if (rest.at(-1) === 'Georgia') return country === (places.some((p) => p.data.country === 'Georgia' && p.data.name === town) ? 'Georgia' : BOX);
     if (country === BOX && STATES.test(person.data.born.place ?? '')) return true;
     if (rest.length) return rest.at(-1) === country;
     return town === country || places.some((p) => p.data.country === country && p.data.name === town);

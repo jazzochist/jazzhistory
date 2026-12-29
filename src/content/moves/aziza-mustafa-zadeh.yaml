@@ -1,0 +1,16 @@
+person: aziza-mustafa-zadeh
+moves:
+  - from: baku
+    to: washington
+    left: "1988"
+    until: "1988"
+    kind: tour
+    what: "Plays in the Thelonious Monk competition."
+    sources: [wp-aziza-mustafa-zadeh, azernews-aziza]
+  - from: baku
+    to: germany
+    left: "1990"
+    certainty: about
+    kind: home
+    what: "Settles in Mainz with her mother."
+    sources: [wp-aziza-mustafa-zadeh, azernews-aziza]

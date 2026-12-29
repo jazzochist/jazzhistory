@@ -1,0 +1,7 @@
+person: bohdan-vesolovsky
+moves:
+  - to: montreal
+    left: "1949"
+    kind: home
+    what: "Emigrates after the war, and works for Radio Canada International."
+    sources: [chraibi-lviv]

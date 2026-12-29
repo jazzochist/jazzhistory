@@ -1,0 +1,7 @@
+person: alexander-tsfasman
+moves:
+  - to: moscow
+    left: "1923"
+    kind: home
+    what: "Comes from Nizhny Novgorod to study, and has a jazz band by 1926."
+    sources: [wp-alexander-tsfasman, khiterer-jazz]

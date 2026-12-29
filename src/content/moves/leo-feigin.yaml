@@ -1,0 +1,9 @@
+person: leo-feigin
+moves:
+  - from: st-petersburg
+    to: london
+    left: "1973"
+    certainty: about
+    kind: home
+    what: "Emigrates after a hint from the KGB, and works for the BBC’s Russian Service."
+    sources: [mihaiu-feigin, weekly-feigin]

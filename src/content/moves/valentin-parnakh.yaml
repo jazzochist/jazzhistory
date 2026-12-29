@@ -1,0 +1,28 @@
+person: valentin-parnakh
+moves:
+  - from: st-petersburg
+    to: paris
+    left: "1916"
+    until: "1922"
+    kind: long stay
+    what: "Studies at the Sorbonne, and hears Louis Mitchell’s Jazz Kings in 1921."
+    sources: [wp-valentin-parnakh, ginzburg-foxtrot]
+  - from: paris
+    to: moscow
+    left: "1922"
+    kind: home
+    what: "Brings saxophones, mutes and scores, and starts a jazz band."
+    sources: [wp-valentin-parnakh, ginzburg-foxtrot]
+  - from: moscow
+    to: paris
+    left: "1925-10"
+    until: "1931"
+    kind: long stay
+    what: "Goes back, because no one in Moscow will publish his poems."
+    sources: [wp-valentin-parnakh]
+  - from: paris
+    to: moscow
+    left: "1931"
+    kind: home
+    what: "Returns, and works as a translator."
+    sources: [wp-valentin-parnakh]

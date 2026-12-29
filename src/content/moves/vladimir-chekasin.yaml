@@ -1,0 +1,7 @@
+person: vladimir-chekasin
+moves:
+  - to: vilnius
+    left: "1971"
+    kind: home
+    what: "Comes from Sverdlovsk to join Ganelin and Tarasov."
+    sources: [ljh-ganelin]

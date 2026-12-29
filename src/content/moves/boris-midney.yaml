@@ -1,0 +1,17 @@
+person: boris-midney
+moves:
+  - from: moscow
+    to: tokyo
+    left: "1964"
+    until: "1964"
+    certainty: about
+    kind: tour
+    what: "Visits Japan, and defects there."
+    sources: [wp-russian-jazz]
+  - from: tokyo
+    to: new-york
+    left: "1964"
+    kind: home
+    what: "Forms the Russian Jazz Quartet."
+    why: "His own reason was that art was censored and jazz was held down."
+    sources: [wp-russian-jazz]

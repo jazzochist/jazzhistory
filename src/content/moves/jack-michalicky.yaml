@@ -1,0 +1,8 @@
+person: jack-michalicky
+moves:
+  - from: paris
+    to: riga
+    left: "1931"
+    kind: home
+    what: "Comes back from his studies, and plays with the leading orchestras."
+    sources: [veitners-first]

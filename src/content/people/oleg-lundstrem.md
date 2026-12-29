@@ -19,6 +19,6 @@ In 1936 they went to [[places/shanghai|Shanghai]]. [@wp-oleg-lundstrem, russh-lu
 
 ## Home to a strange country
 
-In 1947 they moved to the Soviet Union. [@wp-oleg-lundstrem, woj-lundstrem] They were not allowed to live in Moscow, and settled in Kazan, where Lundstrem played the violin at the opera. [@wp-oleg-lundstrem, woj-lundstrem] In 1956, three years after Stalin’s death, they were called to Moscow and made a state orchestra. [@wp-oleg-lundstrem, woj-lundstrem] In 1994 Guinness listed it as the oldest jazz band in the world. [@wp-oleg-lundstrem] In 1991 they had played at a conference on Ellington in [[places/washington|Washington]]. [@woj-lundstrem]
+In 1947 they moved to the Soviet Union. [@wp-oleg-lundstrem, woj-lundstrem] They were not allowed to live in [[places/moscow|Moscow]], and settled in Kazan, where Lundstrem played the violin at the opera. [@wp-oleg-lundstrem, woj-lundstrem] In 1956, three years after Stalin’s death, they were called to Moscow and made a state orchestra. [@wp-oleg-lundstrem, woj-lundstrem] In 1994 Guinness listed it as the oldest jazz band in the world. [@wp-oleg-lundstrem] In 1991 they had played at a conference on Ellington in [[places/washington|Washington]]. [@woj-lundstrem]
 
 In 2002 he led a band at the restored Paramount. [@russh-lundstrem]

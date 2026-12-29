@@ -1,0 +1,23 @@
+person: michel-petrucciani
+moves:
+  - to: paris
+    left: "1977"
+    until: "1981"
+    certainty: about
+    kind: long stay
+    what: "Leaves home in the south at fifteen, and plays with Kenny Clarke."
+    sources: [wp-michel-petrucciani]
+  - from: paris
+    to: los-angeles
+    left: "1982"
+    until: "1984"
+    certainty: about
+    kind: long stay
+    what: "Finds Charles Lloyd in California, and tours with him."
+    sources: [wp-michel-petrucciani]
+  - from: los-angeles
+    to: new-york
+    left: "1984"
+    kind: home
+    what: "Settles there for the rest of his life."
+    sources: [wp-michel-petrucciani]

@@ -1,0 +1,17 @@
+person: leonid-utesov
+moves:
+  - from: odesa
+    to: st-petersburg
+    left: "1920"
+    until: "1945"
+    certainty: about
+    kind: home
+    what: "Moves to Leningrad in the 1920s, and starts his Tea-Jazz there in 1929."
+    sources: [wp-leonid-utesov, khiterer-jazz]
+  - from: st-petersburg
+    to: paris
+    left: "1928"
+    until: "1928"
+    kind: tour
+    what: "Sees American bands on the stage."
+    sources: [wp-leonid-utesov]

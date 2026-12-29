@@ -1,0 +1,9 @@
+person: leonid-yablonsky
+moves:
+  - from: lviv
+    to: toronto
+    left: "1942"
+    certainty: about
+    kind: home
+    what: "Leaves with his family, first for the Czech lands and in 1948 for Argentina. Canada comes later."
+    sources: [chraibi-lviv]
