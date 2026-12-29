@@ -1,0 +1,7 @@
+person: jorge-dalto
+moves:
+  - to: new-york
+    left: "1973"
+    kind: home
+    what: "Moves to New York, four years after he came to the United States."
+    sources: [boaz-dalto]

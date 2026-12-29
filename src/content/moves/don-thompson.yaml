@@ -1,0 +1,22 @@
+person: don-thompson
+moves:
+  - to: vancouver
+    left: "1960"
+    until: "1965"
+    kind: long stay
+    what: "Works as a bassist in Vancouver."
+    sources: [cen-thompson, wp-don-thompson]
+  - from: vancouver
+    to: san-francisco
+    left: "1965"
+    until: "1967"
+    certainty: about
+    kind: long stay
+    what: "Joins the band of John Handy."
+    sources: [cen-thompson, wp-don-thompson]
+  - from: vancouver
+    to: toronto
+    left: "1969"
+    kind: home
+    what: "Moves to Toronto."
+    sources: [cen-thompson, wp-don-thompson]

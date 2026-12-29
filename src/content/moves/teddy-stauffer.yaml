@@ -1,0 +1,23 @@
+person: teddy-stauffer
+moves:
+  - from: bern
+    to: berlin
+    left: "1936"
+    until: "1939"
+    certainty: about
+    kind: long stay
+    what: "Plays at the Delphi with the Original Teddies."
+    sources: [hls-stauffer, wp-teddy-stauffer]
+  - from: berlin
+    to: switzerland
+    left: "1939"
+    until: "1941"
+    kind: home
+    what: "Goes home when the war begins."
+    sources: [wp-teddy-stauffer]
+  - from: switzerland
+    to: mexico
+    left: "1942"
+    kind: home
+    what: "Settles in Acapulco, after a year in the United States."
+    sources: [hls-stauffer]

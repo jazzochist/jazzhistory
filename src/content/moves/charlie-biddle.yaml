@@ -1,0 +1,8 @@
+person: charlie-biddle
+moves:
+  - from: philadelphia
+    to: montreal
+    left: "1948"
+    kind: home
+    what: "Comes with a touring band, and stays for the rest of his life."
+    sources: [cen-biddle, wp-charlie-biddle]

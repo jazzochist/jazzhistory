@@ -1,0 +1,7 @@
+person: nelson-symonds
+moves:
+  - to: montreal
+    left: "1958"
+    kind: home
+    what: "Leaves the carnival, and settles in Montreal."
+    sources: [cen-nelson-symonds, wp-nelson-symonds]

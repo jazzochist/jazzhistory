@@ -1,0 +1,20 @@
+person: mynie-sutton
+moves:
+  - to: buffalo
+    left: "1924"
+    kind: long stay
+    what: "Works in dance bands in Buffalo, and later in Cleveland."
+    sources: [wp-mynie-sutton]
+  - from: cleveland
+    to: canada
+    left: "1931"
+    kind: home
+    what: "Comes back, and starts the Canadian Ambassadors."
+    sources: [wp-mynie-sutton]
+  - to: montreal
+    left: "1933"
+    until: "1941"
+    certainty: about
+    kind: long stay
+    what: "The Ambassadors make Montreal their base."
+    sources: [wp-mynie-sutton]

@@ -1,0 +1,8 @@
+person: enrique-villegas
+moves:
+  - from: buenos-aires
+    to: new-york
+    left: "1955"
+    kind: long stay
+    what: "Goes to record for Columbia."
+    sources: [fs-villegas, nacion-villegas]

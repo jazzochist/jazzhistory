@@ -1,0 +1,7 @@
+person: guido-basso
+moves:
+  - to: toronto
+    left: "1961"
+    kind: home
+    what: "Settles in Toronto instead of the United States, where he could have been drafted."
+    sources: [wp-guido-basso]

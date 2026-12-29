@@ -1,0 +1,15 @@
+person: john-norris
+moves:
+  - to: montreal
+    left: "1956"
+    until: "1957"
+    certainty: about
+    kind: long stay
+    what: "Comes from England, and runs a society for traditional jazz."
+    sources: [cen-norris]
+  - from: montreal
+    to: toronto
+    left: "1957"
+    kind: home
+    what: "Settles in Toronto, and founds Coda the next year."
+    sources: [cen-norris]

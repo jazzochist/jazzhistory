@@ -1,0 +1,15 @@
+person: carlos-franzetti
+moves:
+  - from: buenos-aires
+    to: mexico
+    left: "1970"
+    until: "1974"
+    kind: long stay
+    what: "Studies composition."
+    sources: [wp-carlos-franzetti]
+  - from: mexico
+    to: new-york
+    left: "1974"
+    kind: home
+    what: "Moves to the United States, and works in salsa bands."
+    sources: [wp-carlos-franzetti]

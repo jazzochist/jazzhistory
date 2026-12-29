@@ -1,0 +1,7 @@
+person: ed-bickert
+moves:
+  - to: toronto
+    left: "1952"
+    kind: home
+    what: "Moves from British Columbia to Toronto."
+    sources: [cen-bickert, wp-ed-bickert]

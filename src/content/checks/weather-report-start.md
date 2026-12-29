@@ -11,6 +11,6 @@ about: [joe-zawinul, wayne-shorter]
 checked: "2026-12-28"
 sources: [wp-weather-report, wp-jazz-fusion, st-joe-zawinul]
 ---
-[[people/joe-zawinul|Zawinul]] and [[people/wayne-shorter|Shorter]] had known each other since 1959, when both of them were with Maynard Ferguson. [@wp-weather-report] The band came together at the end of 1970 and its first record is from 1971, which is why both years turn up. [@wp-jazz-fusion, wp-weather-report, st-joe-zawinul]
+[[people/joe-zawinul|Zawinul]] and [[people/wayne-shorter|Shorter]] had known each other since 1959, when both of them were with [[people/maynard-ferguson|Maynard Ferguson]]. [@wp-weather-report] The band came together at the end of 1970 and its first record is from 1971, which is why both years turn up. [@wp-jazz-fusion, wp-weather-report, st-joe-zawinul]
 
 Who asked whom is a real argument. The bassist, Miroslav Vitous, has said that he and Shorter were the founders and that Zawinul came in after them. [@wp-weather-report] All three wrote music for it.

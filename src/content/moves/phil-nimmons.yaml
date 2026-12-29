@@ -1,0 +1,15 @@
+person: phil-nimmons
+moves:
+  - to: new-york
+    left: "1945"
+    until: "1947"
+    kind: long stay
+    what: "Studies the clarinet at Juilliard."
+    sources: [cen-nimmons]
+  - from: new-york
+    to: toronto
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Studies composition, and stays for good."
+    sources: [cen-nimmons, wp-phil-nimmons]

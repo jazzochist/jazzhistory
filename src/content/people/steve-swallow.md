@@ -15,7 +15,7 @@ ties:
 checks: [swallow-birth]
 sources: [st-steve-swallow, wp-steve-swallow, wp-john-scofield]
 ---
-Swallow grew up in Fair Lawn, New Jersey. [@st-steve-swallow, wp-steve-swallow] He played the piano and the trumpet, and changed to the bass at fourteen. [@st-steve-swallow, wp-steve-swallow] He was studying composition at Yale when he met Paul Bley and [[people/carla-bley|Carla Bley]]. He left in 1960, in a hurry, and moved to New York. [@st-steve-swallow, wp-steve-swallow]
+Swallow grew up in Fair Lawn, New Jersey. [@st-steve-swallow, wp-steve-swallow] He played the piano and the trumpet, and changed to the bass at fourteen. [@st-steve-swallow, wp-steve-swallow] He was studying composition at Yale when he met [[people/paul-bley|Paul Bley]] and [[people/carla-bley|Carla Bley]]. He left in 1960, in a hurry, and moved to New York. [@st-steve-swallow, wp-steve-swallow]
 
 With Paul Bley and [[people/jimmy-giuffre|Jimmy Giuffre]] he was in one of the quietest and freest groups of the time. [@wp-steve-swallow, st-steve-swallow] He was with [[people/art-farmer|Art Farmer]] and then with [[people/stan-getz|Stan Getz]]. [@st-steve-swallow, wp-steve-swallow] He joined the vibraphonist Gary Burton in the late 1960s and stayed for some twenty years. [@st-steve-swallow] At a trade fair with Burton he tried an electric bass. By the early 1970s he played nothing else. [@wp-steve-swallow]
 

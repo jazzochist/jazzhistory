@@ -1,0 +1,8 @@
+person: ranee-lee
+moves:
+  - from: new-york
+    to: montreal
+    left: "1970"
+    kind: home
+    what: "Moves to Montreal."
+    sources: [wp-ranee-lee]

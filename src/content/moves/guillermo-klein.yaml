@@ -1,0 +1,16 @@
+person: guillermo-klein
+moves:
+  - to: boston
+    left: "1993"
+    until: "1994"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-guillermo-klein]
+  - from: boston
+    to: new-york
+    left: "1994"
+    certainty: about
+    kind: long stay
+    what: "Plays regularly at Smalls."
+    sources: [wp-guillermo-klein]

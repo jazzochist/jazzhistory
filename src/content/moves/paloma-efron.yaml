@@ -1,0 +1,8 @@
+person: paloma-efron
+moves:
+  - from: buenos-aires
+    to: new-york
+    left: "1937"
+    kind: long stay
+    what: "Travels in the South, and studies African American culture at Columbia."
+    sources: [nacion-blackie]

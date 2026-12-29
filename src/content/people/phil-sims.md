@@ -9,7 +9,7 @@ active: [1985, 2016]
 checks: [its-time-tenor]
 sources: [jazzbuffalo-brass, discogs-its-time, blj-sims]
 ---
-In 1985 a number of musicians had come back to Buffalo from the road, from the big bands of [[people/woody-herman|Woody Herman]] and Maynard Ferguson and from the [[people/tommy-dorsey|Tommy Dorsey]] Orchestra. [@jazzbuffalo-brass] They wanted to go on playing that kind of music. So they formed a band of sixteen, the Buffalo Brass, with Sims to lead it and arrange for it. [@jazzbuffalo-brass]
+In 1985 a number of musicians had come back to Buffalo from the road, from the big bands of [[people/woody-herman|Woody Herman]] and [[people/maynard-ferguson|Maynard Ferguson]] and from the [[people/tommy-dorsey|Tommy Dorsey]] Orchestra. [@jazzbuffalo-brass] They wanted to go on playing that kind of music. So they formed a band of sixteen, the Buffalo Brass, with Sims to lead it and arrange for it. [@jazzbuffalo-brass]
 
 Their album, *It’s Time*, came out on Mark Records in 1988. [@discogs-its-time, jazzbuffalo-brass] It has six original pieces, and Sims’s way with four old ones, among them “Take the A Train” and “My Favorite Things”. [@jazzbuffalo-brass, discogs-its-time] We have not seen a full list of the players. [[checks/its-time-tenor|Who had the lead tenor chair]] is an open question.
 

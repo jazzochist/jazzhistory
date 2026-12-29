@@ -1,0 +1,20 @@
+person: diana-krall
+moves:
+  - to: boston
+    left: "1981"
+    until: "1983"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [cen-krall, wp-diana-krall]
+  - to: los-angeles
+    left: "1984"
+    certainty: about
+    kind: long stay
+    what: "Takes lessons and plays in Los Angeles."
+    sources: [cen-krall, wp-diana-krall]
+  - from: toronto
+    to: new-york
+    left: "1990"
+    kind: home
+    what: "Moves to New York."
+    sources: [cen-krall]

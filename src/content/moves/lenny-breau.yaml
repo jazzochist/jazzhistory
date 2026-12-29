@@ -1,0 +1,21 @@
+person: lenny-breau
+moves:
+  - to: winnipeg
+    left: "1957"
+    kind: home
+    what: "Moves with his parents, who have a radio show."
+    sources: [cen-breau, wp-lenny-breau]
+  - from: winnipeg
+    to: toronto
+    left: "1961"
+    until: "1962"
+    certainty: about
+    kind: long stay
+    what: "Plays in a trio, and goes with it to New York."
+    sources: [cen-breau, wp-lenny-breau]
+  - to: los-angeles
+    left: "1983"
+    until: "1984"
+    kind: home
+    what: "Settles in Los Angeles, after Maine, Nashville and New York."
+    sources: [wp-lenny-breau, cen-breau]

@@ -1,0 +1,12 @@
+person: werner-ludi
+moves:
+  - to: hamburg
+    left: "1958"
+    kind: long stay
+    what: "Goes to Germany to play."
+    sources: [wp-werner-ludi]
+  - to: switzerland
+    left: "1966"
+    kind: home
+    what: "Goes home, and stops playing for fifteen years."
+    sources: [wp-werner-ludi]

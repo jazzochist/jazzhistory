@@ -1,0 +1,8 @@
+person: flavio-ambrosetti
+moves:
+  - from: lugano
+    to: paris
+    left: "1949"
+    kind: tour
+    what: "Plays at the Paris festival, and meets Charlie Parker."
+    sources: [hls-ambrosetti]
