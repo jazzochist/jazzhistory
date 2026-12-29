@@ -1,0 +1,9 @@
+person: odean-pope
+moves:
+  - from: ninety-six
+    to: philadelphia
+    left: "1948"
+    certainty: about
+    kind: home
+    what: "Comes north with his family at about ten."
+    sources: [wp-odean-pope, wrti-pope]

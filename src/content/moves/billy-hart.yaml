@@ -1,0 +1,8 @@
+person: billy-hart
+moves:
+  - from: washington
+    to: new-york
+    left: "1968"
+    kind: home
+    what: "Moves after the death of Wes Montgomery, his bandleader."
+    sources: [wp-billy-hart]

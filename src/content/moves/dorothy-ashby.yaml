@@ -1,0 +1,9 @@
+person: dorothy-ashby
+moves:
+  - from: detroit
+    to: los-angeles
+    left: "1969"
+    certainty: about
+    kind: home
+    what: "Moves west at the end of the 1960s, and becomes a studio musician."
+    sources: [bp-ashby]

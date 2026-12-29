@@ -1,0 +1,16 @@
+person: shirley-horn
+moves:
+  - from: washington
+    to: new-york
+    left: "1960"
+    certainty: about
+    kind: tour
+    what: "Makes her first album, and opens for Miles Davis at the Village Vanguard."
+    sources: [wp-shirley-horn, nea-shirley-horn]
+  - from: washington
+    to: st-louis
+    left: "1961"
+    until: "1961"
+    kind: tour
+    what: "Records a live album in Gaslight Square."
+    sources: [wp-shirley-horn]

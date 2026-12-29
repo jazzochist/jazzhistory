@@ -1,0 +1,14 @@
+person: todd-barkan
+moves:
+  - from: columbus
+    to: san-francisco
+    left: "1968"
+    kind: home
+    what: "Comes west after college."
+    sources: [nea-todd-barkan]
+  - from: san-francisco
+    to: new-york
+    left: "1983"
+    kind: home
+    what: "Leaves after his club has closed."
+    sources: [nea-todd-barkan]

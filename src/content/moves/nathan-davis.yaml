@@ -1,0 +1,23 @@
+person: nathan-davis
+moves:
+  - from: kansas-city
+    to: berlin
+    left: "1960"
+    until: "1962"
+    certainty: about
+    kind: service
+    what: "Plays in an Army band."
+    sources: [utimes-davis]
+  - from: berlin
+    to: paris
+    left: "1962"
+    until: "1969"
+    kind: home
+    what: "Settles in Paris after the Army."
+    sources: [wp-nathan-davis, utimes-davis]
+  - from: paris
+    to: pittsburgh
+    left: "1969"
+    kind: home
+    what: "Comes home to start a jazz program at the University of Pittsburgh."
+    sources: [wp-nathan-davis, utimes-davis]

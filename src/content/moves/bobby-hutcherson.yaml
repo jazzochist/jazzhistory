@@ -1,0 +1,18 @@
+person: bobby-hutcherson
+moves:
+  - from: los-angeles
+    to: new-york
+    left: "1962"
+    until: "1967"
+    certainty: about
+    kind: home
+    what: "Comes east with a band, and stays to drive a taxi and play."
+    sources: [wp-bobby-hutcherson]
+  - from: new-york
+    to: san-francisco
+    left: "1967"
+    certainty: about
+    kind: home
+    what: "Goes home to California. He settles in Montara, down the coast from San Francisco."
+    why: "He had lost the card that let him work in New York clubs."
+    sources: [wp-bobby-hutcherson, nea-bobby-hutcherson]

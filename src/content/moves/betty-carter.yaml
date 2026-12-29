@@ -1,0 +1,15 @@
+person: betty-carter
+moves:
+  - from: detroit
+    to: new-york
+    left: "1951"
+    kind: home
+    what: "Settles in New York after leaving Lionel Hampton’s band."
+    sources: [wp-betty-carter]
+  - from: new-york
+    to: japan
+    left: "1963"
+    until: "1963"
+    kind: tour
+    what: "Tours with Sonny Rollins."
+    sources: [wp-betty-carter]

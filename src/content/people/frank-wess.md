@@ -18,4 +18,4 @@ He was in an Army band from 1941. It was sent to Africa, and played for the sing
 
 ## Basie
 
-[[people/count-basie|Count Basie]] kept calling him, and in 1953 he gave in. [@st-frank-wess, wp-frank-wess] He stayed until 1964. [@st-frank-wess] His flute was a new color in the band, set off by Neal Hefti's arrangements. [@st-frank-wess] He and the other tenor player, Frank Foster, had a showpiece called "Two Franks". [@wp-frank-wess] He played later with Clark Terry and with [[people/toshiko-akiyoshi|Toshiko Akiyoshi]]'s orchestra, and was made a Jazz Master in 2007. [@st-frank-wess]
+[[people/count-basie|Count Basie]] kept calling him, and in 1953 he gave in. [@st-frank-wess, wp-frank-wess] He stayed until 1964. [@st-frank-wess] His flute was a new color in the band, set off by Neal Hefti's arrangements. [@st-frank-wess] He and the other tenor player, Frank Foster, had a showpiece called "Two Franks". [@wp-frank-wess] He played later with [[people/clark-terry|Clark Terry]] and with [[people/toshiko-akiyoshi|Toshiko Akiyoshi]]'s orchestra, and was made a Jazz Master in 2007. [@st-frank-wess]

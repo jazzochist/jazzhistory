@@ -14,7 +14,7 @@ ties:
 checks: [hodges-ellington]
 sources: [wp-johnny-hodges, cm-hodges]
 ---
-Hodges grew up in Boston, near the saxophonist Harry Carney. [@wp-johnny-hodges] He admired [[people/sidney-bechet|Sidney Bechet]], who gave him lessons and worked with him in New York. [@cm-hodges, wp-johnny-hodges] He also played for [[people/luckey-roberts|Luckey Roberts]] and [[people/chick-webb|Chick Webb]]. [@wp-johnny-hodges]
+Hodges grew up in Boston, near the saxophonist [[people/harry-carney|Harry Carney]]. [@wp-johnny-hodges] He admired [[people/sidney-bechet|Sidney Bechet]], who gave him lessons and worked with him in New York. [@cm-hodges, wp-johnny-hodges] He also played for [[people/luckey-roberts|Luckey Roberts]] and [[people/chick-webb|Chick Webb]]. [@wp-johnny-hodges]
 
 He joined [[people/duke-ellington|Duke Ellington]] in 1928, on the advice of [[people/barney-bigard|Barney Bigard]]. [@wp-johnny-hodges] For the next forty years Ellington and [[people/billy-strayhorn|Billy Strayhorn]] wrote for his sound. He could bend a note up from nowhere until it hurt. He stopped playing the soprano saxophone in 1940. [@wp-johnny-hodges]
 

@@ -1,0 +1,9 @@
+person: clark-terry
+moves:
+  - from: st-louis
+    to: new-york
+    left: "1960"
+    certainty: about
+    kind: home
+    what: "Settles in New York to work for NBC, after twelve years on the road with Basie, Ellington and Quincy Jones."
+    sources: [wp-clark-terry, nea-clark-terry]
