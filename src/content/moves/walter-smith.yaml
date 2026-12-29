@@ -1,0 +1,7 @@
+person: walter-smith
+moves:
+  - to: auckland
+    left: "1918"
+    kind: home
+    what: "Teaches music, and by 1927 leads a jazz band."
+    sources: [colonna-smith, bourke-teara]

@@ -2,7 +2,7 @@
 name: Caracas
 kind: city
 country: Venezuela
-continent: North America
+continent: South America
 line: "A jazz band from Santo Domingo came for a season and stayed for fifty years."
 sources: [diariolibre-acosta, wp-billo-frometa, wbgo-paz]
 ---

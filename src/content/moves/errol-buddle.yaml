@@ -1,0 +1,27 @@
+person: errol-buddle
+moves:
+  - from: adelaide
+    to: melbourne
+    left: "1946"
+    kind: home
+    what: "Plays on the radio."
+    sources: [wp-errol-buddle]
+  - from: melbourne
+    to: sydney
+    left: "1949"
+    certainty: about
+    kind: home
+    what: "Plays in Jack Brokensha’s quartet."
+    sources: [shand-buddle, wp-errol-buddle]
+  - from: sydney
+    to: windsor-ontario
+    left: "1952"
+    kind: home
+    what: "Plays the bassoon in the Windsor Symphony Orchestra, and jazz across the river in Detroit."
+    sources: [wp-errol-buddle, shand-buddle]
+  - from: windsor-ontario
+    to: sydney
+    left: "1958"
+    kind: home
+    what: "Tours Australia with the quartet, which then breaks up."
+    sources: [wp-errol-buddle, wp-ajq, shand-buddle]

@@ -1,0 +1,8 @@
+person: andrea-keller
+moves:
+  - from: sydney
+    to: melbourne
+    left: "1993"
+    kind: home
+    what: "Studies at the Victorian College of the Arts."
+    sources: [wp-andrea-keller]

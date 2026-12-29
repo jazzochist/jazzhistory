@@ -1,0 +1,16 @@
+person: tony-buck
+moves:
+  - from: sydney
+    to: amsterdam
+    left: "1992"
+    certainty: about
+    kind: home
+    what: "Moves to Europe."
+    sources: [wp-tony-buck]
+  - from: amsterdam
+    to: berlin
+    left: "1995"
+    certainty: about
+    kind: home
+    what: "Moves on to Berlin. The year is our estimate."
+    sources: [wp-tony-buck]

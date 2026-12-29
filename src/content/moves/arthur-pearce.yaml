@@ -1,0 +1,9 @@
+person: arthur-pearce
+moves:
+  - from: wellington
+    to: sydney
+    left: "1938"
+    until: "1939"
+    kind: long stay
+    what: "Lives in Sydney for a year."
+    sources: [bourke-pearce]

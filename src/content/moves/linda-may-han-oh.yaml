@@ -1,0 +1,16 @@
+person: linda-may-han-oh
+moves:
+  - from: perth
+    to: new-york
+    left: "2008"
+    certainty: about
+    kind: home
+    what: "Studies at the Manhattan School of Music."
+    sources: [wp-linda-may-han-oh]
+  - from: new-york
+    to: boston
+    left: "2022"
+    certainty: about
+    kind: home
+    what: "Teaches at Berklee. She was living in Boston by 2024."
+    sources: [wp-linda-may-han-oh]

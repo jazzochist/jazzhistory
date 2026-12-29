@@ -2,7 +2,7 @@
 name: Glasgow
 kind: city
 country: United Kingdom
-continent: North America
+continent: Europe
 line: "Coleridge Goode came to build things, and heard Count Basie."
 sources: [wp-coleridge-goode]
 ---

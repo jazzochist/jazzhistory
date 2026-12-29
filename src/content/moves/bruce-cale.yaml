@@ -1,0 +1,33 @@
+person: bruce-cale
+moves:
+  - to: sydney
+    left: "1958"
+    kind: home
+    what: "Begins to work as a musician."
+    sources: [wp-bruce-cale]
+  - from: sydney
+    to: london
+    left: "1965"
+    certainty: about
+    kind: long stay
+    what: "Plays with Tubby Hayes and John Stevens."
+    sources: [wp-bruce-cale]
+  - from: london
+    to: boston
+    left: "1966"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [wp-bruce-cale]
+  - from: boston
+    to: los-angeles
+    left: "1974"
+    certainty: about
+    kind: long stay
+    what: "Writes for the Los Angeles Philharmonic. We do not know when he came to the city."
+    sources: [wp-bruce-cale]
+  - from: los-angeles
+    to: sydney
+    left: "1977"
+    kind: home
+    what: "Goes home."
+    sources: [wp-bruce-cale]

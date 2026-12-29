@@ -1,0 +1,17 @@
+person: nathan-haines
+moves:
+  - from: auckland
+    to: new-york
+    left: "1991"
+    until: "1992"
+    certainty: about
+    kind: long stay
+    what: "Studies with George Coleman and Joe Lovano."
+    sources: [reid-haines, wp-nathan-haines]
+  - from: auckland
+    to: london
+    left: "1995"
+    certainty: about
+    kind: long stay
+    what: "Records for dance labels."
+    sources: [wp-nathan-haines, reid-haines]

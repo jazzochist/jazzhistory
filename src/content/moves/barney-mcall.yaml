@@ -1,0 +1,9 @@
+person: barney-mcall
+moves:
+  - from: melbourne
+    to: new-york
+    left: "1997"
+    certainty: about
+    kind: home
+    what: "Joins Gary Bartz."
+    sources: [wp-barney-mcall]

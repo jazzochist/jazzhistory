@@ -1,0 +1,29 @@
+person: jack-brokensha
+moves:
+  - from: adelaide
+    to: melbourne
+    left: "1947"
+    until: "1948"
+    kind: long stay
+    what: "Leads a band."
+    sources: [wp-jack-brokensha]
+  - from: melbourne
+    to: sydney
+    left: "1949"
+    until: "1950"
+    kind: long stay
+    what: "Leads a quartet."
+    sources: [wp-jack-brokensha, shand-buddle]
+  - from: adelaide
+    to: windsor-ontario
+    left: "1953"
+    kind: home
+    what: "Goes to Canada with Bryce Rohde."
+    sources: [wp-jack-brokensha, mcleod-rohde]
+  - from: windsor-ontario
+    to: detroit
+    left: "1958"
+    certainty: about
+    kind: home
+    what: "Settles in Detroit after the quartet breaks up, and works for Motown."
+    sources: [wp-jack-brokensha]

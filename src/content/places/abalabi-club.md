@@ -3,7 +3,7 @@ name: Abalabi Club
 kind: venue
 in: london
 country: United Kingdom
-continent: North America
+continent: Europe
 line: "A Nigerian nightclub in Berwick Street, Soho. Jazz musicians were regulars."
 sources: [may-campbell, wp-ambrose-campbell]
 ---

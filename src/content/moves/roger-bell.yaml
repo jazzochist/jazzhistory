@@ -1,0 +1,26 @@
+person: roger-bell
+moves:
+  - from: melbourne
+    to: prague
+    left: "1947"
+    until: "1947"
+    certainty: about
+    kind: tour
+    what: "Plays at the World Youth Festival with his brother’s band."
+    sources: [marginson-bell, wp-graeme-bell]
+  - from: prague
+    to: london
+    left: "1948"
+    until: "1948"
+    certainty: about
+    kind: long stay
+    what: "The band plays for dancers in London."
+    sources: [wp-graeme-bell, mitchell-bell]
+  - from: melbourne
+    to: london
+    left: "1950"
+    until: "1952"
+    certainty: about
+    kind: tour
+    what: "The second tour of Europe."
+    sources: [marginson-bell, wp-graeme-bell]

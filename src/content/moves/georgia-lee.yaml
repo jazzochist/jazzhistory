@@ -1,0 +1,17 @@
+person: georgia-lee
+moves:
+  - from: cairns
+    to: sydney
+    left: "1945"
+    certainty: about
+    kind: home
+    what: "Goes south after the war and takes the name Georgia Lee."
+    sources: [aww-lee, wp-georgia-lee]
+  - from: sydney
+    to: london
+    left: "1953"
+    until: "1956"
+    certainty: about
+    kind: long stay
+    what: "Sings with Geraldo’s orchestra."
+    sources: [wp-georgia-lee, aww-lee]

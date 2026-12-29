@@ -1,0 +1,22 @@
+person: frank-coughlan
+moves:
+  - to: sydney
+    left: "1922"
+    kind: home
+    what: "Moves to the city with his family."
+    sources: [bisset-coughlan, wp-frank-coughlan]
+  - from: sydney
+    to: london
+    left: "1928-12"
+    until: "1930"
+    certainty: about
+    kind: long stay
+    what: "Plays for Jack Hylton and Fred Elizalde."
+    sources: [bisset-coughlan, wp-frank-coughlan]
+  - from: london
+    to: sydney
+    left: "1930"
+    certainty: about
+    kind: home
+    what: "Comes home when the Depression cuts the work."
+    sources: [wp-frank-coughlan]

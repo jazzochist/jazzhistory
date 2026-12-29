@@ -1,0 +1,21 @@
+person: roger-frampton
+moves:
+  - to: adelaide
+    left: "1966-12"
+    kind: home
+    what: "Moves from England with his family."
+    sources: [johnson-frampton, wp-roger-frampton]
+  - from: adelaide
+    to: sydney
+    left: "1968"
+    kind: home
+    what: "Moves to Sydney."
+    sources: [johnson-frampton]
+  - from: sydney
+    to: moscow
+    left: "1989"
+    until: "1989"
+    certainty: about
+    kind: tour
+    what: "Tours the Soviet Union with the Engine Room."
+    sources: [myers-pochee, johnson-frampton]

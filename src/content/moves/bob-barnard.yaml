@@ -1,0 +1,15 @@
+person: bob-barnard
+moves:
+  - from: melbourne
+    to: sydney
+    left: "1957"
+    until: "1958"
+    kind: long stay
+    what: "Joins Ray Price’s band."
+    sources: [myers-barnard, wp-bob-barnard]
+  - from: melbourne
+    to: sydney
+    left: "1962"
+    kind: home
+    what: "Joins Graeme Bell’s All Stars."
+    sources: [myers-barnard, wp-bob-barnard]

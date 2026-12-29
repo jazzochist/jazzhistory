@@ -1,0 +1,8 @@
+person: epi-shalfoon
+moves:
+  - to: auckland
+    left: "1935"
+    certainty: about
+    kind: home
+    what: "Comes from Rotorua, and begins eighteen years of Saturday nights."
+    sources: [shalfoon-dnzb, reid-crystal]

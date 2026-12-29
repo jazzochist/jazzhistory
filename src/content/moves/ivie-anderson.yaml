@@ -14,6 +14,13 @@ moves:
     what: "Works at the Cotton Club."
     sources: [wp-ivie-anderson, ency-anderson]
   - from: los-angeles
+    to: sydney
+    left: "1928-01"
+    until: "1928-03"
+    kind: tour
+    what: "Sings with Sonny Clay’s band in Sydney and Melbourne."
+    sources: [myrtle-harlem, wsws-harlem]
+  - from: los-angeles
     to: chicago
     left: "1930"
     until: "1931-02"

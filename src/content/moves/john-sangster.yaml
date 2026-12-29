@@ -1,0 +1,43 @@
+person: john-sangster
+moves:
+  - from: melbourne
+    to: london
+    left: "1950-10"
+    until: "1952-04"
+    kind: tour
+    what: "Drums for Graeme Bell in Britain and Germany."
+    sources: [johnson-sangster, wp-john-sangster]
+  - from: melbourne
+    to: brisbane
+    left: "1955"
+    until: "1957"
+    certainty: about
+    kind: long stay
+    what: "Begins to play the vibraphone."
+    sources: [johnson-sangster]
+  - from: brisbane
+    to: sydney
+    left: "1957-02"
+    kind: home
+    what: "Comes with Graeme Bell for a job in a hotel."
+    sources: [johnson-sangster]
+  - from: sydney
+    to: montreal
+    left: "1967"
+    until: "1967"
+    kind: tour
+    what: "Plays at the world’s fair with Don Burrows."
+    sources: [wp-john-sangster]
+  - from: sydney
+    to: osaka
+    left: "1970"
+    until: "1970"
+    kind: tour
+    what: "Plays at the world’s fair with Don Burrows."
+    sources: [wp-john-sangster]
+  - from: sydney
+    to: brisbane
+    left: "1992"
+    kind: home
+    what: "Moves back to Queensland."
+    sources: [johnson-sangster]

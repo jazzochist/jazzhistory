@@ -1,0 +1,9 @@
+person: dale-barlow
+moves:
+  - from: sydney
+    to: new-york
+    left: "1983"
+    certainty: about
+    kind: long stay
+    what: "Studies, and plays with Cedar Walton and Art Blakey."
+    sources: [wp-dale-barlow]

@@ -1,0 +1,16 @@
+person: mark-simmonds
+moves:
+  - from: christchurch
+    to: sydney
+    left: "1966"
+    certainty: about
+    kind: home
+    what: "His family settles in Sydney."
+    sources: [myers-simmonds, wp-mark-simmonds]
+  - from: sydney
+    to: new-york
+    left: "1980"
+    until: "1980"
+    kind: long stay
+    what: "Studies on a grant."
+    sources: [myers-simmonds]

@@ -1,0 +1,21 @@
+person: alan-broadbent
+moves:
+  - from: auckland
+    to: boston
+    left: "1965"
+    certainty: disputed
+    kind: long stay
+    what: "Studies at Berklee on a scholarship."
+    sources: [dix-broadbent, wp-alan-broadbent]
+  - from: boston
+    to: los-angeles
+    left: "1972"
+    kind: home
+    what: "Settles in California after three years with Woody Herman."
+    sources: [dix-broadbent]
+  - from: los-angeles
+    to: new-york
+    left: "2011"
+    kind: home
+    what: "Moves to New York."
+    sources: [dix-broadbent]
