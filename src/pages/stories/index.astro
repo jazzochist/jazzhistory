@@ -3,12 +3,23 @@ import Base from '../../layouts/Base.astro';
 import EraSleeves from '../../components/EraSleeves.astro';
 import { knowledge } from '../../lib/content';
 const { stories, ideas } = await knowledge();
+const long = stories.filter((s) => s.data.long);
+const short = stories.filter((s) => !s.data.long);
 ---
 <Base title="Stories" description="Longer pieces on early jazz, each with its sources.">
   <div class="hero red"><h1>Stories</h1><p>Longer pieces that tie the people, the places and the records together.</p></div>
+  {long.length > 0 && (
+    <section class="band sky">
+      <h2>Long reads</h2>
+      <ul class="lines">
+        {long.map(({ id, data }) => <li><a class="line" href={`/stories/${id}/`}><b>{data.title}</b><span>{data.line} {data.years}.</span></a></li>)}
+      </ul>
+    </section>
+  )}
   <section class="band white">
+    <h2>Shorter stories</h2>
     <ul class="lines">
-      {stories.map(({ id, data }) => <li><a class="line" href={`/stories/${id}/`}><b>{data.title}</b><span>{data.line} {data.years}.</span></a></li>)}
+      {short.map(({ id, data }) => <li><a class="line" href={`/stories/${id}/`}><b>{data.title}</b><span>{data.line} {data.years}.</span></a></li>)}
     </ul>
   </section>
   <section class="band"><h2>The eras they belong to</h2><EraSleeves /></section>

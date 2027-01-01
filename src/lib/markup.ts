@@ -55,6 +55,23 @@ export const uncitedParagraphs = (body: string): string[] =>
 export const italics = (line: string): string =>
   line.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\*([^*]+)\*/g, '<em>$1</em>');
 
+const PART = /^## (.+)$/gm;
+const slug = (title: string) => title.toLowerCase().replace(/['\u2019]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+/** The parts of a long text, for a list of contents. */
+export const partsOf = (body: string): { id: string; title: string }[] =>
+  [...body.matchAll(PART)].map((m) => ({ id: slug(m[1]), title: smarten(m[1]) }));
+
+/** Gives each part an address of its own. */
+export const withAnchors = (html: string, parts: { id: string }[]): string => {
+  let n = 0;
+  return html.replace(/<h2>/g, () => `<h2 id="${parts[n++].id}">`);
+};
+
+/** Minutes to read a text, at 220 words a minute. */
+export const minutesToRead = (body: string): number =>
+  Math.max(1, Math.round(body.replace(CITE, '').replace(LINK, '$3').split(/\s+/).filter(Boolean).length / 220));
+
 /** Entry text to HTML: `[@source-id]` becomes a numbered note, `[[people/king-oliver|Oliver]]` a link. */
 export function renderBody(body: string, references: References): string {
   const text = smarten(body)
