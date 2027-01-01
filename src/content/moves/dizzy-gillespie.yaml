@@ -41,3 +41,11 @@ moves:
     kind: tour
     what: "Plays in the days of a riot, and is carried through the streets."
     sources: [catalano-dizzy, mueller-dizzy]
+  - from: athens
+    to: belgrade
+    left: "1956-05"
+    until: "1956-05"
+    certainty: about
+    kind: tour
+    what: "Gives two concerts, and takes his band to a jam session."
+    sources: [cord-simic, jaksic-simic]

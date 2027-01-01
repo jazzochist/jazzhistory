@@ -15,7 +15,7 @@ sources: [wp-kurt-edelhagen, jl-edelhagen, rjr-berendt, wp-joachim-ernst-berendt
 ---
 Edelhagen studied conducting in Essen. [@wp-kurt-edelhagen] After the war he had a big band that played for the American forces' radio in Frankfurt. He took it to the station in Nuremberg in 1949 and to Baden-Baden in 1952. [@jl-edelhagen, wp-kurt-edelhagen] The man in charge of jazz there was [[people/joachim-ernst-berendt|Joachim-Ernst Berendt]]. [@rjr-berendt, wp-joachim-ernst-berendt]
 
-In April 1957 the West German Radio in [[places/cologne|Cologne]] got him away. [@jl-edelhagen, rjr-berendt] He made up a new band of players from all over Europe. The trumpeter Dusko Goykovich came from Yugoslavia, and later the trombonist Jiggs Whigham came from America. [@wp-kurt-edelhagen, jl-edelhagen]
+In April 1957 the West German Radio in [[places/cologne|Cologne]] got him away. [@jl-edelhagen, rjr-berendt] He made up a new band of players from all over Europe. The trumpeter [[people/dusko-gojkovic|Dusko Goykovich]] came from Yugoslavia, and later the trombonist Jiggs Whigham came from America. [@wp-kurt-edelhagen, jl-edelhagen]
 
 In 1958 the music college in Cologne started a jazz course and gave it to him. [@wp-kurt-edelhagen] [[people/manfred-schoof|Manfred Schoof]] was one of his students. [@wp-kurt-edelhagen, wp-manfred-schoof] So it was a big band leader who trained a part of the free jazz generation.
 

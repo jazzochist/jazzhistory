@@ -1,0 +1,16 @@
+person: lea-ivanova
+moves:
+  - from: istanbul
+    to: sofia
+    left: "1940"
+    certainty: about
+    kind: home
+    what: "Comes to study art, and joins a swing band."
+    sources: [wp-lea-ivanova]
+  - from: sofia
+    to: belgrade
+    left: "1960"
+    until: "1960"
+    kind: tour
+    what: "Sings there in the days when Quincy Jones and his band are in town."
+    sources: [wp-lea-ivanova]

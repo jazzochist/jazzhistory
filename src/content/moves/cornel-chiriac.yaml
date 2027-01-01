@@ -1,0 +1,8 @@
+person: cornel-chiriac
+moves:
+  - from: bucharest
+    to: munich
+    left: "1969"
+    kind: home
+    what: "Leaves by way of a refugee camp in Austria, and works for Radio Free Europe."
+    sources: [wp-cornel-chiriac, tomiuc-chiriac]

@@ -1,0 +1,16 @@
+person: toni-kitanovski
+moves:
+  - from: skopje
+    to: boston
+    left: "1990"
+    until: "1997"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee, and leads groups of his own."
+    sources: [wp-toni-kitanovski]
+  - from: boston
+    to: skopje
+    left: "1997"
+    kind: home
+    what: "Comes home and forms the band Luna."
+    sources: [wp-toni-kitanovski]

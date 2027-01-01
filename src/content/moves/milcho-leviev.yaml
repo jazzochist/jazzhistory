@@ -1,0 +1,37 @@
+person: milcho-leviev
+moves:
+  - from: sofia
+    to: montreux
+    left: "1967"
+    until: "1967"
+    kind: tour
+    what: "Wins the critics’ prize with Jazz Focus ’65."
+    sources: [paice-leviev, bnr-shterev]
+  - from: sofia
+    to: germany
+    left: "1970"
+    until: "1970"
+    certainty: about
+    kind: long stay
+    what: "Leaves Bulgaria by train."
+    sources: [marcus-leviev]
+  - from: germany
+    to: los-angeles
+    left: "1970"
+    certainty: about
+    kind: home
+    what: "Joins the orchestra of Don Ellis."
+    sources: [marcus-leviev, wp-milcho-leviev, paice-leviev]
+  - from: los-angeles
+    to: london
+    left: "1980"
+    until: "1980"
+    kind: tour
+    what: "Records with Art Pepper at Ronnie Scott’s."
+    sources: [paice-leviev]
+  - from: los-angeles
+    to: thessaloniki
+    left: "2010"
+    kind: home
+    what: "Moves to Greece."
+    sources: [marcus-leviev, paice-leviev]

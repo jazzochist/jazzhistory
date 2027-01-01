@@ -1,0 +1,17 @@
+person: anca-parghel
+moves:
+  - from: bucharest
+    to: brussels
+    left: "1997"
+    until: "2005"
+    certainty: about
+    kind: long stay
+    what: "Teaches at the Royal Conservatory."
+    sources: [wp-anca-parghel]
+  - from: brussels
+    to: bucharest
+    left: "2005"
+    certainty: about
+    kind: home
+    what: "Goes home to Romania."
+    sources: [wp-anca-parghel]

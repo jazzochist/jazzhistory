@@ -1,0 +1,16 @@
+person: aura-urziceanu
+moves:
+  - from: bucharest
+    to: new-york
+    left: "1972"
+    until: "1972"
+    kind: tour
+    what: "Sings with Duke Ellington at Carnegie Hall."
+    sources: [hotnews-aura, rusu-romania]
+  - from: bucharest
+    to: toronto
+    left: "1972"
+    certainty: about
+    kind: long stay
+    what: "Lives in Canada, and makes records in Toronto."
+    sources: [paice-romania, wp-aura-urziceanu]

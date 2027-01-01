@@ -1,0 +1,16 @@
+person: mladen-gutesa
+moves:
+  - from: belgrade
+    to: frankfurt
+    left: "1953"
+    kind: home
+    what: "Leaves Yugoslavia, and plays in American officers’ clubs."
+    sources: [wp-mladen-gutesa]
+  - from: frankfurt
+    to: bern
+    left: "1986"
+    until: "1988"
+    certainty: about
+    kind: long stay
+    what: "Teaches at the Swiss Jazz School."
+    sources: [wp-mladen-gutesa]

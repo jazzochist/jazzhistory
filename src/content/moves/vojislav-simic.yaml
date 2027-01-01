@@ -1,0 +1,10 @@
+person: vojislav-simic
+moves:
+  - from: belgrade
+    to: moscow
+    left: "1961"
+    until: "1961"
+    certainty: about
+    kind: tour
+    what: "Takes the orchestra to the Soviet Union, with a blues for the cosmonaut Titov."
+    sources: [jaksic-simic]

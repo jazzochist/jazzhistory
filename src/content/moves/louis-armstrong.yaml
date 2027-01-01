@@ -67,6 +67,13 @@ moves:
     what: "Gives six concerts at the Teatro Astor, and goes on to Brazil."
     sources: [peralta-armstrong]
   - from: new-york
+    to: ljubljana
+    left: "1959-03-31"
+    until: "1959-04-01"
+    kind: tour
+    what: "Comes from Zagreb by car, because of fog, and begins after one in the morning."
+    sources: [bartolj-armstrong]
+  - from: new-york
     to: beirut
     left: "1959-04-06"
     until: "1959-04-09"
@@ -103,6 +110,14 @@ moves:
     kind: tour
     what: "Gives one concert, and visits the Sphinx."
     sources: [lahm-sphinx, scenenoise-armstrong]
+  - from: prague
+    to: bucharest
+    left: "1965"
+    until: "1965"
+    certainty: about
+    kind: tour
+    what: "Plays in Romania on his tour of Eastern Europe."
+    sources: [rri-armstrong]
   - from: new-york
     to: prague
     left: "1965-03"

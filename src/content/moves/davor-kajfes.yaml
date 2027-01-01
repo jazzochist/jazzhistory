@@ -1,0 +1,8 @@
+person: davor-kajfes
+moves:
+  - from: zagreb
+    to: stockholm
+    left: "1967"
+    kind: home
+    what: "Moves to Sweden, and teaches at the college of dance."
+    sources: [jazzhr-kajfes]

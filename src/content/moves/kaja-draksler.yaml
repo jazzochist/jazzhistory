@@ -1,0 +1,10 @@
+person: kaja-draksler
+moves:
+  - from: ljubljana
+    to: amsterdam
+    left: "2009"
+    until: "2013"
+    certainty: about
+    kind: long stay
+    what: "Studies composition, after jazz piano in Groningen."
+    sources: [wp-kaja-draksler]

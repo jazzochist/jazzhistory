@@ -49,6 +49,14 @@ moves:
     what: "Records the music for the film Ascenseur pour l'échafaud."
     sources: [wp-miles-davis]
   - from: new-york
+    to: belgrade
+    left: "1971-11"
+    until: "1971-11"
+    certainty: about
+    kind: tour
+    what: "Plays at the first Belgrade Jazz Festival."
+    sources: [bjf-history]
+  - from: new-york
     to: cascais
     left: "1971-11-20"
     until: "1971-11-20"
