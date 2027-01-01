@@ -1,4 +1,4 @@
-# Builds the site and publishes it at storyville.briantervo.com each time something is merged into main.
+# Builds the site and publishes it at jazzhistory.briantervo.com each time something is merged into main.
 # If a test or the build fails, nothing is published and the last good version stays up.
 name: Publish
 

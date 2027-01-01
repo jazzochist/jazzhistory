@@ -13,4 +13,4 @@ sources: [vacca-wein, wp-storyville-club, ipm-storyville]
 
 A radio wire ran out of it. [[people/nat-hentoff|Nat Hentoff]] was the announcer, and he said that it was like sitting at home with a pair of earphones. [@wp-storyville-club] [[people/charlie-parker|Charlie Parker]], [[people/billie-holiday|Billie Holiday]], [[people/stan-getz|Stan Getz]] and [[people/lee-konitz|Lee Konitz]] can all be heard on records made here. [@ipm-storyville]
 
-This site has the same name for the same reason. The first [[places/storyville|Storyville]] was a real place, and not a happy one.
+The first [[places/storyville|Storyville]] was a real place, and not a happy one.

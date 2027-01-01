@@ -107,7 +107,7 @@ const elsewhere = places.filter((p) => !used.has(p.id) && !p.data.in);
         </li>
       ))}
     </ul>
-    {elsewhere.length > 0 && <p class="also">Also in Storyville: {elsewhere.map((p, i) => <>{i > 0 && ', '}<a href={`/places/${p.id}/`}>{p.data.name}</a></>)}</p>}
+    {elsewhere.length > 0 && <p class="also">Also on this site: {elsewhere.map((p, i) => <>{i > 0 && ', '}<a href={`/places/${p.id}/`}>{p.data.name}</a></>)}</p>}
   </section>
 </Base>
 
