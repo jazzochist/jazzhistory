@@ -1,4 +1,4 @@
-# Storyville
+# Jazz History
 
 A jazz history knowledgebase. It runs from ragtime and New Orleans through swing and bebop to cool jazz, bossa nova and hard bop, and is still growing.
 
@@ -17,7 +17,7 @@ npm run fold       # after a build: folds the site into preview/, one page that 
 
 ## Publishing
 
-Every merge into `main` is built and published at https://storyville.briantervo.com by `.github/workflows/publish.yml`. If a test or the build fails, nothing is published and the last good version stays up. The address is set in the repository's Pages settings, not in a file.
+Every merge into `main` is built and published at https://jazzhistory.briantervo.com by `.github/workflows/publish.yml`. If a test or the build fails, nothing is published and the last good version stays up. The address is set in the repository's Pages settings, not in a file.
 
 ## Add an entry
 

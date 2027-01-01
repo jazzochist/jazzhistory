@@ -30,7 +30,7 @@ for (const collection of ['people', 'recordings', 'bands', 'places', 'stories', 
 for (const m of k.moves) for (const s of m.sources) note(s.id, href('people', m.person.id), m.person.data.name);
 for (const p of k.people) for (const t of p.data.ties) note(t.source.id, href('people', p.id), p.data.name);
 ---
-<Base title="Every source" description="Everything Storyville cites, grouped by how much weight it carries.">
+<Base title="Every source" description="Everything this site cites, grouped by how much weight it carries.">
   <div class="hero ink"><h1>Every source</h1><p>{k.sources.length} sources, grouped by how much weight they carry, strongest first.</p></div>
   {kinds.map(([kind, name, what], i) => {
     const list = k.sources.filter((s) => s.data.kind === kind);

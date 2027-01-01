@@ -12,4 +12,4 @@ sources: [64p-storyville, nps-history]
 ---
 The district gave musicians work. The music itself grew across the city, in dance halls, parks, parades and private clubs. [@64p-storyville, nps-history] Buddy Bolden made his name in uptown halls and in the parks, not in Storyville. [@nps-history]
 
-The legend stuck because it is a good story. This site borrowed the name, so it owes readers [the plain version](/about-the-name/).
+The legend stuck because it is a good story. The plain version is on [[places/storyville|the district's own page]].

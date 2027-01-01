@@ -42,6 +42,8 @@ const plain = (html) =>
 
 for (const file of files) {
   const html = read(file);
+  // A page that only forwards to another has nothing to show here.
+  if (html.includes('http-equiv="refresh"')) continue;
   for (const [, css] of html.matchAll(/<style>([\s\S]*?)<\/style>/g)) styles.add(css);
   for (const [, href] of html.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)) sheets.add(href);
   const name = viewOf('/' + file);
@@ -80,8 +82,8 @@ writeFileSync(join(out, 'index.html'), `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Storyville</title>
-<meta name="claude:search" content="Storyville, a jazz history knowledgebase covering New Orleans to Chicago, 1897 to 1928. Browse musicians, recordings, places, stories and checked facts, follow musicians from city to city on a chart, and search every entry. Record-sleeve design in oxblood, kraft paper, shellac black and gold, with worn paper and period type.">
+<title>Jazz History</title>
+<meta name="claude:search" content="Jazz History, a knowledgebase covering New Orleans to Chicago, 1897 to 1928. Browse musicians, recordings, places, stories and checked facts, follow musicians from city to city on a chart, and search every entry. Record-sleeve design in oxblood, kraft paper, shellac black and gold, with worn paper and period type.">
 <style>${css}\n${[...styles].join('\n')}</style>
 </head>
 <body>
