@@ -4,12 +4,14 @@ kind: venue
 in: new-york
 country: United States
 continent: North America
-line: "It was named after Charlie Parker, though he played few nights in it."
+line: "It was named after Charlie Parker, who played here for weeks with strings in 1950."
 from: "1949"
 to: "1965"
-sources: [wp-birdland, syncopated-52]
+sources: [wp-birdland, syncopated-52, petersen-1950, petersen-1955]
 ---
 Birdland opened on Broadway, just above 52nd Street, on 15 December 1949. [@wp-birdland, syncopated-52] The first show had [[people/lester-young|Lester Young]], [[people/charlie-parker|Charlie Parker]], [[people/stan-getz|Stan Getz]] and [[people/lennie-tristano|Lennie Tristano]] in it. [@wp-birdland] The sign said "Jazz Corner of the World". [@wp-birdland] Teenagers could sit in the bullpen, by the side of the stage, for the price of admission and no drink. [@wp-birdland]
+
+In the summer of 1950 Parker played here for weeks with a group of strings. [@petersen-1950] In March 1955 he gave his last concert here. [@petersen-1955]
 
 [[people/count-basie|Count Basie]]'s band was at home here. [@wp-birdland]
 
