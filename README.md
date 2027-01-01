@@ -31,7 +31,7 @@ Every entry is one text file in `src/content/`. The file name becomes the addres
 | `countries` | a country's record: a line for the sleeve, liner notes, its own musicians and record keepers, and its events by year |
 | `recordings` | one record: date, place, label, players, what to listen for |
 | `bands` | a band and who was in it |
-| `stories` | a longer piece |
+| `stories` | a longer piece. `long: true` makes it a long read, which stands first and lists its parts |
 | `eras`, `ideas` | a period, or something to listen for, such as stop-time |
 | `checks` | a question that sources answer differently, and what the evidence says |
 | `sources` | one source, with a link and the date it was read |

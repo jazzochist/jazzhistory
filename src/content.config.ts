@@ -185,6 +185,8 @@ const stories = defineCollection({
   schema: z.object({
     title: z.string(),
     order: z.number().int(),
+    // A long read. It stands first on the Stories page and lists its parts.
+    long: z.boolean().default(false),
     line: z.string(),
     years: z.string(),
     people: z.array(reference('people')).default([]),

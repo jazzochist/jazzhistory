@@ -21,12 +21,12 @@ listen:
   - { to: potato-head-blues, why: "A solo built out of silence, over stop-time." }
   - { to: west-end-blues, why: "The unaccompanied opening." }
   - { to: weather-bird, why: "Two equals, and no rhythm section at all." }
-checks: [armstrong-birthday, armstrong-chicago, heebie-jeebies-scat]
-sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth, 64p-ory, wp-armstrong, ebsco-hardin, wp-hardin, wp-hawkins, dahr-heebie, dahr-potato, dahr-west-end, atlas-ghana, meridian-armstrong, lahm-leopoldville, frem-armstrong, armstrong-goodwill, peralta-armstrong, bartolj-armstrong]
+checks: [armstrong-birthday, armstrong-first-horn, armstrong-chicago, heebie-jeebies-scat, armstrong-1931-stay, armstrong-glaser-contract, armstrong-little-rock, armstrong-new-orleans-return]
+sources: [lahm-1924, lahm-arrival, lahm-birthday, lahm-river, nps-armstrong, 64p-armstrong, kenney-river, wp-hot-five, wp-henderson, dahr-dippermouth, 64p-ory, wp-armstrong, ebsco-hardin, wp-hardin, wp-hawkins, dahr-heebie, dahr-potato, dahr-west-end, atlas-ghana, meridian-armstrong, lahm-leopoldville, frem-armstrong, armstrong-goodwill, peralta-armstrong, bartolj-armstrong, riccardi-misbehavin, lahm-europe, morgenstern-decca, lahm-symphony-hall, riccardi-little-rock, wp-hello-dolly]
 ---
 ## A New Orleans childhood
 
-Armstrong grew up around Jane Alley, a poor "back of town" neighborhood. At eleven he was singing on the street for money. At twelve he was arrested for firing a pistol and sent to the Colored Waifs' Home, where the bandleader Peter Davis taught him the cornet. He was there about a year and a half. [@64p-armstrong]
+Armstrong grew up around Jane Alley, a poor "back of town" neighborhood. At eleven he was singing on the street for money. At twelve he was arrested for firing a pistol and sent to the Colored Waifs' Home, where the bandleader Peter Davis taught him the cornet. [[checks/armstrong-first-horn|He may have owned a horn before that.]] He was there about a year and a half. [@64p-armstrong]
 
 He always gave his birthday as the Fourth of July, 1900. [[checks/armstrong-birthday|A baptismal certificate says otherwise]]. [@lahm-birthday]
 
@@ -52,7 +52,11 @@ On 12 November 1925, back in Chicago, he recorded for the first time under his o
 
 The change is audible from one record to the next. In 1926 ["Heebie Jeebies"](/recordings/heebie-jeebies/) put his voice up front. In 1927 ["Potato Head Blues"](/recordings/potato-head-blues/) gave him a whole chorus over [[ideas/stop-time|stop-time]]. In June 1928 ["West End Blues"](/recordings/west-end-blues/) opened with the horn completely alone. [@dahr-heebie, dahr-potato, dahr-west-end]
 
-In 1929 he went back to New York. [@nps-armstrong] The rest of his career, more than forty years of it, belongs to a later section of Storyville.
+## After 1929
+
+In 1929 he went back to New York, and that July he made his name on Broadway with "Ain't Misbehavin'". [@nps-armstrong, riccardi-misbehavin] He spent most of 1933 and 1934 in Europe. [@lahm-europe] In 1935 Joe Glaser became his manager, and in 1947 a small band, the All Stars, took the place of the big one. [@morgenstern-decca, lahm-symphony-hall] In 1957 he spoke out over [[places/little-rock|Little Rock]], and in 1964 "Hello, Dolly!" put him at the top of the charts. [@riccardi-little-rock, wp-hello-dolly]
+
+[The whole of it is in a long read.](/stories/louis-armstrong-out-in-front/)
 
 ## South America
 

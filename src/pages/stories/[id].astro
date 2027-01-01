@@ -4,7 +4,7 @@ import Sources from '../../components/Sources.astro';
 import Picture from '../../components/Picture.astro';
 import { pictureFor } from '../../lib/art';
 import { knowledge } from '../../lib/content';
-import { References, renderBody } from '../../lib/markup';
+import { References, minutesToRead, partsOf, renderBody, withAnchors } from '../../lib/markup';
 
 export async function getStaticPaths() {
   return (await knowledge()).stories.map((story) => ({ params: { id: story.id }, props: { story } }));
@@ -14,7 +14,9 @@ const { get } = await knowledge();
 const { data } = story;
 const picture = pictureFor(`stories/${story.id}`);
 const references = new References();
-const html = renderBody(story.body ?? '', references);
+const body = story.body ?? '';
+const parts = data.long ? partsOf(body) : [];
+const html = withAnchors(renderBody(body, references), partsOf(body));
 data.sources.forEach((s) => references.number(s.id));
 ---
 <Base title={data.title} description={data.line} bar="red" kind="Story">
@@ -22,20 +24,28 @@ data.sources.forEach((s) => references.number(s.id));
     <div class="hero">
       <h1>{data.title}</h1>
       <p>{data.line}</p>
-      <p class="facts">{data.years}</p>
+      <p class="facts">{data.years}{data.long && `. A long read, about ${minutesToRead(body)} minutes`}</p>
     </div>
     {picture && <div class="art"><Picture src={picture} sizes="(max-width: 900px) 100vw, 40vw" first label /></div>}
   </div>
   <div class="two">
     <article class="prose" set:html={html} />
-    {data.people.length > 0 && (
+    {(data.people.length > 0 || parts.length > 0) && (
       <aside>
-        <div>
-          <h2>Who is in it</h2>
-          <ul class="rows wide">
-            {data.people.map((p) => get(p)).map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b><span>{p.data.does}</span></li>)}
-          </ul>
-        </div>
+        {parts.length > 0 && (
+          <nav aria-label="Parts of this story">
+            <h2>In this story</h2>
+            <ol class="parts">{parts.map(({ id, title }) => <li><a href={`#${id}`}>{title}</a></li>)}</ol>
+          </nav>
+        )}
+        {data.people.length > 0 && (
+          <div>
+            <h2>Who is in it</h2>
+            <ul class="rows wide">
+              {data.people.map((p) => get(p)).map((p) => <li><b><a href={`/people/${p.id}/`}>{p.data.name}</a></b><span>{p.data.does}</span></li>)}
+            </ul>
+          </div>
+        )}
       </aside>
     )}
   </div>

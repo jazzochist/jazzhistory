@@ -38,6 +38,99 @@ moves:
     what: Goes back, hoping for Broadway work.
     sources: [nps-armstrong]
   - from: new-york
+    to: los-angeles
+    left: "1930"
+    until: "1931"
+    kind: long stay
+    what: "Plays at Frank Sebastian's New Cotton Club in Culver City, with broadcasts."
+    sources: [lahm-1930, riccardi-1931]
+  - from: chicago
+    to: new-orleans
+    left: "1931-06-05"
+    until: "1931-08"
+    certainty: about
+    kind: long stay
+    what: "Comes home for the first time in nine years, to play for white people only."
+    check: armstrong-1931-stay
+    sources: [riccardi-south, nusbaum-secret-nine]
+  - from: new-orleans
+    to: memphis
+    left: "1931-10-06"
+    until: "1931-10"
+    kind: tour
+    what: "Is jailed with his band on the day they arrive, and dedicates a song to the police."
+    sources: [davis-memphis]
+  - from: memphis
+    to: austin
+    left: "1931-10-12"
+    until: "1931-10-14"
+    kind: tour
+    what: "Plays three nights at a hotel that will not give him a room."
+    sources: [corcoran-driskill]
+  - from: new-york
+    to: london
+    left: "1932-07"
+    until: "1932-11"
+    certainty: about
+    kind: tour
+    what: "His first tour abroad. He opens at the Palladium."
+    sources: [havers-london, lahm-britain]
+  - from: new-york
+    to: london
+    left: "1933-07"
+    until: "1934-07"
+    kind: long stay
+    what: "Comes back to the Palladium, loses his manager and stays a year."
+    sources: [lahm-europe]
+  - from: london
+    to: copenhagen
+    left: "1933-10-19"
+    until: "1933-10-23"
+    kind: tour
+    what: "Is met by about 5,000 people, and plays seven concerts."
+    sources: [riccardi-copenhagen]
+  - from: copenhagen
+    to: stockholm
+    left: "1933-10"
+    until: "1933-10"
+    kind: tour
+    what: "Plays in Sweden."
+    sources: [lahm-europe]
+  - from: london
+    to: paris
+    left: "1934-07"
+    until: "1935-01"
+    kind: long stay
+    what: "Rests his lip, then tours from here."
+    sources: [lahm-europe, morgenstern-decca]
+  - from: paris
+    to: turin
+    left: "1935-01-15"
+    until: "1935-01-16"
+    kind: tour
+    what: "Gives two concerts, his first in Italy."
+    sources: [boyd-sanremo, morgenstern-decca]
+  - from: paris
+    to: new-york
+    left: "1935-01"
+    kind: home
+    what: "Sails home, with a bad lip and no manager."
+    sources: [lahm-europe, morgenstern-decca]
+  - from: new-york
+    to: boston
+    left: "1947-11-30"
+    until: "1947-11-30"
+    kind: tour
+    what: "The All Stars, four months old, are recorded at Symphony Hall."
+    sources: [lahm-symphony-hall]
+  - from: new-york
+    to: london
+    left: "1956-05-03"
+    until: "1956-05-22"
+    kind: tour
+    what: "The first visit since the unions agreed on an exchange."
+    sources: [lahm-britain]
+  - from: new-york
     to: accra
     left: "1956"
     until: "1956"
