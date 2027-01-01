@@ -1,0 +1,8 @@
+person: bojan-z
+moves:
+  - from: belgrade
+    to: paris
+    left: "1988"
+    kind: home
+    what: "Moves to Paris."
+    sources: [wp-bojan-z]

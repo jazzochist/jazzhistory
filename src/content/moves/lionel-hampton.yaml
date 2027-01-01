@@ -13,3 +13,10 @@ moves:
     kind: home
     what: "Benny Goodman hires him."
     sources: [wp-lionel-hampton, ewb-hampton]
+  - from: new-york
+    to: bucharest
+    left: "1971"
+    until: "1971"
+    kind: tour
+    what: "Gives a concert, and plays with Marius Popp."
+    sources: [wp-marius-popp]

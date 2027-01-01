@@ -1,0 +1,23 @@
+person: eugen-cicero
+moves:
+  - from: bucharest
+    to: berlin
+    left: "1962"
+    kind: home
+    what: "Flees to West Berlin during a tour."
+    sources: [wp-eugen-cicero]
+  - from: berlin
+    to: switzerland
+    left: "1962"
+    until: "1964"
+    certainty: about
+    kind: long stay
+    what: "Plays in the orchestra of Joe Schmid."
+    sources: [wp-eugen-cicero]
+  - from: germany
+    to: zurich
+    left: "1982"
+    certainty: about
+    kind: home
+    what: "Moves to Switzerland for good."
+    sources: [wp-eugen-cicero]

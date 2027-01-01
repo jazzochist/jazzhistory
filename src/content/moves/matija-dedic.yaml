@@ -1,0 +1,9 @@
+person: matija-dedic
+moves:
+  - from: zagreb
+    to: graz
+    left: "1991"
+    certainty: about
+    kind: long stay
+    what: "Studies jazz piano."
+    sources: [wp-matija-dedic]

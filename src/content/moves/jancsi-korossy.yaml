@@ -1,0 +1,43 @@
+person: jancsi-korossy
+moves:
+  - from: bucharest
+    to: prague
+    left: "1960"
+    until: "1960"
+    kind: tour
+    what: "Plays at the festival."
+    sources: [lungu-korossy, wp-jancsi-korossy]
+  - from: bucharest
+    to: warsaw
+    left: "1961"
+    until: "1961"
+    kind: tour
+    what: "Plays at the festival."
+    sources: [lungu-korossy, wp-jancsi-korossy]
+  - from: bucharest
+    to: budapest
+    left: "1962"
+    until: "1962"
+    kind: tour
+    what: "Plays at the festival."
+    sources: [lungu-korossy, wp-jancsi-korossy]
+  - from: bucharest
+    to: germany
+    left: "1969"
+    kind: home
+    what: "Leaves Romania for West Germany."
+    sources: [lungu-korossy, wp-jancsi-korossy]
+  - from: germany
+    to: atlanta
+    left: "1970"
+    certainty: about
+    kind: home
+    what: "Settles in Georgia."
+    sources: [lungu-korossy, wp-jancsi-korossy]
+  - from: atlanta
+    to: bucharest
+    left: "1993"
+    certainty: about
+    kind: home
+    what: "Comes back after the revolution."
+    sources: [lungu-korossy, wp-jancsi-korossy]

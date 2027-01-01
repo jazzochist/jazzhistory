@@ -1,0 +1,39 @@
+person: dusko-gojkovic
+moves:
+  - from: belgrade
+    to: frankfurt
+    left: "1956"
+    certainty: about
+    kind: home
+    what: "Goes to West Germany, and records with the Frankfurt Allstars."
+    sources: [wp-dusko-gojkovic, kaufman-gojkovic]
+  - from: frankfurt
+    to: cologne
+    left: "1957"
+    until: "1961"
+    certainty: about
+    kind: long stay
+    what: "Plays in the orchestra of Kurt Edelhagen."
+    sources: [kaufman-gojkovic, wp-dusko-gojkovic]
+  - from: cologne
+    to: newport
+    left: "1958-07"
+    until: "1958-07"
+    kind: tour
+    what: "Plays at the festival."
+    sources: [kaufman-gojkovic, wp-dusko-gojkovic]
+  - from: cologne
+    to: boston
+    left: "1961"
+    until: "1966"
+    certainty: about
+    kind: long stay
+    what: "Studies at Berklee on a scholarship."
+    sources: [kaufman-gojkovic, wp-dusko-gojkovic]
+  - from: boston
+    to: cologne
+    left: "1966"
+    certainty: about
+    kind: home
+    what: "Back in Germany, he records *Swinging Macedonia*."
+    sources: [wp-dusko-gojkovic]

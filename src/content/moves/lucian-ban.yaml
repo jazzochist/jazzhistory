@@ -1,0 +1,8 @@
+person: lucian-ban
+moves:
+  - from: bucharest
+    to: new-york
+    left: "1999"
+    kind: home
+    what: "Studies at the New School, and stays."
+    sources: [wp-lucian-ban]

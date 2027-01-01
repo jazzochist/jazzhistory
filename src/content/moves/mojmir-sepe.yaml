@@ -1,0 +1,10 @@
+person: mojmir-sepe
+moves:
+  - from: ljubljana
+    to: paris
+    left: "1956"
+    until: "1956"
+    certainty: about
+    kind: tour
+    what: "Plays for American soldiers at their bases."
+    sources: [rendla-slovenia]

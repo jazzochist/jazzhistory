@@ -1,0 +1,8 @@
+person: goce-dimitrovski
+moves:
+  - from: skopje
+    to: belgrade
+    left: "1967"
+    kind: home
+    what: "Moves to Belgrade."
+    sources: [fripp-macedonia]

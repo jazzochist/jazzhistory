@@ -1,0 +1,9 @@
+person: sinan-alimanovic
+moves:
+  - from: skopje
+    to: sarajevo
+    left: "1979"
+    certainty: about
+    kind: home
+    what: "Joins the big band of Radio Television Sarajevo."
+    sources: [wp-sinan-alimanovic, tukker-alimanovic]

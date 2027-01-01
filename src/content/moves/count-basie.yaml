@@ -39,3 +39,10 @@ moves:
     kind: tour
     what: "Plays at the Theatre Royal."
     sources: [evans-ireland]
+  - from: new-york
+    to: belgrade
+    left: "1975"
+    until: "1975"
+    kind: tour
+    what: "Plays in Belgrade."
+    sources: [cord-simic, jaksic-simic]

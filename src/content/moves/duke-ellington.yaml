@@ -65,12 +65,26 @@ moves:
     what: "Plays at the Palacio de Bellas Artes for nine days."
     sources: [garcia-ellington]
   - from: new-york
+    to: belgrade
+    left: "1970"
+    until: "1970"
+    kind: tour
+    what: "Is met at the airport by the radio orchestra, playing “Take the A Train”."
+    sources: [cord-simic, jaksic-simic]
+  - from: new-york
     to: moscow
     left: "1971"
     until: "1971"
     kind: tour
     what: "Gives twenty concerts in five Soviet cities."
     sources: [mt-ellington, cohen-ellington]
+  - from: new-york
+    to: belgrade
+    left: "1971-10-31"
+    until: "1971-10-31"
+    kind: tour
+    what: "Opens the first Belgrade Jazz Festival."
+    sources: [bjf-history]
   - from: new-york
     to: addis-ababa
     left: "1973-11"

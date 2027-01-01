@@ -18,7 +18,7 @@ ties:
   - { to: bill-evans, year: 1958, how: "Evans joined his sextet, and came back for Kind of Blue.", source: wp-miles-davis }
   - { to: tadd-dameron, year: 1949, how: "They took a quintet to the Paris jazz festival.", source: wp-miles-davis }
 checks: [nonet-weeks]
-sources: [wp-miles-davis, st-miles-davis, wp-gerry-mulligan]
+sources: [wp-miles-davis, st-miles-davis, wp-gerry-mulligan, bjf-history]
 ---
 Davis was a dentist's son from East St. Louis, Illinois. His first teacher, Elwood Buchanan, told him to play without vibrato, and he did so all his life. [@wp-miles-davis] In 1944 [[people/billy-eckstine|Billy Eckstine]]'s band came through St. Louis short of a trumpeter, and Davis sat in for two weeks beside [[people/charlie-parker|Charlie Parker]] and [[people/dizzy-gillespie|Dizzy Gillespie]]. [@wp-miles-davis] That September he went to New York to study at Juilliard. He spent his nights looking for Parker, and was in his quintet from 1945 to 1948. [@wp-miles-davis, st-miles-davis]
 
@@ -34,4 +34,4 @@ His quintet with [[people/john-coltrane|John Coltrane]] was formed in 1955. [@wp
 
 That August a policeman told him to move on from the door of Birdland, the New York club where he was working. [@wp-miles-davis]
 
-A second quintet, with Wayne Shorter, [[people/herbie-hancock|Herbie Hancock]], Ron Carter and [[people/tony-williams|Tony Williams]], lasted from the early 1960s to 1968. [@wp-miles-davis, st-miles-davis] Then he took up electric instruments. *Bitches Brew*, in 1970, sold a million. [@wp-miles-davis] He stopped playing in 1975, worn out and ill, and did not come back until 1981. [@wp-miles-davis, st-miles-davis] In his last years he lived in Malibu, California. [@st-miles-davis]
+A second quintet, with Wayne Shorter, [[people/herbie-hancock|Herbie Hancock]], Ron Carter and [[people/tony-williams|Tony Williams]], lasted from the early 1960s to 1968. [@wp-miles-davis, st-miles-davis] Then he took up electric instruments. *Bitches Brew*, in 1970, sold a million. [@wp-miles-davis] In the fall of 1971 he played in [[places/belgrade|Belgrade]], though the State Department did not want him to. [@bjf-history] He stopped playing in 1975, worn out and ill, and did not come back until 1981. [@wp-miles-davis, st-miles-davis] In his last years he lived in Malibu, California. [@st-miles-davis]

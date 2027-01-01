@@ -1,0 +1,9 @@
+person: asen-ovcharov
+moves:
+  - from: sofia
+    to: plovdiv
+    left: "1952"
+    certainty: about
+    kind: camp
+    what: "Is made to live there, after prison and the labor camp of Belene."
+    sources: [toncheva-ovcharov]

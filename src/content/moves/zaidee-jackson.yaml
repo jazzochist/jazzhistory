@@ -1,0 +1,42 @@
+person: zaidee-jackson
+moves:
+  - from: new-york
+    to: paris
+    left: "1927-11"
+    kind: home
+    what: "Sails to France, on the advice of Lawrence Brown, the pianist of Paul Robeson."
+    sources: [wp-zaidee-jackson]
+  - from: paris
+    to: london
+    left: "1928"
+    until: "1929"
+    certainty: about
+    kind: long stay
+    what: "Sings in hotels and on the radio, and makes records."
+    sources: [wp-zaidee-jackson]
+  - from: paris
+    to: craiova
+    left: "1936"
+    certainty: about
+    kind: home
+    what: "Follows Barbu Neamțu to his home town."
+    sources: [wp-zaidee-jackson]
+  - from: craiova
+    to: new-york
+    left: "1937-10"
+    until: "1938-09"
+    kind: long stay
+    what: "Sails on the *Queen Mary*, and sings in night clubs for ten months."
+    sources: [wp-zaidee-jackson]
+  - from: new-york
+    to: craiova
+    left: "1938-09"
+    kind: home
+    what: "Goes back to Romania, and marries."
+    sources: [wp-zaidee-jackson]
+  - from: bucharest
+    to: new-york
+    left: "1956-01"
+    kind: home
+    what: "Is let in after an appeal by the American Civil Liberties Union."
+    sources: [wp-zaidee-jackson]
