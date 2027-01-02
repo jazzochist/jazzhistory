@@ -19,6 +19,6 @@ By then he had something new. He put the rhythm of the samba into the fingers of
 
 ## New York
 
-He came to the United States in 1962. [@st-joao-gilberto, wp-joao-gilberto] The next March he recorded *Getz/Gilberto* with [[people/stan-getz|Stan Getz]], Jobim, and his wife [[people/astrud-gilberto|Astrud]]. In 1965 it became the first jazz album to win the Grammy for album of the year. [@wp-joao-gilberto, wp-astrud-gilberto] He lived abroad until 1980, two of those years in Mexico, and then went home. [@st-joao-gilberto]
+He came to the United States in 1962. [@st-joao-gilberto, wp-joao-gilberto] The next March he recorded [[recordings/getz-gilberto|Getz/Gilberto]] with [[people/stan-getz|Stan Getz]], Jobim, and his wife [[people/astrud-gilberto|Astrud]]. In 1965 it became the first jazz album to win the Grammy for album of the year. [@wp-joao-gilberto, wp-astrud-gilberto] He lived abroad until 1980, two of those years in Mexico, and then went home. [@st-joao-gilberto]
 
 He was famous for his ear. He once did a song twenty-eight times to get one vowel right. [@wp-joao-gilberto]

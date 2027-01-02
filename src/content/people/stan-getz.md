@@ -25,6 +25,6 @@ Heroin nearly finished him. In 1954 he was arrested after trying to rob a drugst
 
 ## Bossa nova
 
-The guitarist Charlie Byrd had heard the new samba in Brazil. In February 1962 he and Getz recorded *Jazz Samba*, and "Desafinado" from it was a hit. [@wp-stan-getz, bakers-stan-getz] Then came *Getz/Gilberto*, with João Gilberto and Antônio Carlos Jobim. "The Girl from Ipanema" was sung by Gilberto's wife, Astrud, who had never recorded before. [@wp-stan-getz] She and Gilberto always said that Getz took more of the credit than he should have, and that it cost her royalties. [@wp-stan-getz]
+The guitarist Charlie Byrd had heard the new samba in Brazil. In February 1962 he and Getz recorded *Jazz Samba*, and "Desafinado" from it was a hit. [@wp-stan-getz, bakers-stan-getz] Then came [[recordings/getz-gilberto|Getz/Gilberto]], with [[people/joao-gilberto|João Gilberto]] and [[people/antonio-carlos-jobim|Antônio Carlos Jobim]]. "The Girl from Ipanema" was sung by Gilberto's wife, Astrud, who had never recorded before. [@wp-stan-getz] She and Gilberto always said that Getz took more of the credit than he should have, and that it cost her royalties. [@wp-stan-getz]
 
 He taught at Stanford in the 1980s. [@wp-stan-getz, bakers-stan-getz] He died of liver cancer at Malibu, or Los Angeles in some books. [@wp-stan-getz, bakers-stan-getz]

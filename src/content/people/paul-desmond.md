@@ -21,6 +21,6 @@ In the Army he met [[people/dave-brubeck|Dave Brubeck]], who was trying out for 
 
 ## Take Five
 
-He was in the quartet from 1951 to 1967. [@wp-paul-desmond, st-paul-desmond] His light tone, close to that of [[people/lee-konitz|Lee Konitz]], floated over Brubeck's heavy chords. [@wp-paul-desmond] He wrote "Take Five" for *Time Out*, to give the drummer [[people/joe-morello|Joe Morello]] something in 5/4. He had once threatened to leave the band because Morello got the applause. [@wp-paul-desmond, wp-joe-morello] He left the money it earned to the Red Cross. [@wp-paul-desmond]
+He was in the quartet from 1951 to 1967. [@wp-paul-desmond, st-paul-desmond] His light tone, close to that of [[people/lee-konitz|Lee Konitz]], floated over Brubeck's heavy chords. [@wp-paul-desmond] He wrote "Take Five" for [[recordings/time-out|Time Out]], to give the drummer [[people/joe-morello|Joe Morello]] something in 5/4. He had once threatened to leave the band because Morello got the applause. [@wp-paul-desmond, wp-joe-morello] He left the money it earned to the Red Cross. [@wp-paul-desmond]
 
 Away from Brubeck he made records with [[people/gerry-mulligan|Gerry Mulligan]] and [[people/jim-hall|Jim Hall]]. [@wp-paul-desmond, st-paul-desmond] In the 1970s he often played in Toronto with the guitarist [[people/ed-bickert|Ed Bickert]]. [@wp-paul-desmond] His last concert was with Brubeck in New York in February 1977. [@wp-paul-desmond, st-paul-desmond] He died of lung cancer that May. [@wp-paul-desmond]

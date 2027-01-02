@@ -132,11 +132,15 @@ const recordings = defineCollection({
   loader: md('recordings'),
   schema: z.object({
     title: z.string(),
+    // An album, with the story of how it was made. The others are single sides of a record.
+    album: z.boolean().default(false),
     credit: z.string(),
     date: when,
+    until: when.optional(), // the last day of recording, when it took more than one
+    released: z.string().optional(),
     place: reference('places'),
     label: z.string(),
-    composer: z.string(),
+    composer: z.string().optional(),
     players: z.array(z.object({ name: z.string(), plays: z.string(), person: reference('people').optional() })).min(1),
     line: z.string(),
     hear: z.array(z.string()).default([]),
