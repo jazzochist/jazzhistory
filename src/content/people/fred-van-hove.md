@@ -13,7 +13,7 @@ ties:
 checks: [van-hove-birth]
 sources: [wp-fred-van-hove, jib-van-hove]
 ---
-He began to work with [[people/peter-brotzmann|Peter Brötzmann]] in 1966. [@wp-fred-van-hove, jib-van-hove] In 1968 he was on *Machine Gun*. [@wp-fred-van-hove] Then there was a trio with Brötzmann and [[people/han-bennink|Han Bennink]]. [@wp-fred-van-hove] He played the church organ, the accordion and the carillon as well as the piano. [@wp-fred-van-hove]
+He began to work with [[people/peter-brotzmann|Peter Brötzmann]] in 1966. [@wp-fred-van-hove, jib-van-hove] In 1968 he was on [[recordings/machine-gun|Machine Gun]]. [@wp-fred-van-hove] Then there was a trio with Brötzmann and [[people/han-bennink|Han Bennink]]. [@wp-fred-van-hove] He played the church organ, the accordion and the carillon as well as the piano. [@wp-fred-van-hove]
 
 ## The fees
 

@@ -3,7 +3,7 @@ name: France
 line: "The first country to take jazz seriously, and the one the Americans called home."
 years: "1917 to today"
 color: ink
-people: [django-reinhardt, stephane-grappelli, martial-solal, barney-wilen, jean-luc-ponty, domi-louna]
+people: [django-reinhardt, stephane-grappelli, martial-solal, barney-wilen, jean-luc-ponty, domi-louna, rene-urtreger, pierre-michelot]
 keepers: [hugues-panassie, charles-delaunay]
 events:
   - date: "1917-12-06"

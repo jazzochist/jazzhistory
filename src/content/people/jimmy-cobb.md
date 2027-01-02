@@ -17,7 +17,7 @@ sources: [wp-jimmy-cobb, kahn-between, wp-wynton-kelly, trucks-cobb]
 ---
 Cobb grew up in [[places/washington|Washington]], and lay awake at night to hear a jazz program from New York on the radio. [@wp-jimmy-cobb] In 1950 he went on the road with the saxophonist Earl Bostic, and then with the singer Dinah Washington. [@wp-jimmy-cobb]
 
-[[people/cannonball-adderley|Cannonball Adderley]] told [[people/miles-davis|Miles Davis]] about him, and he joined Davis's band in 1958. [@wp-jimmy-cobb] The next spring they made [[recordings/kind-of-blue|Kind of Blue]]. Davis wanted him to sound as if he were floating. [@kahn-between] He is on *Sketches of Spain* and *Someday My Prince Will Come* as well. [@wp-jimmy-cobb]
+[[people/cannonball-adderley|Cannonball Adderley]] told [[people/miles-davis|Miles Davis]] about him, and he joined Davis's band in 1958. [@wp-jimmy-cobb] The next spring they made [[recordings/kind-of-blue|Kind of Blue]]. Davis wanted him to sound as if he were floating. [@kahn-between] He is on [[recordings/sketches-of-spain|Sketches of Spain]] and *Someday My Prince Will Come* as well. [@wp-jimmy-cobb]
 
 In 1963 he left, with the pianist [[people/wynton-kelly|Wynton Kelly]] and the bassist [[people/paul-chambers|Paul Chambers]], and the three of them played on together, often with [[people/wes-montgomery|Wes Montgomery]]. [@wp-jimmy-cobb, wp-wynton-kelly] Later he toured with [[people/sarah-vaughan|Sarah Vaughan]], and taught. [@wp-jimmy-cobb] In 2009 he was made a Jazz Master by the National Endowment for the Arts. [@wp-jimmy-cobb]
 

@@ -3,7 +3,7 @@ name: Sweden
 line: "It kept careful records, sang jazz in its own language, and sent a folk song back to America."
 years: "1919 to today"
 color: blue
-people: [lars-gullin, alice-babs, arne-domnerus, jan-johansson, bengt-hallberg, monica-zetterlund, stan-hasselgard]
+people: [lars-gullin, alice-babs, arne-domnerus, jan-johansson, bengt-hallberg, monica-zetterlund, stan-hasselgard, georg-riedel]
 events:
   - date: "1919"
     what: "The word \"jazz\" appears in Sweden. The musicians’ union will soon condemn it."

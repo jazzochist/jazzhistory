@@ -12,7 +12,7 @@ ties:
   - { to: sathima-bea-benjamin, year: 1959, how: "They met in Cape Town, and married in 1965.", source: wp-sathima-bea-benjamin }
   - { to: duke-ellington, year: 1963, how: "Ellington heard him in Zurich and had him recorded.", source: wp-abdullah-ibrahim }
   - { to: rashid-vally, year: 1974, how: "Vally produced \"Mannenberg\".", source: wp-mannenberg }
-checks: [first-epistle, ibrahim-left, ellington-zurich, ibrahim-vally]
+checks: [first-epistle, ibrahim-left, ellington-zurich, ibrahim-vally, mannenberg-jackpot]
 sources: [wp-abdullah-ibrahim, npr-ibrahim, kelley-benjamin, wp-sathima-bea-benjamin, wp-mannenberg, wp-rashid-vally]
 ---
 He was born Adolph Johannes Brand, and for years he was Dollar Brand. [@wp-abdullah-ibrahim, npr-ibrahim] His mother played piano in a church. [@wp-abdullah-ibrahim] He had lessons at seven and was a professional at fifteen. [@wp-abdullah-ibrahim, npr-ibrahim] Around him in Cape Town he heard hymns, *marabi*, which was the dance music of the townships, and American jazz. [@wp-abdullah-ibrahim]
@@ -29,6 +29,6 @@ They married in 1965, the year that they went to New York. [@wp-abdullah-ibrahim
 
 In June 1974, on a visit home, he went into a studio in Cape Town. [@wp-mannenberg] The city was tearing down District Six and sending its people to townships on the flats. Manenberg was one of them. [@wp-mannenberg] After some days on written music he put it aside, began to play, and asked the others to come in. [@wp-rashid-vally] The producer was [[people/rashid-vally|Rashid Vally]], and the saxophonist Basil Coetzee took the solo that made his name. [@wp-mannenberg]
 
-In the 1980s it was played at rallies, and people called it the unofficial national anthem. [@wp-mannenberg]
+The whole story is [[recordings/mannenberg|here]]. In the 1980s it was played at rallies, and people called it the unofficial national anthem. [@wp-mannenberg]
 
 After the Soweto uprising of 1976 he and Benjamin spoke up for the African National Congress, which was banned. [@npr-ibrahim, wp-abdullah-ibrahim] They went back to New York. [@wp-abdullah-ibrahim] Nelson Mandela asked him in 1990 to come home. [@wp-abdullah-ibrahim] In later life he lived in Germany, and he died there at ninety-one. [@npr-ibrahim]

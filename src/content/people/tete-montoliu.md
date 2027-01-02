@@ -14,7 +14,7 @@ ties:
   - { to: dexter-gordon, year: 1964, how: "He was Gordon’s pianist.", source: woj-montoliu }
   - { to: pedro-iturralde, year: 1965, how: "They often played together at the Whisky Jazz in Madrid.", source: wp-tete-montoliu }
 checks: [montoliu-byas]
-sources: [wp-tete-montoliu, gem-montoliu, lujan-montoliu, wp-don-byas, woj-montoliu]
+sources: [wp-tete-montoliu, gem-montoliu, lujan-montoliu, wp-don-byas, woj-montoliu, wp-aranjuez]
 ---
 His father was a professional musician, and his mother loved jazz. [@wp-tete-montoliu, gem-montoliu] He was born blind, and learned music in braille when he was seven. [@wp-tete-montoliu] At eleven he could play Fats Waller. [@lujan-montoliu]
 
@@ -26,6 +26,6 @@ On 13 March 1956 [[people/lionel-hampton|Lionel Hampton]] came to a jam session 
 
 ## The house pianist of Europe
 
-In the 1960s he had long jobs in Madrid, Barcelona, [[places/berlin|Berlin]] and [[places/copenhagen|Copenhagen]]. [@gem-montoliu] He was the pianist for [[people/rahsaan-roland-kirk|Roland Kirk]] in 1963 and [[people/dexter-gordon|Dexter Gordon]] in 1964. [@woj-montoliu, wp-tete-montoliu] In 1967 he played at the Village Gate in [[places/new-york|New York]], with Richard Davis and [[people/elvin-jones|Elvin Jones]]. It was recorded, and the record never came out. [@woj-montoliu, wp-tete-montoliu]
+In the 1960s he had long jobs in Madrid, Barcelona, [[places/berlin|Berlin]] and [[places/copenhagen|Copenhagen]]. [@gem-montoliu] He was the pianist for [[people/rahsaan-roland-kirk|Roland Kirk]] in 1963 and [[people/dexter-gordon|Dexter Gordon]] in 1964. [@woj-montoliu, wp-tete-montoliu] In 1967 he played at the Village Gate in [[places/new-york|New York]], with [[people/richard-davis|Richard Davis]] and [[people/elvin-jones|Elvin Jones]]. It was recorded, and the record never came out. [@woj-montoliu, wp-tete-montoliu]
 
-At home he made piano records of Catalan songs. [@wp-tete-montoliu] He died in the city where he was born. [@wp-tete-montoliu]
+He owned an early copy, he said the first in Spain, of [[recordings/sketches-of-spain|Sketches of Spain]] by [[people/miles-davis|Miles Davis]], and he played it for Joaquín Rodrigo, who wrote the concerto on it. That was how the composer found out. [@wp-aranjuez] At home he made piano records of Catalan songs. [@wp-tete-montoliu] He died in the city where he was born. [@wp-tete-montoliu]

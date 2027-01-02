@@ -1,0 +1,14 @@
+person: richard-davis
+moves:
+  - from: chicago
+    to: new-york
+    left: "1954"
+    kind: home
+    what: "Moves to New York with the pianist Don Shirley."
+    sources: [wp-richard-davis]
+  - from: new-york
+    to: madison
+    left: "1977"
+    kind: home
+    what: "Goes to teach at the University of Wisconsin, and stays for almost forty years."
+    sources: [wp-richard-davis]

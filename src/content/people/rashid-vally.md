@@ -17,6 +17,6 @@ The Kohinoor was his father's general store in downtown Johannesburg. It sold bl
 
 He recorded dance bands first, then jazz. [@wp-rashid-vally, ansell-vally] Gwen Ansell calls him the first South African of color to have his own independent label. [@ansell-vally] [[people/abdullah-ibrahim|Abdullah Ibrahim]] gave it a name, As-Shams, which is Arabic for the sun. [@wp-mannenberg]
 
-In 1974 he hired the studio and the band for "Mannenberg", and went into debt for it. [@wp-rashid-vally] When it was done he played it through loudspeakers on the street outside the shop. [@wp-rashid-vally, wp-mannenberg] The big companies would not pay to promote it. He sold 5,000 in a week. [@wp-rashid-vally, wp-mannenberg]
+In 1974 he hired the studio and the band for [[recordings/mannenberg|"Mannenberg"]], and went into debt for it. [@wp-rashid-vally] When it was done he played it through loudspeakers on the street outside the shop. [@wp-rashid-vally, wp-mannenberg] The big companies would not pay to promote it. He sold 5,000 in a week. [@wp-rashid-vally, wp-mannenberg]
 
 [[people/kippie-moeketsi|Kippie Moeketsi]]'s late playing is on As-Shams too, and the label has been putting it out again. [@ansell-moeketsi]

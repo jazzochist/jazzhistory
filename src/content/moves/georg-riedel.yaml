@@ -1,0 +1,7 @@
+person: georg-riedel
+moves:
+  - to: stockholm
+    left: "1938"
+    kind: home
+    what: "His family flees from Czechoslovakia to Sweden, when he is four."
+    sources: [wp-georg-riedel]

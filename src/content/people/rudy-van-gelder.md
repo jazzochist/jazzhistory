@@ -14,7 +14,7 @@ ties:
   - { to: lee-morgan, year: 1963, how: "He recorded The Sidewinder.", source: wp-sidewinder }
 sources: [wp-rudy-van-gelder, myers-rvg-5, wp-sidewinder]
 ---
-Van Gelder was an optometrist. He did not think that anyone could live on recording music. [@wp-rudy-van-gelder] But from 1946 he recorded people in the evenings in his parents' house in Hackensack, New Jersey. The living room was the studio, and he built a room next to it for the machines. [@wp-rudy-van-gelder]
+Van Gelder was an optometrist. He did not think that anyone could live on recording music. [@wp-rudy-van-gelder] But from 1946 he recorded people in the evenings in his parents' house in [[places/hackensack|Hackensack]], New Jersey. The living room was the studio, and he built a room next to it for the machines. [@wp-rudy-van-gelder]
 
 In 1953 a saxophonist introduced him to [[people/alfred-lion|Alfred Lion]] of Blue Note. [@wp-rudy-van-gelder] The sound of that company's records is his work. He went on with his patients until 1959, when he built [[places/van-gelder-studio|a studio of his own]]. [@wp-rudy-van-gelder, myers-rvg-5] [[recordings/a-love-supreme|A Love Supreme]] and [[recordings/the-sidewinder|The Sidewinder]] were made there.
 

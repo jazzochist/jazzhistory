@@ -3,7 +3,7 @@ name: Germany
 line: "It was the first country to teach jazz in a school. Five years later it threw the teacher out."
 years: "1925 to today"
 color: red
-people: [sam-wooding, stefan-weintraub, ernst-hollerhagen, coco-schumann, jutta-hipp, emil-mangelsdorff, albert-mangelsdorff, kurt-edelhagen, rolf-kuhn, joachim-kuhn, klaus-doldinger, gunter-hampel, manfred-schoof, alexander-von-schlippenbach, peter-brotzmann, peter-kowald, ernst-ludwig-petrowsky, conny-bauer, gunter-sommer, barbara-dennerlein, michael-wollny]
+people: [sam-wooding, stefan-weintraub, ernst-hollerhagen, coco-schumann, jutta-hipp, emil-mangelsdorff, albert-mangelsdorff, kurt-edelhagen, rolf-kuhn, joachim-kuhn, klaus-doldinger, gunter-hampel, manfred-schoof, alexander-von-schlippenbach, peter-brotzmann, peter-kowald, ernst-ludwig-petrowsky, conny-bauer, gunter-sommer, barbara-dennerlein, michael-wollny, gunter-lenz]
 keepers: [alfred-lion, francis-wolff, joachim-ernst-berendt, horst-lippmann, manfred-eicher]
 events:
   - date: "1925-05-25"
@@ -133,6 +133,7 @@ events:
     certainty: about
     what: "Peter Brötzmann records Machine Gun in Bremen."
     people: [peter-brotzmann, peter-kowald, evan-parker]
+    place: bremen
     check: machine-gun-date
     sources: [knauer-machine-gun, wp-machine-gun]
   - date: "1968"

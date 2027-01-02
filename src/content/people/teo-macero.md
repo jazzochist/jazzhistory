@@ -13,7 +13,7 @@ ties:
   - { to: dave-brubeck, year: 1959, how: "He produced Time Out.", source: wp-teo-macero }
   - { to: thelonious-monk, year: 1962, how: "He brought Monk to Columbia.", source: wp-teo-macero }
 checks: [kob-producer, brew-maker]
-sources: [wp-teo-macero, grella-macero, wp-bitches-brew, jarrett-macero, wp-kind-of-blue]
+sources: [wp-teo-macero, grella-macero, wp-bitches-brew, jarrett-macero, wp-kind-of-blue, wp-sketches]
 ---
 Macero came to [[places/new-york|New York]] in 1948 to study composition at Juilliard. [@wp-teo-macero] In 1953 he and [[people/charles-mingus|Charles Mingus]] started the Jazz Composers Workshop. Macero played the saxophone in it and wrote music without a key. [@wp-teo-macero]
 
@@ -21,4 +21,4 @@ In 1957 he went to work for Columbia Records. [@wp-teo-macero] He made [[recordi
 
 With [[people/miles-davis|Miles Davis]] he went much further. Davis and a big band would play for hours, and Macero cut the tape and built something new out of it. That is how [[recordings/bitches-brew|Bitches Brew]] was made, and people still argue about [[checks/brew-maker|whose work it is]]. [@grella-macero, wp-bitches-brew] They fought, and Davis gave him a fur coat. [@jarrett-macero] They worked together until Davis stopped playing in 1975, and again when he came back. [@grella-macero]
 
-For years he was also said to have produced [[recordings/kind-of-blue|Kind of Blue]]. [[checks/kob-producer|He did not]]. [@wp-kind-of-blue]
+His first record with Davis was [[recordings/sketches-of-spain|Sketches of Spain]]. [@wp-sketches] For years he was also said to have produced [[recordings/kind-of-blue|Kind of Blue]]. [[checks/kob-producer|He did not]]. [@wp-kind-of-blue]
