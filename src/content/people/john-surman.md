@@ -12,7 +12,7 @@ ties:
   - { to: jack-dejohnette, year: 1981, how: "They have made several records together.", source: wp-john-surman }
 sources: [wp-john-surman, heining-bluenotes, bbcmm-tracey]
 ---
-Surman comes from Devon, and was first noticed in Mike Westbrook's band in the middle of the 1960s. [@wp-john-surman] He joined [[people/chris-mcgregor|Chris McGregor]]'s Brotherhood of Breath, and has described how the leader taught them his tunes by shouting and hammering at the piano. [@wp-john-surman, heining-bluenotes]
+Surman comes from Devon, and was first noticed in [[people/mike-westbrook|Mike Westbrook]]'s band in the middle of the 1960s. [@wp-john-surman] He joined [[people/chris-mcgregor|Chris McGregor]]'s Brotherhood of Breath, and has described how the leader taught them his tunes by shouting and hammering at the piano. [@wp-john-surman, heining-bluenotes]
 
 In 1969 he formed The Trio with two Americans who were living in Europe, Barre Phillips and Stu Martin. [@wp-john-surman] He played with [[people/stan-tracey|Stan Tracey]] as well. [@bbcmm-tracey] S.O.S., a few years later, was one of the first jazz groups made only of saxophones. [@wp-john-surman]
 

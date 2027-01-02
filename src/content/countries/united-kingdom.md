@@ -132,30 +132,62 @@ events:
     people: [chris-mcgregor, dudu-pukwana, mongezi-feza, johnny-dyani, louis-moholo-moholo]
     place: ronnie-scotts
     sources: [wp-blue-notes, saho-dyani]
+  - date: "1966-01"
+    what: "John Stevens and his friends begin to play six nights a week at the Little Theatre Club."
+    people: [john-stevens]
+    place: london
+    check: sme-begins
+    sources: [wp-sme, wp-john-stevens]
   - date: "1968"
     what: "Miles Davis hears Dave Holland at Ronnie Scott’s and sends for him."
     people: [dave-holland, miles-davis]
     place: ronnie-scotts
     sources: [wp-dave-holland, st-dave-holland]
+  - date: "1968-05-25"
+    what: "The Old Place, Ronnie Scott’s first basement, closes. Mike Westbrook’s band plays."
+    people: [mike-westbrook, john-surman]
+    place: ronnie-scotts
+    check: old-place-closes
+    sources: [farbey-old-place, jazzwise-old-place]
   - date: "1970"
     what: "Evan Parker, Derek Bailey and Tony Oxley start a record label of their own, Incus."
-    people: [evan-parker]
+    people: [evan-parker, derek-bailey]
     sources: [wp-evan-parker]
+  - date: "1970-07"
+    what: "Ian Carr’s band Nucleus wins the first prize at Montreux."
+    people: [ian-carr]
+    sources: [wp-elastic-rock, farbey-carr]
   - date: "1977"
     what: "Val Wilmer’s As Serious As Your Life comes out."
     people: [val-wilmer]
     sources: [wp-val-wilmer, guardian-wilmer]
+  - date: "1987"
+    what: "Loose Tubes are the first jazz orchestra to play at the Proms. The Jazz Warriors make their album."
+    people: [courtney-pine, gary-crosby]
+    place: london
+    check: jazz-warriors-start
+    sources: [wp-loose-tubes, wp-jazz-warriors]
   - date: "1988"
     what: "The National Jazz Archive is founded, in a library in Essex."
     sources: [nja-about]
   - date: "1991"
     what: "Gary Crosby and Janine Irons start Tomorrow’s Warriors."
+    people: [gary-crosby]
+    check: tomorrows-warriors-start
     place: london
     sources: [wp-tomorrows-warriors, rs-british-jazz]
   - date: "2006"
     what: "John Dankworth is knighted, the first British jazz musician to be."
     people: [john-dankworth]
     sources: [irishtimes-dankworth]
+  - date: "2023-09-07"
+    what: "Ezra Collective are the first jazz act to win the Mercury Prize."
+    place: london
+    sources: [wp-ezra-collective, walfisz-mercury]
+  - date: "2026-09"
+    what: "Ezra Collective have the first number one album by a British jazz group."
+    place: london
+    sources: [officialcharts-ezra, djmag-ezra]
 sources: [wp-odjb, rye-sso, wp-british-jazz, shsmo-hawkins, cloonan-union, bhm-swing, wp-ken-snakehips-johnson, tna-cafe, wp-ronnie-scott, eh-scott, wp-club-eleven, jj-barber, wp-chris-barber, wp-ronnie-scotts, spillett-hayes, bbcmm-tracey, wp-joe-harriott, tce-wheeler, wp-blue-notes, bakers-george-shearing, wp-marian-mcpartland, wp-dave-holland, wp-john-mclaughlin, wp-leonard-feather, wp-jazz-warriors, rs-british-jazz, wp-tomorrows-warriors, nyt-rust, guardian-wilmer]
 ---
 ## The door opens and shuts
@@ -176,8 +208,10 @@ In 1959 Scott opened [[places/ronnie-scotts|his own club]]. [@wp-ronnie-scotts] 
 
 The traffic went out as well. [[people/george-shearing|George Shearing]], [[people/marian-mcpartland|Marian McPartland]], [[people/dave-holland|Dave Holland]] and [[people/john-mclaughlin|John McLaughlin]] made their names in America. [@bakers-george-shearing, wp-marian-mcpartland, wp-dave-holland, wp-john-mclaughlin] So did a critic, [[people/leonard-feather|Leonard Feather]]. [@wp-leonard-feather]
 
-In the 1980s the children of people from the Caribbean started bands. [[people/courtney-pine|Courtney Pine]] called his the Jazz Warriors. [@wp-jazz-warriors] Its bassist, Gary Crosby, went on to start Tomorrow's Warriors, and [[people/shabaka-hutchings|Shabaka Hutchings]], [[people/nubya-garcia|Nubya Garcia]] and [[people/moses-boyd|Moses Boyd]] all came through it. [@rs-british-jazz, wp-tomorrows-warriors]
+In the 1980s the children of people from the Caribbean started bands. [[people/courtney-pine|Courtney Pine]] called his the Jazz Warriors. [@wp-jazz-warriors] Its bassist, [[people/gary-crosby|Gary Crosby]], went on to start Tomorrow's Warriors, and [[people/shabaka-hutchings|Shabaka Hutchings]], [[people/nubya-garcia|Nubya Garcia]] and [[people/moses-boyd|Moses Boyd]] all came through it. [@rs-british-jazz, wp-tomorrows-warriors]
 
 ## Keeping count
 
 British writers took jazz seriously early, and wrote it down. [[people/brian-rust|Brian Rust]] listed the records. [@nyt-rust] [[people/val-wilmer|Val Wilmer]] talked to the musicians and photographed them. [@guardian-wilmer]
+
+London has [a long read of its own](/stories/london-basement/), from the 1950s to now.

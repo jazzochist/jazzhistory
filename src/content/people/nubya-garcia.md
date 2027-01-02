@@ -16,4 +16,4 @@ Garcia is from Camden, in North London. [@wp-nubya-garcia, st-nubya-garcia] Her 
 
 At seventeen she went to Tomorrow's Warriors, to a class in the blues led by the New Orleans trumpeter Abram Wilson. [@rs-british-jazz] She studied for a time with Jean Toussaint, who had been one of [[people/art-blakey|Art Blakey]]'s Jazz Messengers. [@wp-nubya-garcia] In 2016 she finished at Trinity Laban, in the same class as [[people/moses-boyd|Moses Boyd]] and the pianist Joe Armon-Jones. [@wp-nubya-garcia, st-nubya-garcia]
 
-She made two short records and played in the bands Nérija and Maisha. [@wp-nubya-garcia] *Source*, her first album, came in 2020, and *Odyssey*, which has orchestral writing in it, in 2024. [@st-nubya-garcia] She is now a patron of the Camden Music Trust. [@st-nubya-garcia]
+She made two short records and played in the bands Nérija and Maisha. [@wp-nubya-garcia] *Source*, her first album, came in 2020, and *Odyssey*, which has orchestral writing in it, in 2024. [@st-nubya-garcia] She is now a patron of the Camden Music Trust. [@st-nubya-garcia] [The story of London since the 1950s is in a long read.](/stories/london-basement/)

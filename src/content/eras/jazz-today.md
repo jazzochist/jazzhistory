@@ -31,7 +31,7 @@ Hargrove played on D'Angelo's *Voodoo*. [@st-roy-hargrove, wp-roy-hargrove] In 2
 
 ## London and the world
 
-In [[places/london|London]] a youth program called Tomorrow's Warriors, started in 1991 by Gary Crosby and Janine Irons, brought up a whole generation. [[people/shabaka-hutchings|Shabaka Hutchings]], [[people/nubya-garcia|Nubya Garcia]], [[people/moses-boyd|Moses Boyd]] and [[people/theon-cross|Theon Cross]] are some of them. Their jazz has calypso, dub, grime and Afrobeat in it. [@rs-british-jazz]
+In [[places/london|London]] a youth program called Tomorrow's Warriors, started in 1991 by [[people/gary-crosby|Gary Crosby]] and Janine Irons, brought up a whole generation. [[people/shabaka-hutchings|Shabaka Hutchings]], [[people/nubya-garcia|Nubya Garcia]], [[people/moses-boyd|Moses Boyd]] and [[people/theon-cross|Theon Cross]] are some of them. Their jazz has calypso, dub, grime and Afrobeat in it. [@rs-british-jazz] [A long read](/stories/london-basement/) tells how the city got there.
 
 The old journey was from the South to Chicago and New York. The new ones start anywhere. [[people/tigran-hamasyan|Tigran Hamasyan]] went from Armenia to California and home again. [@wp-tigran-hamasyan, straight-tigran] [[people/kishon-khan|Kishon Khan]] was born in Bangladesh, grew up in London and learned timba in Cuba. [@wp-kishon-khan, star-khan] [[people/nala-sinephro|Nala Sinephro]] came to London from Brussels by way of Boston. [@wp-nala-sinephro] [[people/kurt-rosenwinkel|Kurt Rosenwinkel]] moved from New York to Switzerland and then [[places/berlin|Berlin]]. [@st-kurt-rosenwinkel, wp-kurt-rosenwinkel]
 

@@ -16,4 +16,4 @@ His family came from [[places/goa|Goa]]. [@wp-amancio-dsilva, scroll-dsilva] He 
 
 In 1967 he sold it to buy the tickets. His small son was ill, and the family went to [[places/london|London]] to see a doctor. [@wp-amancio-dsilva, scroll-dsilva] He worked as a cleaner, and played in a pub. [@wp-amancio-dsilva] Then somebody introduced him to the record producer Denis Preston. [@wp-amancio-dsilva]
 
-With Don Rendell and Ian Carr he made *Integration*. [@wp-amancio-dsilva] In 1969 he and [[people/joe-harriott|Joe Harriott]] made *Hum Dono*, and most of the tunes were his. [@wp-amancio-dsilva, scroll-dsilva] Later he taught music, in London and at a school in Hampshire. [@scroll-dsilva]
+With Don Rendell and [[people/ian-carr|Ian Carr]] he made *Integration*. [@wp-amancio-dsilva] In 1969 he and [[people/joe-harriott|Joe Harriott]] made *Hum Dono*, and most of the tunes were his. [@wp-amancio-dsilva, scroll-dsilva] Later he taught music, in London and at a school in Hampshire. [@scroll-dsilva]
