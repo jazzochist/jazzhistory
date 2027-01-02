@@ -1,0 +1,9 @@
+person: w-c-handy
+moves:
+  - from: memphis
+    to: new-york
+    left: "1917"
+    certainty: about
+    kind: home
+    what: "Moves his publishing company to Broadway. The park service says 1918."
+    sources: [wp-handy, nps-handy]

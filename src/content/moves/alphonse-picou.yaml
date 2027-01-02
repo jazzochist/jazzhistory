@@ -1,0 +1,10 @@
+person: alphonse-picou
+moves:
+  - from: new-orleans
+    to: chicago
+    left: "1917"
+    until: "1918"
+    certainty: about
+    kind: long stay
+    what: "Goes with Manuel Perez, plays at the Arsonia Café, and comes home."
+    sources: [ency-picou, wp-picou]

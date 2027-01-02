@@ -12,6 +12,7 @@ ties:
   - { to: duke-ellington, year: 1931, how: "Calloway's band took over from Ellington's at the Cotton Club.", source: wp-cab-calloway }
   - { to: dizzy-gillespie, year: 1939, how: "Gillespie was in the band until he was fired after a fight.", source: wp-dizzy-gillespie }
   - { to: ben-webster, year: 1936, how: "Webster was his tenor saxophonist.", source: bakers-ben-webster }
+checks: [cotton-club-door]
 sources: [wp-cab-calloway, bakers-cab-calloway, wp-dizzy-gillespie, bakers-ben-webster]
 ---
 Calloway's family moved to Baltimore in 1919. [@wp-cab-calloway] In 1927 he followed his sister Blanche, a singer, into a touring show, and stayed in Chicago. [@wp-cab-calloway, bakers-cab-calloway] He dropped out of college there to lead a band called the Alabamians, and went to New York with them. [@bakers-cab-calloway, wp-cab-calloway]

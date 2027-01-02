@@ -23,4 +23,4 @@ He played a residency in Toledo in 1919 and took the show *Plantation Days* to E
 
 ## Concert music
 
-His *Yamekraw* was played at Carnegie Hall in 1928. [@bakers-james-p-johnson] He went on writing long works for the concert hall, but he is remembered for the piano. [[people/duke-ellington|Ellington]], [[people/art-tatum|Tatum]] and Count Basie all learned from him. [@wp-james-p-johnson]
+His *Yamekraw* was played at Carnegie Hall in 1928. [@bakers-james-p-johnson] He went on writing long works for the concert hall, but he is remembered for the piano. [[people/duke-ellington|Ellington]], [[people/art-tatum|Tatum]] and Count Basie all learned from him. [@wp-james-p-johnson] [The story of the rent parties is here.](/stories/three-flights-up/)

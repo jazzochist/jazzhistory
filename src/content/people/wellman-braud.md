@@ -10,6 +10,7 @@ active: [1908, 1966]
 ties:
   - { to: walter-page, year: 1917, how: "Page heard Braud play in Kansas City from the front row, and never forgot it.", source: wp-walter-page }
   - { to: kid-ory, year: 1956, how: "He played in Ory's revival band.", source: wp-wellman-braud }
+checks: [walking-bass-who]
 sources: [wp-wellman-braud, bakers-wellman-braud, wp-walter-page]
 ---
 Braud led a trio in the [[places/storyville|Storyville]] district before 1910, playing violin and bass. [@wp-wellman-braud] He went to Chicago in 1917 [@bakers-wellman-braud] and to London in 1923 with the Plantation Orchestra. [@bakers-wellman-braud]

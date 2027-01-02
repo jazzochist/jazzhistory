@@ -10,6 +10,7 @@ active: [1920, 1981]
 ties:
   - { to: benny-goodman, year: 1935, how: "He was the pianist in Goodman's big band.", source: wp-jess-stacy }
   - { to: gene-krupa, year: 1938, how: "His solo at Carnegie Hall follows Krupa's drums in Sing, Sing, Sing.", source: wp-jess-stacy }
+checks: [palomar-first-night]
 sources: [wp-jess-stacy, eah-stacy, bakers-jess-stacy]
 ---
 Stacy grew up beside the Mississippi and played on riverboats as a teenager. [@wp-jess-stacy, eah-stacy] He moved to Chicago in 1924 and spent about ten years there in clubs and dance halls. [@eah-stacy, wp-jess-stacy] [[people/earl-hines|Earl Hines]] was his great example. [@eah-stacy, wp-jess-stacy]

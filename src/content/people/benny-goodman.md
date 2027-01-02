@@ -14,13 +14,14 @@ ties:
   - { to: teddy-wilson, year: 1936, how: "Wilson was the pianist in Goodman's trio and quartet.", source: pj-benny-goodman }
   - { to: bunny-berigan, year: 1935, how: "Berigan was the trumpet soloist on the trip to the Palomar.", source: wp-benny-goodman }
   - { to: bhumibol-adulyadej, year: 1956, how: "They played together in Bangkok, and in 1960 in New York.", source: yale-preaching }
+checks: [goodman-denver, palomar-first-night]
 sources: [wp-benny-goodman, pj-benny-goodman, meridian-goodman, wp-chocolate-tour, yale-preaching]
 ---
 Goodman was the ninth of twelve children of poor Jewish immigrants in Chicago. [@wp-benny-goodman] He first played for pay in 1921. [@wp-benny-goodman] At sixteen he went to Los Angeles to join [[people/ben-pollack|Ben Pollack]]. [@pj-benny-goodman, wp-benny-goodman] He left the band in 1929 and lived on studio and radio work in New York. [@pj-benny-goodman]
 
 ## The Palomar
 
-In 1934 the radio show *Let's Dance* hired his new big band. [@wp-benny-goodman] [[people/fletcher-henderson|Fletcher Henderson]], who had lost his own band, wrote the arrangements. [@wp-benny-goodman] The band drove west in 1935 with mixed luck. On 21 August it opened at the Palomar Ballroom in Los Angeles, and the dancers, who knew the music from the radio, cheered. [@pj-benny-goodman, wp-benny-goodman] That night is the usual starting date for the swing era.
+In 1934 the radio show *Let's Dance* hired his new big band. [@wp-benny-goodman] [[people/fletcher-henderson|Fletcher Henderson]], who had lost his own band, wrote the arrangements. [@wp-benny-goodman] The band drove west in 1935 with mixed luck. On 21 August it opened at the [[places/palomar-ballroom|Palomar Ballroom]] in Los Angeles, and the dancers, who knew the music from the radio, cheered. [@pj-benny-goodman, wp-benny-goodman] That night is [[checks/palomar-first-night|the usual starting date]] for the swing era. [The story is here.](/stories/the-first-big-roar/)
 
 ## Mixed bands
 
