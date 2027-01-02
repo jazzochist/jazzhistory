@@ -17,11 +17,12 @@ ties:
   - { to: chico-hamilton, year: 1952, how: "Hamilton was the quartet's first drummer.", source: wp-gerry-mulligan }
   - { to: bob-brookmeyer, year: 1954, how: "Brookmeyer took Baker's place.", source: wp-gerry-mulligan }
   - { to: thelonious-monk, year: 1957, how: "They recorded Mulligan Meets Monk.", source: st-gerry-mulligan }
+checks: [nonet-whose]
 sources: [wp-gerry-mulligan, st-gerry-mulligan]
 ---
 Mulligan's father was an engineer who followed his work, so the boy grew up in Ohio, New Jersey, Chicago, Michigan, Detroit and Pennsylvania. [@wp-gerry-mulligan] In Marion, Ohio, he used to visit the house of his nurse, Lily Rose, where touring Black musicians stayed because the motels would not take them. [@wp-gerry-mulligan] In Philadelphia, at sixteen, he was already selling arrangements to a radio station. [@wp-gerry-mulligan]
 
-He came to New York in January 1946 and wrote for [[people/gene-krupa|Gene Krupa]], then for [[people/claude-thornhill|Claude Thornhill]]. [@wp-gerry-mulligan, st-gerry-mulligan] He lived for a time with [[people/gil-evans|Gil Evans]], and in 1948 helped [[people/miles-davis|Miles Davis]] form his nonet. He wrote or arranged half of the twelve pieces on *Birth of the Cool*, and played on them all. [@wp-gerry-mulligan]
+He came to New York in January 1946 and wrote for [[people/gene-krupa|Gene Krupa]], then for [[people/claude-thornhill|Claude Thornhill]]. [@wp-gerry-mulligan, st-gerry-mulligan] He lived for a time with [[people/gil-evans|Gil Evans]], and in 1948 helped [[people/miles-davis|Miles Davis]] form his nonet. He wrote or arranged half of the twelve pieces on [[recordings/birth-of-the-cool|Birth of the Cool]], and played on them all. [@wp-gerry-mulligan]
 
 ## Los Angeles, 1952
 

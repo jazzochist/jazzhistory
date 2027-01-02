@@ -16,7 +16,7 @@ sources: [wp-john-lewis, bakers-john-lewis]
 ---
 Lewis grew up in Albuquerque, New Mexico, with his grandmother and great-grandmother. He studied music and anthropology at the university there. [@wp-john-lewis] In the Army he met [[people/kenny-clarke|Kenny Clarke]], who told him to come to New York. [@wp-john-lewis] He did, in 1945. [@wp-john-lewis, bakers-john-lewis]
 
-Clarke brought him to [[people/dizzy-gillespie|Dizzy Gillespie]], who used him as pianist and arranger. "Two Bass Hit" began as a tune Lewis had written in the Army. [@wp-john-lewis] After the band toured Europe, in 1947 or 1948, he stayed in Paris for a while. [@bakers-john-lewis, wp-john-lewis] Miles Davis wrote and asked him to come home and help with the band that made *Birth of the Cool*. [@wp-john-lewis] He is the pianist on [[people/charlie-parker|Charlie Parker]]'s "Parker's Mood". [@wp-john-lewis]
+Clarke brought him to [[people/dizzy-gillespie|Dizzy Gillespie]], who used him as pianist and arranger. "Two Bass Hit" began as a tune Lewis had written in the Army. [@wp-john-lewis] After the band toured Europe, in 1947 or 1948, he stayed in Paris for a while. [@bakers-john-lewis, wp-john-lewis] Miles Davis wrote and asked him to come home and help with the band that made [[recordings/birth-of-the-cool|Birth of the Cool]]. [@wp-john-lewis] He is the pianist on [[people/charlie-parker|Charlie Parker]]'s "Parker's Mood". [@wp-john-lewis]
 
 ## The Modern Jazz Quartet
 

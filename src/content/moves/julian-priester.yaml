@@ -1,0 +1,20 @@
+person: julian-priester
+moves:
+  - from: chicago
+    to: new-york
+    left: "1959"
+    kind: home
+    what: "Settles in New York, and joins Max Roach."
+    sources: [wp-julian-priester]
+  - from: new-york
+    to: san-francisco
+    left: "1973"
+    kind: home
+    what: "Leaves Herbie Hancock’s band and moves to San Francisco."
+    sources: [wp-julian-priester]
+  - from: san-francisco
+    to: seattle
+    left: "1979"
+    kind: home
+    what: "Goes to teach at the Cornish College of the Arts."
+    sources: [wp-julian-priester]

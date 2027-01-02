@@ -15,7 +15,7 @@ ties:
   - { to: lee-konitz, year: 1947, how: "Konitz played his arrangements in Thornhill's band.", source: wp-lee-konitz }
   - { to: julius-watkins, year: 1964, how: "Watkins plays French horn on The Individualism of Gil Evans.", source: wp-gil-evans }
   - { to: astrud-gilberto, year: 1966, how: "He arranged her album Look to the Rainbow.", source: wp-gil-evans }
-checks: [gil-evans-birth, concierto-who]
+checks: [gil-evans-birth, concierto-who, nonet-whose]
 sources: [wp-gil-evans, st-gil-evans, wp-lee-konitz]
 ---
 He was born Gilmore Green in Toronto, and took the name of his stepfather, a miner. The family went wherever there was work, through British Columbia and Washington State to California. [@wp-gil-evans, st-gil-evans] In 1927 he heard [[people/duke-ellington|Duke Ellington]]'s orchestra in San Francisco. [@st-gil-evans] He started his own band in Stockton in 1933. By 1935 or 1936 it was the house band at a ballroom on Balboa Beach. [@wp-gil-evans, st-gil-evans]

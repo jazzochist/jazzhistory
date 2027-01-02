@@ -35,7 +35,7 @@ By the end of that year he had left Juilliard and was the trumpeter in [[people/
 
 By then he had something else. In his apartment in Manhattan [[people/gil-evans|Gil Evans]] kept open house for young musicians who had had enough of speed. Davis, [[people/gerry-mulligan|Gerry Mulligan]], [[people/john-lewis|John Lewis]] and [[people/max-roach|Max Roach]] came. They put together a band of nine, with a French horn and a tuba in it, and wrote music for it that hung together like a slow chord. [@wp-miles-davis]
 
-It played for two weeks in September 1948, [[checks/nonet-weeks|and hardly ever again]]. He made the owner put the names of the arrangers on the sign outside. [@wp-miles-davis] The records sold little. When they came out together on one LP in 1957 they were called *Birth of the Cool*, and by that time the thing had been born, grown up and moved to California. [@wp-miles-davis]
+It played for two weeks in September 1948, [[checks/nonet-weeks|and hardly ever again]]. He made the owner put the names of the arrangers on the sign outside. [@wp-miles-davis] The records sold little. When they came out together on one LP in 1957 they were called [[recordings/birth-of-the-cool|Birth of the Cool]], and by that time the thing had been born, grown up and moved to California. [@wp-miles-davis]
 
 Some Black musicians asked why he had hired white ones when so many of them had no work. He would not hear of it. [@wp-miles-davis]
 

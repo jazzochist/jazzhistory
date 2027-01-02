@@ -3,7 +3,7 @@ name: Canada
 line: "Jazz got here before the first jazz record did. Then a good many of the musicians left."
 years: "1914 to today"
 color: red
-people: [shelton-brooks, lou-hooper, mynie-sutton, trump-davidson, bert-niosi, oscar-peterson, eleanor-collins, maynard-ferguson, moe-koffman, norman-symonds, phil-nimmons, charlie-biddle, paul-bley, ed-bickert, nelson-symonds, oliver-jones, vic-vogel, rob-mcconnell, guido-basso, sonny-greenwich, don-thompson, lenny-breau, kenny-wheeler, ranee-lee, jane-bunnett, renee-rosnes, diana-krall, ingrid-jensen]
+people: [shelton-brooks, lou-hooper, mynie-sutton, trump-davidson, bert-niosi, oscar-peterson, eleanor-collins, maynard-ferguson, moe-koffman, norman-symonds, phil-nimmons, charlie-biddle, paul-bley, ed-bickert, nelson-symonds, oliver-jones, vic-vogel, rob-mcconnell, guido-basso, sonny-greenwich, don-thompson, lenny-breau, kenny-wheeler, ranee-lee, jane-bunnett, renee-rosnes, diana-krall, ingrid-jensen, paul-haines]
 keepers: [rufus-rockhead, john-norris, mark-miller]
 events:
   - date: "1914-09-21"

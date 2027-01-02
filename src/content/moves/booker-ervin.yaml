@@ -1,0 +1,21 @@
+person: booker-ervin
+moves:
+  - from: boston
+    to: tulsa
+    left: "1954"
+    kind: home
+    what: "Joins the band of Ernie Fields."
+    sources: [wp-booker-ervin]
+  - from: pittsburgh
+    to: new-york
+    left: "1958"
+    kind: home
+    what: "Comes to New York in the spring, and works by day and plays at night."
+    sources: [wp-booker-ervin]
+  - from: new-york
+    to: barcelona
+    left: "1964-10"
+    until: "1966"
+    kind: long stay
+    what: "Plays at the Jamboree, and all over Europe from there."
+    sources: [wp-booker-ervin]

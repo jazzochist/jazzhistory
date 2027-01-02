@@ -1,0 +1,7 @@
+person: compay-segundo
+moves:
+  - to: havana
+    left: "1934"
+    kind: home
+    what: "Comes from Santiago to Havana."
+    sources: [wp-compay-segundo]

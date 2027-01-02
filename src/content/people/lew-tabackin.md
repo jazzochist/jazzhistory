@@ -11,7 +11,7 @@ ties:
   - { to: elvin-jones, year: 1966, how: "He was in a band with Jones in New York.", source: wp-lew-tabackin }
   - { to: shelly-manne, year: 1973, how: "He played with Manne in Los Angeles.", source: wp-lew-tabackin }
   - { to: tal-farlow, year: 1965, how: "He worked with Farlow after the Army.", source: wp-lew-tabackin }
-checks: [akiyoshi-tabackin-band]
+checks: [akiyoshi-tabackin-band, kogun-soldier]
 sources: [wp-lew-tabackin, st-lew-tabackin, kc-tabackin]
 ---
 Tabackin took up the flute at twelve and the tenor saxophone at fifteen. [@wp-lew-tabackin] He studied the flute at the conservatory in Philadelphia, served in the Army, and moved to New York in 1965. [@wp-lew-tabackin, st-lew-tabackin]

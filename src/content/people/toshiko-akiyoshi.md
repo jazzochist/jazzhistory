@@ -11,7 +11,7 @@ ties:
   - { to: oscar-peterson, year: 1953, how: "He heard her in Tokyo and had her recorded.", source: nippon-akiyoshi }
   - { to: lew-tabackin, year: 1973, how: "They married in 1969 and led a big band together.", source: wp-toshiko-akiyoshi }
   - { to: mamoru-yoshida, year: 1950, how: "She learned Bud Powell’s records in his coffee shop.", source: timeout-akiyoshi }
-checks: [akiyoshi-return, akiyoshi-tabackin-band]
+checks: [akiyoshi-return, akiyoshi-tabackin-band, kogun-soldier]
 sources: [wp-toshiko-akiyoshi, nippon-akiyoshi, si-akiyoshi, timeout-akiyoshi, jij-akiyoshi, wp-japanese-jazz]
 ---
 Akiyoshi was born to a Japanese family in Manchuria, which Japan then ruled. [@wp-toshiko-akiyoshi, nippon-akiyoshi] After the war the family lost its home and went to Beppu, on the southern island of Kyushu. [@wp-toshiko-akiyoshi] She was about sixteen when she saw a sign at a dance hall there: "Pianist wanted." [@si-akiyoshi]
@@ -28,6 +28,6 @@ The newspapers loved her, and she knew why. It was "because I was strange," she 
 
 ## One-man army
 
-She moved to Los Angeles in 1972 with her husband, the saxophonist [[people/lew-tabackin|Lew Tabackin]]. [@wp-toshiko-akiyoshi] There they put together [[checks/akiyoshi-tabackin-band|a big band]], and she wrote all of its music. [@wp-toshiko-akiyoshi] Its first album, *Kogun*, came out in 1974. The title piece is about a Japanese soldier who was found in the jungle of the Philippines, still at war after thirty years. It uses the *tsuzumi*, a Japanese hand drum. [@wp-toshiko-akiyoshi, jij-akiyoshi, wp-japanese-jazz] "I felt terribly sad and hurt for him," she said. [@jij-akiyoshi]
+She moved to Los Angeles in 1972 with her husband, the saxophonist [[people/lew-tabackin|Lew Tabackin]]. [@wp-toshiko-akiyoshi] There they put together [[checks/akiyoshi-tabackin-band|a big band]], and she wrote all of its music. [@wp-toshiko-akiyoshi] Its first album, [[recordings/kogun|Kogun]], came out in 1974. The title piece is about a Japanese soldier who was found in the jungle of the Philippines, still at war after thirty years. It uses the *tsuzumi*, a Japanese hand drum. [@wp-toshiko-akiyoshi, jij-akiyoshi, wp-japanese-jazz] "I felt terribly sad and hurt for him," she said. [@jij-akiyoshi]
 
 Her later pieces took in a melody from Japanese court music, the poisoned bay at Minamata, and Hiroshima. [@wp-japanese-jazz, jij-akiyoshi] She was the first woman to win the *DownBeat* readers' polls for arranging and composing. [@wp-toshiko-akiyoshi] She broke up the big band at the end of 2003 to go back to the piano. [@wp-toshiko-akiyoshi] In the summer of 2026, at ninety-six, she was still giving concerts in Tokyo. [@timeout-akiyoshi]

@@ -89,7 +89,7 @@ Zawinul used to say that one nightclub was the most important place in his life.
 
 He found the melody at the piano at home, over a boogie-woogie in the left hand, and caught it on a little tape machine. He was thinking of Dinah Washington, whom he had once played for. [@mix-birdland] The band learned it and recorded it with very little added afterwards. [@mix-birdland] The thin, high line at the start sounds like a guitar. It is Pastorius, touching the strings so lightly that only the overtones speak. [@wrd-heavy]
 
-"Birdland" opens *Heavy Weather*, which came out in March 1977. Nearly half a million people bought the album in a short time. It got to number 30 in the country, on the same list as the rock bands, and passed a million later on. [@wrd-heavy, wp-heavy-weather] "Until *Heavy Weather*, we really didn't make any money," Zawinul said. [@npr-zawinul]
+"Birdland" opens [[recordings/heavy-weather|Heavy Weather]], which came out in March 1977. Nearly half a million people bought the album in a short time. It got to number 30 in the country, on the same list as the rock bands, and passed a million later on. [@wrd-heavy, wp-heavy-weather] "Until *Heavy Weather*, we really didn't make any money," Zawinul said. [@npr-zawinul]
 
 It is more than one tune. "A Remark You Made" is a ballad for bass and tenor saxophone. Zawinul wrote it on the first day that he had a new synthesizer with the sound of strings in it. Pastorius recorded his part on the day after. [@wrd-heavy] "Teen Town" is named for a youth club that Pastorius used to go to. He played the drums on it himself, and then put the bass on top. [@wrd-heavy] "Havona" is his as well, and its bass solo is still what bass players measure themselves by. [@wells-havona, wrd-heavy]
 

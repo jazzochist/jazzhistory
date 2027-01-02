@@ -17,7 +17,7 @@ ties:
   - { to: max-roach, year: 1948, how: "Roach drummed in the nonet at the Royal Roost.", source: wp-gerry-mulligan }
   - { to: bill-evans, year: 1958, how: "Evans joined his sextet, and came back for Kind of Blue.", source: wp-miles-davis }
   - { to: tadd-dameron, year: 1949, how: "They took a quintet to the Paris jazz festival.", source: wp-miles-davis }
-checks: [kob-producer, brew-maker, nonet-weeks, davis-detroit, davis-newport, davis-voice, kind-of-blue-takes, blue-in-green, davis-back, doo-bop-finished, davis-lip, concierto-who]
+checks: [kob-producer, brew-maker, nonet-weeks, davis-detroit, davis-newport, davis-voice, kind-of-blue-takes, blue-in-green, davis-back, doo-bop-finished, davis-lip, concierto-who, nonet-whose, birth-cool-april]
 sources: [wp-miles-davis, st-miles-davis, wp-gerry-mulligan, bjf-history, plosin-stlouis-1953, plosin-ascenseur, florio-birdland, lastmiles-mo-bee, wp-doo-bop]
 ---
 Davis was a dentist's son from East St. Louis, Illinois. His first teacher, Elwood Buchanan, told him to play without vibrato, and he did so all his life. [@wp-miles-davis] In 1944 [[people/billy-eckstine|Billy Eckstine]]'s band came through St. Louis short of a trumpeter, and Davis sat in for two weeks beside [[people/charlie-parker|Charlie Parker]] and [[people/dizzy-gillespie|Dizzy Gillespie]]. [@wp-miles-davis] That September he went to New York to study at Juilliard. He spent his nights looking for Parker, and was in his quintet from 1945 to 1948. [@wp-miles-davis, st-miles-davis]

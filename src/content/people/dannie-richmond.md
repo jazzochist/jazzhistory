@@ -10,6 +10,7 @@ active: [1955, 1988]
 ties:
   - { to: charles-mingus, year: 1957, how: "He was his drummer for about twenty-one years.", source: wp-dannie-richmond }
   - { to: jaki-byard, year: 1963, how: "They are both on The Black Saint and the Sinner Lady.", source: wp-black-saint-album }
+checks: [faubus-words]
 sources: [wp-dannie-richmond, wp-black-saint-album]
 ---
 Richmond was born in New York and grew up in [[places/greensboro|Greensboro]], North Carolina. At thirteen he took up the tenor saxophone, and in 1955 he was playing it in a rhythm-and-blues band. [@wp-dannie-richmond] In his early twenties he taught himself the drums. [@wp-dannie-richmond]
