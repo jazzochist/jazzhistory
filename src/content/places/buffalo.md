@@ -59,6 +59,10 @@ record:
       what: "Pete Johnson moves to Buffalo."
       people: [pete-johnson]
       sources: [wp-pete-johnson, bakers-pete-johnson]
+    - date: "1961-02-25"
+      what: "Miles Davis plays at Kleinhans Music Hall, with Hank Mobley in the band."
+      people: [miles-davis, hank-mobley]
+      sources: [plosin-blackhawk]
     - date: "1962"
       certainty: about
       what: "C. Q. Price starts a big band."

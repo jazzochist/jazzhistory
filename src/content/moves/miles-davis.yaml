@@ -27,14 +27,29 @@ moves:
     what: "Plays the jazz festival with Tadd Dameron. It is his first trip abroad."
     sources: [wp-miles-davis]
   - from: new-york
+    to: st-louis
+    left: "1953"
+    certainty: about
+    kind: long stay
+    what: "Goes to his father's house to stop using heroin."
+    sources: [plosin-stlouis-1953, wp-miles-davis]
+  - from: new-york
+    to: los-angeles
+    left: "1953-09"
+    until: "1953-09"
+    kind: tour
+    what: "Records at the Lighthouse in Hermosa Beach with Max Roach."
+    sources: [plosin-lighthouse]
+  - from: st-louis
     to: detroit
     left: "1953"
     until: "1954-02"
     certainty: about
     kind: long stay
     what: "Lives here for about six months and plays at the Blue Bird."
-    why: "To break his heroin habit, away from New York."
-    sources: [wp-miles-davis]
+    why: "To keep away from heroin, and from New York."
+    check: davis-detroit
+    sources: [wp-miles-davis, plosin-stlouis-1953, detroit1701-blue-bird]
   - from: detroit
     to: new-york
     left: "1954-02"
@@ -42,12 +57,62 @@ moves:
     what: "Comes back well, and starts to record again."
     sources: [wp-miles-davis]
   - from: new-york
+    to: newport
+    left: "1955-07-17"
+    until: "1955-07-17"
+    kind: tour
+    what: "Is added to the festival at the last minute, and gets a contract with Columbia."
+    check: davis-newport
+    sources: [nicholson-newport, plosin-newport]
+  - from: new-york
     to: paris
     left: "1957-11"
-    until: "1957-11"
+    until: "1957-12-04"
     kind: tour
-    what: "Records the music for the film Ascenseur pour l'échafaud."
-    sources: [wp-miles-davis]
+    what: "Plays at the Club Saint-Germain, and records the music for the film *Ascenseur pour l'échafaud*."
+    sources: [wp-miles-davis, wp-ascenseur, plosin-ascenseur]
+  - from: new-york
+    to: paris
+    left: "1960-03-21"
+    until: "1960-04-10"
+    kind: tour
+    what: "Begins three weeks in Europe with John Coltrane, whose solos are booed here."
+    sources: [plosin-paris-1960, hale-coltrane]
+  - from: new-york
+    to: buffalo
+    left: "1961-02-25"
+    until: "1961-02-25"
+    kind: tour
+    what: "Plays at Kleinhans Music Hall with Hank Mobley."
+    sources: [plosin-blackhawk]
+  - from: new-york
+    to: san-francisco
+    left: "1961-04-04"
+    until: "1961-04-30"
+    kind: tour
+    what: "Plays at the Black Hawk, and is recorded there on two nights."
+    sources: [plosin-blackhawk]
+  - from: new-york
+    to: tokyo
+    left: "1964-07-12"
+    until: "1964-07-15"
+    kind: tour
+    what: "Plays in Tokyo and Kyoto with Sam Rivers in the band."
+    sources: [plosin-tokyo-1964]
+  - from: new-york
+    to: berlin
+    left: "1964-09-25"
+    until: "1964-09-25"
+    kind: tour
+    what: "Plays at the Philharmonie. Wayne Shorter has just joined him."
+    sources: [plosin-berlin]
+  - from: new-york
+    to: chicago
+    left: "1965-12-21"
+    until: "1966-01-02"
+    kind: tour
+    what: "Plays at the Plugged Nickel, where his band tries out “anti-music” on him."
+    sources: [wp-plugged-nickel]
   - from: new-york
     to: belgrade
     left: "1971-11"
@@ -78,6 +143,20 @@ moves:
     what: "Records two concerts on 1 February, the year he stops playing."
     sources: [wp-miles-davis]
   - from: new-york
+    to: boston
+    left: "1981-06-26"
+    until: "1981-06-29"
+    kind: tour
+    what: "Plays four nights at Kix, his first concerts with a band in more than five years."
+    sources: [lastmiles-1981]
+  - from: new-york
+    to: tokyo
+    left: "1981-10-02"
+    until: "1981-10-11"
+    kind: tour
+    what: "Plays in Tokyo, Nagoya, Osaka and Fukuoka."
+    sources: [plosin-tokyo-1981, lastmiles-1981]
+  - from: new-york
     to: warsaw
     left: "1983"
     until: "1983"
@@ -85,9 +164,37 @@ moves:
     what: "Plays at the Jazz Jamboree."
     sources: [brodacki-poland]
   - from: new-york
+    to: copenhagen
+    left: "1984-12-14"
+    until: "1984-12-14"
+    kind: tour
+    what: "Is given the Sonning prize, and hears Palle Mikkelborg’s “Aura”."
+    sources: [sonning-davis]
+  - from: new-york
+    to: copenhagen
+    left: "1985-01-31"
+    until: "1985-02-04"
+    kind: tour
+    what: "Comes back to record “Aura”."
+    sources: [plosin-aura]
+  - from: new-york
     to: los-angeles
     left: "1988"
     certainty: about
     kind: home
     what: "Lives in Malibu, by 1988."
     sources: [st-miles-davis]
+  - from: los-angeles
+    to: montreux
+    left: "1991-07-08"
+    until: "1991-07-08"
+    kind: tour
+    what: "Plays Gil Evans’s music again, with Quincy Jones conducting."
+    sources: [plosin-montreux-1991, lastmiles-1991]
+  - from: los-angeles
+    to: paris
+    left: "1991-07-10"
+    until: "1991-07-10"
+    kind: tour
+    what: "Plays with men from all his bands."
+    sources: [lastmiles-1991, wp-miles-davis]

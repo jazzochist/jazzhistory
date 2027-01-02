@@ -14,11 +14,11 @@ ties:
   - { to: paul-motian, year: 1959, how: "Motian was the drummer in the trio.", source: st-bill-evans }
   - { to: billie-holiday, year: 1950, how: "He toured with a band that backed her.", source: wp-bill-evans }
   - { to: jim-hall, year: 1962, how: "They recorded together as a duo.", source: wp-jim-hall }
-sources: [wp-bill-evans, st-bill-evans, wp-scott-lafaro, wp-jim-hall]
+sources: [wp-bill-evans, st-bill-evans, wp-scott-lafaro, wp-jim-hall, king-evans]
 ---
 Evans went to college in Louisiana on a flute scholarship and took his degree in 1950. [@wp-bill-evans, st-bill-evans] From 1951 to 1954 he was in the Army, in a band at Fort Sheridan, near Chicago. [@wp-bill-evans, st-bill-evans] It gave him nightmares for years. He spent the next year at his parents' house, practicing. [@wp-bill-evans] In July 1955 he came to New York. [@wp-bill-evans] [[people/george-russell|George Russell]] was one of the first to use him on records. [@wp-bill-evans, st-bill-evans]
 
-In 1958 [[people/miles-davis|Miles Davis]] took him into his sextet. He stayed about eight months. In 1959 he came back to make *Kind of Blue*. [@wp-bill-evans, st-bill-evans] He taught that summer at the school of jazz in Lenox. [@st-bill-evans]
+In 1958 [[people/miles-davis|Miles Davis]] took him into his sextet. He stayed about eight months. In 1959 he came back to make *Kind of Blue*. [@wp-bill-evans, st-bill-evans] [[checks/blue-in-green|He said that one of its tunes was his]], and he was very likely right. [@king-evans] He taught that summer at the school of jazz in Lenox. [@st-bill-evans]
 
 ## Three voices
 
