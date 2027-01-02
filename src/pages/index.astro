@@ -2,16 +2,29 @@
 import Base from '../layouts/Base.astro';
 import EraSleeves from '../components/EraSleeves.astro';
 import Picture from '../components/Picture.astro';
-import { pictureFor } from '../lib/art';
+import { coverFor } from '../lib/art';
 import { knowledge } from '../lib/content';
-const { stories, checks, moves, sources } = await knowledge();
-const cover = pictureFor('home');
+import { rotation } from '../lib/rotation';
+const { stories, checks, moves, sources, get } = await knowledge();
+// The story on the cover changes every hour. Without a script it is the first one here.
+const covers = stories.map((story) => ({ ...story, picture: coverFor(story, get) }));
+const standing = covers.find((c) => c.id === 'fifteen-seconds-alone') ?? covers[0];
+const pictures = [...new Set(covers.flatMap((c) => c.picture ?? []))];
+const round = rotation(covers, (c) => c.data.long).map((c) => covers.indexOf(c));
 const rings = Array.from({ length: 26 }, (_, i) => 356 - i * 7.6);
 const rays = Array.from({ length: 24 }, (_, i) => i * 15);
 ---
 <Base title="Jazz History" description="Who played jazz, where they went and how we know. From ragtime and New Orleans to bebop, cool jazz, bossa nova and hard bop." bar="red">
+  {covers.map(({ id, data, picture }) => (
+    <template data-cover data-picture={picture && pictures.indexOf(picture)}>
+      <h1>{data.title}</h1>
+      <p>{data.line}</p>
+      <a class="button" href={`/stories/${id}/`}>{data.long ? 'Start the long read' : 'Read the story'}</a>
+    </template>
+  ))}
+  {pictures.map((picture) => <template data-sleeve><Picture src={picture} sizes="(max-width: 700px) 80vw, 560px" first label /></template>)}
   <section class="hero-record red">
-    <div class="player" role="img" aria-label="A shellac record of West End Blues, halfway out of its sleeve">
+    <div class="player" role="img" aria-label="A shellac record, halfway out of its sleeve">
       <svg class="disc" viewBox="0 0 760 760">
         <defs>
           <radialGradient id="shellac"><stop offset=".4" stop-color="#2b231f" /><stop offset="1" stop-color="#120d0b" /></radialGradient>
@@ -32,8 +45,8 @@ const rays = Array.from({ length: 24 }, (_, i) => i * 15);
         </g>
         <circle cx="380" cy="380" r="10" fill="#951f15" />
       </svg>
-      <div class="sleeve worn art sky">
-        {cover ? <Picture src={cover} sizes="(max-width: 700px) 80vw, 560px" first label /> : (
+      <div class="sleeve worn art sky" id="sleeve">
+        {standing.picture ? <noscript><Picture src={standing.picture} sizes="(max-width: 700px) 80vw, 560px" first label /></noscript> : (
           <svg viewBox="0 0 600 600">
             <g fill="none" stroke="#171210"><rect x="22" y="22" width="556" height="556" stroke-width="5" /><rect x="32" y="32" width="536" height="536" stroke-width="1.5" /></g>
             <g fill="#951f15">{rays.map((a) => <path d="M293 112L286 56H314L307 112Z" transform={`rotate(${a} 300 238)`} />)}</g>
@@ -50,11 +63,47 @@ const rays = Array.from({ length: 24 }, (_, i) => i * 15);
       </div>
     </div>
     <div class="words">
-      <h1>Fifteen seconds alone</h1>
-      <p>On 28 June 1928 Louis Armstrong opened “West End Blues” with no band behind him. Jazz had its soloist.</p>
-      <a class="button" href="/stories/fifteen-seconds-alone/">Read the story</a>
+      <div id="cover" aria-live="polite">
+        <h1>{standing.data.title}</h1>
+        <p>{standing.data.line}</p>
+        <a class="button" href={`/stories/${standing.id}/`}>Read the story</a>
+      </div>
+      <button class="another" id="another" type="button" data-round={round.join(' ')} hidden>Show me another</button>
     </div>
   </section>
+
+  <script is:inline>
+    // Runs before the page is drawn, so that the cover does not change in front of the reader.
+    {
+      const covers = document.querySelectorAll('[data-cover]');
+      const sleeves = document.querySelectorAll('[data-sleeve]');
+      const button = document.querySelector('#another');
+      const round = button.dataset.round.split(' ').map(Number);
+      const hour = Math.floor(Date.now() / 3600000);
+      const seen = new Set();
+      let turn = hour % round.length;
+      const show = () => {
+        const cover = covers[round[turn]];
+        seen.add(round[turn]);
+        document.querySelector('#cover').replaceChildren(cover.content.cloneNode(true));
+        const sleeve = sleeves[cover.dataset.picture];
+        if (sleeve) document.querySelector('#sleeve').replaceChildren(sleeve.content.cloneNode(true));
+      };
+      // Someone who picked another story, read it and came back finds it still there.
+      if (history.state?.hour === hour) turn = history.state.turn % round.length;
+      show();
+      button.hidden = covers.length < 2;
+      button.addEventListener('click', () => {
+        if (seen.size === covers.length) {
+          seen.clear();
+          seen.add(round[turn]);
+        }
+        while (seen.has(round[turn])) turn = (turn + 1) % round.length;
+        show();
+        history.replaceState({ hour, turn }, '');
+      });
+    }
+  </script>
 
   <section class="band">
     <h2>Pull a sleeve</h2>
@@ -89,8 +138,11 @@ const rays = Array.from({ length: 24 }, (_, i) => i * 15);
 <style>
   .hero-record { overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); align-items: center; gap: 24px; padding: 48px var(--gutter) 56px; }
   .words { order: -1; position: relative; z-index: 1; }
-  .words h1 { line-height: .84; margin-bottom: 20px; }
+  .words h1 { font-size: clamp(68px, 10.4vw, 160px); line-height: .84; margin-bottom: 20px; }
   .words p { font: 400 clamp(22px, 2.1vw, 27px)/1.3 var(--text); margin-bottom: 26px; max-width: 24em; }
+  .another { display: block; margin-top: 10px; padding: 0; line-height: 44px; font-size: 17px; font-weight: 600; background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .another[hidden] { display: none; }
+  .another:hover { text-decoration-thickness: 2px; }
   .player { position: relative; aspect-ratio: 1.36; max-width: 800px; width: 100%; justify-self: end; }
   .player .disc { position: absolute; left: 0; top: 2%; height: 96%; width: auto; aspect-ratio: 1; filter: drop-shadow(0 8px 10px #0007); }
   .sleeve { position: absolute; right: 0; top: 0; height: 100%; aspect-ratio: 1; rotate: 1.6deg; }

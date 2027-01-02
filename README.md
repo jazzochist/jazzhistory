@@ -47,13 +47,17 @@ The fields each kind needs are in `src/content.config.ts`.
 - Leave out `died` for a living musician. Write `died: {}` when nobody seems to have published a date of death. Let `active` end with the last year they are known to have worked.
 - `certainty` is `firm` (the default), `about` or `disputed`. A disputed date should have an entry in `checks`.
 
+### The cover
+
+The story on the front page changes every hour, and everyone sees the same one. New stories join by themselves. Long reads have about two hours in five. The order is made in `src/lib/rotation.ts`. The sleeve shows the story's own picture if it has one, and otherwise the instrument of the musician it is about.
+
 ### Pictures
 
 A page shows its picture as soon as a file with the right name is in `src/assets/art/`. Without one it shows its drawn shapes.
 
 | File | Where it shows |
 | --- | --- |
-| `home.jpg` | the sleeve on the front page, square |
+| `home.jpg` | the sleeve on the front page for a story with no picture and no musicians, square |
 | `eras/bebop.jpg` | that era's sleeve and page, square |
 | `people/trumpet.jpg` | everyone whose first instrument is the trumpet or cornet, 5:4. The other names are in `src/lib/art.ts` |
 | `places/chicago.jpg`, `stories/congo-square.jpg` | the top of that page, 5:4 |

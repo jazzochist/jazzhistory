@@ -1,4 +1,5 @@
 import type { ImageMetadata } from 'astro';
+import type { CollectionEntry } from 'astro:content';
 import type { Person } from './content';
 
 // Pictures live in src/assets/art. A page shows its own as soon as a file with the right name is there:
@@ -39,4 +40,11 @@ export function instrumentOf({ data }: Person): string {
   const does = data.does.toLowerCase().replace(/bass (clarinet|saxophon|trombon)/g, '$1');
   const found = INSTRUMENTS.map(([name, word]) => ({ name, at: does.search(word) })).filter((f) => f.at >= 0);
   return found.sort((a, b) => a.at - b.at)[0]?.name ?? BY_GROUP[data.group];
+}
+
+/** For the cover: the story's own picture, or the instrument of the musician it is named after, or else of the first one in it. */
+export function coverFor(story: CollectionEntry<'stories'>, get: (ref: { collection: 'people'; id: string }) => Person): ImageMetadata | undefined {
+  const { people } = story.data;
+  const who = people.find((p) => story.id.startsWith(`${p.id}-`)) ?? people[0];
+  return pictureFor(`stories/${story.id}`) ?? (who && pictureFor(`people/${instrumentOf(get(who))}`, who.id)) ?? pictureFor('home');
 }
