@@ -6,3 +6,84 @@ moves:
     kind: home
     what: "Studies at New York University."
     sources: [wp-wayne-shorter]
+  - from: new-york
+    to: toronto
+    left: "1959"
+    until: "1959"
+    kind: tour
+    what: "Plays with Maynard Ferguson. Lee Morgan runs across a field and asks him to join Art Blakey."
+    sources: [aaj-fireside, iverson-shorter]
+  - from: new-york
+    to: algiers
+    left: "1959"
+    until: "1959"
+    certainty: about
+    kind: tour
+    what: "Goes to Algeria with Art Blakey, during the war. Blakey stops the concert because of the price of the tickets."
+    sources: [jackson-final]
+  - from: new-york
+    to: tokyo
+    left: "1961-01"
+    until: "1961-01"
+    kind: tour
+    what: "Goes to Japan with Art Blakey."
+    sources: [bluenote-1961, myers-tokyo]
+  - from: new-york
+    to: los-angeles
+    left: "1964-09-04"
+    until: "1964-09-12"
+    kind: tour
+    what: "Joins Miles Davis, and plays the Hollywood Bowl with him the same night."
+    check: shorter-davis-first
+    sources: [plosin-hollywood-1964, bowl-davis]
+  - from: new-york
+    to: berlin
+    left: "1964-09-25"
+    until: "1964-09-25"
+    kind: tour
+    what: "Plays at the Philharmonie with Miles Davis."
+    sources: [plosin-berlin]
+  - from: berlin
+    to: paris
+    left: "1964-10-01"
+    until: "1964-10-01"
+    kind: tour
+    what: "Plays with Miles Davis."
+    sources: [plosin-berlin]
+  - from: paris
+    to: stockholm
+    left: "1964-10-03"
+    until: "1964-10-03"
+    kind: tour
+    what: "Plays with Miles Davis."
+    sources: [plosin-berlin]
+  - from: stockholm
+    to: copenhagen
+    left: "1964-10-04"
+    until: "1964-10-04"
+    kind: tour
+    what: "Plays with Miles Davis."
+    sources: [plosin-berlin]
+  - from: los-angeles
+    to: hanoi
+    left: "2005"
+    until: "2005"
+    kind: tour
+    what: "Plays with Herbie Hancock at Quyền Văn Minh’s club."
+    sources: [wp-quyen-van-minh]
+  - from: los-angeles
+    to: detroit
+    left: "2017-09"
+    until: "2017-09"
+    kind: tour
+    what: "Plays the Detroit Jazz Festival. It becomes the last record of his to come out while he is alive."
+    sources: [milkowski-shorter]
+  - from: los-angeles
+    to: panama-city
+    left: "2018-01"
+    until: "2018-01"
+    certainty: about
+    kind: tour
+    what: "Plays the last concert of his quartet, at the Panama Jazz Festival."
+    check: shorter-last-quartet
+    sources: [marlbank-panama]
