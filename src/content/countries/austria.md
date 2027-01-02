@@ -3,7 +3,7 @@ name: Austria
 line: "Two boys played forbidden jazz in wartime Vienna. One became Joe Zawinul, and the other the best known Mozart pianist in the country."
 years: "1922 to today"
 color: white
-people: [joe-zawinul, friedrich-gulda, hans-koller, fatty-george, mathias-ruegg, wolfgang-puschnig, art-farmer, harry-sokal, fritz-pauer, linda-sharrock, franz-koglmann, wolfgang-muthspiel]
+people: [joe-zawinul, friedrich-gulda, hans-koller, fatty-george, mathias-ruegg, wolfgang-puschnig, art-farmer, harry-sokal, fritz-pauer, linda-sharrock, franz-koglmann, wolfgang-muthspiel, michael-mantler]
 keepers: [gunther-schifter, friedrich-korner, axel-melhardt]
 events:
   - date: "1922"

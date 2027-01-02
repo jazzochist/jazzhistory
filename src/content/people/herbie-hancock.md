@@ -13,7 +13,7 @@ ties:
   - { to: wayne-shorter, year: 1964, how: "They were in Davis's quintet, and made a record as a duo.", source: st-herbie-hancock }
   - { to: coleman-hawkins, year: 1960, how: "He played for Hawkins in Chicago.", source: st-herbie-hancock }
   - { to: eric-dolphy, year: 1962, how: "He worked with Dolphy for a short time.", source: st-herbie-hancock }
-checks: [rockit-scratching, chameleon-writers, head-hunters-studio]
+checks: [rockit-scratching, chameleon-writers, head-hunters-studio, maiden-voyage-ad, maiden-voyage-name]
 sources: [wp-herbie-hancock, st-herbie-hancock, oconnell-hancock]
 ---
 Hancock played a movement of a Mozart concerto with the Chicago Symphony when he was eleven. [@wp-herbie-hancock, st-herbie-hancock] He went to Grinnell College in Iowa to study engineering, and changed to music. [@st-herbie-hancock, wp-herbie-hancock] One night in the winter of 1960 there was a blizzard, and [[people/donald-byrd|Donald Byrd]]'s band was short of a pianist. [@st-herbie-hancock] Byrd took him to New York. [@st-herbie-hancock]

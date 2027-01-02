@@ -1,0 +1,21 @@
+person: michael-mantler
+moves:
+  - from: vienna
+    to: boston
+    left: "1962"
+    certainty: about
+    kind: long stay
+    what: "Goes to study at the Berklee school."
+    sources: [wp-michael-mantler]
+  - from: boston
+    to: new-york
+    left: "1964"
+    kind: home
+    what: "Moves to New York, and joins the Jazz Composers Guild."
+    sources: [wp-michael-mantler]
+  - from: new-york
+    to: copenhagen
+    left: "1991"
+    kind: home
+    what: "Goes back to Europe, and divides his time between Copenhagen and the south of France."
+    sources: [wp-michael-mantler]

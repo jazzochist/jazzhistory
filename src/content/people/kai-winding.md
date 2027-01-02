@@ -15,7 +15,7 @@ sources: [wp-kai-winding, cm-winding, wp-j-j-johnson]
 ---
 Winding came to New York from Denmark in September 1934, at twelve. [@wp-kai-winding, cm-winding] He finished Stuyvesant High School in 1940 and went straight into dance bands. [@wp-kai-winding, cm-winding] During the war he was in the Coast Guard. [@wp-kai-winding, cm-winding]
 
-He played with [[people/benny-goodman|Benny Goodman]] and then with [[people/stan-kenton|Stan Kenton]] in 1946, as a soloist. [@wp-kai-winding, cm-winding] He is on four of the *Birth of the Cool* recordings. [[people/j-j-johnson|J.J. Johnson]] is on the other eight. [@wp-kai-winding]
+He played with [[people/benny-goodman|Benny Goodman]] and then with [[people/stan-kenton|Stan Kenton]] in 1946, as a soloist. [@wp-kai-winding, cm-winding] He is on four of the [[recordings/birth-of-the-cool|Birth of the Cool]] recordings. [[people/j-j-johnson|J.J. Johnson]] is on the other eight. [@wp-kai-winding]
 
 In 1954 a producer put the two of them together. [@wp-kai-winding] Jay and Kai lasted until 1956 and sold very well. [@cm-winding, wp-j-j-johnson]
 

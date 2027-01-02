@@ -44,4 +44,4 @@ After that came the cutting. There were "literally 50 splices to be made after t
 
 Mingus wrote the notes himself. He called the record "my living epitaph". [@waring-mingus] Then he asked for a second opinion. He got his psychologist, Dr. Edmund Pollock, to write some notes as well, about what the music showed of the man. [@waring-mingus, wp-black-saint-album]
 
-Critics put it with *Mingus Ah Um* as the best that he did. [@wp-black-saint-album]
+Critics put it with [[recordings/mingus-ah-um|Mingus Ah Um]] as the best that he did. [@wp-black-saint-album]

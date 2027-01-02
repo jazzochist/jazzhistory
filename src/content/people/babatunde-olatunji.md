@@ -16,7 +16,7 @@ sources: [wp-babatunde-olatunji, pas-olatunji, princess-noire]
 ---
 Olatunji read about a scholarship in *Reader’s Digest*. [@wp-babatunde-olatunji] In 1950 he went to Morehouse College in [[places/atlanta|Atlanta]], and then to [[places/new-york|New York]] to study public administration. [@wp-babatunde-olatunji, pas-olatunji] He started a drum group to pay the rent. [@wp-babatunde-olatunji] *Drums of Passion*, on Columbia, became a hit, and has stayed in print. [@wp-babatunde-olatunji, pas-olatunji]
 
-Jazz musicians wanted him at once. He is on *We Insist!* by [[people/max-roach|Max Roach]], and recorded with [[people/randy-weston|Randy Weston]], [[people/cannonball-adderley|Cannonball Adderley]] and [[people/horace-silver|Horace Silver]]. [@wp-babatunde-olatunji] He led a jazz group of his own at [[places/birdland|Birdland]], with [[people/yusef-lateef|Yusef Lateef]] as its director. [@pas-olatunji] In December 1961 he was with the American artists who flew to [[places/lagos|Lagos]]. [@princess-noire]
+Jazz musicians wanted him at once. He is on [[recordings/we-insist|We Insist!]] by [[people/max-roach|Max Roach]], and recorded with [[people/randy-weston|Randy Weston]], [[people/cannonball-adderley|Cannonball Adderley]] and [[people/horace-silver|Horace Silver]]. [@wp-babatunde-olatunji] He led a jazz group of his own at [[places/birdland|Birdland]], with [[people/yusef-lateef|Yusef Lateef]] as its director. [@pas-olatunji] In December 1961 he was with the American artists who flew to [[places/lagos|Lagos]]. [@princess-noire]
 
 ## The Center
 

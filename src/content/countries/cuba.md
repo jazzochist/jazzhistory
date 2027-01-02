@@ -3,7 +3,7 @@ name: Cuba
 line: "It had a jazz band by 1914. Then it sent New York its drummers."
 years: "1914 to today"
 color: blue
-people: [alberto-socarras, mario-bauza, machito, graciela, chano-pozo, candido-camero, mongo-santamaria, chico-ofarrill, cachao, bebo-valdes, frank-emilio-flynn, chucho-valdes, paquito-d-rivera, arturo-sandoval, gonzalo-rubalcaba, omar-sosa, dafnis-prieto]
+people: [alberto-socarras, mario-bauza, machito, graciela, chano-pozo, candido-camero, mongo-santamaria, chico-ofarrill, cachao, bebo-valdes, frank-emilio-flynn, chucho-valdes, paquito-d-rivera, arturo-sandoval, gonzalo-rubalcaba, omar-sosa, dafnis-prieto, compay-segundo, ibrahim-ferrer, ruben-gonzalez, omara-portuondo]
 keepers: [leonardo-acosta]
 events:
   - date: "1914"
@@ -154,6 +154,12 @@ events:
     what: "Bebo Valdés makes a record under his own name again."
     people: [bebo-valdes, paquito-d-rivera]
     sources: [npr-bebo, univ-bebo, wp-bebo-valdes]
+  - date: "1996-03"
+    what: "Musicians in their seventies and eighties record Buena Vista Social Club, because the guests from Mali have no visas."
+    people: [ruben-gonzalez, ibrahim-ferrer, compay-segundo, omara-portuondo]
+    place: egrem
+    check: buena-vista-days
+    sources: [cagnolari-bv, wp-buena-vista]
   - date: "2003"
     what: "Leonardo Acosta’s history of jazz in Cuba comes out in English."
     people: [leonardo-acosta]

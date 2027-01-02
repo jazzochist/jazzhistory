@@ -1,0 +1,14 @@
+person: ruben-gonzalez
+moves:
+  - to: havana
+    left: "1941"
+    kind: home
+    what: "Comes to the capital, and plays with one band after another."
+    sources: [wp-ruben-gonzalez]
+  - from: havana
+    to: caracas
+    left: "1957"
+    until: "1962"
+    kind: long stay
+    what: "Lives in Venezuela, and plays in the orchestra of Luis Alfonso Larraín."
+    sources: [wp-ruben-gonzalez]

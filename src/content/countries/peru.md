@@ -59,7 +59,7 @@ In the 1920s [[places/lima|Lima]] wanted the new dances. [[people/carlos-saco|Ca
 
 ## Leaving
 
-[[people/jaime-delgado-aparicio|Jaime Delgado Aparicio]] studied in [[places/boston|Boston]] and came home. [@wp-jaime-delgado-aparicio] [[people/alex-acuna|Alex Acuña]] left with [[people/perez-prado|Pérez Prado]] and stayed away. He is the drummer of *Heavy Weather*. [@ouellette-acuna, wp-alex-acuna]
+[[people/jaime-delgado-aparicio|Jaime Delgado Aparicio]] studied in [[places/boston|Boston]] and came home. [@wp-jaime-delgado-aparicio] [[people/alex-acuna|Alex Acuña]] left with [[people/perez-prado|Pérez Prado]] and stayed away. He is the drummer of [[recordings/heavy-weather|Heavy Weather]]. [@ouellette-acuna, wp-alex-acuna]
 
 ## The box
 

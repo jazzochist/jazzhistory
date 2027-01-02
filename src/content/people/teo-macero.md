@@ -17,7 +17,7 @@ sources: [wp-teo-macero, grella-macero, wp-bitches-brew, jarrett-macero, wp-kind
 ---
 Macero came to [[places/new-york|New York]] in 1948 to study composition at Juilliard. [@wp-teo-macero] In 1953 he and [[people/charles-mingus|Charles Mingus]] started the Jazz Composers Workshop. Macero played the saxophone in it and wrote music without a key. [@wp-teo-macero]
 
-In 1957 he went to work for Columbia Records. [@wp-teo-macero] He made [[recordings/time-out|Time Out]] with [[people/dave-brubeck|Dave Brubeck]] and *Mingus Ah Um* with Mingus, and he brought [[people/thelonious-monk|Thelonious Monk]] to the company. [@wp-teo-macero] He cut a whole chorus out of a saxophone solo on the Mingus record. [@grella-macero]
+In 1957 he went to work for Columbia Records. [@wp-teo-macero] He made [[recordings/time-out|Time Out]] with [[people/dave-brubeck|Dave Brubeck]] and [[recordings/mingus-ah-um|Mingus Ah Um]] with Mingus, and he brought [[people/thelonious-monk|Thelonious Monk]] to the company. [@wp-teo-macero] He cut a whole chorus out of a saxophone solo on the Mingus record. [@grella-macero]
 
 With [[people/miles-davis|Miles Davis]] he went much further. Davis and a big band would play for hours, and Macero cut the tape and built something new out of it. That is how [[recordings/bitches-brew|Bitches Brew]] was made, and people still argue about [[checks/brew-maker|whose work it is]]. [@grella-macero, wp-bitches-brew] They fought, and Davis gave him a fur coat. [@jarrett-macero] They worked together until Davis stopped playing in 1975, and again when he came back. [@grella-macero]
 

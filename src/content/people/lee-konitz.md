@@ -15,6 +15,7 @@ ties:
   - { to: stan-kenton, year: 1952, how: "He was in Kenton's band for two years.", source: st-lee-konitz }
   - { to: gerry-mulligan, year: 1953, how: "They made a record together.", source: st-lee-konitz }
   - { to: jimmy-giuffre, year: 1959, how: "They made an album together.", source: st-lee-konitz }
+checks: [nonet-whose]
 sources: [wp-lee-konitz, st-lee-konitz]
 ---
 Konitz's family lived behind their laundry in Chicago. [@wp-lee-konitz] He got a clarinet at eleven, after hearing [[people/benny-goodman|Benny Goodman]]. [@wp-lee-konitz] While still a teenager he met the blind pianist [[people/lennie-tristano|Lennie Tristano]] and became his student. [@wp-lee-konitz, st-lee-konitz] In 1947 he joined [[people/claude-thornhill|Claude Thornhill]], and stayed for ten months. [@st-lee-konitz, wp-lee-konitz]

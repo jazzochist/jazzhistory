@@ -1,0 +1,7 @@
+person: ibrahim-ferrer
+moves:
+  - to: havana
+    left: "1959"
+    kind: home
+    what: "The band of Pacho Alonso moves from Santiago to Havana for good."
+    sources: [wp-ibrahim-ferrer]
