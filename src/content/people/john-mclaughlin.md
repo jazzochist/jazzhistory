@@ -16,7 +16,7 @@ sources: [wp-john-mclaughlin, st-john-mclaughlin, wp-billy-cobham, st-billy-cobh
 ---
 McLaughlin's mother played the violin in concerts, and he learned the violin and the piano before he was given a guitar at eleven. [@wp-john-mclaughlin, st-john-mclaughlin] In the early 1960s he moved from Yorkshire to London. [@wp-john-mclaughlin, st-john-mclaughlin] He played in rhythm and blues bands with Graham Bond and Georgie Fame, did studio work, and taught the guitar. [@wp-john-mclaughlin, st-john-mclaughlin] For a time he shared an apartment with [[people/dave-holland|Dave Holland]]. [@st-john-mclaughlin]
 
-Early in 1969 he came to New York to join [[people/tony-williams|Tony Williams]]'s band, Lifetime. [@st-john-mclaughlin, wp-john-mclaughlin] [[people/miles-davis|Miles Davis]] put him on *In a Silent Way* that year, and then on *Bitches Brew*. [@st-john-mclaughlin, wp-john-mclaughlin] Davis asked him to join his band too, but he stayed with Williams. [@st-john-mclaughlin]
+Early in 1969 he came to New York to join [[people/tony-williams|Tony Williams]]'s band, Lifetime. [@st-john-mclaughlin, wp-john-mclaughlin] [[people/miles-davis|Miles Davis]] put him on *In a Silent Way* that year, and then on [[recordings/bitches-brew|Bitches Brew]]. [@st-john-mclaughlin, wp-john-mclaughlin] Davis asked him to join his band too, but he stayed with Williams. [@st-john-mclaughlin]
 
 ## Mahavishnu
 
