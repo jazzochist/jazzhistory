@@ -6,15 +6,3 @@ moves:
     kind: long stay
     what: "Becomes head of the percussion department at Berklee."
     sources: [berklee-hakim, wp-omar-hakim]
-  - from: new-york
-    to: boston
-    left: "2017"
-    kind: long stay
-    what: "Becomes head of the percussion department at Berklee."
-    sources: [berklee-hakim, wp-omar-hakim]
-  - from: new-york
-    to: boston
-    left: "2017"
-    kind: long stay
-    what: "Becomes head of the percussion department at Berklee."
-    sources: [berklee-hakim, wp-omar-hakim]

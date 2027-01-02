@@ -6,46 +6,6 @@ moves:
     kind: home
     what: "Comes from Newcastle, and starts a quintet with Don Rendell."
     sources: [wp-ian-carr]
-  - to: london
-    left: "1962"
-    certainty: about
-    kind: home
-    what: "Comes from Newcastle, and starts a quintet with Don Rendell."
-    sources: [wp-ian-carr]
-  - to: london
-    left: "1962"
-    certainty: about
-    kind: home
-    what: "Comes from Newcastle, and starts a quintet with Don Rendell."
-    sources: [wp-ian-carr]
-  - from: london
-    to: montreux
-    left: "1970-07"
-    until: "1970-07"
-    kind: tour
-    what: "Wins the first prize at the festival with Nucleus."
-    sources: [wp-elastic-rock, farbey-carr]
-  - from: montreux
-    to: new-york
-    left: "1970-07"
-    until: "1970"
-    kind: tour
-    what: "Plays at the Newport festival and at the Village Gate with Nucleus."
-    sources: [wp-elastic-rock]
-  - from: london
-    to: montreux
-    left: "1970-07"
-    until: "1970-07"
-    kind: tour
-    what: "Wins the first prize at the festival with Nucleus."
-    sources: [wp-elastic-rock, farbey-carr]
-  - from: montreux
-    to: new-york
-    left: "1970-07"
-    until: "1970"
-    kind: tour
-    what: "Plays at the Newport festival and at the Village Gate with Nucleus."
-    sources: [wp-elastic-rock]
   - from: london
     to: montreux
     left: "1970-07"
