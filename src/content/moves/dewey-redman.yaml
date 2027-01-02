@@ -1,0 +1,17 @@
+person: dewey-redman
+moves:
+  - from: fort-worth
+    to: san-francisco
+    left: "1959"
+    until: "1967"
+    certainty: about
+    kind: long stay
+    what: "Gives up teaching and goes for two weeks. He stays almost seven years."
+    check: dewey-leaves-texas
+    sources: [deluke-dewey, madsen-dewey, porter-dewey]
+  - from: san-francisco
+    to: new-york
+    left: "1967-10"
+    kind: home
+    what: "Means to stay five years. He joins Ornette Coleman, whom he knew at school."
+    sources: [deluke-dewey, db-dewey-dies]

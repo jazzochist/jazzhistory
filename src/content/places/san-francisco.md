@@ -79,7 +79,7 @@ record:
     - date: "2013-01"
       what: "The SFJAZZ Center opens, a building made for jazz from the ground up."
       sources: [wp-sfjazz]
-sources: [anderson-genesis, wp-dave-brubeck, wp-cal-tjader, st-cal-tjader, wp-vince-guaraldi, st-vince-guaraldi, wp-joe-henderson, st-joe-henderson, wp-bobby-timmons, wp-joshua-redman, wp-ambrose-akinmusire, wp-vijay-iyer, wp-lu-watters, wp-yerba-buena, wp-bop-city, wp-turk-murphy, kqed-fillmore, kqed-handy, wp-vernon-alley, usf-alley, plaques-gleason, wp-monterey, nea-todd-barkan, wp-keystone-korner, wp-bobby-hutcherson, nea-bobby-hutcherson, wp-sfjazz]
+sources: [anderson-genesis, wp-dave-brubeck, wp-cal-tjader, st-cal-tjader, wp-vince-guaraldi, st-vince-guaraldi, wp-joe-henderson, st-joe-henderson, wp-bobby-timmons, wp-joshua-redman, wp-ambrose-akinmusire, wp-vijay-iyer, wp-lu-watters, wp-yerba-buena, wp-bop-city, wp-turk-murphy, kqed-fillmore, kqed-handy, wp-vernon-alley, usf-alley, plaques-gleason, wp-monterey, nea-todd-barkan, wp-keystone-korner, wp-bobby-hutcherson, nea-bobby-hutcherson, wp-sfjazz, scheinin-collective]
 ---
 [[people/king-oliver|King Oliver]]'s band opened the Pergola, a dance pavilion on Market Street, on 12 June 1921. Kid Ory had recommended them. [[people/johnny-dodds|Johnny Dodds]] and [[people/lil-hardin|Lil Hardin]] came with Oliver from Chicago, and [[people/baby-dodds|Baby Dodds]] joined from New Orleans in September. [@anderson-genesis]
 
@@ -113,4 +113,4 @@ In 1972 [[people/todd-barkan|Todd Barkan]] bought a small rock club in North Bea
 
 [[people/joe-henderson|Joe Henderson]] lived here from the early 1970s until he died in 2001. [@wp-joe-henderson, st-joe-henderson] In 1959 [[people/cannonball-adderley|Cannonball Adderley]]'s quintet recorded "This Here" at a club in the city. [@wp-bobby-timmons]
 
-[[people/joshua-redman|Joshua Redman]] and [[people/ambrose-akinmusire|Ambrose Akinmusire]] both went to Berkeley High School, across the bay. [@wp-joshua-redman, wp-ambrose-akinmusire] [[people/vijay-iyer|Vijay Iyer]] came to Berkeley to study physics, and turned to music here. [@wp-vijay-iyer]
+[[people/joshua-redman|Joshua Redman]] and [[people/ambrose-akinmusire|Ambrose Akinmusire]] both went to Berkeley High School, across the bay. [@wp-joshua-redman, wp-ambrose-akinmusire] In 2004 Redman became the first leader of the SFJAZZ Collective, a band of composers that the city's jazz festival set up. [@scheinin-collective] [[people/vijay-iyer|Vijay Iyer]] came to Berkeley to study physics, and turned to music here. [@wp-vijay-iyer]

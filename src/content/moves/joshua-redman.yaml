@@ -9,7 +9,43 @@ moves:
     sources: [st-joshua-redman, wp-joshua-redman]
   - from: boston
     to: new-york
+    left: "1989"
+    until: "1989"
+    certainty: about
+    kind: tour
+    what: "Sits in with his father for a week at the Village Vanguard."
+    check: redman-vanguard
+    sources: [chinen-still-dreaming, st-joshua-redman]
+  - from: boston
+    to: new-york
     left: "1991"
     kind: home
     what: "Moves in with friends in Brooklyn, and puts off law school for a year."
     sources: [wp-joshua-redman, st-joshua-redman]
+  - from: new-york
+    to: washington
+    left: "1991-11"
+    until: "1991-11"
+    kind: tour
+    what: "Wins the Thelonious Monk competition for saxophonists."
+    sources: [hancock-1991, mackin-redman]
+  - from: new-york
+    to: washington
+    left: "1993-06-18"
+    until: "1993-06-18"
+    kind: tour
+    what: "Plays on the South Lawn of the White House. President Clinton joins in on the tenor."
+    sources: [clinton-newport, ricci-white-house, st-joshua-redman]
+  - from: new-york
+    to: san-francisco
+    left: "2002"
+    kind: home
+    what: "Moves back across the country, to Oakland."
+    sources: [gilbert-redman]
+  - from: san-francisco
+    to: new-york
+    left: "2026-06-10"
+    until: "2026-06-11"
+    kind: tour
+    what: "Records the music of Sonny Rollins, who has died two weeks before."
+    sources: [wp-we-play-for-rollins, haga-rollins]
