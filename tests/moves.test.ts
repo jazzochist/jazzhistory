@@ -10,7 +10,7 @@ test('no journey is written down twice', () => {
     const journeys = readFileSync(new URL(file, folder), 'utf8')
       .split(/^(?=  - )/m)
       .slice(1)
-      .map((journey) => journey.trim());
+      .map((journey) => ['from', 'to', 'left'].map((key) => journey.match(new RegExp(`\\b${key}: (.*)`))?.[1]).join(' > '));
     if (new Set(journeys).size !== journeys.length) twice.push(file);
   }
   assert.deepEqual(twice, []);

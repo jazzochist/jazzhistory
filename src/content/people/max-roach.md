@@ -12,8 +12,8 @@ ties:
   - { to: kenny-clarke, year: 1942, how: "The two were the first drummers to play in the new style.", source: wp-max-roach }
   - { to: charlie-parker, year: 1945, how: "Roach drummed on many of his most important records.", source: wp-max-roach }
   - { to: duke-ellington, year: 1962, how: "They made the trio album Money Jungle with Charles Mingus.", source: wp-max-roach }
-checks: [roach-birthplace]
-sources: [wp-max-roach, ncpedia-roach]
+checks: [roach-birthplace, roach-and-fab-five-freddy]
+sources: [wp-max-roach, ncpedia-roach, pbs-roach-timeline, kitchen-estate-fresh, berman-roach]
 ---
 Roach's family moved to Brooklyn when he was four, and at ten he was drumming in gospel bands. [@wp-max-roach] In 1942, just out of high school, he was sent for to fill in with [[people/duke-ellington|Duke Ellington]] at the Paramount Theater. [@wp-max-roach] By December 1943 he was working with [[people/coleman-hawkins|Coleman Hawkins]]. [@ncpedia-roach, wp-max-roach]
 
@@ -29,4 +29,6 @@ In 1954 he and the trumpeter Clifford Brown formed a quintet that set the patter
 
 *We Insist!*, the Freedom Now Suite, came out in 1960, with the singer Abbey Lincoln and the Nigerian drummer [[people/babatunde-olatunji|Babatunde Olatunji]]. [@wp-max-roach, ncpedia-roach] They married in 1962. [@ncpedia-roach] The same year as the suite, he and Mingus ran a festival of their own in protest at the one in Newport. [@wp-max-roach]
 
-He founded the percussion group M'Boom in 1970 and taught at the University of Massachusetts in Amherst from 1971 or 1972. [@ncpedia-roach, wp-max-roach] He won a MacArthur fellowship in 1988. [@ncpedia-roach]
+He founded the percussion group M'Boom in 1970 and taught at the University of Massachusetts in Amherst from 1971 or 1972. [@ncpedia-roach, wp-max-roach] He won a MacArthur fellowship in 1988. [@ncpedia-roach] In [[checks/roach-and-fab-five-freddy|1983]] he shared a stage in New York with his godson, the rapper Fab 5 Freddy. [@pbs-roach-timeline, kitchen-estate-fresh] "Hip-hop is complete theater," he said in 1991. [@berman-roach]
+
+[The story of hip-hop, electronics and jazz is in a long read.](/stories/needle-and-horn/)

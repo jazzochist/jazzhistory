@@ -16,3 +16,5 @@ His name is Stephen Bruner. [@wp-thundercat, st-thundercat] His father, Ronald, 
 At sixteen he joined his brother in the punk and metal band Suicidal Tendencies. [@wp-thundercat, st-thundercat] He played for Erykah Badu. [@st-thundercat] The producer Flying Lotus, who is a grandnephew of [[people/alice-coltrane|Alice Coltrane]], told him to sing. [@st-thundercat, st-kamasi-washington] He has made his own records on Flying Lotus's label since then. [@st-thundercat, wp-thundercat]
 
 He plays on much of Kendrick Lamar's *To Pimp a Butterfly*, and won a Grammy for a song on it. [@st-thundercat, wp-thundercat] *Drunk* came out in 2017. [@wp-kamasi-washington] *It Is What It Is*, in 2020, won another. [@wp-thundercat]
+
+[The story of hip-hop, electronics and jazz is in a long read.](/stories/needle-and-horn/)

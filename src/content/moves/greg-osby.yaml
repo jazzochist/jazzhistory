@@ -1,0 +1,23 @@
+person: greg-osby
+moves:
+  - from: st-louis
+    to: washington
+    left: "1978"
+    until: "1980"
+    kind: long stay
+    what: "Studies at Howard University."
+    sources: [encyclopedia-osby]
+  - from: washington
+    to: boston
+    left: "1980"
+    until: "1983"
+    kind: long stay
+    what: "Studies at Berklee."
+    sources: [encyclopedia-osby]
+  - from: boston
+    to: new-york
+    left: "1983"
+    certainty: about
+    kind: home
+    what: "Plays with Jon Faddis, and stays."
+    sources: [encyclopedia-osby, wp-greg-osby]
