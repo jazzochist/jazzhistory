@@ -48,8 +48,8 @@ for (const file of files) {
   for (const [, href] of html.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)) sheets.add(href);
   const name = viewOf('/' + file);
   const [whole, attributes, inner] = html.match(/<main([^>]*)>([\s\S]*)<\/main>/);
-  const code = inner.match(/<script type="module">([\s\S]*?)<\/script>/)?.[1] ?? html.replace(whole, '').match(/<script type="module">([\s\S]*?)<\/script>/)?.[1];
-  const main = relink(inner.replace(/<script type="module">[\s\S]*?<\/script>/g, ''));
+  const code = inner.match(/<script(?: type="module")?>([\s\S]*?)<\/script>/)?.[1] ?? html.replace(whole, '').match(/<script(?: type="module")?>([\s\S]*?)<\/script>/)?.[1];
+  const main = relink(inner.replace(/<script(?: type="module")?>[\s\S]*?<\/script>/g, ''));
   const title = html.match(/<title>([\s\S]*?)<\/title>/)[1];
   views.push([name, { title: title.replaceAll('&amp;', '&'), bar: html.match(/<header class="top (\w+)"/)[1], html: main }]);
   // Each page's script gets its own idea of the address, because the preview has only one.
