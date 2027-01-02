@@ -44,3 +44,5 @@ The main tape machine had been running a little slow in March. So side one playe
 In the United States it has sold five million. [@wp-kind-of-blue] Cobb was the last of the seven men alive, for almost thirty years. [@wp-jimmy-cobb] "Man, I don't think Miles even thought that it would have that longevity," he said. [@trucks-cobb]
 
 [More about Davis, and why he wanted it this way, is in a long read.](/stories/miles-davis-what-to-leave-out/)
+
+[Two weeks later Coltrane made the opposite.](/stories/two-weeks-in-spring/)

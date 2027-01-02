@@ -13,7 +13,7 @@ ties:
   - { to: johnny-st-cyr, year: 1926, how: "St. Cyr's banjo drives the Red Hot Peppers.", source: dahr-black-bottom }
 listen:
   - { to: black-bottom-stomp, why: "Three minutes in which almost nothing happens the same way twice." }
-checks: [morton-birth, morton-invented-jazz, first-integrated-session]
+checks: [morton-birth, morton-invented-jazz, first-integrated-session, mexican-band-1884]
 sources: [vancouver-origins, wp-morton, porter-morton, schott-morton, wp-nork, dahr-black-bottom, 64p-storyville, doyle-desdunes]
 ---
 ## The piano player
@@ -37,3 +37,5 @@ In 1926 Victor signed him. [@wp-morton] The first Red Hot Peppers session, on 15
 His business card called him the originator of jazz. In 1938 he wrote to *DownBeat* that he had created it in 1902. [@porter-morton] [[checks/morton-invented-jazz|The date does not work]].
 
 That same year Alan Lomax recorded him at the Library of Congress, talking and playing for more than eight hours. [@wp-morton] The interviews are full of exaggeration, and they are still one of the richest first-hand accounts of early New Orleans there is.
+
+He also showed Lomax what he called the Spanish tinge. [That is a story of its own.](/stories/red-to-blue/)

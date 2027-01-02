@@ -1,0 +1,17 @@
+person: laufey
+moves:
+  - from: reykjavik
+    to: boston
+    left: "2018"
+    until: "2021"
+    certainty: about
+    kind: long stay
+    what: "Studies the cello at Berklee, on a scholarship."
+    sources: [wp-laufey]
+  - from: boston
+    to: los-angeles
+    left: "2021"
+    certainty: about
+    kind: home
+    what: "Lives there by October 2023."
+    sources: [wp-laufey]

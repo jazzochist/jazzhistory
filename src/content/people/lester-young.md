@@ -14,6 +14,7 @@ ties:
   - { to: king-oliver, year: 1933, how: "Young toured with Oliver's last band.", source: bakers-lester-young }
   - { to: nat-king-cole, year: 1942, how: "They recorded together in Los Angeles.", source: wp-lester-young }
   - { to: walter-page, year: 1932, how: "Young played in the Blue Devils.", source: bakers-lester-young }
+checks: [hawkins-young-battle]
 sources: [wp-lester-young, bakers-lester-young]
 ---
 Young spent his childhood in Algiers, across the river from New Orleans. [@wp-lester-young, bakers-lester-young] His father led a family band, moved it to Minneapolis around 1919 and toured with carnivals. [@wp-lester-young, bakers-lester-young] Lester left in 1927, because he refused to go on touring the South. [@wp-lester-young]
@@ -25,3 +26,5 @@ He played with the Blue Devils and with [[people/king-oliver|King Oliver]], and 
 ## The army
 
 In 1944 he was drafted. He was found with marijuana and alcohol, court-martialed, and held in a military prison. [@wp-lester-young] He toured with Jazz at the Philharmonic from 1946. [@wp-lester-young] His health failed, and he died hours after flying home from Paris. [@wp-lester-young] By then half the young tenor players in America were playing his way.
+
+[Did he beat Coleman Hawkins in Kansas City?](/stories/the-cadillac/)

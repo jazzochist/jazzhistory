@@ -11,6 +11,7 @@ ties:
   - { to: cab-calloway, year: 1936, how: "He was Calloway's bassist for fifteen years.", source: wp-milt-hinton }
   - { to: dizzy-gillespie, year: 1939, how: "Gillespie taught him new harmonies between shows.", source: wp-milt-hinton }
   - { to: cozy-cole, year: 1938, how: "They were together in Calloway's rhythm section.", source: wp-milt-hinton }
+checks: [bebop-keep-out]
 sources: [wp-milt-hinton, pj-milt-hinton]
 ---
 Hinton's grandmother had been enslaved. [@wp-milt-hinton] The family left Vicksburg for Chicago late in 1919. [@wp-milt-hinton] His first instrument was the violin, but there was no more work for violinists once silent films ended, and he changed to bass. [@pj-milt-hinton] [[people/tiny-parham|Tiny Parham]] gave him a steady job in 1930. [@wp-milt-hinton]

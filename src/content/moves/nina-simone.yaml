@@ -1,0 +1,41 @@
+person: nina-simone
+moves:
+  - from: philadelphia
+    to: new-york
+    left: "1958"
+    certainty: about
+    kind: home
+    what: "Plays in small clubs, and makes her first album."
+    sources: [wp-nina-simone]
+  - from: new-york
+    to: barbados
+    left: "1970"
+    until: "1974"
+    certainty: about
+    kind: long stay
+    what: "Leaves the United States in September."
+    why: "She felt that the record business had punished her for her songs."
+    sources: [wp-nina-simone]
+  - from: barbados
+    to: liberia
+    left: "1974"
+    until: "1976"
+    certainty: about
+    kind: long stay
+    what: "Miriam Makeba talks her into it."
+    sources: [wp-nina-simone]
+  - from: paris
+    to: netherlands
+    left: "1988"
+    until: "1993"
+    certainty: about
+    kind: home
+    what: "Lives in Nijmegen, and then in Amsterdam."
+    sources: [wp-nina-simone]
+  - from: netherlands
+    to: marseille
+    left: "1993"
+    certainty: about
+    kind: home
+    what: "Settles in the south of France, near Aix-en-Provence, and stays in the region until she dies."
+    sources: [wp-nina-simone]

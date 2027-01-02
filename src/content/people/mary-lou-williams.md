@@ -9,6 +9,7 @@ died: { date: "1981-05-28", place: "Durham, North Carolina" }
 active: [1922, 1981]
 ties:
   - { to: lovie-austin, year: 1925, how: "Williams named Austin as her greatest influence.", source: wp-mary-lou-williams }
+checks: [hawkins-young-battle]
 sources: [wwh-williams, wp-mary-lou-williams]
 ---
 ## The little piano girl

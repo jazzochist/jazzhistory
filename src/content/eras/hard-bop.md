@@ -28,3 +28,5 @@ In 1958 Timmons wrote "Moanin'" for the Messengers, and in 1959 "This Here" for 
 Heroin runs through these lives. It sent Jimmy Heath, [[people/hank-mobley|Hank Mobley]] and [[people/gene-ammons|Gene Ammons]] to prison, and it cost [[people/jackie-mclean|Jackie McLean]] his right to work in New York clubs. [@wp-jimmy-heath, wp-hank-mobley, wp-gene-ammons, wp-jackie-mclean] [[people/sonny-clark|Sonny Clark]] was dead at thirty-one. [@wp-sonny-clark, st-sonny-clark] Rollins and Heath got free of it, and both lived past ninety. [@wp-sonny-rollins, wp-jimmy-heath]
 
 By the middle of the 1960s rock had taken much of the audience. Some of the players went to Europe, some to the Los Angeles studios and some into teaching. [@wp-art-farmer, st-hank-mobley, wp-benny-golson, wp-jackie-mclean] Blakey stayed on the road, and kept hiring people half his age. [@wp-art-blakey]
+
+[The tune that Blue Note did not want has a story of its own.](/stories/too-old-timey/)

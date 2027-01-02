@@ -24,3 +24,5 @@ Then it went several ways at once. [[people/john-lewis|John Lewis]] and Milt Jac
 Heroin ran through this generation. It helped to kill Navarro at twenty-six, and it cost Gordon, Getz, Dameron, McGhee and [[people/red-rodney|Red Rodney]] years of work. [@wp-fats-navarro, wp-dexter-gordon, wp-stan-getz, wp-tadd-dameron, wp-howard-mcghee, wp-red-rodney] New York's police could also bar a player from the clubs by taking away a permit, the cabaret card. [@wp-j-j-johnson]
 
 Some of them left the country. Copenhagen, Paris and Lausanne all gave homes to people on this page. [@wp-dexter-gordon, wp-lucky-thompson]
+
+[How a student recorded it before it had a name.](/stories/the-student-with-the-machine/)
