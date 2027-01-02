@@ -29,7 +29,7 @@ Every entry is one text file in `src/content/`. The file name becomes the addres
 | `moves` | one musician's journeys, in order |
 | `places` | a city, district, venue or studio |
 | `countries` | a country's record: a line for the sleeve, liner notes, its own musicians and record keepers, and its events by year |
-| `recordings` | one record: date, place, label, players, what to listen for |
+| `recordings` | one record: date, place, label, players, what to listen for. `album: true` makes it an album, and its text tells how it was made |
 | `bands` | a band and who was in it |
 | `stories` | a longer piece. `long: true` makes it a long read, which stands first and lists its parts |
 | `eras`, `ideas` | a period, or something to listen for, such as stop-time |

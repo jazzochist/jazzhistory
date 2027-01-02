@@ -22,6 +22,6 @@ In 1958 [[people/miles-davis|Miles Davis]] took him into his sextet. He stayed a
 
 ## Three voices
 
-At the end of 1959 he formed a trio with the bassist [[people/scott-lafaro|Scott LaFaro]] and the drummer [[people/paul-motian|Paul Motian]]. [@wp-bill-evans, st-bill-evans] No one simply kept time. All three answered each other. [@wp-scott-lafaro] On Sunday 25 June 1961 they were recorded at the Village Vanguard in New York. [@wp-bill-evans, st-bill-evans] LaFaro was killed in a car ten days later. Evans stopped playing in public for months. [@wp-bill-evans, wp-scott-lafaro]
+At the end of 1959 he formed a trio with the bassist [[people/scott-lafaro|Scott LaFaro]] and the drummer [[people/paul-motian|Paul Motian]]. [@wp-bill-evans, st-bill-evans] No one simply kept time. All three answered each other. [@wp-scott-lafaro] On Sunday 25 June 1961 they were recorded at the Village Vanguard in New York. [@wp-bill-evans, st-bill-evans] [[recordings/sunday-at-the-village-vanguard|That day has a page of its own.]] LaFaro was killed in a car [[checks/lafaro-days|eleven days later]]. Evans stopped playing in public for months. [@wp-bill-evans, wp-scott-lafaro]
 
 He went on with Chuck Israels, and then for eleven years with Eddie Gómez. [@wp-bill-evans, st-bill-evans] On *Conversations with Myself*, in 1963, he recorded himself over himself. [@wp-bill-evans] He was addicted to heroin until about 1970, and to cocaine at the end of his life. [@st-bill-evans] He died at fifty-one. [@st-bill-evans, wp-bill-evans]

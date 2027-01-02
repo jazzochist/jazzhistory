@@ -4,28 +4,32 @@ import Players from '../../components/Players.astro';
 import Sources from '../../components/Sources.astro';
 import { knowledge } from '../../lib/content';
 import { readable } from '../../lib/dates';
-import { References, renderBody } from '../../lib/markup';
+import { References, partsOf, renderBody, withAnchors } from '../../lib/markup';
 
 export async function getStaticPaths() {
-  return (await knowledge()).recordings.map((recording, i, all) => ({
-    params: { id: recording.id },
-    props: { recording, before: all[i - 1], after: all[i + 1] },
-  }));
+  const { recordings } = await knowledge();
+  return recordings.map((recording) => {
+    const shelf = recordings.filter((r) => r.data.album === recording.data.album);
+    const i = shelf.indexOf(recording);
+    return { params: { id: recording.id }, props: { recording, before: shelf[i - 1], after: shelf[i + 1] } };
+  });
 }
 const { recording, before, after } = Astro.props;
 const { get } = await knowledge();
 const { data } = recording;
 const place = get(data.place);
 const references = new References();
-const html = renderBody(recording.body ?? '', references);
+const body = recording.body ?? '';
+const html = withAnchors(renderBody(body, references), partsOf(body));
+const made = data.until ? `${readable(data.date)} to ${readable(data.until)}` : readable(data.date);
 data.sources.forEach((s) => references.number(s.id));
 ---
-<Base title={data.title} description={`${data.credit}, ${readable(data.date)}. ${data.line}`} bar="red" kind="Recording">
+<Base title={data.title} description={`${data.credit}, ${made}. ${data.line}`} bar="red" kind={data.album ? 'Album' : 'Recording'}>
   <div class="split red">
     <div class="hero">
       <h1>{data.title}</h1>
       <p>{data.line}</p>
-      <p class="facts">{data.credit}<br />{readable(data.date)}, <a href={`/places/${place.id}/`}>{place.data.name}</a></p>
+      <p class="facts">{data.credit}<br />{made}, <a href={`/places/${place.id}/`}>{place.data.name}</a></p>
     </div>
     <div class="art disc" aria-hidden="true">
       <svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="198" fill="#171210"></circle><g fill="none" stroke="#352c27" stroke-width="2">{[184, 170, 156, 142, 128, 114, 100].map((r) => <circle cx="200" cy="200" r={r} />)}</g><circle cx="200" cy="200" r="80" fill="#951f15"></circle><circle cx="200" cy="200" r="74" fill="none" stroke="#d3a651" stroke-width="2"></circle><circle cx="200" cy="200" r="6" fill="#d3a651"></circle></svg>
@@ -41,9 +45,10 @@ data.sources.forEach((s) => references.number(s.id));
       <div>
         <h2>The record</h2>
         <ul class="rows">
-          <li><b>Made</b><span>{readable(data.date)}, {place.data.name}</span></li>
+          <li><b>Made</b><span>{made}, {place.data.name}</span></li>
+          {data.released && <li><b>Out</b><span>{data.released}</span></li>}
           <li><b>Label</b><span>{data.label}</span></li>
-          <li><b>Written by</b><span>{data.composer}</span></li>
+          {data.composer && <li><b>Written by</b><span>{data.composer}</span></li>}
         </ul>
       </div>
     </aside>
