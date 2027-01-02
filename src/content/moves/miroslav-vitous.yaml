@@ -20,3 +20,17 @@ moves:
     kind: home
     what: "Is hired by Miles Davis for a week, and stays."
     sources: [aaj-vitous, wp-miroslav-vitous]
+  - from: new-york
+    to: tokyo
+    left: "1972-01-04"
+    until: "1972-01-13"
+    kind: tour
+    what: "Plays eight concerts in Japan with Weather Report. The last one becomes *Live in Tokyo*."
+    sources: [wrd-live-1972, wrd-tokyo]
+  - from: new-york
+    to: rio-de-janeiro
+    left: "1972-04"
+    until: "1972-05-15"
+    kind: tour
+    what: "Goes from Mexico to Brazil with Weather Report and Friedrich Gulda."
+    sources: [wrd-live-1972]

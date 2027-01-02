@@ -64,6 +64,20 @@ moves:
     kind: tour
     what: "Plays with Miles Davis."
     sources: [plosin-berlin]
+  - from: new-york
+    to: tokyo
+    left: "1972-01-04"
+    until: "1972-01-13"
+    kind: tour
+    what: "Plays eight concerts in Japan with Weather Report. The last one becomes *Live in Tokyo*."
+    sources: [wrd-live-1972, wrd-tokyo]
+  - from: new-york
+    to: rio-de-janeiro
+    left: "1972-04"
+    until: "1972-05-15"
+    kind: tour
+    what: "Goes from Mexico to Brazil with Weather Report and Friedrich Gulda."
+    sources: [wrd-live-1972]
   - from: los-angeles
     to: hanoi
     left: "2005"

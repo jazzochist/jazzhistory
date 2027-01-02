@@ -16,6 +16,28 @@ moves:
     what: "Teaches bass at the university."
     sources: [wp-jaco-pastorius]
   - from: fort-lauderdale
+    to: los-angeles
+    left: "1976"
+    until: "1976"
+    certainty: about
+    kind: tour
+    what: "Plays on “Cannon Ball” with Weather Report. It is his audition."
+    sources: [wrd-black-market]
+  - from: fort-lauderdale
+    to: havana
+    left: "1979-03-02"
+    until: "1979-03-04"
+    kind: tour
+    what: "Plays the Havana Jam with Weather Report, and with the Trio of Doom."
+    sources: [wp-havana-jam, wrd-live-1979]
+  - from: fort-lauderdale
+    to: tokyo
+    left: "1980-06-21"
+    until: "1980"
+    kind: tour
+    what: "Quarrels with Joe Zawinul on the plane, and will not play the new music on the first night."
+    sources: [wells-levin]
+  - from: fort-lauderdale
     to: japan
     left: "1982"
     until: "1982"

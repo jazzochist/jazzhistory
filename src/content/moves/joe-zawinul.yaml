@@ -14,6 +14,34 @@ moves:
     what: "Leaves school for Maynard Ferguson's band."
     sources: [st-joe-zawinul, wp-joe-zawinul]
   - from: new-york
+    to: tokyo
+    left: "1972-01-04"
+    until: "1972-01-13"
+    kind: tour
+    what: "Plays eight concerts in Japan with Weather Report. The last one becomes *Live in Tokyo*."
+    sources: [wrd-live-1972, wrd-tokyo]
+  - from: new-york
+    to: rio-de-janeiro
+    left: "1972-04"
+    until: "1972-05-15"
+    kind: tour
+    what: "Goes from Mexico to Brazil with Weather Report and Friedrich Gulda."
+    sources: [wrd-live-1972]
+  - from: new-york
+    to: los-angeles
+    left: "1975"
+    certainty: about
+    kind: long stay
+    what: "Has a music room at his house in Pasadena by now, and records there."
+    sources: [wrd-tale, mix-birdland]
+  - from: los-angeles
+    to: havana
+    left: "1979-03-02"
+    until: "1979-03-04"
+    kind: tour
+    what: "Opens the Havana Jam with Weather Report."
+    sources: [wp-havana-jam, wrd-live-1979]
+  - from: new-york
     to: vienna
     left: "2007"
     certainty: about

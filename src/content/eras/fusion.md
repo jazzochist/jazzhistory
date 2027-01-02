@@ -18,7 +18,7 @@ Most of the leaders of fusion had worked for [[people/miles-davis|Miles Davis]].
 Then they left, one at a time, and formed bands of their own:
 
 - Williams had Lifetime, with McLaughlin and the organist Larry Young, in 1969. [@wp-tony-williams]
-- Zawinul and Shorter began [[checks/weather-report-start|Weather Report]] at the end of 1970. [[people/alphonso-johnson|Alphonso Johnson]], [[people/jaco-pastorius|Jaco Pastorius]] and [[people/victor-bailey|Victor Bailey]] were its bass players, one after another. [@wp-jazz-fusion, wp-alphonso-johnson, wp-jaco-pastorius, wp-victor-bailey]
+- Zawinul and Shorter began [[checks/weather-report-start|Weather Report]] at the end of 1970. [[people/alphonso-johnson|Alphonso Johnson]], [[people/jaco-pastorius|Jaco Pastorius]] and [[people/victor-bailey|Victor Bailey]] were its bass players, one after another, and it has [a long read of its own](/stories/weather-report-six-oclock/). [@wp-jazz-fusion, wp-alphonso-johnson, wp-jaco-pastorius, wp-victor-bailey]
 - McLaughlin had the Mahavishnu Orchestra, with [[people/billy-cobham|Billy Cobham]] and later [[people/jean-luc-ponty|Jean-Luc Ponty]], and took his ideas from Indian music as well as from rock. [@wp-jazz-fusion]
 - Corea had Return to Forever. It began as a light, Brazilian band, with [[people/flora-purim|Flora Purim]], [[people/airto-moreira|Airto Moreira]] and [[people/stanley-clarke|Stanley Clarke]], and grew louder. [[people/al-di-meola|Al Di Meola]] joined it in 1974. [@wp-chick-corea, wp-flora-purim, wp-al-di-meola]
 - Hancock made *Head Hunters* in 1973, which had more funk in it than rock. [@wp-jazz-fusion, wp-herbie-hancock]
