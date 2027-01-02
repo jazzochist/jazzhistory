@@ -2,41 +2,122 @@ person: john-coltrane
 moves:
   - from: high-point
     to: philadelphia
-    left: "1943"
+    left: "1943-05"
+    certainty: about
     kind: home
     what: "Goes north after high school to join his mother."
     sources: [st-john-coltrane, wp-john-coltrane]
   - from: philadelphia
     to: hawaii
-    left: "1945"
-    until: "1946"
+    left: "1945-08-06"
+    until: "1946-08-11"
     kind: service
-    what: "Serves in the Navy and plays in a dance band, the Melody Masters."
-    sources: [wp-john-coltrane, st-john-coltrane]
+    what: "Serves in the Navy. He trains in New York State, and then plays in a dance band in Hawaii, the Melody Masters."
+    sources: [olmsted-coltrane, wp-john-coltrane, st-john-coltrane]
   - from: hawaii
     to: philadelphia
-    left: "1946"
+    left: "1946-08"
     kind: home
     what: "Is discharged, and goes back to study and freelance."
     sources: [wp-john-coltrane, st-john-coltrane]
   - from: philadelphia
     to: new-york
-    left: "1957"
+    left: "1957-08-23"
     certainty: about
     kind: home
     what: "Plays with Thelonious Monk at the Five Spot, and then again with Miles Davis."
-    sources: [wp-john-coltrane, st-john-coltrane]
+    check: coltrane-new-york
+    sources: [castaneda-homes, wp-john-coltrane, st-john-coltrane]
+  - from: new-york
+    to: paris
+    left: "1960-03-21"
+    until: "1960-05"
+    kind: tour
+    what: "Begins his last tour with Miles Davis. Some of the crowd cheer his solos and some boo."
+    sources: [nepm-final-tour, plosin-paris-1960]
+  - from: new-york
+    to: london
+    left: "1961-11-11"
+    until: "1961-11-17"
+    kind: tour
+    what: "Opens his first European tour with his own band and Eric Dolphy. They play from London to Glasgow."
+    sources: [wp-so-many-things]
+  - from: london
+    to: paris
+    left: "1961-11-18"
+    until: "1961-11-18"
+    kind: tour
+    what: "Plays at the Olympia."
+    sources: [ricci-tour-1961, wp-so-many-things]
+  - from: paris
+    to: copenhagen
+    left: "1961-11-20"
+    until: "1961-11-20"
+    kind: tour
+    what: "Plays at the Falkonercentret, after Holland."
+    sources: [ricci-tour-1961, wp-so-many-things]
+  - from: copenhagen
+    to: helsinki
+    left: "1961-11-22"
+    until: "1961-11-22"
+    kind: tour
+    what: "Plays at the Kulttuuritalo."
+    sources: [ricci-tour-1961]
+  - from: helsinki
+    to: stockholm
+    left: "1961-11-23"
+    until: "1961-11-23"
+    kind: tour
+    what: "Plays at the Konserthuset. After this come nine cities in Germany."
+    sources: [ricci-tour-1961, wp-so-many-things]
+  - from: new-york
+    to: buffalo
+    left: "1963-09"
+    until: "1963-09"
+    kind: tour
+    what: "Plays the Royal Arms with the quartet."
+    sources: [burchfield-coltrane]
   - from: new-york
     to: long-island
-    left: "1964"
-    certainty: about
+    left: "1964-07-06"
     kind: home
-    what: "Is living at Dix Hills when he writes A Love Supreme."
-    sources: [wp-john-coltrane]
+    what: "Moves to Dix Hills, where he writes *A Love Supreme*."
+    sources: [castaneda-homes, wp-john-coltrane]
+  - from: long-island
+    to: antibes
+    left: "1965-07-26"
+    until: "1965-07-27"
+    kind: tour
+    what: "Plays all of *A Love Supreme* on the first night."
+    check: love-supreme-live
+    sources: [wp-antibes, wp-love-supreme]
+  - from: long-island
+    to: san-francisco
+    left: "1965-09-14"
+    until: "1965-09-26"
+    kind: tour
+    what: "Plays the Jazz Workshop, and asks Pharoah Sanders to join the band."
+    sources: [wp-love-supreme-seattle]
+  - from: san-francisco
+    to: seattle
+    left: "1965-09-27"
+    until: "1965-10-02"
+    kind: tour
+    what: "Plays the Penthouse, and ends the week with *A Love Supreme*."
+    check: love-supreme-live
+    sources: [wp-love-supreme-seattle, shatz-supreme]
   - from: long-island
     to: japan
-    left: "1966"
-    until: "1966"
+    left: "1966-07-08"
+    until: "1966-07-23"
     kind: tour
-    what: "Tours with the last of his bands."
-    sources: [wp-john-coltrane]
+    what: "Tours with the last of his bands, from Tokyo to Fukuoka and back."
+    sources: [whatley-coltrane, wp-john-coltrane]
+  - from: long-island
+    to: baltimore
+    left: "1967-05-07"
+    until: "1967-05-07"
+    kind: tour
+    what: "Plays his last concert."
+    check: coltrane-last-concert
+    sources: [umbc-left-bank, bol-last-gig]
