@@ -1,0 +1,17 @@
+person: charlie-mariano
+moves:
+  - from: boston
+    to: kuala-lumpur
+    left: "1967"
+    certainty: about
+    kind: long stay
+    what: "Plays with the musicians of the radio orchestra, and teaches them."
+    sources: [patterson-penang]
+  - from: boston
+    to: cologne
+    left: "1971"
+    certainty: disputed
+    kind: home
+    what: "Gives up teaching at Berklee and moves to Europe, and in the end to Cologne."
+    check: mariano-europe
+    sources: [wp-charlie-mariano, small-mariano]

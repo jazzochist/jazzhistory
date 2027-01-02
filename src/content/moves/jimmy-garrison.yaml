@@ -1,0 +1,9 @@
+person: jimmy-garrison
+moves:
+  - from: miami
+    to: philadelphia
+    left: "1944"
+    certainty: about
+    kind: home
+    what: "Moves with the family, at ten, and learns the bass at high school."
+    sources: [wp-jimmy-garrison]

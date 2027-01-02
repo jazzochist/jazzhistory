@@ -17,6 +17,6 @@ sources: [wp-paul-chambers, st-paul-chambers, wp-philly-joe-jones, wp-sonny-roll
 ---
 Chambers was sent to Detroit as a boy when his mother died. [@wp-paul-chambers, st-paul-chambers] He began on the baritone horn, and changed to the bass at about fourteen. [@wp-paul-chambers] He had lessons from the first bassist of the Detroit Symphony. [@wp-paul-chambers, st-paul-chambers] He was at Cass Tech, on and off, until 1955. [@wp-paul-chambers]
 
-The saxophonist Paul Quinichette asked him to New York. [@wp-paul-chambers] That autumn [[people/miles-davis|Miles Davis]] hired him, at twenty. [@wp-paul-chambers, st-paul-chambers] He stayed until 1963. [@wp-paul-chambers, st-paul-chambers] The tune that opens *Kind of Blue*, "So What", starts with him and [[people/bill-evans|Bill Evans]]. [@wp-paul-chambers] 
+The saxophonist Paul Quinichette asked him to New York. [@wp-paul-chambers] That autumn [[people/miles-davis|Miles Davis]] hired him, at twenty. [@wp-paul-chambers, st-paul-chambers] He stayed until 1963. [@wp-paul-chambers, st-paul-chambers] The tune that opens [[recordings/kind-of-blue|Kind of Blue]], "So What", starts with him and [[people/bill-evans|Bill Evans]]. [@wp-paul-chambers] 
 
 He left with [[people/wynton-kelly|Wynton Kelly]] in 1963 and was in his trio. [@wp-paul-chambers, st-paul-chambers] He drank and used heroin. [@wp-paul-chambers] At the end of 1968 he went into the hospital with what was thought to be influenza. It was tuberculosis, and it killed him. [@wp-paul-chambers]

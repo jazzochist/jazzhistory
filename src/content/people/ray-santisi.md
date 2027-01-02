@@ -13,7 +13,7 @@ ties:
   - { to: stan-getz, year: 1955, how: "He played with Getz.", source: wp-ray-santisi }
 sources: [st-ray-santisi, wp-ray-santisi]
 ---
-Santisi was in Jesse Smith's band in Boston in 1951. [@st-ray-santisi] Early in 1953 he and the saxophonist Charlie Mariano started the Jazz Workshop, on Stuart Street. [@st-ray-santisi, wp-ray-santisi] In April 1954 he and Varty Haroutunian began to play jazz at the Stable, a club on Huntington Avenue. [[people/herb-pomeroy|Herb Pomeroy]] made it three. Benny Golson's tune "Stablemates", from 1955, is about them, and he was the last of them to die. [@st-ray-santisi]
+Santisi was in Jesse Smith's band in Boston in 1951. [@st-ray-santisi] Early in 1953 he and the saxophonist [[people/charlie-mariano|Charlie Mariano]] started the Jazz Workshop, on Stuart Street. [@st-ray-santisi, wp-ray-santisi] In April 1954 he and Varty Haroutunian began to play jazz at the Stable, a club on Huntington Avenue. [[people/herb-pomeroy|Herb Pomeroy]] made it three. Benny Golson's tune "Stablemates", from 1955, is about them, and he was the last of them to die. [@st-ray-santisi]
 
 He can be heard on the records Boston made in those years, among them Serge Chaloff's *Boston Blow-Up!* [@st-ray-santisi] He played with [[people/charlie-parker|Charlie Parker]], [[people/stan-getz|Stan Getz]] and [[people/dexter-gordon|Dexter Gordon]]. [@wp-ray-santisi]
 
