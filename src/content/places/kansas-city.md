@@ -112,3 +112,5 @@ When Basie left for New York, [[people/buster-smith|Buster Smith]], who had led 
 In [[checks/kc-crackdown|1939]] Pendergast went to prison for not paying his taxes, and the city began to close at night. [@wp-pendergast, pendergast-jazz, wp-kc-jazz] McShann and Parker went to New York. [@ohs-mcshann] Julia Lee stayed, and had a number one record. [@wp-julia-lee, kclib-lee] [[people/claude-williams|Claude Williams]] came home in 1953, and died here in 2004 at ninety-six. [@ency-williams, wp-claude-williams]
 
 The old house of the Black musicians' union is still there, near 18th and Vine, and on weekends there is a jam session in it after midnight. [@aaht-foundation] In 2000 [[people/bobby-watson|Bobby Watson]] came back from New York to teach. [@wp-bobby-watson, npr-watson]
+
+[The best known jam session in the city may not have happened.](/stories/the-cadillac/)

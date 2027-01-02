@@ -16,7 +16,7 @@ sources: [wp-billy-taylor, st-billy-taylor]
 ---
 Taylor grew up in Washington from the age of five. [@wp-billy-taylor, st-billy-taylor] He took a music degree at Virginia State in 1942 and went to New York. [@wp-billy-taylor, st-billy-taylor] On the night [[people/ben-webster|Ben Webster]] hired him for a job on 52nd Street, he met [[people/art-tatum|Art Tatum]], who became his teacher. [@wp-billy-taylor] After the war he toured Europe with [[people/don-redman|Don Redman]]'s band, and stayed on in Paris and the Netherlands. [@wp-billy-taylor, st-billy-taylor]
 
-He was the pianist at Birdland for longer than anyone else. [@wp-billy-taylor, st-billy-taylor] "I Wish I Knew How It Would Feel to Be Free" is his. Nina Simone recorded it in 1967, and it became a song of the civil rights movement. [@wp-billy-taylor]
+He was the pianist at Birdland for longer than anyone else. [@wp-billy-taylor, st-billy-taylor] "I Wish I Knew How It Would Feel to Be Free" is his. [[people/nina-simone|Nina Simone]] recorded it in 1967, and it became a song of the civil rights movement. [@wp-billy-taylor]
 
 ## Talking about it
 

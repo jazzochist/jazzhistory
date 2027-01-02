@@ -3,7 +3,7 @@ name: Iceland
 line: "The army brought the records, the union built the school, and a singer from a rock band made the best-loved jazz album."
 years: "1924 to today"
 color: ink
-people: [gunnar-ormslev, olafur-gaukur, jon-muli-arnason, gudmundur-ingolfsson, bjork, eythor-gunnarsson, bjorn-thoroddsen, tomas-r-einarsson, skuli-sverrisson, hilmar-jensson, sunna-gunnlaugs]
+people: [gunnar-ormslev, olafur-gaukur, jon-muli-arnason, gudmundur-ingolfsson, bjork, eythor-gunnarsson, bjorn-thoroddsen, tomas-r-einarsson, skuli-sverrisson, hilmar-jensson, sunna-gunnlaugs, laufey]
 events:
   - date: "1924"
     what: "An advertisement offers “jazz equipment”, which means drum kits."
@@ -51,7 +51,12 @@ events:
     what: "Tómas R. Einarsson starts the Reykjavík Jazz Quartet."
     people: [tomas-r-einarsson]
     sources: [wp-tomas-r-einarsson]
-sources: [skulason-iceland, unric-iceland, tukker-gaukur, blonde-iceland, wp-hilmar-jensson, wp-skuli-sverrisson, wp-gling-glo, wp-bjork]
+  - date: "2020-04-06"
+    what: "Laufey’s first song comes out, and goes to number one on the radio."
+    people: [laufey]
+    place: reykjavik
+    sources: [wp-laufey]
+sources: [wp-laufey, skulason-iceland, unric-iceland, tukker-gaukur, blonde-iceland, wp-hilmar-jensson, wp-skuli-sverrisson, wp-gling-glo, wp-bjork]
 ---
 ## A hotel
 
@@ -67,4 +72,4 @@ There was something else about that army. The government of Iceland let the Amer
 
 Rock almost put an end to it. In the late 1970s a society called Jazzvakning, “jazz awakening”, brought it back. [@unric-iceland] In 1980 the musicians’ union opened its school, and some of the teachers had been trained in the United States. [@skulason-iceland] [[people/hilmar-jensson|Hilmar Jensson]] was one of the first pupils. [@wp-hilmar-jensson]
 
-He and [[people/skuli-sverrisson|Skúli Sverrisson]] are known to everyone who follows the improvisers of [[places/new-york|New York]]. [@wp-hilmar-jensson, wp-skuli-sverrisson] At home most people know another record. In 1990 [[people/bjork|Björk]] sang old songs with the trio of [[people/gudmundur-ingolfsson|Guðmundur Ingólfsson]]. Her own first album in London came three years after. [@wp-gling-glo, wp-bjork]
+He and [[people/skuli-sverrisson|Skúli Sverrisson]] are known to everyone who follows the improvisers of [[places/new-york|New York]]. [@wp-hilmar-jensson, wp-skuli-sverrisson] At home most people know another record. In 1990 [[people/bjork|Björk]] sang old songs with the trio of [[people/gudmundur-ingolfsson|Guðmundur Ingólfsson]]. Her own first album in London came three years after. [@wp-gling-glo, wp-bjork] [[people/laufey|Laufey]] is known all over the world for songs that sound seventy years old. [@wp-laufey]

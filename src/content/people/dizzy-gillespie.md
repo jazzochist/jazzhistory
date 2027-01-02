@@ -11,6 +11,7 @@ ties:
   - { to: kenny-clarke, year: 1939, how: "They worked out new rhythms together in Teddy Hill's band and at Minton's.", source: wp-kenny-clarke }
   - { to: thelonious-monk, year: 1941, how: "They met at the Minton's sessions.", source: wp-thelonious-monk }
   - { to: earl-hines, year: 1943, how: "He played in Hines's band.", source: wp-dizzy-gillespie }
+checks: [bebop-keep-out]
 sources: [wp-dizzy-gillespie, bakers-dizzy-gillespie, wp-thelonious-monk, wp-kenny-clarke, mueller-dizzy, khoshbakht-iran, catalano-dizzy, jaksic-simic]
 ---
 Gillespie heard [[people/roy-eldridge|Roy Eldridge]] on the radio and wanted to be him. [@wp-dizzy-gillespie] He moved to Philadelphia with his family in 1935 and to New York in 1937, where he joined Teddy Hill and went to Europe. [@bakers-dizzy-gillespie, wp-dizzy-gillespie]

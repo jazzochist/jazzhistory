@@ -14,6 +14,7 @@ ties:
   - { to: j-j-johnson, year: 1959, how: "He was in Johnson's group.", source: st-cedar-walton }
   - { to: benny-golson, year: 1960, how: "He was in the Jazztet.", source: st-cedar-walton }
   - { to: lee-morgan, year: 1966, how: "He recorded with Morgan.", source: wp-cedar-walton }
+checks: [giant-steps-day]
 sources: [wp-cedar-walton, st-cedar-walton]
 ---
 Walton's mother was a pianist who gave him his first lessons and took him to hear jazz in Dallas. [@wp-cedar-walton] He went to Dillard University in New Orleans and then to Denver, where he was meant to become a music teacher. [@wp-cedar-walton, st-cedar-walton] In 1955 he and a friend drove to New York. [@wp-cedar-walton] He was just getting known when the Army drafted him and sent him to Germany. [@wp-cedar-walton, st-cedar-walton]

@@ -28,3 +28,5 @@ With [[people/art-blakey|Art Blakey]] he began the Jazz Messengers. Their first 
 [[people/hank-mobley|Hank Mobley]], [[people/art-farmer|Art Farmer]], [[people/louis-hayes|Louis Hayes]], [[people/blue-mitchell|Blue Mitchell]] and [[people/joe-henderson|Joe Henderson]] all played in it. [@wp-horace-silver, wp-blue-mitchell] A three-week visit to Brazil in 1964 set him thinking about his father's music. [@wp-horace-silver] *Song for My Father* came out of that time and is his best-known record. [@wp-horace-silver]
 
 He moved to California about 1974. [@wp-horace-silver] In 1980 he started a label of his own. [@wp-horace-silver, st-horace-silver] By 2007 it was known that he had Alzheimer's disease. [@wp-horace-silver]
+
+[How “The Preacher” was nearly left out.](/stories/too-old-timey/)

@@ -14,3 +14,5 @@ Henry Minton had been the first Black delegate in the musicians' union local, an
 Hill hired [[people/kenny-clarke|Kenny Clarke]] and [[people/thelonious-monk|Thelonious Monk]]. [@wp-kenny-clarke, wp-thelonious-monk] [[people/charlie-christian|Charlie Christian]], [[people/dizzy-gillespie|Dizzy Gillespie]], [[people/bud-powell|Bud Powell]] and [[people/charlie-parker|Charlie Parker]] came to play with them. [@wp-mintons] The union did not allow jam sessions, and could fine a player a hundred dollars or more. Because of who Minton was, nobody was fined here. [@wp-mintons]
 
 It closed in 1974. It has been opened again twice since. [@wp-mintons]
+
+[A student with a recorder was there in 1941.](/stories/the-student-with-the-machine/)

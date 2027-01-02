@@ -19,3 +19,5 @@ Christian grew up in Oklahoma City. [@wp-charlie-christian, ohs-christian] His f
 In August 1939 the producer [[people/john-hammond|John Hammond]] sent him to [[people/benny-goodman|Benny Goodman]] in Los Angeles. [@ohs-christian, wp-charlie-christian] At a restaurant that night Goodman called "Rose Room", thinking Christian would not know it. He did. [@wp-charlie-christian] In the sextet, beside [[people/lionel-hampton|Lionel Hampton]], he played long lines of single notes, like a saxophone. [@wp-charlie-christian]
 
 After work he went to Harlem. Recordings from 1941 at Minton's and Monroe's have him pushing ahead with [[people/kenny-clarke|Kenny Clarke]] and [[people/thelonious-monk|Thelonious Monk]]. [@wp-charlie-christian] He was already ill. He died of tuberculosis at twenty-five, in a hospital on Staten Island. [@wp-charlie-christian, ohs-christian]
+
+[How those recordings came to be made.](/stories/the-student-with-the-machine/)

@@ -23,4 +23,4 @@ In 1960 her mother died. When she tried to go to the funeral she found that her 
 
 "Pata Pata" was a hit in 1967. [@wp-miriam-makeba] The next year she married the Black Power leader Stokely Carmichael, and her American concerts were called off. [@wp-miriam-makeba] They moved to Guinea, in West Africa, where she lived for some fifteen years. [@wp-miriam-makeba] She was sent to the United Nations again, this time as a delegate for Guinea. [@wp-miriam-makeba]
 
-She went home on 10 June 1990, on a French passport and a visa for six days. [@wp-miriam-makeba] In 1991 she recorded with [[people/dizzy-gillespie|Dizzy Gillespie]], Nina Simone and [[people/hugh-masekela|Hugh Masekela]]. [@wp-miriam-makeba] She died in 2008 after singing at a concert in Italy. [@wp-miriam-makeba, saho-makeba]
+She went home on 10 June 1990, on a French passport and a visa for six days. [@wp-miriam-makeba] In 1991 she recorded with [[people/dizzy-gillespie|Dizzy Gillespie]], [[people/nina-simone|Nina Simone]] and [[people/hugh-masekela|Hugh Masekela]]. [@wp-miriam-makeba] She died in 2008 after singing at a concert in Italy. [@wp-miriam-makeba, saho-makeba]

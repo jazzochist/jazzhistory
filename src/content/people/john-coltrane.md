@@ -14,7 +14,7 @@ ties:
   - { to: dizzy-gillespie, year: 1949, how: "He played alto in Gillespie's big band, and then in his small group.", source: st-john-coltrane }
   - { to: elvin-jones, year: 1960, how: "Jones was the drummer in his quartet.", source: st-john-coltrane }
   - { to: johnny-hodges, year: 1954, how: "He played in Hodges's band, and lost the job over drugs.", source: st-john-coltrane }
-checks: [coltrane-soprano, coltrane-new-york, coltrane-monk-start, coltrane-alabama, love-supreme-live, love-supreme-paper, coltrane-saint, coltrane-last-concert, coltrane-nagasaki]
+checks: [coltrane-soprano, coltrane-new-york, coltrane-monk-start, coltrane-alabama, love-supreme-live, love-supreme-paper, coltrane-saint, coltrane-last-concert, coltrane-nagasaki, giant-steps-day]
 sources: [st-john-coltrane, wp-john-coltrane, whatley-coltrane, pas-olatunji, wp-babatunde-olatunji, wp-my-favorite-things-trane, wp-olatunji-concert, umbc-left-bank, wrsp-coltrane-church]
 ---
 Coltrane was a few months old when his family moved to High Point, North Carolina, and he grew up there. [@st-john-coltrane, wp-john-coltrane] His father died in 1939, the year he took up the alto saxophone. [@st-john-coltrane] He finished school in 1943 and went to Philadelphia to join his mother. [@st-john-coltrane]

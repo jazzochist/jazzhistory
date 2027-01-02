@@ -38,3 +38,5 @@ The old journey was from the South to Chicago and New York. The new ones start a
 ## Who gets to play
 
 Ten of the fifty musicians on this page are women, and nine of them made their names as players. It is still not many. [[people/terri-lyne-carrington|Terri Lyne Carrington]] founded the Institute of Jazz and Gender Justice at Berklee, [@wp-terri-lyne-carrington, st-terri-lyne-carrington] and in 2022 she brought out a book of a hundred and one tunes by women. [@wp-terri-lyne-carrington] Aldana was the first woman to win the Monk competition with an instrument. [@st-melissa-aldana, wp-melissa-aldana] [[people/esperanza-spalding|Esperanza Spalding]] was the first jazz musician to be named best new artist at the Grammys. [@st-esperanza-spalding, wp-esperanza-spalding] [[people/samara-joy|Samara Joy]] was named best new artist in 2023. [@wp-samara-joy, st-samara-joy]
+
+[A short story goes from Congo Square to TikTok.](/stories/sunrise-on-congo-square/)
