@@ -17,6 +17,6 @@ At five Jarrett was on [[people/paul-whiteman|Paul Whiteman]]’s television pro
 
 ## Alone and in company
 
-In 1973 he began to give concerts alone, with nothing prepared. [@wp-keith-jarrett] *The Köln Concert*, recorded in [[places/cologne|Cologne]] in 1975, is the best-selling piano record in history. [@wp-keith-jarrett] He had two quartets at the same time. In the American one were Dewey Redman, [[people/charlie-haden|Charlie Haden]] and [[people/paul-motian|Paul Motian]]. In the European one were [[people/jan-garbarek|Jan Garbarek]], Palle Danielsson and [[people/jon-christensen|Jon Christensen]]. [@wp-keith-jarrett]
+In 1973 he began to give concerts alone, with nothing prepared. [@wp-keith-jarrett] *The Köln Concert*, recorded in [[places/cologne|Cologne]] in 1975, is the best-selling piano record in history. [@wp-keith-jarrett] He had two quartets at the same time. In the American one were [[people/dewey-redman|Dewey Redman]], [[people/charlie-haden|Charlie Haden]] and [[people/paul-motian|Paul Motian]]. In the European one were [[people/jan-garbarek|Jan Garbarek]], Palle Danielsson and [[people/jon-christensen|Jon Christensen]]. [@wp-keith-jarrett]
 
 From 1983 to 2014 he had a trio with Gary Peacock and DeJohnette, and they played standards. [@wp-keith-jarrett] He stopped performing in 2018. [@wp-keith-jarrett]

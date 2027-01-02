@@ -70,7 +70,7 @@ record:
       what: "A mural of Buck Hill in his mail carrier’s uniform goes up."
       people: [buck-hill]
       sources: [wp-buck-hill]
-sources: [wp-duke-ellington, st-duke-ellington, wp-billy-taylor, wp-benny-golson, st-benny-golson, wp-donald-byrd, wp-u-street, wp-howard-theatre, wp-bohemian-caverns, bdn-hill, wp-buck-hill, wp-shirley-horn, nea-billy-hart, nyt-conover, wp-willis-conover, lefrak-embassy]
+sources: [wp-duke-ellington, st-duke-ellington, wp-billy-taylor, wp-benny-golson, st-benny-golson, wp-donald-byrd, wp-u-street, wp-howard-theatre, wp-bohemian-caverns, bdn-hill, wp-buck-hill, wp-shirley-horn, nea-billy-hart, nyt-conover, wp-willis-conover, lefrak-embassy, hancock-1991, mackin-redman]
 ---
 [[people/duke-ellington|Duke Ellington]] was born here and learned from the city's ragtime pianists. [@wp-duke-ellington] The first band he led in New York was called the Washingtonians. [@st-duke-ellington]
 
@@ -93,3 +93,5 @@ From 1955 a jazz program was sent from here to the rest of the world, and hardly
 ## At the Kennedy Center
 
 [[people/billy-taylor|Billy Taylor]] grew up here, and from 1994 ran the jazz at the Kennedy Center. [@wp-billy-taylor] [[people/benny-golson|Benny Golson]] studied at Howard University, and [[people/donald-byrd|Donald Byrd]] taught there. [@wp-benny-golson, st-benny-golson, wp-donald-byrd]
+
+In November 1991 the Thelonious Monk Institute held a contest for saxophonists at the Smithsonian. [[people/joshua-redman|Joshua Redman]] won it, Eric Alexander was second, and [[people/chris-potter|Chris Potter]] and Tim Warfield shared the third prize. [@hancock-1991, mackin-redman]
