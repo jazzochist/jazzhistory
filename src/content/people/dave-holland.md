@@ -22,4 +22,4 @@ Holland began on the ukulele, and by thirteen was playing the bass guitar. [@st-
 
 So in 1970 he left with [[people/chick-corea|Chick Corea]], and they formed Circle with [[people/anthony-braxton|Anthony Braxton]] and Barry Altschul. [@st-dave-holland, wp-dave-holland] In 1972 he made *Conference of the Birds*, with Braxton and [[people/sam-rivers|Sam Rivers]]. [@st-dave-holland, wp-dave-holland] From 1976 to 1980 he played with no one but Rivers. [@st-dave-holland]
 
-He has led his own bands since the early 1980s. [@st-dave-holland, wp-dave-holland] The saxophonist Steve Coleman was in the first of them. [@wp-dave-holland] He ran the summer jazz school at Banff in Canada from 1983 to 1990, and has had his own record company since 2005. [@st-dave-holland]
+He has led his own bands since the early 1980s. [@st-dave-holland, wp-dave-holland] The saxophonist [[people/steve-coleman|Steve Coleman]] was in the first of them. [@wp-dave-holland] He ran the summer jazz school at Banff in Canada from 1983 to 1990, and has had his own record company since 2005. [@st-dave-holland]

@@ -1,0 +1,7 @@
+person: annette-peacock
+moves:
+  - to: new-york
+    left: "1960"
+    kind: home
+    what: "Comes from California to marry the bassist Gary Peacock."
+    sources: [wp-annette-peacock]

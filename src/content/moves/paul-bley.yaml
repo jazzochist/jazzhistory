@@ -19,3 +19,10 @@ moves:
     kind: home
     what: "Goes back to New York."
     sources: [cen-bley]
+  - from: new-york
+    to: boston
+    left: "1970-08"
+    until: "1970-08"
+    kind: tour
+    what: "Plays the Jazz Workshop for a week with Annette Peacock, a Moog and an ARP."
+    sources: [holmes-on-the-road]

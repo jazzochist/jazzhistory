@@ -55,6 +55,11 @@ events:
     people: [muhal-richard-abrams]
     place: chicago
     sources: [wp-aacm, wttw-aacm]
+  - date: "1965-09-25"
+    what: "Herb Deutsch’s quartet plays a Moog synthesizer at Town Hall."
+    place: new-york
+    check: first-live-synthesizer
+    sources: [holmes-on-the-road]
   - date: "1966-01-11"
     what: "The two unions of Chicago become one."
     place: chicago
@@ -76,6 +81,17 @@ events:
     people: [dan-morgenstern]
     place: newark
     sources: [wp-dan-morgenstern, npr-morgenstern]
+  - date: "1983"
+    what: "Max Roach plays with a rapper, a DJ and breakdancers at the Kitchen. Herbie Hancock makes “Rockit”."
+    people: [max-roach, herbie-hancock]
+    place: new-york
+    check: roach-and-fab-five-freddy
+    sources: [pbs-roach-timeline, kitchen-estate-fresh, wp-rockit]
+  - date: "1993"
+    what: "Guru, a rapper, makes Jazzmatazz with Donald Byrd, Roy Ayers and Branford Marsalis."
+    people: [donald-byrd, roy-ayers, branford-marsalis]
+    place: new-york
+    sources: [patrin-1993, hart-jazzmatazz]
 sources: [gushee-creole, wp-great-migration, pbs-defender, wp-kc-jazz, duersten-browne, wp-walter-dyett, wp-danny-barker, wp-ellis-marsalis, wp-dunbar-hotel, wp-cotton-club, allegro-race, isoardi-samuel, umkc-merger, nea-barry-harris, wp-alan-dawson, wp-hill-district, dhs-paradise, kqed-fillmore, wp-u-street, wp-cmc, nps-cmc]
 ---
 Every other country here has one record. This one is a box, because the story of jazz in the United States is a story of cities, and of people on trains between them.

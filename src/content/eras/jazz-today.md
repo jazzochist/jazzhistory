@@ -27,7 +27,7 @@ The large prizes came to jazz too. [[people/regina-carter|Regina Carter]], [[peo
 
 ## Jazz and hip-hop
 
-Hargrove played on D'Angelo's *Voodoo*. [@st-roy-hargrove, wp-roy-hargrove] In 2012 [[people/robert-glasper|Robert Glasper]] made *Black Radio* with his jazz band and a line of guest singers and rappers, and it won the Grammy for the best R&B album. [@wp-robert-glasper, st-robert-glasper] In 2015 [[people/kamasi-washington|Kamasi Washington]] and [[people/thundercat|Thundercat]] were both on Kendrick Lamar's *To Pimp a Butterfly*. Washington's own three-disc *The Epic* came out two months later. [@wp-kamasi-washington, st-kamasi-washington, st-thundercat] In [[places/chicago|Chicago]] [[people/makaya-mccraven|Makaya McCraven]] was cutting up recordings of his own bands the way that a hip-hop producer cuts up other people's. [@st-makaya-mccraven]
+Hargrove played on D'Angelo's *Voodoo*. [@st-roy-hargrove, wp-roy-hargrove] In 2012 [[people/robert-glasper|Robert Glasper]] made *Black Radio* with his jazz band and a line of guest singers and rappers, and it won the Grammy for the best R&B album. [@wp-robert-glasper, st-robert-glasper] In 2015 [[people/kamasi-washington|Kamasi Washington]] and [[people/thundercat|Thundercat]] were both on Kendrick Lamar's *To Pimp a Butterfly*. Washington's own three-disc *The Epic* came out two months later. [@wp-kamasi-washington, st-kamasi-washington, st-thundercat] In [[places/chicago|Chicago]] [[people/makaya-mccraven|Makaya McCraven]] was cutting up recordings of his own bands the way that a hip-hop producer cuts up other people's. [@st-makaya-mccraven] [A long read](/stories/needle-and-horn/) tells how the two musics met.
 
 ## London and the world
 

@@ -108,8 +108,9 @@ events:
     people: [bugge-wesseltoft]
     sources: [wp-bugge-wesseltoft, kelman-ncoj]
   - date: "1997"
-    what: "Nils Petter Molvær makes Khmer."
+    what: "Nils Petter Molvær puts out Khmer."
     people: [nils-petter-molvaer]
+    check: khmer-year
     sources: [wp-nils-petter-molvaer, kelman-ncoj]
 sources: [snl-jazz, wp-robert-normann, mr-greenberg, snl-nerem, snl-greenberg, wp-moldejazz, wp-kongsberg, wp-randi-hultin, bakers-george-russell, wp-george-russell, snl-garbarek, snl-christensen, snl-rypdal, snl-kongshaug, wp-jan-erik-kongshaug, krog-bio, wp-laila-dalseth, wp-radka-toneff, wp-nils-petter-molvaer, wp-tord-gustavsen, kelman-ncoj]
 ---

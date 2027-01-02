@@ -22,8 +22,7 @@ moves:
     sources: [st-herbie-hancock, wp-herbie-hancock]
   - from: new-york
     to: los-angeles
-    left: "2013"
-    certainty: about
+    left: "1972-12"
     kind: home
-    what: "Becomes a professor at the University of California."
-    sources: [wp-herbie-hancock]
+    what: "Moves west, and starts the band that makes *Head Hunters*."
+    sources: [oconnell-hancock]

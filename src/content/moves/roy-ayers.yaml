@@ -1,0 +1,8 @@
+person: roy-ayers
+moves:
+  - to: lagos
+    left: "1979"
+    certainty: about
+    kind: tour
+    what: "Tours Nigeria for six weeks with Fela Kuti."
+    sources: [wp-roy-ayers]

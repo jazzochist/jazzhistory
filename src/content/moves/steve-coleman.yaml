@@ -1,0 +1,29 @@
+person: steve-coleman
+moves:
+  - from: chicago
+    to: new-york
+    left: "1978-05"
+    kind: home
+    what: "Hitchhikes, stays at the YMCA, and plays on the street."
+    sources: [mbase-bio]
+  - from: new-york
+    to: accra
+    left: "1993-12"
+    until: "1994-01"
+    kind: tour
+    what: "Goes to Yendi, in the north of Ghana, to study how the drums speak."
+    sources: [mbase-bio]
+  - from: new-york
+    to: paris
+    left: "1995-03"
+    until: "1995-03"
+    kind: tour
+    what: "Records at the Hot Brass with three rappers."
+    sources: [mbase-cipher]
+  - from: new-york
+    to: havana
+    left: "1996-01"
+    until: "1996-02"
+    kind: long stay
+    what: "Works in Matanzas and Havana with AfroCuba de Matanzas."
+    sources: [mbase-bio]
