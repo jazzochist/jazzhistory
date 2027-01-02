@@ -1,0 +1,10 @@
+person: ryo-fukui
+moves:
+  - from: sapporo
+    to: tokyo
+    left: "1970"
+    until: "1975"
+    certainty: about
+    kind: long stay
+    what: "Moves to Tokyo soon after he has begun to play the piano, and comes back with the makings of a trio."
+    sources: [wp-ryo-fukui, matsuwa-scenery]

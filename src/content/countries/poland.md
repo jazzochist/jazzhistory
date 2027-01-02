@@ -118,7 +118,7 @@ For a little while after the war there was jazz again. The writer [[people/leopo
 
 In August 1956 there was a festival by the sea at [[places/sopot|Sopot]]. [@brodacki-poland] A young doctor, [[people/krzysztof-komeda|Krzysztof Komeda]], had the band that people talked about. [@lindstedt-komeda] In March 1958 [[people/dave-brubeck|Dave Brubeck]] came, and in September the Warsaw festival began. [@brodacki-poland] In June 1962 Trzaskowski took a band to America. [@wp-andrzej-trzaskowski, brodacki-poland]
 
-Komeda made *Astigmatic* in 1965, with [[people/tomasz-stanko|Tomasz Stańko]] and [[people/zbigniew-namyslowski|Zbigniew Namysłowski]]. [@wp-krzysztof-komeda, lindstedt-komeda] He went to [[places/los-angeles|Los Angeles]] to write music for a film, and fell. He was thirty-seven when he died. [@lindstedt-komeda, wp-krzysztof-komeda]
+Komeda made [[recordings/astigmatic|Astigmatic]] in 1965, with [[people/tomasz-stanko|Tomasz Stańko]] and [[people/zbigniew-namyslowski|Zbigniew Namysłowski]]. [@wp-krzysztof-komeda, lindstedt-komeda] He went to [[places/los-angeles|Los Angeles]] to write music for a film, and fell. He was thirty-seven when he died. [@lindstedt-komeda, wp-krzysztof-komeda]
 
 ## Leaving
 

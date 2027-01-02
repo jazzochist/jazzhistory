@@ -3,7 +3,7 @@ name: Japan
 line: "It listened harder than anyone. In small dark rooms, over one cup of coffee, a country learned jazz from records."
 years: "1912 to today"
 color: white
-people: [toshiko-akiyoshi, sadao-watanabe, fumio-nanri, ryoichi-hattori, shotaro-moriyasu, hidehiko-matsumoto, george-kawaguchi, nobuo-hara, terumasa-hino, masabumi-kikuchi, masahiko-togashi, masayuki-takayanagi, yosuke-yamashita, aki-takase, satoko-fujii, makoto-ozone, hiromi-uehara]
+people: [toshiko-akiyoshi, sadao-watanabe, fumio-nanri, ryoichi-hattori, shotaro-moriyasu, hidehiko-matsumoto, george-kawaguchi, nobuo-hara, terumasa-hino, masabumi-kikuchi, masahiko-togashi, masayuki-takayanagi, yosuke-yamashita, aki-takase, satoko-fujii, makoto-ozone, hiromi-uehara, ryo-fukui]
 keepers: [mamoru-yoshida, shoichi-yui, kiyoshi-koyama, hozumi-nakadaira, yasuhiro-fujioka]
 events:
   - date: "1912"
@@ -117,6 +117,13 @@ events:
     what: "There are about 500 jazz cafés in the country."
     check: how-many-kissas
     sources: [ucla-molasky]
+  - date: "1976-09"
+    certainty: about
+    what: "Ryo Fukui records Scenery in Sapporo, six years after he began to play the piano."
+    people: [ryo-fukui]
+    place: sapporo
+    check: scenery-date
+    sources: [grillo-scenery, wp-ryo-fukui]
   - date: "1980"
     what: "Sadao Watanabe fills the Budokan. Count Basie visits the café that has his name."
     people: [sadao-watanabe, count-basie]

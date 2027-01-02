@@ -17,14 +17,14 @@ ties:
   - { to: bud-powell, year: 1949, how: "He was on one of Powell's finest sessions.", source: wp-sonny-rollins }
   - { to: jim-hall, year: 1962, how: "Hall played guitar on The Bridge.", source: wp-sonny-rollins }
   - { to: babs-gonzales, year: 1949, how: "He made his first records with Gonzales.", source: wp-sonny-rollins }
-checks: [rollins-lexington]
+checks: [rollins-lexington, st-thomas-tune, blue-7-theme]
 sources: [wp-sonny-rollins, st-sonny-rollins, wp-bob-cranshaw, npr-rollins, st-jackie-mclean]
 ---
 Rollins was born in Harlem. His parents had come from the Virgin Islands when they were still Danish. [@wp-sonny-rollins] [[people/coleman-hawkins|Coleman Hawkins]] lived nearby and was his idol. [@wp-sonny-rollins] In a band of neighborhood boys he played with [[people/jackie-mclean|Jackie McLean]] and [[people/kenny-drew|Kenny Drew]]. [@wp-sonny-rollins] He made his first records in 1949 with [[people/babs-gonzales|Babs Gonzales]], and then with [[people/j-j-johnson|J.J. Johnson]] and [[people/bud-powell|Bud Powell]]. [@wp-sonny-rollins]
 
 He was arrested for armed robbery in 1950 and spent ten months in jail, and he was arrested again in 1952 for using heroin. [@wp-sonny-rollins] In the middle of the decade he put himself into the federal hospital at Lexington, Kentucky, and got off the drug. The [[checks/rollins-lexington|date is given differently]] in different books. [@wp-sonny-rollins, st-sonny-rollins] He then lived for a time in Chicago. [@wp-sonny-rollins] At the end of 1955 he joined [[people/clifford-brown|Clifford Brown]] and [[people/max-roach|Max Roach]]. [@wp-sonny-rollins, st-sonny-rollins]
 
-*Saxophone Colossus* was made on 22 June 1956, four days before Brown was killed. [@wp-sonny-rollins] Its "St. Thomas" is a calypso his mother had sung to him. [@wp-sonny-rollins] In 1957 and 1958 he often played with only a bass and drums, on *Way Out West*, *A Night at the Village Vanguard* and *Freedom Suite*. [@wp-sonny-rollins]
+[[recordings/saxophone-colossus|Saxophone Colossus]] was made on 22 June 1956, four days before Brown was killed. [@wp-sonny-rollins] Its "St. Thomas" is a calypso his mother had sung to him. [@wp-sonny-rollins] In 1957 and 1958 he often played with only a bass and drums, on *Way Out West*, *A Night at the Village Vanguard* and *Freedom Suite*. [@wp-sonny-rollins]
 
 ## The bridge
 

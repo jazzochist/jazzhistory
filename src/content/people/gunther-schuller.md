@@ -12,6 +12,7 @@ ties:
   - { to: john-lewis, year: 1955, how: "They founded the Modern Jazz Society.", source: wp-gunther-schuller }
   - { to: george-russell, year: 1969, how: "Schuller brought him to the New England Conservatory.", source: st-george-russell }
   - { to: scott-joplin, year: 1972, how: "Schuller's student band helped to start the ragtime revival.", source: st-gunther-schuller }
+checks: [blue-7-theme]
 sources: [wp-gunther-schuller, st-gunther-schuller, syncopated-lenox, st-george-russell]
 ---
 Schuller's father was a violinist in the New York Philharmonic. [@wp-gunther-schuller] At seventeen he was principal horn of the Cincinnati Symphony. In 1945 he joined the Metropolitan Opera orchestra in New York. [@wp-gunther-schuller, st-gunther-schuller] He left high school without finishing, and never took a degree. [@wp-gunther-schuller]

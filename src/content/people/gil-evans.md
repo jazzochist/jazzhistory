@@ -15,7 +15,7 @@ ties:
   - { to: lee-konitz, year: 1947, how: "Konitz played his arrangements in Thornhill's band.", source: wp-lee-konitz }
   - { to: julius-watkins, year: 1964, how: "Watkins plays French horn on The Individualism of Gil Evans.", source: wp-gil-evans }
   - { to: astrud-gilberto, year: 1966, how: "He arranged her album Look to the Rainbow.", source: wp-gil-evans }
-checks: [gil-evans-birth]
+checks: [gil-evans-birth, concierto-who]
 sources: [wp-gil-evans, st-gil-evans, wp-lee-konitz]
 ---
 He was born Gilmore Green in Toronto, and took the name of his stepfather, a miner. The family went wherever there was work, through British Columbia and Washington State to California. [@wp-gil-evans, st-gil-evans] In 1927 he heard [[people/duke-ellington|Duke Ellington]]'s orchestra in San Francisco. [@st-gil-evans] He started his own band in Stockton in 1933. By 1935 or 1936 it was the house band at a ballroom on Balboa Beach. [@wp-gil-evans, st-gil-evans]
@@ -26,6 +26,6 @@ In 1938 the band was working on Bob Hope's radio show in Hollywood, where Evans 
 
 He had one room in a basement behind a Chinese laundry, with a piano, a lamp and a bed, and he left the door open. [@wp-gil-evans, st-gil-evans] [[people/charlie-parker|Charlie Parker]], [[people/miles-davis|Miles Davis]], [[people/gerry-mulligan|Gerry Mulligan]] and [[people/john-lewis|John Lewis]] all came. Out of their talk in 1948 came the nine-piece band that Davis led. Evans arranged "Boplicity" and "Moon Dreams" for it. [@st-gil-evans, wp-gil-evans]
 
-From 1957 he made records under his own name. [@wp-gil-evans] In the same years he and Davis made *Miles Ahead*, *Porgy and Bess* and *Sketches of Spain*. [@st-gil-evans, wp-gil-evans] *Out of the Cool* came in 1960. [@st-gil-evans] Later he fell in love with the music of Jimi Hendrix and put guitars and synthesizers in the band. [@wp-gil-evans] From 1983 he played every Monday at Sweet Basil in New York. [@wp-gil-evans]
+From 1957 he made records under his own name. [@wp-gil-evans] In the same years he and Davis made *Miles Ahead*, *Porgy and Bess* and [[recordings/sketches-of-spain|Sketches of Spain]]. [@st-gil-evans, wp-gil-evans] *Out of the Cool* came in 1960. [@st-gil-evans] Later he fell in love with the music of Jimi Hendrix and put guitars and synthesizers in the band. [@wp-gil-evans] From 1983 he played every Monday at Sweet Basil in New York. [@wp-gil-evans]
 
 He had gone to Mexico to recover from an operation when he died there. [@wp-gil-evans]

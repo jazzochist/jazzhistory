@@ -3,7 +3,7 @@ name: South Africa
 line: "It sent its musicians into exile, and they carried the country with them until they could go home."
 years: "1920s to today"
 color: ink
-people: [abdullah-ibrahim, sathima-bea-benjamin, hugh-masekela, miriam-makeba, kippie-moeketsi, jonas-gwangwa, chris-mcgregor, dudu-pukwana, mongezi-feza, johnny-dyani, louis-moholo-moholo, winston-mankunku, bheki-mseleku, nduduzo-makhathini]
+people: [abdullah-ibrahim, sathima-bea-benjamin, hugh-masekela, miriam-makeba, kippie-moeketsi, jonas-gwangwa, chris-mcgregor, dudu-pukwana, mongezi-feza, johnny-dyani, louis-moholo-moholo, winston-mankunku, bheki-mseleku, nduduzo-makhathini, basil-coetzee, robbie-jansen]
 keepers: [todd-matshikiza, rashid-vally]
 events:
   - date: "1934"
