@@ -11,7 +11,7 @@ sources: [wp-fats-waller, st-fats-waller, wp-jabbo-smith]
 ---
 ## Harlem
 
-Waller was the son of a lay preacher. [@wp-fats-waller] At sixteen he became a student of [[people/james-p-johnson|James P. Johnson]], who took him to rent parties and found him work making piano rolls. [@wp-fats-waller] He was the first important jazz organist. [@st-fats-waller]
+Waller was the son of a lay preacher. [@wp-fats-waller] At sixteen he became a student of [[people/james-p-johnson|James P. Johnson]], who took him to [rent parties](/stories/three-flights-up/) and found him work making piano rolls. [@wp-fats-waller] He was the first important jazz organist. [@st-fats-waller]
 
 ## Songs
 

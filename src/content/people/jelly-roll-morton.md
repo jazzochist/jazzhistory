@@ -14,11 +14,11 @@ ties:
 listen:
   - { to: black-bottom-stomp, why: "Three minutes in which almost nothing happens the same way twice." }
 checks: [morton-birth, morton-invented-jazz, first-integrated-session]
-sources: [vancouver-origins, wp-morton, porter-morton, schott-morton, wp-nork, dahr-black-bottom, 64p-storyville]
+sources: [vancouver-origins, wp-morton, porter-morton, schott-morton, wp-nork, dahr-black-bottom, 64p-storyville, doyle-desdunes]
 ---
 ## The piano player
 
-Ferdinand LaMothe came from a Creole family in New Orleans. He was playing in brothels at about fourteen. [@wp-morton] He took the name Morton, one friend thought, to spare his family. [@wp-morton]
+Ferdinand LaMothe came from a Creole family in New Orleans. He learned a blues from a neighbor, [[people/mamie-desdunes|Mamie Desdunes]]. [@doyle-desdunes] He was playing in brothels at about fourteen. [@wp-morton] He took the name Morton, one friend thought, to spare his family. [@wp-morton]
 
 From about 1904 he traveled the South and then the country as a pianist, minstrel show performer and gambler. During those years he wrote "King Porter Stomp" and "Jelly Roll Blues". [@wp-morton] When "Jelly Roll Blues" was published in 1915 it was one of the first jazz compositions in print. [@wp-morton]
 

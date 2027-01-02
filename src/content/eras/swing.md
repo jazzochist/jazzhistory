@@ -9,7 +9,7 @@ sources: [wp-chick-webb, wp-benny-goodman, tsha-wilson, wp-artie-shaw, wp-roy-el
 ---
 For about ten years jazz was the popular music of the United States. The bands had grown to fourteen or fifteen players, the beat had evened out to four in a bar, and young people danced to it every night.
 
-Black bands had been playing this way for years. [[people/fletcher-henderson|Fletcher Henderson]] had worked out how to set the brass against the saxophones, and [[people/chick-webb|Chick Webb]] had the Savoy Ballroom in Harlem. [@wp-chick-webb] What changed in August 1935 was the audience. [[people/benny-goodman|Benny Goodman]], with Henderson's arrangements, found a crowd in Los Angeles that already knew them from the radio. [@wp-benny-goodman] [[people/tommy-dorsey|Tommy Dorsey]], [[people/artie-shaw|Artie Shaw]] and [[people/glenn-miller|Glenn Miller]] followed him to fame.
+Black bands had been playing this way for years. [[people/fletcher-henderson|Fletcher Henderson]] had worked out how to set the brass against the saxophones, and [[people/chick-webb|Chick Webb]] had the Savoy Ballroom in Harlem. [@wp-chick-webb] What changed in August 1935 was the audience. [[people/benny-goodman|Benny Goodman]], with Henderson's arrangements, found a crowd in Los Angeles that already knew them from the radio. [@wp-benny-goodman] [That story is here.](/stories/the-first-big-roar/) [[people/tommy-dorsey|Tommy Dorsey]], [[people/artie-shaw|Artie Shaw]] and [[people/glenn-miller|Glenn Miller]] followed him to fame.
 
 ## Who got the money
 

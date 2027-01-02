@@ -16,4 +16,4 @@ Smith grew up in Newark, where he studied Hebrew with the children of a Jewish f
 
 He led [[people/mamie-smith|Mamie Smith]]'s Jazz Hounds, and said he was the pianist on [[recordings/crazy-blues|"Crazy Blues"]]. [@st-willie-the-lion-smith] [[recordings/crazy-blues|That claim is unresolved]]. [@loc-crazy-blues]
 
-He was one of the older players the young [[people/fats-waller|Fats Waller]] met at Harlem rent parties. [@wp-fats-waller] [[people/duke-ellington|Ellington]] called him the greatest influence on the great jazz pianists who came along. [@wp-willie-the-lion-smith] Older pages give 1897 for his birth. A New York birth record supports 1893. [@wp-willie-the-lion-smith]
+He was one of the older players the young [[people/fats-waller|Fats Waller]] met at Harlem [rent parties](/stories/three-flights-up/). [@wp-fats-waller] [[people/duke-ellington|Ellington]] called him the greatest influence on the great jazz pianists who came along. [@wp-willie-the-lion-smith] Older pages give 1897 for his birth. A New York birth record supports 1893. [@wp-willie-the-lion-smith]

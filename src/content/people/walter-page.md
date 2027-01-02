@@ -9,6 +9,7 @@ died: { date: "1957-12-20", place: "New York" }
 active: [1918, 1957]
 ties:
   - { to: jimmy-rushing, year: 1927, how: "Rushing sang with Page's Blue Devils.", source: wp-walter-page }
+checks: [walking-bass-who]
 sources: [wp-walter-page, bakers-walter-page, ohs-blue-devils]
 ---
 Page moved to Kansas City as a boy and learned bass from Major N. Clark Smith at Lincoln High School. [@wp-walter-page] He played for [[people/bennie-moten|Bennie Moten]] from 1918. [@wp-walter-page]
